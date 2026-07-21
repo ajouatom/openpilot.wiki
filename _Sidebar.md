@@ -6,6 +6,8 @@
   - [[최초 설정과 점검|Getting-Started-First-Setup]]
 - 사용 설명서
   - [[설정 이해하기|Guide-Settings]]
+    - [[버튼·프리셋 상세|Guide-Buttons-Presets]]
+    - [[속도·감속 상세|Guide-Speed-Deceleration]]
     - [[크루즈·차간 상세|Guide-Cruise-Gap]]
   - [[Carrot Web|Guide-Carrot-Web]]
   - [[튜닝 입문|Guide-Tuning]]
