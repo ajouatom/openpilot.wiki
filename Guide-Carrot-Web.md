@@ -2,6 +2,9 @@
 
 Carrot Web은 장치와 같은 네트워크에 연결된 휴대폰 또는 PC의 브라우저에서 carrotpilot을 확인하고 관리하는 로컬 웹 화면입니다.
 
+> [!IMPORTANT]
+> carrotpilot 세부 설정은 Carrot Web에서 모두 변경합니다. 당근맨(CarrotMan)과 CarrotLink는 현재 지원하지 않으며, 예전 문서의 해당 앱 접속·설정 안내는 현재 사용 방법이 아닙니다.
+
 ## 접속 방법
 
 1. 장치와 휴대폰 또는 PC를 같은 Wi-Fi나 핫스팟에 연결합니다.
