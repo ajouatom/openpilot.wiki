@@ -11,12 +11,12 @@ carrotpilot을 처음 접하는 사용자부터 설정과 주행감을 조정하
 
 | 상황 | 먼저 읽을 문서 |
 |---|---|
-| 새 장치에 처음 설치한다 | [[처음 설치|Getting-Started-Installation]] |
-| 설치는 끝났지만 무엇을 확인할지 모르겠다 | [[최초 설정과 점검|Getting-Started-First-Setup]] |
-| 설정 항목이 너무 많다 | [[설정 이해하기|Guide-Settings]] |
-| 휴대폰이나 PC에서 장치를 관리하고 싶다 | [[Carrot Web|Guide-Carrot-Web]] |
-| 조향·가감속 느낌을 조절하고 싶다 | [[튜닝 입문|Guide-Tuning]] |
-| 문제가 생겼다 | [[자주 묻는 질문|FAQ]] |
+| 새 장치에 처음 설치한다 | [처음 설치](Getting-Started-Installation) |
+| 설치는 끝났지만 무엇을 확인할지 모르겠다 | [최초 설정과 점검](Getting-Started-First-Setup) |
+| 설정 항목이 너무 많다 | [설정 이해하기](Guide-Settings) |
+| 휴대폰이나 PC에서 장치를 관리하고 싶다 | [Carrot Web](Guide-Carrot-Web) |
+| 조향·가감속 느낌을 조절하고 싶다 | [튜닝 입문](Guide-Tuning) |
+| 문제가 생겼다 | [자주 묻는 질문](FAQ) |
 
 ## carrotpilot이란?
 
