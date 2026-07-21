@@ -6,6 +6,7 @@
   - [[최초 설정과 점검|Getting-Started-First-Setup]]
 - 사용 설명서
   - [[설정 이해하기|Guide-Settings]]
+    - [[크루즈·차간 상세|Guide-Cruise-Gap]]
   - [[Carrot Web|Guide-Carrot-Web]]
   - [[튜닝 입문|Guide-Tuning]]
 - [[자주 묻는 질문|FAQ]]
