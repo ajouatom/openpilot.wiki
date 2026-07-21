@@ -37,15 +37,7 @@
 
 ## 코드 변경과 함께 확인할 문서
 
-다음 기능을 바꿀 때는 관련 문서와 집중 테스트를 함께 갱신합니다.
-
-- UDP 7713 레거시 내비게이션 경로
-- TCP 7714 Carrot Navi v2 경로
-- `CarrotServ`의 공통 속도 선택
-- 주행 화면과 클러스터의 속도 정보 원본 표시
-- 클러스터의 도로 카메라와 지도 렌더링
-
-관련 내부 분석은 `carrot-wip`의 `docs/carrot_navi_7713_7714_deceleration.md`, `docs/carrot_navi_7714_branch_comparison.md`, `docs/cluster_road_camera_map_flicker_analysis.md`에 있습니다.
+주행 제어, 속도 선택, 화면 표시와 영상 렌더링을 바꿀 때는 관련 내부 문서와 집중 테스트를 함께 갱신합니다. 공개 Wiki에는 사용자에게 제공할 수 있는 기능만 설명하고, 내부 개발 자료나 비공개 기능의 이름·주소·사용법은 옮기지 않습니다.
 
 ## 앞으로 자동화할 부분
 

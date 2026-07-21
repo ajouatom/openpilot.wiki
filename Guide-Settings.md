@@ -10,7 +10,7 @@ carrotpilot의 세부 설정은 **Carrot Web에서 모두 확인하고 변경하
 > - CarrotLink: 현재 지원하지 않음
 > - 예전 문서의 CarrotMan·CarrotLink 접속·설정 안내는 현재 사용 방법이 아님
 >
-> 코드나 메시지 내부에 `carrotMan`이라는 이름이 남아 있을 수 있지만, 사용자용 CarrotMan 앱을 지원한다는 뜻은 아닙니다. Carrot Navi는 이 두 앱과 구분되는 별도 기능입니다.
+> 코드나 메시지 내부에 `carrotMan`이라는 이름이 남아 있을 수 있지만, 사용자용 CarrotMan 앱을 지원한다는 뜻은 아닙니다.
 
 ## Carrot Web 접속
 

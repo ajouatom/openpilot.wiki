@@ -12,6 +12,7 @@ carrotpilot을 처음 접하는 사용자부터 설정과 주행감을 조정하
 | 상황 | 먼저 읽을 문서 |
 |---|---|
 | 새 장치에 처음 설치한다 | [처음 설치](Getting-Started-Installation) |
+| 내 차의 하네스 위치와 장착 방식을 확인하고 싶다 | [차량별 장착과 하네스](Getting-Started-Vehicle-Hardware) |
 | 설치는 끝났지만 무엇을 확인할지 모르겠다 | [최초 설정과 점검](Getting-Started-First-Setup) |
 | 설정 항목이 너무 많다 | [설정 이해하기](Guide-Settings) |
 | 휴대폰이나 PC에서 장치를 관리하고 싶다 | [Carrot Web](Guide-Carrot-Web) |
@@ -24,7 +25,6 @@ carrotpilot은 openpilot을 기반으로 하며 다음과 같은 사용자 기�
 
 - 현대·기아 차량을 포함한 여러 차량의 운전자 보조 제어
 - 주행 모드, 조향, 차간거리, 감속과 화면 표시를 조절하는 세부 설정
-- Carrot Navi가 전달하는 경로와 안전운전 정보
 - 같은 네트워크의 브라우저에서 설정, 상태, 로그와 도구를 사용하는 Carrot Web
 
 현재 사용자 설정은 Carrot Web을 기준으로 하며, 당근맨(CarrotMan)과 CarrotLink는 지원하지 않습니다.

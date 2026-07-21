@@ -438,7 +438,7 @@ HEV 차량의 EV 모드 개입을 목적으로 만든 목표 속도 보정입니
 > [!WARNING]
 > 큰 양수는 플래너가 원래 요청한 것보다 강한 감속을 직접 강제할 수 있습니다. 허용된 시험 환경에서 작은 단계로 검증하지 않았다면 `CarrotCruiseDecel`과 `CarrotCruiseAtcDecel`을 임의로 올리지 마세요.
 
-코드에서 ATC 거리는 내부 `carrotMan` 메시지의 `xDistToTurn`을 통해 전달됩니다. 이는 내부 서비스 이름이며 사용자용 당근맨(CarrotMan) 앱이나 CarrotLink를 지원한다는 뜻이 아닙니다. 두 앱은 현재 지원하지 않고, Carrot Navi는 별도 기능입니다.
+코드에서 ATC 거리는 내부 `carrotMan` 메시지의 `xDistToTurn`을 통해 전달됩니다. 이는 내부 서비스 이름이며 사용자용 당근맨(CarrotMan) 앱이나 CarrotLink를 지원한다는 뜻이 아닙니다. 두 앱은 현재 지원하지 않습니다.
 
 [7개 세부 구역으로 돌아가기](#7개-세부-구역)
 

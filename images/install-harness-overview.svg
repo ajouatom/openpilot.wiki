@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">carrotpilot 차량 하네스 연결 위치 개요</title>
+  <desc id="desc">C3, C3X, C4 장치에서 하네스 박스를 거쳐 HDA2 차량은 ADAS 모듈, HDA1 차량은 전방 카메라, 기타 차량은 차량별 인터페이스로 연결되는 구조</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset="1" stop-color="#f2f7f4"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#4b5d55"/>
+    </marker>
+    <style>
+      .title { font: 700 29px system-ui, sans-serif; fill: #26342e; }
+      .label { font: 700 23px system-ui, sans-serif; fill: #26342e; }
+      .body { font: 18px system-ui, sans-serif; fill: #45534d; }
+      .small { font: 16px system-ui, sans-serif; fill: #5c6963; }
+      .box { stroke: #74837c; stroke-width: 2; rx: 18; }
+      .flow { fill: none; stroke: #4b5d55; stroke-width: 4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1200" height="560" rx="28" fill="url(#bg)"/>
+  <text x="50" y="55" class="title">하네스 위치는 차명보다 ADAS 구성으로 결정합니다</text>
+
+  <rect x="55" y="175" width="225" height="155" class="box" fill="#ffe0a8"/>
+  <text x="167" y="223" text-anchor="middle" class="label">C3 · C3X · C4</text>
+  <text x="167" y="260" text-anchor="middle" class="body">장치별 마운트</text>
+  <text x="167" y="290" text-anchor="middle" class="body">카메라 정렬·고정</text>
+
+  <path d="M280 252 H390" class="flow"/>
+  <rect x="400" y="175" width="235" height="155" class="box" fill="#d9eadf"/>
+  <text x="518" y="223" text-anchor="middle" class="label">하네스 박스</text>
+  <text x="518" y="260" text-anchor="middle" class="body">전원 + 차량 통신</text>
+  <text x="518" y="290" text-anchor="middle" class="body">차량별 커넥터</text>
+
+  <path d="M635 225 C690 225 690 120 750 120" class="flow"/>
+  <path d="M635 252 H750" class="flow"/>
+  <path d="M635 280 C690 280 690 385 750 385" class="flow"/>
+
+  <rect x="765" y="68" width="380" height="105" class="box" fill="#cfe4f6"/>
+  <text x="790" y="108" class="label">HDA2 / CAN FD</text>
+  <text x="790" y="142" class="body">실내 ADAS 모듈 · carrotpilot 주 사용 위치</text>
+
+  <rect x="765" y="200" width="380" height="105" class="box" fill="#f4d8d8"/>
+  <text x="790" y="240" class="label">HDA1 / 카메라 기반</text>
+  <text x="790" y="274" class="body">앞유리 전방 카메라 모듈 · 일부 롱컨</text>
+
+  <rect x="765" y="332" width="380" height="105" class="box" fill="#e3dcf3"/>
+  <text x="790" y="372" class="label">기타 차종 / 예외 구성</text>
+  <text x="790" y="406" class="body">차량별 카메라·게이트웨이 인터페이스</text>
+
+  <rect x="55" y="475" width="1090" height="50" rx="14" fill="#26342e"/>
+  <text x="600" y="507" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" fill="#ffffff">같은 차명도 연식·트림·옵션에 따라 모듈과 커넥터가 달라질 수 있습니다.</text>
+</svg>

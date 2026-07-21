@@ -3,6 +3,7 @@
 - [[소개|Home]]
 - 처음 시작하기
   - [[처음 설치|Getting-Started-Installation]]
+  - [[차량별 장착과 하네스|Getting-Started-Vehicle-Hardware]]
   - [[최초 설정과 점검|Getting-Started-First-Setup]]
 - 사용 설명서
   - [[설정 이해하기|Guide-Settings]]
