@@ -118,17 +118,7 @@ HDA1 또는 HDA2라는 이름만으로 결정하지 마세요. 같은 차명과 
 
 ## 레이더 트랙과 코너 레이더
 
-레이더가 실제로 장착되어 있어도 carrotpilot이 필요한 CAN 메시지를 읽는다는 뜻은 아닙니다. 같은 차종도 레이더 부품, 메시지 그룹, 펌웨어와 하네스 위치가 다르면 결과가 달라집니다.
-
-| 설정 | 현재 코드의 의미 | 주의할 점 |
-|---|---|---|
-| `EnableRadarTracks=0` | 순정 SCC 레이더 사용 | 기본값 |
-| `EnableRadarTracks=1` | 전방 레이더의 원시 트랙 사용 | 차량별 레이더 활성화와 메시지 지원 필요 |
-| `EnableRadarTracks=2` | 레이더 트랙과 저속 SCC 병행 | 시험 차량의 정확한 구성을 먼저 확인 |
-| `EnableRadarTracks=3` | 위 기능에 끼어들기·스텔스 차량 처리를 추가 | 민감도와 오검출을 포함한 실험 기능 |
-| `EnableCornerRadar=1` | 코너 레이더 트랙 사용 | 지원 메시지가 실제로 들어오는 차량만 의미가 있음 |
-| `EnableCornerRadar=2` | 코너 레이더로 끼어드는 차량 검출 | 현재 코드는 현대 계열을 중심으로 동작하며 실차 검증 필요 |
-| `RadarLeadModelMode=1` | 비전과 레이더 선행차를 독립적으로 결합 | 차량 또는 장치 재시작 후 적용되는 실험 방식 |
+레이더가 실제로 장착되어 있어도 carrotpilot이 필요한 CAN 메시지를 읽는다는 뜻은 아닙니다. 같은 차종도 레이더 부품, 메시지 그룹, 펌웨어와 하네스 위치가 다르면 결과가 달라집니다. 값별 동작과 하네스 프리셋은 코드와 함께 갱신되는 [레이더트랙·코너레이더 상세 설명](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/radar.md)에서 확인하세요. [English guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/radar.md)도 함께 제공합니다.
 
 최근 커뮤니티에서는 아이오닉 9, PV5와 일부 HDA1·구형 CAN 차량의 전방·코너 레이더를 시험하고 있습니다. 이것은 **개발 중인 사례**이지 전체 차종의 권장 설정이 아닙니다.
 

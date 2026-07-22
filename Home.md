@@ -14,7 +14,7 @@ carrotpilot을 처음 접하는 사용자부터 설정과 주행감을 조정하
 | 새 장치에 처음 설치한다 | [처음 설치](Getting-Started-Installation) |
 | 내 차의 하네스 위치와 장착 방식을 확인하고 싶다 | [차량별 장착과 하네스](Getting-Started-Vehicle-Hardware) |
 | 설치는 끝났지만 무엇을 확인할지 모르겠다 | [최초 설정과 점검](Getting-Started-First-Setup) |
-| 설정 항목이 너무 많다 | [설정 이해하기](Guide-Settings) |
+| 설정 항목이 너무 많다 | [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md) |
 | 휴대폰이나 PC에서 장치를 관리하고 싶다 | [Carrot Web](Guide-Carrot-Web) |
 | 조향·가감속 느낌을 조절하고 싶다 | [튜닝 입문](Guide-Tuning) |
 | 문제가 생겼다 | [자주 묻는 질문](FAQ) |
@@ -38,5 +38,7 @@ carrotpilot은 openpilot을 기반으로 하며 다음과 같은 사용자 기�
 - 차량별로 검증되지 않은 값을 보편적인 권장값처럼 제시하지 않습니다.
 - 화면 이름과 파라미터 이름을 함께 적어 검색과 문제 보고가 가능하게 합니다.
 - 코드가 바뀌면 관련 문서와 검증 기준도 함께 갱신합니다.
+
+설정과 코드 동작 설명서는 `carrot-wip` 코드 안에서 [한국어](https://github.com/ajouatom/openpilot/tree/carrot-wip/docs/user/ko)와 [English](https://github.com/ajouatom/openpilot/tree/carrot-wip/docs/user/en)를 같은 주제의 문서 쌍으로 관리합니다. Wiki는 설치 사례와 문서 탐색을 맡고, 코드 동작의 상세 설명은 이 원본으로 연결합니다.
 
 이 Wiki는 아직 첫 번째 골격입니다. 우선 설치, 기본 설정, 안전한 튜닝 절차와 FAQ를 제공하며 차량별 상세 안내와 전체 설정 사전은 차례로 추가할 예정입니다.

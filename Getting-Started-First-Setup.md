@@ -56,4 +56,4 @@
 4. 예상하지 못한 조향, 급가속, 급감속 또는 반복 진동이 있으면 즉시 제어를 해제합니다.
 5. 문제가 있으면 설정을 더 바꾸기 전에 원래 프로필로 복원하고 로그와 발생 조건을 기록합니다.
 
-세부 항목은 [[설정 이해하기|Guide-Settings]], 조정 방법은 [[튜닝 입문|Guide-Tuning]]을 이어서 읽으세요.
+세부 항목은 코드와 함께 관리되는 [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md), 조정 방법은 [[튜닝 입문|Guide-Tuning]]을 이어서 읽으세요.
