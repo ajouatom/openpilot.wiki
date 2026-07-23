@@ -1,4 +1,4 @@
-## carrotpilot Wiki
+## CarrotPilot Wiki
 
 - [[소개|Home]]
 - 처음 시작하기
