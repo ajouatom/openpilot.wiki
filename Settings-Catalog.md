@@ -1,0 +1,973 @@
+<!-- CARROT:GENERATED-CATALOG -->
+# 전체 설정 · Settings catalog · 设置目录
+
+Generated from `openpilot/selfdrive/carrot_settings.json`.
+
+## 전체 설정 사전 · `ko`
+
+현재 설정 카탈로그에서 자동 생성된 설정별 페이지입니다.
+
+### 주행 제어
+
+#### 시작·오토
+
+##### 시작 동작
+
+- [오토인게이지](https://github.com/ajouatom/openpilot/wiki/KO-%EC%98%A4%ED%86%A0%EC%9D%B8%EA%B2%8C%EC%9D%B4%EC%A7%80) — `AutoEngage`
+- [상시 조향](https://github.com/ajouatom/openpilot/wiki/KO-%EC%83%81%EC%8B%9C-%EC%A1%B0%ED%96%A5) — `AlwaysLateral`
+- [저속조향제한해제](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%80%EC%86%8D%EC%A1%B0%ED%96%A5%EC%A0%9C%ED%95%9C%ED%95%B4%EC%A0%9C) — `DisableMinSteerSpeed`
+
+##### 오토크루즈
+
+- [크루즈ON거리(0cm)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88ON%EA%B1%B0%EB%A6%AC%280cm%29) — `CruiseOnDist`
+- [오토크루즈제어(HKG only)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%98%A4%ED%86%A0%ED%81%AC%EB%A3%A8%EC%A6%88%EC%A0%9C%EC%96%B4%28HKG-only%29) — `AutoCruiseControl`
+- [오토크루즈: 엑셀톡 시작속도](https://github.com/ajouatom/openpilot/wiki/KO-%EC%98%A4%ED%86%A0%ED%81%AC%EB%A3%A8%EC%A6%88-%EC%97%91%EC%85%80%ED%86%A1-%EC%8B%9C%EC%9E%91%EC%86%8D%EB%8F%84) — `AutoGasTokSpeed`
+- [가속페달 해제 시 크루즈 해제 속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%ED%8E%98%EB%8B%AC-%ED%95%B4%EC%A0%9C-%EC%8B%9C-%ED%81%AC%EB%A3%A8%EC%A6%88-%ED%95%B4%EC%A0%9C-%EC%86%8D%EB%8F%84%2830%29) — `AutoGasCancelSpeed`
+- [자동크루즈속도 업데이트](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) — `AutoGasSyncSpeed`
+
+#### 버튼·프리셋
+
+##### 버튼 모드
+
+- [크루즈버튼작동모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%9E%91%EB%8F%99%EB%AA%A8%EB%93%9C%280%29) — `CruiseButtonMode`
+- [캔슬버튼작동모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BA%94%EC%8A%AC%EB%B2%84%ED%8A%BC%EC%9E%91%EB%8F%99%EB%AA%A8%EB%93%9C%280%29) — `CancelButtonMode`
+- [LFA버튼작동모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-LFA%EB%B2%84%ED%8A%BC%EC%9E%91%EB%8F%99%EB%AA%A8%EB%93%9C%280%29) — `LfaButtonMode`
+- [패들시프트모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EB%93%A4%EC%8B%9C%ED%94%84%ED%8A%B8%EB%AA%A8%EB%93%9C%280%29) — `PaddleMode`
+
+##### 속도 단위
+
+- [크루즈버튼속도단위 확장(10)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%86%8D%EB%8F%84%EB%8B%A8%EC%9C%84-%ED%99%95%EC%9E%A5%2810%29) — `CruiseSpeedUnit`
+- [크루즈버튼롱딜레이(40)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EB%A1%B1%EB%94%9C%EB%A0%88%EC%9D%B4%2840%29) — `CruiseButtonLongDelay`
+- [크루즈버튼속도단위 기본(1)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%86%8D%EB%8F%84%EB%8B%A8%EC%9C%84-%EA%B8%B0%EB%B3%B8%281%29) — `CruiseSpeedUnitBasic`
+
+##### 버튼 테스트
+
+- [크루즈버튼스팸쏘기(8)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%8A%A4%ED%8C%B8%EC%8F%98%EA%B8%B0%288%29) — `CruiseButtonTest1`
+- [크루즈버튼스팸쉬기(30)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%8A%A4%ED%8C%B8%EC%89%AC%EA%B8%B0%2830%29) — `CruiseButtonTest2`
+- [크루즈버튼스팸연속쏘기(1)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%8A%A4%ED%8C%B8%EC%97%B0%EC%86%8D%EC%8F%98%EA%B8%B0%281%29) — `CruiseButtonTest3`
+
+##### 속도 프리셋
+
+- [크루즈속도1(30)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%841%2830%29) — `CruiseSpeed1`
+- [크루즈속도2(50)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%842%2850%29) — `CruiseSpeed2`
+- [크루즈속도3(80)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%843%2880%29) — `CruiseSpeed3`
+- [크루즈속도4(110)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%844%28110%29) — `CruiseSpeed4`
+- [크루즈속도5(130)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%845%28130%29) — `CruiseSpeed5`
+
+#### 차량 조향
+
+##### 중앙 보정
+
+- [차선치우침 좌우보정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EC%B9%98%EC%9A%B0%EC%B9%A8-%EC%A2%8C%EC%9A%B0%EB%B3%B4%EC%A0%95%280%29) — `PathOffset`
+- [카메라YAW보정\*0.01deg(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B9%B4%EB%A9%94%EB%9D%BCYAW%EB%B3%B4%EC%A0%95-0.01deg%280%29) — `CameraYawTrimDeg`
+
+##### 조향감
+
+- [SteerActuatorDelay(30)](https://github.com/ajouatom/openpilot/wiki/KO-SteerActuatorDelay%2830%29) — `SteerActuatorDelay`
+- [LatSmoothSec(13)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-LatSmoothSec%2813%29x0.01) — `LatSmoothSec`
+- [자동조향일시중지각도(300)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%EC%A1%B0%ED%96%A5%EC%9D%BC%EC%8B%9C%EC%A4%91%EC%A7%80%EA%B0%81%EB%8F%84%28300%29) — `LatSuspendAngleDeg`
+- [CustomSteerRatiox0.1(0)](https://github.com/ajouatom/openpilot/wiki/KO-CustomSteerRatiox0.1%280%29) — `CustomSR`
+- [CustomSteerRatioRatex0.01(100)](https://github.com/ajouatom/openpilot/wiki/KO-CustomSteerRatioRatex0.01%28100%29) — `SteerRatioRate`
+
+##### 차로 변경 (자동 턴)
+
+- [ATC: AutoTurnControl(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-AutoTurnControl%280%29) — `AutoTurnControl`
+- [ATC: 턴속도(20)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%84%B4%EC%86%8D%EB%8F%84%2820%29) — `AutoTurnControlSpeedTurn`
+- [ATC: 시간거리(3)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%8B%9C%EA%B0%84%EA%B1%B0%EB%A6%AC%283%29) — `AutoTurnControlTurnEnd`
+- [ATC Helper 맵전환(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-Helper-%EB%A7%B5%EC%A0%84%ED%99%98%280%29) — `AutoTurnMapChange`
+- [차선변경 조향토크 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A1%B0%ED%96%A5%ED%86%A0%ED%81%AC-%EC%82%AC%EC%9A%A9) — `LaneChangeNeedTorque`
+- [차선변경 지연시간x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A7%80%EC%97%B0%EC%8B%9C%EA%B0%84x0.1s%280%29) — `LaneChangeDelay`
+- [차선변경 BSD](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-BSD) — `LaneChangeBsd`
+- [차선변경 차선판단](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%B0%A8%EC%84%A0%ED%8C%90%EB%8B%A8) — `LaneLineCheck`
+
+##### 레인모드
+
+- [\*LATMPC.PathCost(200)](https://github.com/ajouatom/openpilot/wiki/KO-LATMPC.PathCost%28200%29) — `LatMpcPathCost`
+- [\*LATMPC.MotionCost(7)](https://github.com/ajouatom/openpilot/wiki/KO-LATMPC.MotionCost%287%29) — `LatMpcMotionCost`
+- [\*LATMPC.AccelCost(120)](https://github.com/ajouatom/openpilot/wiki/KO-LATMPC.AccelCost%28120%29) — `LatMpcAccelCost`
+- [\*LATMPC.JerkCost(4)](https://github.com/ajouatom/openpilot/wiki/KO-LATMPC.JerkCost%284%29) — `LatMpcJerkCost`
+- [\*LATMPC.SteerRateCost(7)](https://github.com/ajouatom/openpilot/wiki/KO-LATMPC.SteerRateCost%287%29) — `LatMpcSteeringRateCost`
+- [\*LATMPC.InputOffset(4)](https://github.com/ajouatom/openpilot/wiki/KO-LATMPC.InputOffset%284%29) — `LatMpcInputOffset`
+- [레인모드: 속도(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B8%EB%AA%A8%EB%93%9C-%EC%86%8D%EB%8F%84%280%29) — `UseLaneLineSpeed`
+- [레인모드: 커브속도(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B8%EB%AA%A8%EB%93%9C-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84%280%29) — `UseLaneLineCurveSpeed`
+- [레인모드: 차선조절옵셋 (0)cm](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B8%EB%AA%A8%EB%93%9C-%EC%B0%A8%EC%84%A0%EC%A1%B0%EC%A0%88%EC%98%B5%EC%85%8B-%280%29cm) — `AdjustLaneOffset`
+
+##### 고급 토크
+
+###### 토크 계수
+
+- [\_LateralTorqueCustom(0)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueCustom%280%29) — `LateralTorqueCustom`
+- [\_LateralTorqueAccelFactor\*0.001(2500)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueAccelFactor-0.001%282500%29) — `LateralTorqueAccelFactor`
+- [\_LateralTorqueFriction\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueFriction-0.001%28100%29) — `LateralTorqueFriction`
+- [\_LateralTorqueKp\*0.01(100)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueKp-0.01%28100%29) — `LateralTorqueKpV`
+- [\_LateralTorqueKi\*0.01(10)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueKi-0.01%2810%29) — `LateralTorqueKiV`
+- [\_LateralTorqueKf\*0.01(100)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueKf-0.01%28100%29) — `LateralTorqueKf`
+- [\_LateralTorqueKd\*0.01(0)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueKd-0.01%280%29) — `LateralTorqueKd`
+
+###### 조향 제한
+
+- [\_CustomSteerMax(0)](https://github.com/ajouatom/openpilot/wiki/KO-_CustomSteerMax%280%29) — `CustomSteerMax`
+- [\_CustomSteerDeltaUp(0)](https://github.com/ajouatom/openpilot/wiki/KO-_CustomSteerDeltaUp%280%29) — `CustomSteerDeltaUp`
+- [\_CustomSteerDeltaDown(0)](https://github.com/ajouatom/openpilot/wiki/KO-_CustomSteerDeltaDown%280%29) — `CustomSteerDeltaDown`
+- [\_CustomSteerDeltaUpLC(0)](https://github.com/ajouatom/openpilot/wiki/KO-_CustomSteerDeltaUpLC%280%29) — `CustomSteerDeltaUpLC`
+- [\_CustomSteerDeltaDownLC(0)](https://github.com/ajouatom/openpilot/wiki/KO-_CustomSteerDeltaDownLC%280%29) — `CustomSteerDeltaDownLC`
+
+#### 속도·감속
+
+##### 과속카메라
+
+- [과속카메라감속 완료 시간(6초)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%8B%9C%EA%B0%84%286%EC%B4%88%29) — `AutoNaviSpeedCtrlEnd`
+- [네비게이션감속모드(2)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%EA%B0%90%EC%86%8D%EB%AA%A8%EB%93%9C%282%29) — `AutoNaviSpeedCtrlMode`
+- [과속카메라 감속율 x0.01m/s^2(200)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%EC%9C%A8-x0.01m-s%5E2%28200%29) — `AutoNaviSpeedDecelRate`
+- [네비알림 카운트다운 방법](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EC%95%8C%EB%A6%BC-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EB%B0%A9%EB%B2%95) — `AutoNaviCountDownMode`
+- [과속카메라 제한속도적용율(105)%](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A0%9C%ED%95%9C%EC%86%8D%EB%8F%84%EC%A0%81%EC%9A%A9%EC%9C%A8%28105%29) — `AutoNaviSpeedSafetyFactor`
+
+##### 제한속도
+
+- [자동속도증가 (100)%](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%EC%86%8D%EB%8F%84%EC%A6%9D%EA%B0%80-%28100%29) — `AutoSpeedUptoRoadSpeedLimit`
+- [자동도로제한속도감속 (50)%](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%EB%8F%84%EB%A1%9C%EC%A0%9C%ED%95%9C%EC%86%8D%EB%8F%84%EA%B0%90%EC%86%8D-%2850%29) — `AutoRoadSpeedAdjust`
+- [도로제한속도맞춤(-1)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8F%84%EB%A1%9C%EC%A0%9C%ED%95%9C%EC%86%8D%EB%8F%84%EB%A7%9E%EC%B6%A4%28-1%29) — `AutoRoadSpeedLimitOffset`
+
+##### 방지턱
+
+- [사고방지턱 감속완료시간시점(1s)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EA%B3%A0%EB%B0%A9%EC%A7%80%ED%84%B1-%EA%B0%90%EC%86%8D%EC%99%84%EB%A3%8C%EC%8B%9C%EA%B0%84%EC%8B%9C%EC%A0%90%281s%29) — `AutoNaviSpeedBumpTime`
+- [과속방지턱 속도(35Km/h)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EB%B0%A9%EC%A7%80%ED%84%B1-%EC%86%8D%EB%8F%84%2835Km-h%29) — `AutoNaviSpeedBumpSpeed`
+
+##### 커브·턴
+
+- [커브속도 조절비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%A1%B0%EC%A0%88%EB%B9%84%EC%9C%A8%28100-%29) — `AutoCurveSpeedFactor`
+- [모델 주행속도 적용 비율](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8-%EC%A3%BC%ED%96%89%EC%86%8D%EB%8F%84-%EC%A0%81%EC%9A%A9-%EB%B9%84%EC%9C%A8) — `ApplyModelSpeed`
+- [커브속도 최저속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%B5%9C%EC%A0%80%EC%86%8D%EB%8F%84%2830%29) — `AutoCurveSpeedLowerLimit`
+- [턴속도제어방법](https://github.com/ajouatom/openpilot/wiki/KO-%ED%84%B4%EC%86%8D%EB%8F%84%EC%A0%9C%EC%96%B4%EB%B0%A9%EB%B2%95) — `TurnSpeedControlMode`
+- [경로턴속도반영비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9C%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EB%B9%84%EC%9C%A8%28100-%29) — `MapTurnSpeedFactor`
+- [모델턴속도반영시간(0)x0.1sec](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EC%8B%9C%EA%B0%84%280%29x0.1sec) — `ModelTurnSpeedFactor`
+
+##### 신호감지
+
+- [TrafficStopDistanceAdjust(-150)](https://github.com/ajouatom/openpilot/wiki/KO-TrafficStopDistanceAdjust%28-150%29) — `TrafficStopDistanceAdjust`
+- [신호감지 기능](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8B%A0%ED%98%B8%EA%B0%90%EC%A7%80-%EA%B8%B0%EB%8A%A5) — `TrafficLightDetectMode`
+
+#### 크루즈·차간
+
+##### 가속 성향
+
+###### 드라이브 모드
+
+- [드라이브모드:(3)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%AA%A8%EB%93%9C-%283%29) — `MyDrivingMode`
+- [드라이브모드: 자동](https://github.com/ajouatom/openpilot/wiki/KO-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%AA%A8%EB%93%9C-%EC%9E%90%EB%8F%99) — `MyDrivingModeAuto`
+
+###### 속도별 가속값
+
+- [가속도설정 0 : 0km/h(160)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-0-0km-h%28160%29) — `CruiseMaxVals0`
+- [가속도설정 1 : 10km/h(160)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-1-10km-h%28160%29) — `CruiseMaxVals1`
+- [가속도설정 2 : 40km/h(120)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-2-40km-h%28120%29) — `CruiseMaxVals2`
+- [가속도설정 3 : 60km/h(100)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-3-60km-h%28100%29) — `CruiseMaxVals3`
+- [가속도설정 4 : 80km/h(80)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-4-80km-h%2880%29) — `CruiseMaxVals4`
+- [가속도설정 5 : 110km/h(70)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-5-110km-h%2870%29) — `CruiseMaxVals5`
+- [가속도설정 6 : 140km/h(60)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%EB%8F%84%EC%84%A4%EC%A0%95-6-140km-h%2860%29) — `CruiseMaxVals6`
+
+##### 정차·재출발
+
+- [StopDistance(600)cm](https://github.com/ajouatom/openpilot/wiki/KO-StopDistance%28600%29cm) — `StopDistanceCarrot`
+- [AChangeCostStarting](https://github.com/ajouatom/openpilot/wiki/KO-AChangeCostStarting) — `AChangeCostStarting`
+- [정지출발민감도(50)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%A7%80%EC%B6%9C%EB%B0%9C%EB%AF%BC%EA%B0%90%EB%8F%84%2850%29x0.01) — `VEgoStopping`
+- [정지시작가속도x0.01(-50)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%A7%80%EC%8B%9C%EC%9E%91%EA%B0%80%EC%86%8D%EB%8F%84x0.01%28-50%29) — `StoppingAccel`
+
+##### 가감속 튜닝
+
+- [Long KpV(100)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-Long-KpV%28100%29x0.01) — `LongTuningKpV`
+- [Long Kf(100)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-Long-Kf%28100%29x0.01) — `LongTuningKf`
+- [Long KiV(0)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-Long-KiV%280%29x0.01) — `LongTuningKiV`
+- [LongActuatorDelay(20)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-LongActuatorDelay%2820%29x0.01) — `LongActuatorDelay`
+
+##### 차간거리
+
+- [TF(1): 차량간격시간1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/KO-TF%281%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%841x0.01s%28110%29) — `TFollowGap1`
+- [TF(2): 차량간격시간2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/KO-TF%282%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%842x0.01s%28120%29) — `TFollowGap2`
+- [TF(3): 차량간격시간3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/KO-TF%283%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%843x0.01s%28140%29) — `TFollowGap3`
+- [TF(4): 차량간격시간4x0.01s(160)](https://github.com/ajouatom/openpilot/wiki/KO-TF%284%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%844x0.01s%28160%29) — `TFollowGap4`
+- [동적 차간거리 설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8F%99%EC%A0%81-%EC%B0%A8%EA%B0%84%EA%B1%B0%EB%A6%AC-%EC%84%A4%EC%A0%95%280%29) — `DynamicTFollow`
+- [속도별 차간거리 설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%86%8D%EB%8F%84%EB%B3%84-%EC%B0%A8%EA%B0%84%EA%B1%B0%EB%A6%AC-%EC%84%A4%EC%A0%95%280%29) — `EnableSpeedTF`
+- [동적 차간거리 설정 차선변경(100)%](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8F%99%EC%A0%81-%EC%B0%A8%EA%B0%84%EA%B1%B0%EB%A6%AC-%EC%84%A4%EC%A0%95-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD%28100%29) — `DynamicTFollowLC`
+- [감속TFollow부스트비율(50)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8DTFollow%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B9%84%EC%9C%A8%2850%29) — `TFollowDecelBoost`
+
+##### 선행차 반응
+
+- [JerkLeadFactor(0)](https://github.com/ajouatom/openpilot/wiki/KO-JerkLeadFactor%280%29) — `JLeadFactor3`
+- [Radar reaction factor (100)%](https://github.com/ajouatom/openpilot/wiki/KO-Radar-reaction-factor-%28100%29) — `RadarReactionFactor`
+
+##### 당근 크루즈
+
+- [크루즈연비제어(2km/h)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%97%B0%EB%B9%84%EC%A0%9C%EC%96%B4%282km-h%29) — `CruiseEcoControl`
+- [당근크루즈감속도x0.01(-1)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%ED%81%AC%EB%A3%A8%EC%A6%88%EA%B0%90%EC%86%8D%EB%8F%84x0.01%28-1%29) — `CarrotCruiseDecel`
+- [당근크루즈감속도ATCx0.01(-1)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%ED%81%AC%EB%A3%A8%EC%A6%88%EA%B0%90%EC%86%8D%EB%8F%84ATCx0.01%28-1%29) — `CarrotCruiseAtcDecel`
+
+### 차량·하드웨어
+
+#### 현대·기아
+
+- [핸들햅틱기능사용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%95%B8%EB%93%A4%ED%96%85%ED%8B%B1%EA%B8%B0%EB%8A%A5%EC%82%AC%EC%9A%A9%280%29) — `HapticFeedbackWhenSpeedCamera`
+- [HYUNDAI: CAMERA SCC](https://github.com/ajouatom/openpilot/wiki/KO-HYUNDAI-CAMERA-SCC) — `HyundaiCameraSCC`
+- [HYUNDAI: LDWS ONLY CAR(0)](https://github.com/ajouatom/openpilot/wiki/KO-HYUNDAI-LDWS-ONLY-CAR%280%29) — `IsLdwsCar`
+
+#### CANFD·HDA
+
+- [HDP 사용(CCNC)](https://github.com/ajouatom/openpilot/wiki/KO-HDP-%EC%82%AC%EC%9A%A9%28CCNC%29) — `HDPuse`
+- [CANFD HDA2지원(0)](https://github.com/ajouatom/openpilot/wiki/KO-CANFD-HDA2%EC%A7%80%EC%9B%90%280%29) — `CanfdHDA2`
+- [CANFD Debug(0)](https://github.com/ajouatom/openpilot/wiki/KO-CANFD-Debug%280%29) — `CanfdDebug`
+
+#### 레이더
+
+- [레이더트랙,SCC레이더설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94%ED%8A%B8%EB%9E%99%2CSCC%EB%A0%88%EC%9D%B4%EB%8D%94%EC%84%A4%EC%A0%95%280%29) — `EnableRadarTracks`
+- [코너레이더 사용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BD%94%EB%84%88%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%82%AC%EC%9A%A9%280%29) — `EnableCornerRadar`
+- [레이더 리드 방식(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94-%EB%A6%AC%EB%93%9C-%EB%B0%A9%EC%8B%9D%280%29) — `RadarLeadModelMode`
+
+#### 운전자 모니터링
+
+- [DisableDM](https://github.com/ajouatom/openpilot/wiki/KO-DisableDM) — `DisableDM`
+- [도어감지안함](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8F%84%EC%96%B4%EA%B0%90%EC%A7%80%EC%95%88%ED%95%A8) — `MuteDoor`
+- [안전벨트감지안함](https://github.com/ajouatom/openpilot/wiki/KO-%EC%95%88%EC%A0%84%EB%B2%A8%ED%8A%B8%EA%B0%90%EC%A7%80%EC%95%88%ED%95%A8) — `MuteSeatbelt`
+
+#### 차량 보조
+
+- [PCM차량속도제어](https://github.com/ajouatom/openpilot/wiki/KO-PCM%EC%B0%A8%EB%9F%89%EC%86%8D%EB%8F%84%EC%A0%9C%EC%96%B4) — `SpeedFromPCM`
+- [MaxAngleFrames(89)](https://github.com/ajouatom/openpilot/wiki/KO-MaxAngleFrames%2889%29) — `MaxAngleFrames`
+
+#### 기기 하드웨어
+
+- [C3X Lite 하드웨어](https://github.com/ajouatom/openpilot/wiki/KO-C3X-Lite-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4) — `HardwareC3xLite`
+
+### 화면 표시
+
+#### 정보 표시
+
+- [디버그정보 표시](https://github.com/ajouatom/openpilot/wiki/KO-%EB%94%94%EB%B2%84%EA%B7%B8%EC%A0%95%EB%B3%B4-%ED%91%9C%EC%8B%9C) — `ShowDebugUI`
+- [TPMS정보 표시](https://github.com/ajouatom/openpilot/wiki/KO-TPMS%EC%A0%95%EB%B3%B4-%ED%91%9C%EC%8B%9C) — `ShowTpms`
+- [시간정보표시](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8B%9C%EA%B0%84%EC%A0%95%EB%B3%B4%ED%91%9C%EC%8B%9C) — `ShowDateTime`
+- [패스끝표시](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EC%8A%A4%EB%81%9D%ED%91%9C%EC%8B%9C) — `ShowPathEnd`
+- [디바이스정보 표시](https://github.com/ajouatom/openpilot/wiki/KO-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%EC%A0%95%EB%B3%B4-%ED%91%9C%EC%8B%9C) — `ShowDeviceState`
+- [차선정보](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EC%A0%95%EB%B3%B4) — `ShowLaneInfo`
+- [레이더감지정보(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94%EA%B0%90%EC%A7%80%EC%A0%95%EB%B3%B4%280%29) — `ShowRadarInfo`
+- [경로AR표시(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9CAR%ED%91%9C%EC%8B%9C%280%29) — `ShowRouteInfo`
+- [디버그플롯(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%94%94%EB%B2%84%EA%B7%B8%ED%94%8C%EB%A1%AF%280%29) — `ShowPlotMode`
+
+#### 경로 표시
+
+- [타이어 궤적](https://github.com/ajouatom/openpilot/wiki/KO-%ED%83%80%EC%9D%B4%EC%96%B4-%EA%B6%A4%EC%A0%81) — `CarrotTireTrajectory`
+- [패스종류,레인리스(9)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EC%8A%A4%EC%A2%85%EB%A5%98%2C%EB%A0%88%EC%9D%B8%EB%A6%AC%EC%8A%A4%289%29) — `ShowPathMode`
+- [패스색상,레인리스(12)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EC%8A%A4%EC%83%89%EC%83%81%2C%EB%A0%88%EC%9D%B8%EB%A6%AC%EC%8A%A4%2812%29) — `ShowPathColor`
+- [패스색상,크루즈OFF(1)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EC%8A%A4%EC%83%89%EC%83%81%2C%ED%81%AC%EB%A3%A8%EC%A6%88OFF%281%29) — `ShowPathColorCruiseOff`
+- [패스종류,레인모드(11)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EC%8A%A4%EC%A2%85%EB%A5%98%2C%EB%A0%88%EC%9D%B8%EB%AA%A8%EB%93%9C%2811%29) — `ShowPathModeLane`
+- [패스색상,레인모드(3)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EC%8A%A4%EC%83%89%EC%83%81%2C%EB%A0%88%EC%9D%B8%EB%AA%A8%EB%93%9C%283%29) — `ShowPathColorLane`
+
+#### 밝기·주행화면
+
+- [주행중 화면밝기(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A3%BC%ED%96%89%EC%A4%91-%ED%99%94%EB%A9%B4%EB%B0%9D%EA%B8%B0%28100-%29) — `ShowCustomBrightness`
+- [주행화면 표시 모드(C4)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A3%BC%ED%96%89%ED%99%94%EB%A9%B4-%ED%91%9C%EC%8B%9C-%EB%AA%A8%EB%93%9C%28C4%29) — `ShowModelView`
+
+#### 외부 HUD
+
+##### 기본
+
+- [외부 HUD 활성화(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%99%9C%EC%84%B1%ED%99%94%280%29) — `ClusterHud`
+- [외부 HUD 미러 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%AF%B8%EB%9F%AC-%EB%AA%A8%EB%93%9C%280%29) — `ClusterHudMirror`
+- [외부 HUD 밝기(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%B0%9D%EA%B8%B0%280%29) — `ClusterHudBrightness`
+- [외부 HUD 테마(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%85%8C%EB%A7%88%280%29) — `ClusterHudTheme`
+- [클러스터 내비 지도 테마(1)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EB%82%B4%EB%B9%84-%EC%A7%80%EB%8F%84-%ED%85%8C%EB%A7%88%281%29) — `ClusterNaviMapTheme`
+- [클러스터 내비 지도 종류(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EB%82%B4%EB%B9%84-%EC%A7%80%EB%8F%84-%EC%A2%85%EB%A5%98%280%29) — `ClusterNaviMapType`
+- [클러스터 내비 지도 FPS(1)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EB%82%B4%EB%B9%84-%EC%A7%80%EB%8F%84-FPS%281%29) — `ClusterNaviMapFps`
+
+##### 화면·카메라
+
+- [외부 HUD 인코더(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%9D%B8%EC%BD%94%EB%8D%94%280%29) — `ClusterHudEncoder`
+- [외부 HUD 라이브 FPS 제한(1)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%9D%BC%EC%9D%B4%EB%B8%8C-FPS-%EC%A0%9C%ED%95%9C%281%29) — `ClusterHudLiveFps`
+- [외부 HUD 화면 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%99%94%EB%A9%B4-%EB%AA%A8%EB%93%9C%280%29) — `ClusterHudScreenMode`
+- [외부 HUD 카메라 뷰 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EB%B7%B0-%EB%AA%A8%EB%93%9C%280%29) — `ClusterHudCameraViewMode`
+
+##### 레이더 표시
+
+- [외부 HUD 레이더 정보 표시(4)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%A0%95%EB%B3%B4-%ED%91%9C%EC%8B%9C%284%29) — `ClusterHudRadarInfo`
+- [외부 HUD 레이더 표시 옵션(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%A0%88%EC%9D%B4%EB%8D%94-%ED%91%9C%EC%8B%9C-%EC%98%B5%EC%85%98%280%29) — `ClusterHudRadarDisplay`
+- [외부 HUD 레이더 소스 색구분(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%86%8C%EC%8A%A4-%EC%83%89%EA%B5%AC%EB%B6%84%280%29) — `ClusterHudRadarSourceColor`
+
+##### 성능·디버그
+
+- [외부 HUD 디버깅(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%94%94%EB%B2%84%EA%B9%85%280%29) — `ClusterHudDebug`
+- [외부 HUD CPU 코어 지정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-CPU-%EC%BD%94%EC%96%B4-%EC%A7%80%EC%A0%95%280%29) — `ClusterHudCoreMode`
+- [외부 HUD 실시간 우선순위(10)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%2810%29) — `ClusterHudPriority`
+
+### 시스템
+
+#### 녹화·전원
+
+##### 녹화·전원
+
+- [RoadCam녹화](https://github.com/ajouatom/openpilot/wiki/KO-RoadCam%EB%85%B9%ED%99%94) — `RecordRoadCam`
+- [자동전원OFF(분)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%EC%A0%84%EC%9B%90OFF%28%EB%B6%84%29) — `MaxTimeOffroadMin`
+
+##### YouTube 라이브
+
+- [YouTube 송출](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%EC%86%A1%EC%B6%9C) — `CarrotYouTubeLive`
+- [YouTube 화질](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%ED%99%94%EC%A7%88) — `CarrotYouTubeQuality`
+- [YouTube 시간 자막](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%EC%8B%9C%EA%B0%84-%EC%9E%90%EB%A7%89) — `CarrotYouTubeTimestamp`
+
+#### 네트워크·지도
+
+- [맵박스 스타일](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A7%B5%EB%B0%95%EC%8A%A4-%EC%8A%A4%ED%83%80%EC%9D%BC) — `MapboxStyle`
+- [부팅시 핫스팟켜기](https://github.com/ajouatom/openpilot/wiki/KO-%EB%B6%80%ED%8C%85%EC%8B%9C-%ED%95%AB%EC%8A%A4%ED%8C%9F%EC%BC%9C%EA%B8%B0) — `HotspotOnBoot`
+
+#### 사운드
+
+- [사운드 언어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EC%9A%B4%EB%93%9C-%EC%96%B8%EC%96%B4) — `SoundLanguageSetting`
+- [사운드볼륨조절(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B3%BC%EB%A5%A8%EC%A1%B0%EC%A0%88%28100-%29) — `SoundVolumeAdjust`
+- [사운드볼륨조절, 인게이지 볼륨(10%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B3%BC%EB%A5%A8%EC%A1%B0%EC%A0%88%2C-%EC%9D%B8%EA%B2%8C%EC%9D%B4%EC%A7%80-%EB%B3%BC%EB%A5%A8%2810-%29) — `SoundVolumeAdjustEngage`
+
+#### 소프트웨어
+
+- [소프트웨어메뉴활성화](https://github.com/ajouatom/openpilot/wiki/KO-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A9%94%EB%89%B4%ED%99%9C%EC%84%B1%ED%99%94) — `SoftwareMenu`
+
+## Settings catalog · `en`
+
+Per-setting pages generated from the current settings catalog.
+
+### Driving
+
+#### Start & Auto
+
+##### Engage
+
+- [Auto Engage on onroad](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Engage-on-onroad) — `AutoEngage`
+- [Always Lateral](https://github.com/ajouatom/openpilot/wiki/EN-Always-Lateral) — `AlwaysLateral`
+- [DisableMinSteerSpeed](https://github.com/ajouatom/openpilot/wiki/EN-DisableMinSteerSpeed) — `DisableMinSteerSpeed`
+
+##### Auto Cruise
+
+- [CruiseOnDist(0cm)](https://github.com/ajouatom/openpilot/wiki/EN-CruiseOnDist%280cm%29) — `CruiseOnDist`
+- [Auto Cruise control(HKG only)](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Cruise-control%28HKG-only%29) — `AutoCruiseControl`
+- [Auto Cruise: Accelerator Tap Start Speed](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Cruise-Accelerator-Tap-Start-Speed) — `AutoGasTokSpeed`
+- [Auto Cruise: Gas Release Cancel Speed](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Cruise-Gas-Release-Cancel-Speed) — `AutoGasCancelSpeed`
+- [Auto update Cruise speed](https://github.com/ajouatom/openpilot/wiki/EN-Auto-update-Cruise-speed) — `AutoGasSyncSpeed`
+
+#### Buttons & Presets
+
+##### Button Modes
+
+- [Cruise Button Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Button-Mode%280%29) — `CruiseButtonMode`
+- [Cancel Button Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-Cancel-Button-Mode%280%29) — `CancelButtonMode`
+- [LFA Button Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-LFA-Button-Mode%280%29) — `LfaButtonMode`
+- [PaddleShift Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-PaddleShift-Mode%280%29) — `PaddleMode`
+
+##### Speed Units
+
+- [Cruise Speed Unit Extra(10)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed-Unit-Extra%2810%29) — `CruiseSpeedUnit`
+- [Cruise Button Long Delay (40)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Button-Long-Delay-%2840%29) — `CruiseButtonLongDelay`
+- [Cruise Speed Unit Baic(10)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed-Unit-Baic%2810%29) — `CruiseSpeedUnitBasic`
+
+##### Button Test
+
+- [Cruise Button spam1(8)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Button-spam1%288%29) — `CruiseButtonTest1`
+- [Cruise Button spam2(30)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Button-spam2%2830%29) — `CruiseButtonTest2`
+- [Cruise Button spam3(1)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Button-spam3%281%29) — `CruiseButtonTest3`
+
+##### Speed Presets
+
+- [Cruise Speed1(30)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed1%2830%29) — `CruiseSpeed1`
+- [Cruise Speed2(50)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed2%2850%29) — `CruiseSpeed2`
+- [Cruise Speed3(80)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed3%2880%29) — `CruiseSpeed3`
+- [Cruise Speed4(110)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed4%28110%29) — `CruiseSpeed4`
+- [Cruise Speed5(130)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Speed5%28130%29) — `CruiseSpeed5`
+
+#### Steering
+
+##### Centering
+
+- [Lane Deviation Left/Right Correction(0)](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Deviation-Left-Right-Correction%280%29) — `PathOffset`
+- [Camera YAW Correction(0)](https://github.com/ajouatom/openpilot/wiki/EN-Camera-YAW-Correction%280%29) — `CameraYawTrimDeg`
+
+##### Steering Feel
+
+- [SteerActuatorDelay(30)](https://github.com/ajouatom/openpilot/wiki/EN-SteerActuatorDelay%2830%29) — `SteerActuatorDelay`
+- [LatSmoothSec(13)](https://github.com/ajouatom/openpilot/wiki/EN-LatSmoothSec%2813%29) — `LatSmoothSec`
+- [AutoSteering Suspend Angle(300)](https://github.com/ajouatom/openpilot/wiki/EN-AutoSteering-Suspend-Angle%28300%29) — `LatSuspendAngleDeg`
+- [CustomSteerRatiox0.1(0)](https://github.com/ajouatom/openpilot/wiki/EN-CustomSteerRatiox0.1%280%29) — `CustomSR`
+- [CustomSteerRatioRatex0.01(100)](https://github.com/ajouatom/openpilot/wiki/EN-CustomSteerRatioRatex0.01%28100%29) — `SteerRatioRate`
+
+##### Lane Change (Auto Turn)
+
+- [ATC: AutoTurnControl](https://github.com/ajouatom/openpilot/wiki/EN-ATC-AutoTurnControl) — `AutoTurnControl`
+- [ATC: Turn Speed(20)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Turn-Speed%2820%29) — `AutoTurnControlSpeedTurn`
+- [ATC: Speed Ctrl left Time(3)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Speed-Ctrl-left-Time%283%29) — `AutoTurnControlTurnEnd`
+- [ATC Helper Map display(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Helper-Map-display%280%29) — `AutoTurnMapChange`
+- [LaneChange use steering torque](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-use-steering-torque) — `LaneChangeNeedTorque`
+- [LaneChange delayx0.1s(0)](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-delayx0.1s%280%29) — `LaneChangeDelay`
+- [LaneChange BSD](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-BSD) — `LaneChangeBsd`
+- [LaneChange LineCheck](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-LineCheck) — `LaneLineCheck`
+
+##### Lane Mode
+
+- [\*LATMPC.PathCost(200)](https://github.com/ajouatom/openpilot/wiki/EN-LATMPC.PathCost%28200%29) — `LatMpcPathCost`
+- [\*LATMPC.MotionCost(7)](https://github.com/ajouatom/openpilot/wiki/EN-LATMPC.MotionCost%287%29) — `LatMpcMotionCost`
+- [\*LATMPC.AccelCost(120)](https://github.com/ajouatom/openpilot/wiki/EN-LATMPC.AccelCost%28120%29) — `LatMpcAccelCost`
+- [\*LATMPC.JerkCost(4)](https://github.com/ajouatom/openpilot/wiki/EN-LATMPC.JerkCost%284%29) — `LatMpcJerkCost`
+- [\*LATMPC.SteerRateCost(7)](https://github.com/ajouatom/openpilot/wiki/EN-LATMPC.SteerRateCost%287%29) — `LatMpcSteeringRateCost`
+- [\*LATMPC.InputOffset(4)](https://github.com/ajouatom/openpilot/wiki/EN-LATMPC.InputOffset%284%29) — `LatMpcInputOffset`
+- [Laneline: Speed(0)](https://github.com/ajouatom/openpilot/wiki/EN-Laneline-Speed%280%29) — `UseLaneLineSpeed`
+- [Laneline: Curve Speed(0)](https://github.com/ajouatom/openpilot/wiki/EN-Laneline-Curve-Speed%280%29) — `UseLaneLineCurveSpeed`
+- [LaneLine: AdjustLaneOffset (0)cm](https://github.com/ajouatom/openpilot/wiki/EN-LaneLine-AdjustLaneOffset-%280%29cm) — `AdjustLaneOffset`
+
+##### Advanced Torque
+
+###### Torque Coefficients
+
+- [\_LateralTorqueCustom(0)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueCustom%280%29) — `LateralTorqueCustom`
+- [\_LateralTorqueAccelFactor\*0.001(2500)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueAccelFactor-0.001%282500%29) — `LateralTorqueAccelFactor`
+- [\_LateralTorqueFriction\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueFriction-0.001%28100%29) — `LateralTorqueFriction`
+- [\_LateralTorqueKp\*0.01(100)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueKp-0.01%28100%29) — `LateralTorqueKpV`
+- [\_LateralTorqueKi\*0.01(10)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueKi-0.01%2810%29) — `LateralTorqueKiV`
+- [\_LateralTorqueKf\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueKf-0.001%28100%29) — `LateralTorqueKf`
+- [\_LateralTorqueKd\*0.01(0)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueKd-0.01%280%29) — `LateralTorqueKd`
+
+###### Steering Limits
+
+- [\_CustomSteerMax(0)](https://github.com/ajouatom/openpilot/wiki/EN-_CustomSteerMax%280%29) — `CustomSteerMax`
+- [\_CustomSteerDeltaUp(0)](https://github.com/ajouatom/openpilot/wiki/EN-_CustomSteerDeltaUp%280%29) — `CustomSteerDeltaUp`
+- [\_CustomSteerDeltaDown(0)](https://github.com/ajouatom/openpilot/wiki/EN-_CustomSteerDeltaDown%280%29) — `CustomSteerDeltaDown`
+- [\_CustomSteerDeltaUpLC(0)](https://github.com/ajouatom/openpilot/wiki/EN-_CustomSteerDeltaUpLC%280%29) — `CustomSteerDeltaUpLC`
+- [\_CustomSteerDeltaDownLC(0)](https://github.com/ajouatom/openpilot/wiki/EN-_CustomSteerDeltaDownLC%280%29) — `CustomSteerDeltaDownLC`
+
+#### Speed & Decel
+
+##### Speed Camera
+
+- [NaviSpeedEndingPoint(6s)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedEndingPoint%286s%29) — `AutoNaviSpeedCtrlEnd`
+- [NaviSpeedControlMode(2)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedControlMode%282%29) — `AutoNaviSpeedCtrlMode`
+- [NaviSpeedDecelRate 0.01m/s^2x(200)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedDecelRate-0.01m-s%5E2x%28200%29) — `AutoNaviSpeedDecelRate`
+- [NaviCountDownMode](https://github.com/ajouatom/openpilot/wiki/EN-NaviCountDownMode) — `AutoNaviCountDownMode`
+- [NaviSpeedLimitRatio(105)%](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedLimitRatio%28105%29) — `AutoNaviSpeedSafetyFactor`
+
+##### Speed Limit
+
+- [AutoSpeedUpx:(100)%](https://github.com/ajouatom/openpilot/wiki/EN-AutoSpeedUpx-%28100%29) — `AutoSpeedUptoRoadSpeedLimit`
+- [AutoRoadLimitSpeedAdjust (50)%](https://github.com/ajouatom/openpilot/wiki/EN-AutoRoadLimitSpeedAdjust-%2850%29) — `AutoRoadSpeedAdjust`
+- [RoadSpeedLimitOffset(-1)](https://github.com/ajouatom/openpilot/wiki/EN-RoadSpeedLimitOffset%28-1%29) — `AutoRoadSpeedLimitOffset`
+
+##### Speed Bump
+
+- [SpeedBumpEndingPoint(1s)](https://github.com/ajouatom/openpilot/wiki/EN-SpeedBumpEndingPoint%281s%29) — `AutoNaviSpeedBumpTime`
+- [SpeedBumpSpeed(35km/h)](https://github.com/ajouatom/openpilot/wiki/EN-SpeedBumpSpeed%2835km-h%29) — `AutoNaviSpeedBumpSpeed`
+
+##### Curve & Turn
+
+- [CurveSpeedFactor(100%)](https://github.com/ajouatom/openpilot/wiki/EN-CurveSpeedFactor%28100-%29) — `AutoCurveSpeedFactor`
+- [Model Speed Apply Ratio](https://github.com/ajouatom/openpilot/wiki/EN-Model-Speed-Apply-Ratio) — `ApplyModelSpeed`
+- [AutoCurveSpeed LowerLimit(30)](https://github.com/ajouatom/openpilot/wiki/EN-AutoCurveSpeed-LowerLimit%2830%29) — `AutoCurveSpeedLowerLimit`
+- [TurnSpeedControlMode](https://github.com/ajouatom/openpilot/wiki/EN-TurnSpeedControlMode) — `TurnSpeedControlMode`
+- [MapTurnSpeedFactor](https://github.com/ajouatom/openpilot/wiki/EN-MapTurnSpeedFactor) — `MapTurnSpeedFactor`
+- [ModelTurnSpeed time(0)x0.1sec](https://github.com/ajouatom/openpilot/wiki/EN-ModelTurnSpeed-time%280%29x0.1sec) — `ModelTurnSpeedFactor`
+
+##### Traffic Light
+
+- [TrafficStopDistanceAdjust](https://github.com/ajouatom/openpilot/wiki/EN-TrafficStopDistanceAdjust) — `TrafficStopDistanceAdjust`
+- [TrafficLightDetectMode](https://github.com/ajouatom/openpilot/wiki/EN-TrafficLightDetectMode) — `TrafficLightDetectMode`
+
+#### Cruise & Gap
+
+##### Accel Profile
+
+###### Drive Mode
+
+- [DrivingMode:Init(3)](https://github.com/ajouatom/openpilot/wiki/EN-DrivingMode-Init%283%29) — `MyDrivingMode`
+- [DrivingMode: Auto](https://github.com/ajouatom/openpilot/wiki/EN-DrivingMode-Auto) — `MyDrivingModeAuto`
+
+###### Speed Accel Table
+
+- [AccelSet0:0km/h(160)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet0-0km-h%28160%29) — `CruiseMaxVals0`
+- [AccelSet1:10km/h(160)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet1-10km-h%28160%29) — `CruiseMaxVals1`
+- [AccelSet2:40km/h(120)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet2-40km-h%28120%29) — `CruiseMaxVals2`
+- [AccelSet3:60km/h(100)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet3-60km-h%28100%29) — `CruiseMaxVals3`
+- [AccelSet4:80km/h(80)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet4-80km-h%2880%29) — `CruiseMaxVals4`
+- [AccelSet5:110km/h(70)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet5-110km-h%2870%29) — `CruiseMaxVals5`
+- [AccelSet6:140km/h(60)](https://github.com/ajouatom/openpilot/wiki/EN-AccelSet6-140km-h%2860%29) — `CruiseMaxVals6`
+
+##### Stop & Resume
+
+- [StopDistance(600)cm](https://github.com/ajouatom/openpilot/wiki/EN-StopDistance%28600%29cm) — `StopDistanceCarrot`
+- [AChangeCostStarting](https://github.com/ajouatom/openpilot/wiki/EN-AChangeCostStarting) — `AChangeCostStarting`
+- [VEgoStopping(50)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-VEgoStopping%2850%29x0.01) — `VEgoStopping`
+- [StoppingStartAccelx0.01(-50)](https://github.com/ajouatom/openpilot/wiki/EN-StoppingStartAccelx0.01%28-50%29) — `StoppingAccel`
+
+##### Accel/Brake Tuning
+
+- [Long KpV(100)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-Long-KpV%28100%29x0.01) — `LongTuningKpV`
+- [Long Kf(100)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-Long-Kf%28100%29x0.01) — `LongTuningKf`
+- [Long KiV(0)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-Long-KiV%280%29x0.01) — `LongTuningKiV`
+- [LongActuatorDelay(20)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-LongActuatorDelay%2820%29x0.01) — `LongActuatorDelay`
+
+##### Follow Gap
+
+- [TF(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/EN-TF%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
+- [TF(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/EN-TF%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
+- [TF(3): TimeFollow3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/EN-TF%283%29-TimeFollow3x0.01s%28140%29) — `TFollowGap3`
+- [TF(4): TimeFollow4x0.01s(160)](https://github.com/ajouatom/openpilot/wiki/EN-TF%284%29-TimeFollow4x0.01s%28160%29) — `TFollowGap4`
+- [Dynamic TFollow](https://github.com/ajouatom/openpilot/wiki/EN-Dynamic-TFollow) — `DynamicTFollow`
+- [EnableSpeedTF(0)](https://github.com/ajouatom/openpilot/wiki/EN-EnableSpeedTF%280%29) — `EnableSpeedTF`
+- [Dynamic TFollow LaneChange(100)%](https://github.com/ajouatom/openpilot/wiki/EN-Dynamic-TFollow-LaneChange%28100%29) — `DynamicTFollowLC`
+- [Decel TF Boost Ratio (50)](https://github.com/ajouatom/openpilot/wiki/EN-Decel-TF-Boost-Ratio-%2850%29) — `TFollowDecelBoost`
+
+##### Lead Response
+
+- [JerkLeadFactor(0)](https://github.com/ajouatom/openpilot/wiki/EN-JerkLeadFactor%280%29) — `JLeadFactor3`
+- [Radar reaction factor (100)%](https://github.com/ajouatom/openpilot/wiki/EN-Radar-reaction-factor-%28100%29) — `RadarReactionFactor`
+
+##### Carrot Cruise
+
+- [CruiseEcoControl(2km/h)](https://github.com/ajouatom/openpilot/wiki/EN-CruiseEcoControl%282km-h%29) — `CruiseEcoControl`
+- [CarrotCruiseDecel(-1)](https://github.com/ajouatom/openpilot/wiki/EN-CarrotCruiseDecel%28-1%29) — `CarrotCruiseDecel`
+- [CarrotCruiseDecelATCx0.01(-1)](https://github.com/ajouatom/openpilot/wiki/EN-CarrotCruiseDecelATCx0.01%28-1%29) — `CarrotCruiseAtcDecel`
+
+### Vehicle & Hardware
+
+#### Hyundai·Kia
+
+- [HapticFeedbackSpeedCamera(0)](https://github.com/ajouatom/openpilot/wiki/EN-HapticFeedbackSpeedCamera%280%29) — `HapticFeedbackWhenSpeedCamera`
+- [HYUNDAI: CAMERA SCC(0)](https://github.com/ajouatom/openpilot/wiki/EN-HYUNDAI-CAMERA-SCC%280%29) — `HyundaiCameraSCC`
+- [HYUNDAI: LDWS ONLY CAR(0)](https://github.com/ajouatom/openpilot/wiki/EN-HYUNDAI-LDWS-ONLY-CAR%280%29) — `IsLdwsCar`
+
+#### CANFD·HDA
+
+- [Use HDP(CCNC)](https://github.com/ajouatom/openpilot/wiki/EN-Use-HDP%28CCNC%29) — `HDPuse`
+- [CANFD HDA2(0)](https://github.com/ajouatom/openpilot/wiki/EN-CANFD-HDA2%280%29) — `CanfdHDA2`
+- [CANFD Debug(0)](https://github.com/ajouatom/openpilot/wiki/EN-CANFD-Debug%280%29) — `CanfdDebug`
+
+#### Radar
+
+- [Enable radar tracks(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-radar-tracks%280%29) — `EnableRadarTracks`
+- [Enable Corner radar(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Corner-radar%280%29) — `EnableCornerRadar`
+- [Radar lead method(0)](https://github.com/ajouatom/openpilot/wiki/EN-Radar-lead-method%280%29) — `RadarLeadModelMode`
+
+#### Driver Monitor
+
+- [DisableDM](https://github.com/ajouatom/openpilot/wiki/EN-DisableDM) — `DisableDM`
+- [MuteDoor](https://github.com/ajouatom/openpilot/wiki/EN-MuteDoor) — `MuteDoor`
+- [MuteSeatbelt](https://github.com/ajouatom/openpilot/wiki/EN-MuteSeatbelt) — `MuteSeatbelt`
+
+#### Vehicle Aux
+
+- [Speed from PCM(StockSCC)](https://github.com/ajouatom/openpilot/wiki/EN-Speed-from-PCM%28StockSCC%29) — `SpeedFromPCM`
+- [MaxAngleFrames(89)](https://github.com/ajouatom/openpilot/wiki/EN-MaxAngleFrames%2889%29) — `MaxAngleFrames`
+
+#### Device Hardware
+
+- [C3X Lite Hardware](https://github.com/ajouatom/openpilot/wiki/EN-C3X-Lite-Hardware) — `HardwareC3xLite`
+
+### Display
+
+#### On-screen Info
+
+- [Show Debug Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Debug-Info) — `ShowDebugUI`
+- [Show TPMS Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-TPMS-Info) — `ShowTpms`
+- [Show Time Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Time-Info) — `ShowDateTime`
+- [Show Path End](https://github.com/ajouatom/openpilot/wiki/EN-Show-Path-End) — `ShowPathEnd`
+- [Show Device Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Device-Info) — `ShowDeviceState`
+- [Show Lane Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Lane-Info) — `ShowLaneInfo`
+- [Show Radar Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Radar-Info) — `ShowRadarInfo`
+- [Show Route Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Route-Info) — `ShowRouteInfo`
+- [Show Debug Plot(0)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Debug-Plot%280%29) — `ShowPlotMode`
+
+#### Path Display
+
+- [Tire Trajectory](https://github.com/ajouatom/openpilot/wiki/EN-Tire-Trajectory) — `CarrotTireTrajectory`
+- [Show Path Mode:LaneLess(9)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Path-Mode-LaneLess%289%29) — `ShowPathMode`
+- [Show Path Color:LaneLess(12)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Path-Color-LaneLess%2812%29) — `ShowPathColor`
+- [Show Path Color:CruiseOFF(1)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Path-Color-CruiseOFF%281%29) — `ShowPathColorCruiseOff`
+- [Show Path Mode:LaneMode(11)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Path-Mode-LaneMode%2811%29) — `ShowPathModeLane`
+- [Show Path Color:LaneMode(3)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Path-Color-LaneMode%283%29) — `ShowPathColorLane`
+
+#### Brightness & View
+
+- [Onroad Screen Brightness(100%)](https://github.com/ajouatom/openpilot/wiki/EN-Onroad-Screen-Brightness%28100-%29) — `ShowCustomBrightness`
+- [Onroad Display Mode(C4)](https://github.com/ajouatom/openpilot/wiki/EN-Onroad-Display-Mode%28C4%29) — `ShowModelView`
+
+#### External HUD
+
+##### Basic
+
+- [External HUD Display(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Display%280%29) — `ClusterHud`
+- [External HUD Mirror Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Mirror-Mode%280%29) — `ClusterHudMirror`
+- [External HUD Brightness(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Brightness%280%29) — `ClusterHudBrightness`
+- [External HUD Theme(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Theme%280%29) — `ClusterHudTheme`
+- [Cluster Navi Map Theme(1)](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-Navi-Map-Theme%281%29) — `ClusterNaviMapTheme`
+- [Cluster Navi Map Type(0)](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-Navi-Map-Type%280%29) — `ClusterNaviMapType`
+- [Cluster Navi Map FPS(1)](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-Navi-Map-FPS%281%29) — `ClusterNaviMapFps`
+
+##### Screen & Camera
+
+- [External HUD Encoder(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Encoder%280%29) — `ClusterHudEncoder`
+- [External HUD Live FPS Limit(1)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Live-FPS-Limit%281%29) — `ClusterHudLiveFps`
+- [External HUD Screen Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Screen-Mode%280%29) — `ClusterHudScreenMode`
+- [External HUD Camera View Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Camera-View-Mode%280%29) — `ClusterHudCameraViewMode`
+
+##### Radar Display
+
+- [External HUD Radar Info(4)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Radar-Info%284%29) — `ClusterHudRadarInfo`
+- [External HUD Radar Display(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Radar-Display%280%29) — `ClusterHudRadarDisplay`
+- [External HUD Radar Source Colors(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Radar-Source-Colors%280%29) — `ClusterHudRadarSourceColor`
+
+##### Performance & Debug
+
+- [External HUD Debug(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Debug%280%29) — `ClusterHudDebug`
+- [External HUD CPU Core Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-CPU-Core-Mode%280%29) — `ClusterHudCoreMode`
+- [External HUD Realtime Priority(10)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Realtime-Priority%2810%29) — `ClusterHudPriority`
+
+### System
+
+#### Record & Power
+
+##### Record & Power
+
+- [Record RoadCam](https://github.com/ajouatom/openpilot/wiki/EN-Record-RoadCam) — `RecordRoadCam`
+- [PowerOffTime(min)](https://github.com/ajouatom/openpilot/wiki/EN-PowerOffTime%28min%29) — `MaxTimeOffroadMin`
+
+##### YouTube Live
+
+- [YouTube Live](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Live) — `CarrotYouTubeLive`
+- [YouTube Quality](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Quality) — `CarrotYouTubeQuality`
+- [YouTube Time Caption](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Time-Caption) — `CarrotYouTubeTimestamp`
+
+#### Network & Map
+
+- [MapboxStyle](https://github.com/ajouatom/openpilot/wiki/EN-MapboxStyle) — `MapboxStyle`
+- [Enable HotSpot(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-HotSpot%280%29) — `HotspotOnBoot`
+
+#### Sound
+
+- [Sound Language](https://github.com/ajouatom/openpilot/wiki/EN-Sound-Language) — `SoundLanguageSetting`
+- [Sound Volume adjust(100%)](https://github.com/ajouatom/openpilot/wiki/EN-Sound-Volume-adjust%28100-%29) — `SoundVolumeAdjust`
+- [Sound Volume adjust,Engage(10%)](https://github.com/ajouatom/openpilot/wiki/EN-Sound-Volume-adjust%2CEngage%2810-%29) — `SoundVolumeAdjustEngage`
+
+#### Software
+
+- [Enable Software menu](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Software-menu) — `SoftwareMenu`
+
+## 设置目录 · `zh`
+
+根据当前设置目录自动生成的各项设置页面。
+
+### 驾驶控制
+
+#### 启动·自动
+
+##### 起步动作
+
+- [上路自动激活](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%B8%8A%E8%B7%AF%E8%87%AA%E5%8A%A8%E6%BF%80%E6%B4%BB) — `AutoEngage`
+- [全时横向控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%A8%E6%97%B6%E6%A8%AA%E5%90%91%E6%8E%A7%E5%88%B6) — `AlwaysLateral`
+- [解除最小转向速度限制](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A7%A3%E9%99%A4%E6%9C%80%E5%B0%8F%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E9%99%90%E5%88%B6) — `DisableMinSteerSpeed`
+
+##### 自动巡航
+
+- [巡航开启距离(0cm)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E5%BC%80%E5%90%AF%E8%B7%9D%E7%A6%BB%280cm%29) — `CruiseOnDist`
+- [自动巡航控制 (仅限现代/起亚)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%B7%A1%E8%88%AA%E6%8E%A7%E5%88%B6-%28%E4%BB%85%E9%99%90%E7%8E%B0%E4%BB%A3-%E8%B5%B7%E4%BA%9A%29) — `AutoCruiseControl`
+- [自动巡航: 踩油门起步速度](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%B7%A1%E8%88%AA-%E8%B8%A9%E6%B2%B9%E9%97%A8%E8%B5%B7%E6%AD%A5%E9%80%9F%E5%BA%A6) — `AutoGasTokSpeed`
+- [自动巡航: 松开油门取消速度](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%B7%A1%E8%88%AA-%E6%9D%BE%E5%BC%80%E6%B2%B9%E9%97%A8%E5%8F%96%E6%B6%88%E9%80%9F%E5%BA%A6) — `AutoGasCancelSpeed`
+- [自动更新巡航速度](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A6) — `AutoGasSyncSpeed`
+
+#### 按钮·预设
+
+##### 按钮模式
+
+- [巡航按钮模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%8C%89%E9%92%AE%E6%A8%A1%E5%BC%8F%280%29) — `CruiseButtonMode`
+- [取消按钮模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%96%E6%B6%88%E6%8C%89%E9%92%AE%E6%A8%A1%E5%BC%8F%280%29) — `CancelButtonMode`
+- [LFA 按钮模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-LFA-%E6%8C%89%E9%92%AE%E6%A8%A1%E5%BC%8F%280%29) — `LfaButtonMode`
+- [换挡拨片模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%8D%A2%E6%8C%A1%E6%8B%A8%E7%89%87%E6%A8%A1%E5%BC%8F%280%29) — `PaddleMode`
+
+##### 速度单位
+
+- [巡航速度单位扩展(10)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A6%E5%8D%95%E4%BD%8D%E6%89%A9%E5%B1%95%2810%29) — `CruiseSpeedUnit`
+- [巡航按键长按延迟(40)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%8C%89%E9%94%AE%E9%95%BF%E6%8C%89%E5%BB%B6%E8%BF%9F%2840%29) — `CruiseButtonLongDelay`
+- [巡航速度单位基础(10)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A6%E5%8D%95%E4%BD%8D%E5%9F%BA%E7%A1%80%2810%29) — `CruiseSpeedUnitBasic`
+
+##### 按钮测试
+
+- [巡航按钮连发1(8)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%8C%89%E9%92%AE%E8%BF%9E%E5%8F%911%288%29) — `CruiseButtonTest1`
+- [巡航按钮连发2(30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%8C%89%E9%92%AE%E8%BF%9E%E5%8F%912%2830%29) — `CruiseButtonTest2`
+- [巡航按钮连发3(1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%8C%89%E9%92%AE%E8%BF%9E%E5%8F%913%281%29) — `CruiseButtonTest3`
+
+##### 速度预设
+
+- [巡航速度1(30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A61%2830%29) — `CruiseSpeed1`
+- [巡航速度2(50)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A62%2850%29) — `CruiseSpeed2`
+- [巡航速度3(80)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A63%2880%29) — `CruiseSpeed3`
+- [巡航速度4(110)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A64%28110%29) — `CruiseSpeed4`
+- [巡航速度5(130)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A65%28130%29) — `CruiseSpeed5`
+
+#### 转向
+
+##### 居中校正
+
+- [车道偏移左右修正(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E5%81%8F%E7%A7%BB%E5%B7%A6%E5%8F%B3%E4%BF%AE%E6%AD%A3%280%29) — `PathOffset`
+- [摄像头YAW校正(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%91%84%E5%83%8F%E5%A4%B4YAW%E6%A0%A1%E6%AD%A3%280%29) — `CameraYawTrimDeg`
+
+##### 转向手感
+
+- [转向执行器延迟(30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E6%89%A7%E8%A1%8C%E5%99%A8%E5%BB%B6%E8%BF%9F%2830%29) — `SteerActuatorDelay`
+- [转向平滑时间(30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%B9%B3%E6%BB%91%E6%97%B6%E9%97%B4%2830%29) — `LatSmoothSec`
+- [AutoSteering Suspend Angle(300)](https://github.com/ajouatom/openpilot/wiki/ZH-AutoSteering-Suspend-Angle%28300%29) — `LatSuspendAngleDeg`
+- [自定义转向比x0.1(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E6%AF%94x0.1%280%29) — `CustomSR`
+- [自定义转向比率x0.01(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E6%AF%94%E7%8E%87x0.01%28100%29) — `SteerRatioRate`
+
+##### 变道 (自动转向)
+
+- [ATC: 自动转向控制](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E6%8E%A7%E5%88%B6) — `AutoTurnControl`
+- [ATC: 转向速度(20)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%2820%29) — `AutoTurnControlSpeedTurn`
+- [ATC: 速度控制剩余时间(3)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E5%89%A9%E4%BD%99%E6%97%B6%E9%97%B4%283%29) — `AutoTurnControlTurnEnd`
+- [ATC 辅助地图显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BE%85%E5%8A%A9%E5%9C%B0%E5%9B%BE%E6%98%BE%E7%A4%BA%280%29) — `AutoTurnMapChange`
+- [变道使用转向力矩](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E4%BD%BF%E7%94%A8%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9) — `LaneChangeNeedTorque`
+- [变道延迟 x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%BB%B6%E8%BF%9F-x0.1s%280%29) — `LaneChangeDelay`
+- [变道盲点监测 (BSD)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E7%9B%B2%E7%82%B9%E7%9B%91%E6%B5%8B-%28BSD%29) — `LaneChangeBsd`
+- [变道车道判断](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%BD%A6%E9%81%93%E5%88%A4%E6%96%AD) — `LaneLineCheck`
+
+##### 车道模式
+
+- [横向MPC路径代价(200)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%AA%E5%90%91MPC%E8%B7%AF%E5%BE%84%E4%BB%A3%E4%BB%B7%28200%29) — `LatMpcPathCost`
+- [横向MPC运动代价(7)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%AA%E5%90%91MPC%E8%BF%90%E5%8A%A8%E4%BB%A3%E4%BB%B7%287%29) — `LatMpcMotionCost`
+- [横向MPC加速代价(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%AA%E5%90%91MPC%E5%8A%A0%E9%80%9F%E4%BB%A3%E4%BB%B7%28120%29) — `LatMpcAccelCost`
+- [横向MPC冲击代价(4)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%AA%E5%90%91MPC%E5%86%B2%E5%87%BB%E4%BB%A3%E4%BB%B7%284%29) — `LatMpcJerkCost`
+- [横向MPC转向速率代价(7)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%AA%E5%90%91MPC%E8%BD%AC%E5%90%91%E9%80%9F%E7%8E%87%E4%BB%A3%E4%BB%B7%287%29) — `LatMpcSteeringRateCost`
+- [横向MPC输入偏移(4)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%AA%E5%90%91MPC%E8%BE%93%E5%85%A5%E5%81%8F%E7%A7%BB%284%29) — `LatMpcInputOffset`
+- [车道线: 速度 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E7%BA%BF-%E9%80%9F%E5%BA%A6-%280%29) — `UseLaneLineSpeed`
+- [车道线: 弯道速度 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E7%BA%BF-%E5%BC%AF%E9%81%93%E9%80%9F%E5%BA%A6-%280%29) — `UseLaneLineCurveSpeed`
+- [车道线: 车道偏移调整 (0)cm](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E7%BA%BF-%E8%BD%A6%E9%81%93%E5%81%8F%E7%A7%BB%E8%B0%83%E6%95%B4-%280%29cm) — `AdjustLaneOffset`
+
+##### 高级扭矩
+
+###### 扭矩系数
+
+- [自定义转向力矩(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%280%29) — `LateralTorqueCustom`
+- [转向力矩加速系数\*0.001(2500)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%E5%8A%A0%E9%80%9F%E7%B3%BB%E6%95%B0-0.001%282500%29) — `LateralTorqueAccelFactor`
+- [转向力矩摩擦系数\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%E6%91%A9%E6%93%A6%E7%B3%BB%E6%95%B0-0.001%28100%29) — `LateralTorqueFriction`
+- [转向力矩 Kp\*0.01(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9-Kp-0.01%28100%29) — `LateralTorqueKpV`
+- [转向力矩 Ki\*0.01(10)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9-Ki-0.01%2810%29) — `LateralTorqueKiV`
+- [转向力矩 Kf\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9-Kf-0.001%28100%29) — `LateralTorqueKf`
+- [转向力矩 Kd\*0.01(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9-Kd-0.01%280%29) — `LateralTorqueKd`
+
+###### 转向限制
+
+- [自定义最大转向力矩(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E6%9C%80%E5%A4%A7%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%280%29) — `CustomSteerMax`
+- [自定义转向增大斜率(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E5%A2%9E%E5%A4%A7%E6%96%9C%E7%8E%87%280%29) — `CustomSteerDeltaUp`
+- [自定义转向减小斜率(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E5%87%8F%E5%B0%8F%E6%96%9C%E7%8E%87%280%29) — `CustomSteerDeltaDown`
+- [变道自定义转向增大斜率(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E5%A2%9E%E5%A4%A7%E6%96%9C%E7%8E%87%280%29) — `CustomSteerDeltaUpLC`
+- [变道自定义转向减小斜率(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E5%87%8F%E5%B0%8F%E6%96%9C%E7%8E%87%280%29) — `CustomSteerDeltaDownLC`
+
+#### 速度与减速
+
+##### 测速摄像头
+
+- [导航减速结束点 (6秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E7%BB%93%E6%9D%9F%E7%82%B9-%286%E7%A7%92%29) — `AutoNaviSpeedCtrlEnd`
+- [导航减速模式 (2)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%A8%A1%E5%BC%8F-%282%29) — `AutoNaviSpeedCtrlMode`
+- [导航减速效率 0.01m/s^2x(200)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%95%88%E7%8E%87-0.01m-s%5E2x%28200%29) — `AutoNaviSpeedDecelRate`
+- [导航倒计时模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%80%92%E8%AE%A1%E6%97%B6%E6%A8%A1%E5%BC%8F) — `AutoNaviCountDownMode`
+- [导航限速比例 (105)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E9%99%90%E9%80%9F%E6%AF%94%E4%BE%8B-%28105%29) — `AutoNaviSpeedSafetyFactor`
+
+##### 限速
+
+- [自动加速至: (100)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%8A%A0%E9%80%9F%E8%87%B3-%28100%29) — `AutoSpeedUptoRoadSpeedLimit`
+- [自动道路限速调整 (50)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E9%81%93%E8%B7%AF%E9%99%90%E9%80%9F%E8%B0%83%E6%95%B4-%2850%29) — `AutoRoadSpeedAdjust`
+- [道路限速偏移 (-1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%81%93%E8%B7%AF%E9%99%90%E9%80%9F%E5%81%8F%E7%A7%BB-%28-1%29) — `AutoRoadSpeedLimitOffset`
+
+##### 减速带
+
+- [减速带结束点 (1秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E5%B8%A6%E7%BB%93%E6%9D%9F%E7%82%B9-%281%E7%A7%92%29) — `AutoNaviSpeedBumpTime`
+- [减速带速度 (35km/h)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E5%B8%A6%E9%80%9F%E5%BA%A6-%2835km-h%29) — `AutoNaviSpeedBumpSpeed`
+
+##### 弯道与转弯
+
+- [弯道速度调节比例(100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E9%80%9F%E5%BA%A6%E8%B0%83%E8%8A%82%E6%AF%94%E4%BE%8B%28100-%29) — `AutoCurveSpeedFactor`
+- [模型车速应用比例](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E8%BD%A6%E9%80%9F%E5%BA%94%E7%94%A8%E6%AF%94%E4%BE%8B) — `ApplyModelSpeed`
+- [弯道自动减速下限 (30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E8%87%AA%E5%8A%A8%E5%87%8F%E9%80%9F%E4%B8%8B%E9%99%90-%2830%29) — `AutoCurveSpeedLowerLimit`
+- [转向速度控制模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%BC%8F) — `TurnSpeedControlMode`
+- [地图转向速度因子](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%9C%B0%E5%9B%BE%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E5%9B%A0%E5%AD%90) — `MapTurnSpeedFactor`
+- [模型转向速度时间 (0)x0.1s](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%97%B6%E9%97%B4-%280%29x0.1s) — `ModelTurnSpeedFactor`
+
+##### 信号灯
+
+- [交通信号停止距离调整](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BA%A4%E9%80%9A%E4%BF%A1%E5%8F%B7%E5%81%9C%E6%AD%A2%E8%B7%9D%E7%A6%BB%E8%B0%83%E6%95%B4) — `TrafficStopDistanceAdjust`
+- [红绿灯检测模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%A2%E7%BB%BF%E7%81%AF%E6%A3%80%E6%B5%8B%E6%A8%A1%E5%BC%8F) — `TrafficLightDetectMode`
+
+#### 巡航与车距
+
+##### 加速特性
+
+###### 驾驶模式
+
+- [驾驶模式: 初始 (3)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%A9%BE%E9%A9%B6%E6%A8%A1%E5%BC%8F-%E5%88%9D%E5%A7%8B-%283%29) — `MyDrivingMode`
+- [驾驶模式: 自动](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%A9%BE%E9%A9%B6%E6%A8%A1%E5%BC%8F-%E8%87%AA%E5%8A%A8) — `MyDrivingModeAuto`
+
+###### 速度加速表
+
+- [加速度设置 0: 0km/h(160)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-0-0km-h%28160%29) — `CruiseMaxVals0`
+- [加速度设置 1: 10km/h(160)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-1-10km-h%28160%29) — `CruiseMaxVals1`
+- [加速度设置 2: 40km/h(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-2-40km-h%28120%29) — `CruiseMaxVals2`
+- [加速度设置 3: 60km/h(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-3-60km-h%28100%29) — `CruiseMaxVals3`
+- [加速度设置 4: 80km/h(80)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-4-80km-h%2880%29) — `CruiseMaxVals4`
+- [加速度设置 5: 110km/h(70)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-5-110km-h%2870%29) — `CruiseMaxVals5`
+- [加速度设置 6: 140km/h(60)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A0%E9%80%9F%E5%BA%A6%E8%AE%BE%E7%BD%AE-6-140km-h%2860%29) — `CruiseMaxVals6`
+
+##### 停车与再起步
+
+- [停止距离(600)cm](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E6%AD%A2%E8%B7%9D%E7%A6%BB%28600%29cm) — `StopDistanceCarrot`
+- [启动加速度限制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%90%AF%E5%8A%A8%E5%8A%A0%E9%80%9F%E5%BA%A6%E9%99%90%E5%88%B6) — `AChangeCostStarting`
+- [停止/启动灵敏度(50)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E6%AD%A2-%E5%90%AF%E5%8A%A8%E7%81%B5%E6%95%8F%E5%BA%A6%2850%29x0.01) — `VEgoStopping`
+- [停止起步加速度 x0.01(-50)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E6%AD%A2%E8%B5%B7%E6%AD%A5%E5%8A%A0%E9%80%9F%E5%BA%A6-x0.01%28-50%29) — `StoppingAccel`
+
+##### 加减速调校
+
+- [纵向 KpV(100)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-KpV%28100%29x0.01) — `LongTuningKpV`
+- [纵向 Kf(100)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-Kf%28100%29x0.01) — `LongTuningKf`
+- [纵向 KiV(0)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-KiV%280%29x0.01) — `LongTuningKiV`
+- [纵向执行器延迟(20)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91%E6%89%A7%E8%A1%8C%E5%99%A8%E5%BB%B6%E8%BF%9F%2820%29x0.01) — `LongActuatorDelay`
+
+##### 车距
+
+- [跟车时间(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
+- [跟车时间(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
+- [跟车时间(3): TimeFollow3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%283%29-TimeFollow3x0.01s%28140%29) — `TFollowGap3`
+- [跟车时间(4): TimeFollow4x0.01s(160)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%284%29-TimeFollow4x0.01s%28160%29) — `TFollowGap4`
+- [动态跟车时间](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8A%A8%E6%80%81%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4) — `DynamicTFollow`
+- [开启基于速度的跟车时间 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E5%9F%BA%E4%BA%8E%E9%80%9F%E5%BA%A6%E7%9A%84%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4-%280%29) — `EnableSpeedTF`
+- [变道动态跟车时间 (100)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%8A%A8%E6%80%81%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4-%28100%29) — `DynamicTFollowLC`
+- [减速TF增益比例(50)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9FTF%E5%A2%9E%E7%9B%8A%E6%AF%94%E4%BE%8B%2850%29) — `TFollowDecelBoost`
+
+##### 前车响应
+
+- [前车冲击因子(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%86%B2%E5%87%BB%E5%9B%A0%E5%AD%90%280%29) — `JLeadFactor3`
+- [雷达反应因子 (100)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%B7%E8%BE%BE%E5%8F%8D%E5%BA%94%E5%9B%A0%E5%AD%90-%28100%29) — `RadarReactionFactor`
+
+##### Carrot巡航
+
+- [巡航节能控制(2km/h)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E8%8A%82%E8%83%BD%E6%8E%A7%E5%88%B6%282km-h%29) — `CruiseEcoControl`
+- [胡萝卜巡航减速度(-1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%83%A1%E8%90%9D%E5%8D%9C%E5%B7%A1%E8%88%AA%E5%87%8F%E9%80%9F%E5%BA%A6%28-1%29) — `CarrotCruiseDecel`
+- [胡萝卜巡航 ATC 减速度(-1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%83%A1%E8%90%9D%E5%8D%9C%E5%B7%A1%E8%88%AA-ATC-%E5%87%8F%E9%80%9F%E5%BA%A6%28-1%29) — `CarrotCruiseAtcDecel`
+
+### 车辆与硬件
+
+#### 现代·起亚
+
+- [超速照相触感反馈 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B6%85%E9%80%9F%E7%85%A7%E7%9B%B8%E8%A7%A6%E6%84%9F%E5%8F%8D%E9%A6%88-%280%29) — `HapticFeedbackWhenSpeedCamera`
+- [现代: 摄像头 SCC (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%8E%B0%E4%BB%A3-%E6%91%84%E5%83%8F%E5%A4%B4-SCC-%280%29) — `HyundaiCameraSCC`
+- [现代: 仅配备 LDWS 的车辆 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%8E%B0%E4%BB%A3-%E4%BB%85%E9%85%8D%E5%A4%87-LDWS-%E7%9A%84%E8%BD%A6%E8%BE%86-%280%29) — `IsLdwsCar`
+
+#### CANFD·HDA
+
+- [使用 HDP (CCNC)](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-HDP-%28CCNC%29) — `HDPuse`
+- [CANFD HDA2 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-CANFD-HDA2-%280%29) — `CanfdHDA2`
+- [CANFD 调试 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-CANFD-%E8%B0%83%E8%AF%95-%280%29) — `CanfdDebug`
+
+#### 雷达
+
+- [开启雷达轨迹 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E9%9B%B7%E8%BE%BE%E8%BD%A8%E8%BF%B9-%280%29) — `EnableRadarTracks`
+- [开启角雷达 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E8%A7%92%E9%9B%B7%E8%BE%BE-%280%29) — `EnableCornerRadar`
+- [Radar lead method(0)](https://github.com/ajouatom/openpilot/wiki/ZH-Radar-lead-method%280%29) — `RadarLeadModelMode`
+
+#### 驾驶员监控
+
+- [禁用驾驶员监控](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%A6%81%E7%94%A8%E9%A9%BE%E9%A9%B6%E5%91%98%E7%9B%91%E6%8E%A7) — `DisableDM`
+- [屏蔽车门感应](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B1%8F%E8%94%BD%E8%BD%A6%E9%97%A8%E6%84%9F%E5%BA%94) — `MuteDoor`
+- [屏蔽安全带感应](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B1%8F%E8%94%BD%E5%AE%89%E5%85%A8%E5%B8%A6%E6%84%9F%E5%BA%94) — `MuteSeatbelt`
+
+#### 车辆辅助
+
+- [来自 PCM 的速度 (原厂 SCC)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%9D%A5%E8%87%AA-PCM-%E7%9A%84%E9%80%9F%E5%BA%A6-%28%E5%8E%9F%E5%8E%82-SCC%29) — `SpeedFromPCM`
+- [最大角度帧数 (89)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%9C%80%E5%A4%A7%E8%A7%92%E5%BA%A6%E5%B8%A7%E6%95%B0-%2889%29) — `MaxAngleFrames`
+
+#### 设备硬件
+
+- [C3X Lite 硬件](https://github.com/ajouatom/openpilot/wiki/ZH-C3X-Lite-%E7%A1%AC%E4%BB%B6) — `HardwareC3xLite`
+
+### 显示
+
+#### 信息显示
+
+- [显示调试信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B0%83%E8%AF%95%E4%BF%A1%E6%81%AF) — `ShowDebugUI`
+- [显示胎压 (TPMS) 信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%83%8E%E5%8E%8B-%28TPMS%29-%E4%BF%A1%E6%81%AF) — `ShowTpms`
+- [显示时间信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E6%97%B6%E9%97%B4%E4%BF%A1%E6%81%AF) — `ShowDateTime`
+- [显示路径终点](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E5%BE%84%E7%BB%88%E7%82%B9) — `ShowPathEnd`
+- [显示设备信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF) — `ShowDeviceState`
+- [显示车道信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%BD%A6%E9%81%93%E4%BF%A1%E6%81%AF) — `ShowLaneInfo`
+- [显示雷达信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E9%9B%B7%E8%BE%BE%E4%BF%A1%E6%81%AF) — `ShowRadarInfo`
+- [显示路线信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E7%BA%BF%E4%BF%A1%E6%81%AF) — `ShowRouteInfo`
+- [显示调试图表 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B0%83%E8%AF%95%E5%9B%BE%E8%A1%A8-%280%29) — `ShowPlotMode`
+
+#### 路径显示
+
+- [轮胎轨迹](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AE%E8%83%8E%E8%BD%A8%E8%BF%B9) — `CarrotTireTrajectory`
+- [显示路径模式: 无车道 (9)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E5%BE%84%E6%A8%A1%E5%BC%8F-%E6%97%A0%E8%BD%A6%E9%81%93-%289%29) — `ShowPathMode`
+- [显示路径颜色: 无车道 (12)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E5%BE%84%E9%A2%9C%E8%89%B2-%E6%97%A0%E8%BD%A6%E9%81%93-%2812%29) — `ShowPathColor`
+- [显示路径颜色: 巡航关闭 (1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E5%BE%84%E9%A2%9C%E8%89%B2-%E5%B7%A1%E8%88%AA%E5%85%B3%E9%97%AD-%281%29) — `ShowPathColorCruiseOff`
+- [显示路径模式: 车道模式 (11)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E5%BE%84%E6%A8%A1%E5%BC%8F-%E8%BD%A6%E9%81%93%E6%A8%A1%E5%BC%8F-%2811%29) — `ShowPathModeLane`
+- [显示路径颜色: 车道模式 (3)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E5%BE%84%E9%A2%9C%E8%89%B2-%E8%BD%A6%E9%81%93%E6%A8%A1%E5%BC%8F-%283%29) — `ShowPathColorLane`
+
+#### 亮度与视图
+
+- [行车中屏幕亮度(100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A1%8C%E8%BD%A6%E4%B8%AD%E5%B1%8F%E5%B9%95%E4%BA%AE%E5%BA%A6%28100-%29) — `ShowCustomBrightness`
+- [行车画面显示模式(C4)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A1%8C%E8%BD%A6%E7%94%BB%E9%9D%A2%E6%98%BE%E7%A4%BA%E6%A8%A1%E5%BC%8F%28C4%29) — `ShowModelView`
+
+#### 外部HUD
+
+##### 基本
+
+- [外部 HUD 显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E6%98%BE%E7%A4%BA%280%29) — `ClusterHud`
+- [外部 HUD 镜像模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E9%95%9C%E5%83%8F%E6%A8%A1%E5%BC%8F%280%29) — `ClusterHudMirror`
+- [外部 HUD 亮度(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E4%BA%AE%E5%BA%A6%280%29) — `ClusterHudBrightness`
+- [外部 HUD 主题(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E4%B8%BB%E9%A2%98%280%29) — `ClusterHudTheme`
+- [集群导航地图主题(1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%86%E7%BE%A4%E5%AF%BC%E8%88%AA%E5%9C%B0%E5%9B%BE%E4%B8%BB%E9%A2%98%281%29) — `ClusterNaviMapTheme`
+- [集群导航地图类型(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%86%E7%BE%A4%E5%AF%BC%E8%88%AA%E5%9C%B0%E5%9B%BE%E7%B1%BB%E5%9E%8B%280%29) — `ClusterNaviMapType`
+- [集群导航地图 FPS(1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%86%E7%BE%A4%E5%AF%BC%E8%88%AA%E5%9C%B0%E5%9B%BE-FPS%281%29) — `ClusterNaviMapFps`
+
+##### 画面·摄像头
+
+- [外部 HUD 编码器(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E7%BC%96%E7%A0%81%E5%99%A8%280%29) — `ClusterHudEncoder`
+- [外部 HUD 实时 FPS 限制(1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E5%AE%9E%E6%97%B6-FPS-%E9%99%90%E5%88%B6%281%29) — `ClusterHudLiveFps`
+- [外部 HUD 画面模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E7%94%BB%E9%9D%A2%E6%A8%A1%E5%BC%8F%280%29) — `ClusterHudScreenMode`
+- [External HUD Camera View Mode(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Camera-View-Mode%280%29) — `ClusterHudCameraViewMode`
+
+##### 雷达显示
+
+- [外部 HUD 雷达信息(4)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E9%9B%B7%E8%BE%BE%E4%BF%A1%E6%81%AF%284%29) — `ClusterHudRadarInfo`
+- [外部 HUD 雷达显示选项(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E9%9B%B7%E8%BE%BE%E6%98%BE%E7%A4%BA%E9%80%89%E9%A1%B9%280%29) — `ClusterHudRadarDisplay`
+- [外部 HUD 雷达来源颜色(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E9%9B%B7%E8%BE%BE%E6%9D%A5%E6%BA%90%E9%A2%9C%E8%89%B2%280%29) — `ClusterHudRadarSourceColor`
+
+##### 性能·调试
+
+- [External HUD Debug(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Debug%280%29) — `ClusterHudDebug`
+- [External HUD CPU Core Mode(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-CPU-Core-Mode%280%29) — `ClusterHudCoreMode`
+- [External HUD Realtime Priority(10)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Realtime-Priority%2810%29) — `ClusterHudPriority`
+
+### 系统
+
+#### 录制与电源
+
+##### 录制与电源
+
+- [记录路面摄像头](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%AE%B0%E5%BD%95%E8%B7%AF%E9%9D%A2%E6%91%84%E5%83%8F%E5%A4%B4) — `RecordRoadCam`
+- [关机时间 (分钟)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%B3%E6%9C%BA%E6%97%B6%E9%97%B4-%28%E5%88%86%E9%92%9F%29) — `MaxTimeOffroadMin`
+
+##### YouTube Live
+
+- [YouTube Live](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Live) — `CarrotYouTubeLive`
+- [YouTube Quality](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Quality) — `CarrotYouTubeQuality`
+- [YouTube Time Caption](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Time-Caption) — `CarrotYouTubeTimestamp`
+
+#### 网络与地图
+
+- [Mapbox 样式](https://github.com/ajouatom/openpilot/wiki/ZH-Mapbox-%E6%A0%B7%E5%BC%8F) — `MapboxStyle`
+- [开启热点 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E7%83%AD%E7%82%B9-%280%29) — `HotspotOnBoot`
+
+#### 声音
+
+- [声音语言](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A3%B0%E9%9F%B3%E8%AF%AD%E8%A8%80) — `SoundLanguageSetting`
+- [音量调节 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9F%B3%E9%87%8F%E8%B0%83%E8%8A%82-%28100-%29) — `SoundVolumeAdjust`
+- [音量调节，激活音量 (10%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9F%B3%E9%87%8F%E8%B0%83%E8%8A%82%2C%E6%BF%80%E6%B4%BB%E9%9F%B3%E9%87%8F-%2810-%29) — `SoundVolumeAdjustEngage`
+
+#### 软件
+
+- [开启软件菜单](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E8%BD%AF%E4%BB%B6%E8%8F%9C%E5%8D%95) — `SoftwareMenu`

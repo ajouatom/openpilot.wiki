@@ -7,6 +7,7 @@
   - [[최초 설정과 점검|Getting-Started-First-Setup]]
 - 사용 설명서
   - [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md)
+    - [[전체 설정|Settings-Catalog]] <!-- CARROT:SETTINGS-CATALOG -->
     - [버튼·프리셋 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/buttons-presets.md)
     - [속도·감속 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/speed-deceleration.md)
     - [크루즈·차간 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
