@@ -7,7 +7,229 @@
   - [[최초 설정과 점검|Getting-Started-First-Setup]]
 - 사용 설명서
   - [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md)
-    - [[전체 설정|Settings-Catalog]] <!-- CARROT:SETTINGS-CATALOG -->
+    - [[전체 설정|Settings-Catalog]] <!-- CARROT:SETTINGS-CATALOG:BEGIN -->
+      - 주행 제어
+        - 시작·오토
+          - 시작 동작
+            - [[오토인게이지|KO-오토인게이지]]
+            - [[상시 조향|KO-상시-조향]]
+            - [[저속조향제한해제|KO-저속조향제한해제]]
+          - 오토크루즈
+            - [[크루즈ON거리(0cm)|KO-크루즈ON거리(0cm)]]
+            - [[오토크루즈제어(HKG only)|KO-오토크루즈제어(HKG-only)]]
+            - [[오토크루즈: 엑셀톡 시작속도|KO-오토크루즈-엑셀톡-시작속도]]
+            - [[가속페달 해제 시 크루즈 해제 속도(30)|KO-가속페달-해제-시-크루즈-해제-속도(30)]]
+            - [[자동크루즈속도 업데이트|KO-자동크루즈속도-업데이트]]
+        - 버튼·프리셋
+          - 버튼 모드
+            - [[크루즈버튼작동모드(0)|KO-크루즈버튼작동모드(0)]]
+            - [[캔슬버튼작동모드(0)|KO-캔슬버튼작동모드(0)]]
+            - [[LFA버튼작동모드(0)|KO-LFA버튼작동모드(0)]]
+            - [[패들시프트모드(0)|KO-패들시프트모드(0)]]
+          - 속도 단위
+            - [[크루즈버튼속도단위 확장(10)|KO-크루즈버튼속도단위-확장(10)]]
+            - [[크루즈버튼롱딜레이(40)|KO-크루즈버튼롱딜레이(40)]]
+            - [[크루즈버튼속도단위 기본(1)|KO-크루즈버튼속도단위-기본(1)]]
+          - 버튼 테스트
+            - [[크루즈버튼스팸쏘기(8)|KO-크루즈버튼스팸쏘기(8)]]
+            - [[크루즈버튼스팸쉬기(30)|KO-크루즈버튼스팸쉬기(30)]]
+            - [[크루즈버튼스팸연속쏘기(1)|KO-크루즈버튼스팸연속쏘기(1)]]
+          - 속도 프리셋
+            - [[크루즈속도1(30)|KO-크루즈속도1(30)]]
+            - [[크루즈속도2(50)|KO-크루즈속도2(50)]]
+            - [[크루즈속도3(80)|KO-크루즈속도3(80)]]
+            - [[크루즈속도4(110)|KO-크루즈속도4(110)]]
+            - [[크루즈속도5(130)|KO-크루즈속도5(130)]]
+        - 차량 조향
+          - 중앙 보정
+            - [[차선치우침 좌우보정(0)|KO-차선치우침-좌우보정(0)]]
+            - [[카메라YAW보정\*0.01deg(0)|KO-카메라YAW보정-0.01deg(0)]]
+          - 조향감
+            - [[SteerActuatorDelay(30)|KO-SteerActuatorDelay(30)]]
+            - [[LatSmoothSec(13)x0.01|KO-LatSmoothSec(13)x0.01]]
+            - [[자동조향일시중지각도(300)|KO-자동조향일시중지각도(300)]]
+            - [[CustomSteerRatiox0.1(0)|KO-CustomSteerRatiox0.1(0)]]
+            - [[CustomSteerRatioRatex0.01(100)|KO-CustomSteerRatioRatex0.01(100)]]
+          - 차로 변경 (자동 턴)
+            - [[ATC: AutoTurnControl(0)|KO-ATC-AutoTurnControl(0)]]
+            - [[ATC: 턴속도(20)|KO-ATC-턴속도(20)]]
+            - [[ATC: 시간거리(3)|KO-ATC-시간거리(3)]]
+            - [[ATC Helper 맵전환(0)|KO-ATC-Helper-맵전환(0)]]
+            - [[차선변경 조향토크 사용|KO-차선변경-조향토크-사용]]
+            - [[차선변경 지연시간x0.1s(0)|KO-차선변경-지연시간x0.1s(0)]]
+            - [[차선변경 BSD|KO-차선변경-BSD]]
+            - [[차선변경 차선판단|KO-차선변경-차선판단]]
+          - 레인모드
+            - [[\*LATMPC.PathCost(200)|KO-LATMPC.PathCost(200)]]
+            - [[\*LATMPC.MotionCost(7)|KO-LATMPC.MotionCost(7)]]
+            - [[\*LATMPC.AccelCost(120)|KO-LATMPC.AccelCost(120)]]
+            - [[\*LATMPC.JerkCost(4)|KO-LATMPC.JerkCost(4)]]
+            - [[\*LATMPC.SteerRateCost(7)|KO-LATMPC.SteerRateCost(7)]]
+            - [[\*LATMPC.InputOffset(4)|KO-LATMPC.InputOffset(4)]]
+            - [[레인모드: 속도(0)|KO-레인모드-속도(0)]]
+            - [[레인모드: 커브속도(0)|KO-레인모드-커브속도(0)]]
+            - [[레인모드: 차선조절옵셋 (0)cm|KO-레인모드-차선조절옵셋-(0)cm]]
+          - 고급 토크
+            - 토크 계수
+              - [[\_LateralTorqueCustom(0)|KO-_LateralTorqueCustom(0)]]
+              - [[\_LateralTorqueAccelFactor\*0.001(2500)|KO-_LateralTorqueAccelFactor-0.001(2500)]]
+              - [[\_LateralTorqueFriction\*0.001(100)|KO-_LateralTorqueFriction-0.001(100)]]
+              - [[\_LateralTorqueKp\*0.01(100)|KO-_LateralTorqueKp-0.01(100)]]
+              - [[\_LateralTorqueKi\*0.01(10)|KO-_LateralTorqueKi-0.01(10)]]
+              - [[\_LateralTorqueKf\*0.01(100)|KO-_LateralTorqueKf-0.01(100)]]
+              - [[\_LateralTorqueKd\*0.01(0)|KO-_LateralTorqueKd-0.01(0)]]
+            - 조향 제한
+              - [[\_CustomSteerMax(0)|KO-_CustomSteerMax(0)]]
+              - [[\_CustomSteerDeltaUp(0)|KO-_CustomSteerDeltaUp(0)]]
+              - [[\_CustomSteerDeltaDown(0)|KO-_CustomSteerDeltaDown(0)]]
+              - [[\_CustomSteerDeltaUpLC(0)|KO-_CustomSteerDeltaUpLC(0)]]
+              - [[\_CustomSteerDeltaDownLC(0)|KO-_CustomSteerDeltaDownLC(0)]]
+        - 속도·감속
+          - 과속카메라
+            - [[과속카메라감속 완료 시간(6초)|KO-과속카메라감속-완료-시간(6초)]]
+            - [[네비게이션감속모드(2)|KO-네비게이션감속모드(2)]]
+            - [[과속카메라 감속율 x0.01m/s^2(200)|KO-과속카메라-감속율-x0.01m-s^2(200)]]
+            - [[네비알림 카운트다운 방법|KO-네비알림-카운트다운-방법]]
+            - [[과속카메라 제한속도적용율(105)%|KO-과속카메라-제한속도적용율(105)]]
+          - 제한속도
+            - [[자동속도증가 (100)%|KO-자동속도증가-(100)]]
+            - [[자동도로제한속도감속 (50)%|KO-자동도로제한속도감속-(50)]]
+            - [[도로제한속도맞춤(-1)|KO-도로제한속도맞춤(-1)]]
+          - 방지턱
+            - [[사고방지턱 감속완료시간시점(1s)|KO-사고방지턱-감속완료시간시점(1s)]]
+            - [[과속방지턱 속도(35Km/h)|KO-과속방지턱-속도(35Km-h)]]
+          - 커브·턴
+            - [[커브속도 조절비율(100%)|KO-커브속도-조절비율(100-)]]
+            - [[모델 주행속도 적용 비율|KO-모델-주행속도-적용-비율]]
+            - [[커브속도 최저속도(30)|KO-커브속도-최저속도(30)]]
+            - [[턴속도제어방법|KO-턴속도제어방법]]
+            - [[경로턴속도반영비율(100%)|KO-경로턴속도반영비율(100-)]]
+            - [[모델턴속도반영시간(0)x0.1sec|KO-모델턴속도반영시간(0)x0.1sec]]
+          - 신호감지
+            - [[TrafficStopDistanceAdjust(-150)|KO-TrafficStopDistanceAdjust(-150)]]
+            - [[신호감지 기능|KO-신호감지-기능]]
+        - 크루즈·차간
+          - 가속 성향
+            - 드라이브 모드
+              - [[드라이브모드:(3)|KO-드라이브모드-(3)]]
+              - [[드라이브모드: 자동|KO-드라이브모드-자동]]
+            - 속도별 가속값
+              - [[가속도설정 0 : 0km/h(160)|KO-가속도설정-0-0km-h(160)]]
+              - [[가속도설정 1 : 10km/h(160)|KO-가속도설정-1-10km-h(160)]]
+              - [[가속도설정 2 : 40km/h(120)|KO-가속도설정-2-40km-h(120)]]
+              - [[가속도설정 3 : 60km/h(100)|KO-가속도설정-3-60km-h(100)]]
+              - [[가속도설정 4 : 80km/h(80)|KO-가속도설정-4-80km-h(80)]]
+              - [[가속도설정 5 : 110km/h(70)|KO-가속도설정-5-110km-h(70)]]
+              - [[가속도설정 6 : 140km/h(60)|KO-가속도설정-6-140km-h(60)]]
+          - 정차·재출발
+            - [[StopDistance(600)cm|KO-StopDistance(600)cm]]
+            - [[AChangeCostStarting|KO-AChangeCostStarting]]
+            - [[정지출발민감도(50)x0.01|KO-정지출발민감도(50)x0.01]]
+            - [[정지시작가속도x0.01(-50)|KO-정지시작가속도x0.01(-50)]]
+          - 가감속 튜닝
+            - [[Long KpV(100)x0.01|KO-Long-KpV(100)x0.01]]
+            - [[Long Kf(100)x0.01|KO-Long-Kf(100)x0.01]]
+            - [[Long KiV(0)x0.01|KO-Long-KiV(0)x0.01]]
+            - [[LongActuatorDelay(20)x0.01|KO-LongActuatorDelay(20)x0.01]]
+          - 차간거리
+            - [[TF(1): 차량간격시간1x0.01s(110)|KO-TF(1)-차량간격시간1x0.01s(110)]]
+            - [[TF(2): 차량간격시간2x0.01s(120)|KO-TF(2)-차량간격시간2x0.01s(120)]]
+            - [[TF(3): 차량간격시간3x0.01s(140)|KO-TF(3)-차량간격시간3x0.01s(140)]]
+            - [[TF(4): 차량간격시간4x0.01s(160)|KO-TF(4)-차량간격시간4x0.01s(160)]]
+            - [[동적 차간거리 설정(0)|KO-동적-차간거리-설정(0)]]
+            - [[속도별 차간거리 설정(0)|KO-속도별-차간거리-설정(0)]]
+            - [[동적 차간거리 설정 차선변경(100)%|KO-동적-차간거리-설정-차선변경(100)]]
+            - [[감속TFollow부스트비율(50)|KO-감속TFollow부스트비율(50)]]
+          - 선행차 반응
+            - [[JerkLeadFactor(0)|KO-JerkLeadFactor(0)]]
+            - [[Radar reaction factor (100)%|KO-Radar-reaction-factor-(100)]]
+          - 당근 크루즈
+            - [[크루즈연비제어(2km/h)|KO-크루즈연비제어(2km-h)]]
+            - [[당근크루즈감속도x0.01(-1)|KO-당근크루즈감속도x0.01(-1)]]
+            - [[당근크루즈감속도ATCx0.01(-1)|KO-당근크루즈감속도ATCx0.01(-1)]]
+      - 차량·하드웨어
+        - 현대·기아
+          - [[핸들햅틱기능사용(0)|KO-핸들햅틱기능사용(0)]]
+          - [[HYUNDAI: CAMERA SCC|KO-HYUNDAI-CAMERA-SCC]]
+          - [[HYUNDAI: LDWS ONLY CAR(0)|KO-HYUNDAI-LDWS-ONLY-CAR(0)]]
+        - CANFD·HDA
+          - [[HDP 사용(CCNC)|KO-HDP-사용(CCNC)]]
+          - [[CANFD HDA2지원(0)|KO-CANFD-HDA2지원(0)]]
+          - [[CANFD Debug(0)|KO-CANFD-Debug(0)]]
+        - 레이더
+          - [[레이더트랙,SCC레이더설정(0)|KO-레이더트랙,SCC레이더설정(0)]]
+          - [[코너레이더 사용(0)|KO-코너레이더-사용(0)]]
+          - [[레이더 리드 방식(0)|KO-레이더-리드-방식(0)]]
+        - 운전자 모니터링
+          - [[DisableDM|KO-DisableDM]]
+          - [[도어감지안함|KO-도어감지안함]]
+          - [[안전벨트감지안함|KO-안전벨트감지안함]]
+        - 차량 보조
+          - [[PCM차량속도제어|KO-PCM차량속도제어]]
+          - [[MaxAngleFrames(89)|KO-MaxAngleFrames(89)]]
+        - 기기 하드웨어
+          - [[C3X Lite 하드웨어|KO-C3X-Lite-하드웨어]]
+      - 화면 표시
+        - 정보 표시
+          - [[디버그정보 표시|KO-디버그정보-표시]]
+          - [[TPMS정보 표시|KO-TPMS정보-표시]]
+          - [[시간정보표시|KO-시간정보표시]]
+          - [[패스끝표시|KO-패스끝표시]]
+          - [[디바이스정보 표시|KO-디바이스정보-표시]]
+          - [[차선정보|KO-차선정보]]
+          - [[레이더감지정보(0)|KO-레이더감지정보(0)]]
+          - [[경로AR표시(0)|KO-경로AR표시(0)]]
+          - [[디버그플롯(0)|KO-디버그플롯(0)]]
+        - 경로 표시
+          - [[타이어 궤적|KO-타이어-궤적]]
+          - [[패스종류,레인리스(9)|KO-패스종류,레인리스(9)]]
+          - [[패스색상,레인리스(12)|KO-패스색상,레인리스(12)]]
+          - [[패스색상,크루즈OFF(1)|KO-패스색상,크루즈OFF(1)]]
+          - [[패스종류,레인모드(11)|KO-패스종류,레인모드(11)]]
+          - [[패스색상,레인모드(3)|KO-패스색상,레인모드(3)]]
+        - 밝기·주행화면
+          - [[주행중 화면밝기(100%)|KO-주행중-화면밝기(100-)]]
+          - [[주행화면 표시 모드(C4)|KO-주행화면-표시-모드(C4)]]
+        - 외부 HUD
+          - 기본
+            - [[외부 HUD 활성화(0)|KO-외부-HUD-활성화(0)]]
+            - [[외부 HUD 미러 모드(0)|KO-외부-HUD-미러-모드(0)]]
+            - [[외부 HUD 밝기(0)|KO-외부-HUD-밝기(0)]]
+            - [[외부 HUD 테마(0)|KO-외부-HUD-테마(0)]]
+            - [[클러스터 내비 지도 테마(1)|KO-클러스터-내비-지도-테마(1)]]
+            - [[클러스터 내비 지도 종류(0)|KO-클러스터-내비-지도-종류(0)]]
+            - [[클러스터 내비 지도 FPS(1)|KO-클러스터-내비-지도-FPS(1)]]
+          - 화면·카메라
+            - [[외부 HUD 인코더(0)|KO-외부-HUD-인코더(0)]]
+            - [[외부 HUD 라이브 FPS 제한(1)|KO-외부-HUD-라이브-FPS-제한(1)]]
+            - [[외부 HUD 화면 모드(0)|KO-외부-HUD-화면-모드(0)]]
+            - [[외부 HUD 카메라 뷰 모드(0)|KO-외부-HUD-카메라-뷰-모드(0)]]
+          - 레이더 표시
+            - [[외부 HUD 레이더 정보 표시(4)|KO-외부-HUD-레이더-정보-표시(4)]]
+            - [[외부 HUD 레이더 표시 옵션(0)|KO-외부-HUD-레이더-표시-옵션(0)]]
+            - [[외부 HUD 레이더 소스 색구분(0)|KO-외부-HUD-레이더-소스-색구분(0)]]
+          - 성능·디버그
+            - [[외부 HUD 디버깅(0)|KO-외부-HUD-디버깅(0)]]
+            - [[외부 HUD CPU 코어 지정(0)|KO-외부-HUD-CPU-코어-지정(0)]]
+            - [[외부 HUD 실시간 우선순위(10)|KO-외부-HUD-실시간-우선순위(10)]]
+      - 시스템
+        - 녹화·전원
+          - 녹화·전원
+            - [[RoadCam녹화|KO-RoadCam녹화]]
+            - [[자동전원OFF(분)|KO-자동전원OFF(분)]]
+          - YouTube 라이브
+            - [[YouTube 송출|KO-YouTube-송출]]
+            - [[YouTube 화질|KO-YouTube-화질]]
+            - [[YouTube 시간 자막|KO-YouTube-시간-자막]]
+        - 네트워크·지도
+          - [[맵박스 스타일|KO-맵박스-스타일]]
+          - [[부팅시 핫스팟켜기|KO-부팅시-핫스팟켜기]]
+        - 사운드
+          - [[사운드 언어|KO-사운드-언어]]
+          - [[사운드볼륨조절(100%)|KO-사운드볼륨조절(100-)]]
+          - [[사운드볼륨조절, 인게이지 볼륨(10%)|KO-사운드볼륨조절,-인게이지-볼륨(10-)]]
+        - 소프트웨어
+          - [[소프트웨어메뉴활성화|KO-소프트웨어메뉴활성화]] <!-- CARROT:SETTINGS-CATALOG:END -->
     - [버튼·프리셋 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/buttons-presets.md)
     - [속도·감속 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/speed-deceleration.md)
     - [크루즈·차간 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
