@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "5a95c033d1bcb4eb5b8b47b13b91b52cd9872c53",
-  "contentHash": "ddc6cb8d647e7b5947eab08b120d5d173edee42880ee39ccf17036bf9cccbce5",
-  "generatedAt": "2026-07-24T08:15:07Z",
+  "catalogCommit": "02e63c662fd77e7988654d2ef49612d5bee1cecf",
+  "contentHash": "6ca85493c4dc53d93a051ad9ee6bfafb199eca6186640d20564ce83bdad0ad7d",
+  "generatedAt": "2026-07-24T08:24:38Z",
   "locales": [
     "ko",
     "en",
@@ -833,8 +833,8 @@
       "hash": "2444467710c094449d947f84a363ba12fe85d3839fde80f5268e84e056b6448e"
     },
     "KO-YouTube-송출.md": {
-      "bytes": 2038,
-      "hash": "9ef066f8839b4fbe7a4bcf46d38897388e1cf54e489023e1c0e0d9938cf9abde"
+      "bytes": 2129,
+      "hash": "80e31cef14017de44fa66987876b3960206c4d3b93c04eea1493b3ef1bfe7dc0"
     },
     "KO-YouTube-시간-자막.md": {
       "bytes": 2267,
