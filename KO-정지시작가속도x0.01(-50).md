@@ -16,7 +16,7 @@
 정지시작가속도 조정, 0: 기존방식
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="bc5735fa8b1f94cbbaad484b6bea6326cda32caa8a7523412279d181b3fea927" semantic="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="bc5735fa8b1f94cbbaad484b6bea6326cda32caa8a7523412279d181b3fea927" semantic="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-50`
@@ -27,7 +27,32 @@
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+정지시작가속도 조정.
+
+- **값을 `0`에 가깝게 하면:** 기존 정지 제어 방식에 가까워집니다.
+- **더 음수로 하면:** 정지 진입 시 요청 감속이 강해집니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 선행차 정지·출발 조건에서 한 항목씩 조정하고, 최종 정지 위치와 재출발 반응을 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="CAUTION" -->
+> [!CAUTION]
+> 잘못된 값은 조향 또는 가감속의 안정성과 승차감을 떨어뜨릴 수 있습니다. 한 항목씩 작은 단계로 조정하고 이상이 있으면 기본값으로 복구합니다.
+<!-- CARROT:NOTICE:END -->
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StoppingAccel -->
 
 <!-- CARROT:SETTING:END StoppingAccel -->

@@ -16,7 +16,7 @@
 Longitudinal Control Proportional Gain (Immediate Error Response) — HKG: 100 Recommended
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="cabf4b34231d9666b015c40ba733da2ae001dcd602165d8562cd1e62428f293e" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="cabf4b34231d9666b015c40ba733da2ae001dcd602165d8562cd1e62428f293e" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`
@@ -27,7 +27,32 @@ Longitudinal Control Proportional Gain (Immediate Error Response) — HKG: 100 R
 <!-- CARROT:AUTO:END LongTuningKpV -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKpV -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Sets the longitudinal proportional term that responds immediately to speed error.
+
+- **Higher:** Increases the contribution of this longitudinal-control term.
+- **Lower:** Reduces that contribution.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Use small, one-at-a-time changes for the same target-speed transition and compare overshoot, oscillation, and response delay.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="CAUTION" -->
+> [!CAUTION]
+> Incorrect values can reduce steering or longitudinal stability and comfort. Change one item in small steps and restore the default if behavior becomes abnormal.
+<!-- CARROT:NOTICE:END -->
+
+[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LongTuningKpV -->
 
 <!-- CARROT:SETTING:END LongTuningKpV -->

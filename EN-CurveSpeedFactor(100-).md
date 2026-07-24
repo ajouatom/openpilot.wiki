@@ -16,7 +16,7 @@
 Higher value: slow curve speed
 
 <!-- CARROT:AUTO:BEGIN AutoCurveSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="4afc8186c245abdeab4626968786573684a70b1a6edde0aefc8c4e09273a740d" semantic="30f801b3dfeef255b922534ecdb158ea57b0924623b145540608834b1f519cfd" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4afc8186c245abdeab4626968786573684a70b1a6edde0aefc8c4e09273a740d" semantic="30f801b3dfeef255b922534ecdb158ea57b0924623b145540608834b1f519cfd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`
@@ -28,7 +28,27 @@ Higher value: slow curve speed
 <!-- CARROT:AUTO:END AutoCurveSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCurveSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="30f801b3dfeef255b922534ecdb158ea57b0924623b145540608834b1f519cfd" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Higher value: slow curve speed.
+
+- **Higher:** Produces a lower calculated curve target speed.
+- **Lower:** Reduces curve deceleration.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Adjust one item at a time on the same curve and route-guidance condition, comparing the target before entry and the speed through the curve.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/speed-deceleration.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoCurveSpeedFactor -->
 
 <!-- CARROT:SETTING:END AutoCurveSpeedFactor -->

@@ -16,7 +16,7 @@
 0: 자동 1: 다크 2: 라이트 변경하면 외부 내비가 자동으로 다시 연결됩니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:AUTO:SOURCE facts="01ed7b222216424871673f812165970e23f430c905026bd215043c553ed8d2bb" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="01ed7b222216424871673f812165970e23f430c905026bd215043c553ed8d2bb" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 다크 (`1`)
@@ -28,7 +28,31 @@
 <!-- CARROT:AUTO:END ClusterNaviMapTheme -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+선택값에 따라 다음과 같이 동작합니다.
+
+- `0` — 자동
+- `1` — 다크
+- `2` — 라이트 / 변경하면 외부 내비가 자동으로 다시 연결됩니다
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+외부 HUD를 연결한 상태에서 변경하고, 화면 방향·밝기·지도 연결 상태를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> 변경하면 외부 내비 연결이 자동으로 다시 시작됩니다.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END ClusterNaviMapTheme -->
 
 <!-- CARROT:SETTING:END ClusterNaviMapTheme -->

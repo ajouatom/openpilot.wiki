@@ -16,7 +16,7 @@
 0: Normal 1: Horizontal
 
 <!-- CARROT:AUTO:BEGIN ClusterHudMirror -->
-<!-- CARROT:AUTO:SOURCE facts="6c1816f361abb62bff41a064dd85dd3ed238a7b09627ed6c10e098ed164961c8" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6c1816f361abb62bff41a064dd85dd3ed238a7b09627ed6c10e098ed164961c8" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,21 @@
 <!-- CARROT:AUTO:END ClusterHudMirror -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudMirror -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Normal
+- `1` — Horizontal
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Change this with the external HUD connected, then verify orientation, brightness, and map connection.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ClusterHudMirror -->
 
 <!-- CARROT:SETTING:END ClusterHudMirror -->

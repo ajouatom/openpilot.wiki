@@ -16,7 +16,7 @@
 조건에 따라 자동으로 크루즈 ON(소프트홀드포함) 1:오토크루즈사용 2:소프트홀드 오류 발생 차량(스팅어등)
 
 <!-- CARROT:AUTO:BEGIN AutoCruiseControl -->
-<!-- CARROT:AUTO:SOURCE facts="a0dcec96bdbcb25a9147ce2705119f1e70ca6359d51e574459f1ca4228095d1f" semantic="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a0dcec96bdbcb25a9147ce2705119f1e70ca6359d51e574459f1ca4228095d1f" semantic="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
@@ -27,7 +27,21 @@
 <!-- CARROT:AUTO:END AutoCruiseControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCruiseControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+- `0` — 자동 크루즈와 소프트홀드를 사용하지 않습니다.
+- `1` — 자동 크루즈와 소프트홀드를 사용합니다.
+- `2` — 소프트홀드 오류가 있는 차량용 선택값입니다.
+- `3` — 현재 제어 코드에서는 다른 양수 값과 동일하게 자동 크루즈를 허용합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 출발·가속 페달·선행차 조건에서 한 항목씩 변경하고, 크루즈 활성화 시점과 설정 속도를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END AutoCruiseControl -->
 
 <!-- CARROT:SETTING:END AutoCruiseControl -->

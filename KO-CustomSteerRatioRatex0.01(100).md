@@ -16,7 +16,7 @@
 LiveSteerRatio 반영비율 (CustomSR 0으로 설정해야 함)
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="eb2cc13c4b993e7066fbe1036623e11b5b5cbe17e39cc2e2f0fa4b03fdb3a7c7" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="eb2cc13c4b993e7066fbe1036623e11b5b5cbe17e39cc2e2f0fa4b03fdb3a7c7" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0%`
@@ -28,7 +28,30 @@ LiveSteerRatio 반영비율 (CustomSR 0으로 설정해야 함)
 <!-- CARROT:AUTO:END SteerRatioRate -->
 
 <!-- CARROT:MANUAL:BEGIN SteerRatioRate -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+LiveSteerRatio 반영비율 / (CustomSR 0으로 설정해야 함).
+
+- **값을 높이면:** 학습 조향비에 적용하는 배율이 커집니다.
+- **값을 낮추면:** 학습 조향비 배율이 작아집니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 직선과 완만한 커브에서 한 항목씩 작은 단계로 변경하고, 지연·진동·운전자 개입 후 복귀를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> `CustomSR`이 `0`일 때만 학습된 조향비에 이 배율이 적용됩니다.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END SteerRatioRate -->
 
 <!-- CARROT:SETTING:END SteerRatioRate -->

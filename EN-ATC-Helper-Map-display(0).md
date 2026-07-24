@@ -16,7 +16,7 @@
 (APN) Turn On Map When ATC
 
 <!-- CARROT:AUTO:BEGIN AutoTurnMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="c8c1c2154b81f626de00c00e1d294a8826d4821d676caa647bb33075a188b42c" semantic="e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c8c1c2154b81f626de00c00e1d294a8826d4821d676caa647bb33075a188b42c" semantic="e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,28 @@
 <!-- CARROT:AUTO:END AutoTurnMapChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnMapChange -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+- **On:** Switches the connected display to map mode when ATC turn control activates, then returns to the road view after the section.
+- **Off:** ATC does not send display-switch commands.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Test where lane markings are clear and nearby traffic is absent, checking the wait, lane validation, and completion timing after signaling.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> This helper switches to the connected external navigation map while ATC is active.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoTurnMapChange -->
 
 <!-- CARROT:SETTING:END AutoTurnMapChange -->

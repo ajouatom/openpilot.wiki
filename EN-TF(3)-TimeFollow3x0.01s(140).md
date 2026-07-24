@@ -16,7 +16,7 @@
 Following Distance Level 3
 
 <!-- CARROT:AUTO:BEGIN TFollowGap3 -->
-<!-- CARROT:AUTO:SOURCE facts="61b82dbe4b41dc140096940964aa4ef79d48c137580b9a6bc44a0d8acc5d4992" semantic="f8a5f3136912194cd756bb25c90a4e5601749c02b679a47f002f20402de8601c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="61b82dbe4b41dc140096940964aa4ef79d48c137580b9a6bc44a0d8acc5d4992" semantic="f8a5f3136912194cd756bb25c90a4e5601749c02b679a47f002f20402de8601c" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `140`
@@ -27,7 +27,27 @@ Following Distance Level 3
 <!-- CARROT:AUTO:END TFollowGap3 -->
 
 <!-- CARROT:MANUAL:BEGIN TFollowGap3 -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="f8a5f3136912194cd756bb25c90a4e5601749c02b679a47f002f20402de8601c" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Following Distance Level 3.
+
+- **Higher:** Increases the time gap for this following level.
+- **Lower:** Decreases the time gap.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+At the same speed and lead-vehicle condition, compare the displayed gap level with the maintained following interval.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END TFollowGap3 -->
 
 <!-- CARROT:SETTING:END TFollowGap3 -->

@@ -16,7 +16,7 @@
 메모리오류가 있을때 끄기
 
 <!-- CARROT:AUTO:BEGIN SoftwareMenu -->
-<!-- CARROT:AUTO:SOURCE facts="003ad3b78ac120170b8f90fd4e9772ce6b87e3cf10b094dbbe24231173ebb8a5" semantic="faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="003ad3b78ac120170b8f90fd4e9772ce6b87e3cf10b094dbbe24231173ebb8a5" semantic="faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,28 @@
 <!-- CARROT:AUTO:END SoftwareMenu -->
 
 <!-- CARROT:MANUAL:BEGIN SoftwareMenu -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+- **켜짐:** 오프로드에서 소프트웨어 업데이트 프로세스를 실행하고 Carrot Web의 소프트웨어 메뉴를 표시합니다.
+- **꺼짐:** 업데이트 프로세스를 실행하지 않고 해당 메뉴를 숨깁니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+오프로드에서 변경한 뒤 Carrot Web을 다시 열어 소프트웨어 메뉴 표시 여부와 업데이트 프로세스 상태를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> 메모리 문제 진단을 위한 프로세스 구성 설정입니다. 일반 사용에서는 기본값을 유지합니다.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END SoftwareMenu -->
 
 <!-- CARROT:SETTING:END SoftwareMenu -->

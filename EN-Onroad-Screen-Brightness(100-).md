@@ -16,7 +16,7 @@
 Screen brightness ratio ~10s after driving starts 0: Auto adjust by ambient light 100: Always max brightness
 
 <!-- CARROT:AUTO:BEGIN ShowCustomBrightness -->
-<!-- CARROT:AUTO:SOURCE facts="454d3b901b90a60ecfa7557a05de6fcc9a7848d94ab10f3bb884eaee0e9fb359" semantic="fc03de2baf9a00998b9705313c1101cb5d556a9067d5a4ab5b539596ebe94454" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="454d3b901b90a60ecfa7557a05de6fcc9a7848d94ab10f3bb884eaee0e9fb359" semantic="fc03de2baf9a00998b9705313c1101cb5d556a9067d5a4ab5b539596ebe94454" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`
@@ -28,7 +28,21 @@ Screen brightness ratio ~10s after driving starts 0: Auto adjust by ambient ligh
 <!-- CARROT:AUTO:END ShowCustomBrightness -->
 
 <!-- CARROT:MANUAL:BEGIN ShowCustomBrightness -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="fc03de2baf9a00998b9705313c1101cb5d556a9067d5a4ab5b539596ebe94454" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Auto adjust by ambient light
+- `100` — Always max brightness
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+After onroad brightness stabilizes, check camera/model visibility and glare.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ShowCustomBrightness -->
 
 <!-- CARROT:SETTING:END ShowCustomBrightness -->

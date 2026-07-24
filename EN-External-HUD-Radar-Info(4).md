@@ -16,7 +16,7 @@
 0: Off 1: Speed (vehicles only) 2: Speed, distance (vehicles only) 3: Speed (all) 4: Speed, distance (all)
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarInfo -->
-<!-- CARROT:AUTO:SOURCE facts="4a6ce1e4e2c58d4144b2c5835e76807e317ad71645a72887e47b86031987fab7" semantic="05cc3268420daab3de56e5bbd791d233fe6c5cccda542fd4688e6a5bd63dfa2a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4a6ce1e4e2c58d4144b2c5835e76807e317ad71645a72887e47b86031987fab7" semantic="05cc3268420daab3de56e5bbd791d233fe6c5cccda542fd4688e6a5bd63dfa2a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `4`
@@ -27,7 +27,24 @@
 <!-- CARROT:AUTO:END ClusterHudRadarInfo -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudRadarInfo -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="05cc3268420daab3de56e5bbd791d233fe6c5cccda542fd4688e6a5bd63dfa2a" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Off
+- `1` — Speed (vehicles only)
+- `2` — Speed, distance (vehicles only)
+- `3` — Speed (all)
+- `4` — Speed, distance (all)
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+On the external HUD, observe the same lead and surrounding objects to verify displayed targets, distance, and source distinction.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ClusterHudRadarInfo -->
 
 <!-- CARROT:SETTING:END ClusterHudRadarInfo -->

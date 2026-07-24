@@ -16,7 +16,7 @@
 0: Default (all vehicles gray) 1: On (SCC=R, HDA=B, RADAR=O)
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarSourceColor -->
-<!-- CARROT:AUTO:SOURCE facts="aa07073840f9752c2f88b49d085edc74ce6a277677dd723728e74c5e62a7b10b" semantic="e1a4577beb594b1aee54203a64b4d871bb2dcc847004a709ddfd411c1a3f15b9" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="aa07073840f9752c2f88b49d085edc74ce6a277677dd723728e74c5e62a7b10b" semantic="e1a4577beb594b1aee54203a64b4d871bb2dcc847004a709ddfd411c1a3f15b9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,21 @@
 <!-- CARROT:AUTO:END ClusterHudRadarSourceColor -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudRadarSourceColor -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="e1a4577beb594b1aee54203a64b4d871bb2dcc847004a709ddfd411c1a3f15b9" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Default (all vehicles gray)
+- `1` — On (SCC=R, HDA=B, RADAR=O)
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+On the external HUD, observe the same lead and surrounding objects to verify displayed targets, distance, and source distinction.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ClusterHudRadarSourceColor -->
 
 <!-- CARROT:SETTING:END ClusterHudRadarSourceColor -->

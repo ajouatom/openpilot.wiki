@@ -16,7 +16,7 @@
 Acceleration from 40 km/h to 60 km/h
 
 <!-- CARROT:AUTO:BEGIN CruiseMaxVals2 -->
-<!-- CARROT:AUTO:SOURCE facts="caa4c9ef386a4abd2a0c5b51ee83769120c11e25f21d00751e98084b4f94322f" semantic="c060531fe2257a6fffdd9b0584198873e3bd3e85c69c0949ae84ab45a88bbabb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="caa4c9ef386a4abd2a0c5b51ee83769120c11e25f21d00751e98084b4f94322f" semantic="c060531fe2257a6fffdd9b0584198873e3bd3e85c69c0949ae84ab45a88bbabb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `120`
@@ -27,7 +27,27 @@ Acceleration from 40 km/h to 60 km/h
 <!-- CARROT:AUTO:END CruiseMaxVals2 -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseMaxVals2 -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c060531fe2257a6fffdd9b0584198873e3bd3e85c69c0949ae84ab45a88bbabb" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Acceleration from 40 km/h to 60 km/h.
+
+- **Higher:** Allows more maximum acceleration in this speed range.
+- **Lower:** Makes acceleration gentler in this range.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Change one step at a time in the applicable speed range and check both acceleration to target speed and ride comfort.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseMaxVals2 -->
 
 <!-- CARROT:SETTING:END CruiseMaxVals2 -->

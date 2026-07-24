@@ -16,7 +16,7 @@
 롱컨 비례게인(오차 즉각 반응) HKG: 100 권장
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="f74b9dab38c2e5c78907c335840d66d6a117dca41ff7aa63babf1fe7dd327314" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f74b9dab38c2e5c78907c335840d66d6a117dca41ff7aa63babf1fe7dd327314" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`
@@ -27,7 +27,32 @@
 <!-- CARROT:AUTO:END LongTuningKpV -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKpV -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+목표 속도 오차에 즉시 반응하는 종방향 비례 계수입니다.
+
+- **값을 높이면:** 해당 종방향 제어 항의 영향이 커집니다.
+- **값을 낮추면:** 해당 항의 영향이 줄어듭니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 목표 속도 변화에서 한 계수씩 작은 단계로 조정하고, 오버슈트·진동·반응 지연을 비교합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="CAUTION" -->
+> [!CAUTION]
+> 잘못된 값은 조향 또는 가감속의 안정성과 승차감을 떨어뜨릴 수 있습니다. 한 항목씩 작은 단계로 조정하고 이상이 있으면 기본값으로 복구합니다.
+<!-- CARROT:NOTICE:END -->
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LongTuningKpV -->
 
 <!-- CARROT:SETTING:END LongTuningKpV -->

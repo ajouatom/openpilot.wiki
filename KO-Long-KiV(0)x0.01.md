@@ -16,7 +16,7 @@
 롱컨 적분게인(누적오차 보정) HKG: 0으로 설정 권장
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="8071bdc38af02bce8fbb309f8efa7f0d397f9e60aa2376a93b6fc43d37e3612e" semantic="b31cd315b7002a8bc4a861e5b2804b821c7f09c24cd3172e109eca7e21703493" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8071bdc38af02bce8fbb309f8efa7f0d397f9e60aa2376a93b6fc43d37e3612e" semantic="b31cd315b7002a8bc4a861e5b2804b821c7f09c24cd3172e109eca7e21703493" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`
@@ -27,7 +27,32 @@
 <!-- CARROT:AUTO:END LongTuningKiV -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKiV -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="b31cd315b7002a8bc4a861e5b2804b821c7f09c24cd3172e109eca7e21703493" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+누적된 속도 오차를 보정하는 종방향 적분 계수입니다.
+
+- **값을 높이면:** 해당 종방향 제어 항의 영향이 커집니다.
+- **값을 낮추면:** 해당 항의 영향이 줄어듭니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 목표 속도 변화에서 한 계수씩 작은 단계로 조정하고, 오버슈트·진동·반응 지연을 비교합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="CAUTION" -->
+> [!CAUTION]
+> 잘못된 값은 조향 또는 가감속의 안정성과 승차감을 떨어뜨릴 수 있습니다. 한 항목씩 작은 단계로 조정하고 이상이 있으면 기본값으로 복구합니다.
+<!-- CARROT:NOTICE:END -->
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LongTuningKiV -->
 
 <!-- CARROT:SETTING:END LongTuningKiV -->

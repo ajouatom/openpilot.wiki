@@ -16,7 +16,7 @@
 Delay before the long-press action is triggered.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonLongDelay -->
-<!-- CARROT:AUTO:SOURCE facts="89834728d8a0e5d3f4e36c314b76bcc56b32301bbcc5f0ec63470c56dd50045e" semantic="7156b031dff48c8b2a99b76175c1620036d0ffbe8df7af1cc39a39690ddb9f59" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="89834728d8a0e5d3f4e36c314b76bcc56b32301bbcc5f0ec63470c56dd50045e" semantic="7156b031dff48c8b2a99b76175c1620036d0ffbe8df7af1cc39a39690ddb9f59" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `40`
@@ -27,7 +27,27 @@ Delay before the long-press action is triggered.
 <!-- CARROT:AUTO:END CruiseButtonLongDelay -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseButtonLongDelay -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7156b031dff48c8b2a99b76175c1620036d0ffbe8df7af1cc39a39690ddb9f59" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Delay before the long-press action is triggered.
+
+- **Higher:** Increases the applicable time or delay.
+- **Lower:** Decreases the time or delay.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Verify the set-speed change amount and timing for both a single press and a long press.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/buttons-presets.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseButtonLongDelay -->
 
 <!-- CARROT:SETTING:END CruiseButtonLongDelay -->

@@ -16,7 +16,7 @@
 설정 속도 이상일 때 레인모드로 전환합니다.
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="c443d365708577d25f4be6dd72dd00ae3106adfbd04dbc7b77bd29c676c43d2d" semantic="c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c443d365708577d25f4be6dd72dd00ae3106adfbd04dbc7b77bd29c676c43d2d" semantic="c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h`
@@ -28,7 +28,30 @@
 <!-- CARROT:AUTO:END UseLaneLineSpeed -->
 
 <!-- CARROT:MANUAL:BEGIN UseLaneLineSpeed -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+설정 속도 이상일 때 레인모드로 전환합니다.
+
+- **값을 높이면:** 적용되는 속도 또는 속도 기준이 높아집니다.
+- **값을 낮추면:** 속도 또는 속도 기준이 낮아집니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 차선과 커브를 반복 주행하며 한 항목씩 조정하고, 경로 추종·조향 속도·부드러움을 함께 비교합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> `0`이면 속도 기준 자동 전환을 사용하지 않습니다. 버튼으로 선택한 레인모드 상태는 별도로 유지될 수 있습니다.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END UseLaneLineSpeed -->
 
 <!-- CARROT:SETTING:END UseLaneLineSpeed -->

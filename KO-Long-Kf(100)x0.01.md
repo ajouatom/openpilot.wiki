@@ -16,7 +16,7 @@
 롱컨 예측기반 보정 HKG: 100으로 설정 권장
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="c7622984588a47c4812656dd95eda8771b38db6d96ad12d5d3bc8628bcc7feb5" semantic="5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c7622984588a47c4812656dd95eda8771b38db6d96ad12d5d3bc8628bcc7feb5" semantic="5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`
@@ -27,7 +27,32 @@
 <!-- CARROT:AUTO:END LongTuningKf -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKf -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+예측 가감속 요청에 적용하는 종방향 피드포워드 계수입니다.
+
+- **값을 높이면:** 해당 종방향 제어 항의 영향이 커집니다.
+- **값을 낮추면:** 해당 항의 영향이 줄어듭니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 목표 속도 변화에서 한 계수씩 작은 단계로 조정하고, 오버슈트·진동·반응 지연을 비교합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="CAUTION" -->
+> [!CAUTION]
+> 잘못된 값은 조향 또는 가감속의 안정성과 승차감을 떨어뜨릴 수 있습니다. 한 항목씩 작은 단계로 조정하고 이상이 있으면 기본값으로 복구합니다.
+<!-- CARROT:NOTICE:END -->
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LongTuningKf -->
 
 <!-- CARROT:SETTING:END LongTuningKf -->

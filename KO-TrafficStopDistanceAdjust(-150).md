@@ -16,7 +16,7 @@
 신호정지위치 보정
 
 <!-- CARROT:AUTO:BEGIN TrafficStopDistanceAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="44a2265106bef671907e296f292f014a0179aaec30e8a305bcd8be6fa6024307" semantic="97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="44a2265106bef671907e296f292f014a0179aaec30e8a305bcd8be6fa6024307" semantic="97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-150cm`
@@ -28,7 +28,29 @@
 <!-- CARROT:AUTO:END TrafficStopDistanceAdjust -->
 
 <!-- CARROT:MANUAL:BEGIN TrafficStopDistanceAdjust -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+차량이 움직이는 동안 신호 정지용 가상 장애물 위치에 더하는 거리 보정입니다.
+
+- **양수:** 정지 목표를 도로 진행 방향으로 더 멀리 옮깁니다.
+- **음수:** 정지 목표를 차량 쪽으로 당깁니다.
+
+정지 상태에서는 코드가 별도의 `-2 m` 보정을 사용합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+신호가 명확히 보이는 동일 교차로에서 감지·정지·출발 시점과 정지 위치를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/speed-deceleration.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END TrafficStopDistanceAdjust -->
 
 <!-- CARROT:SETTING:END TrafficStopDistanceAdjust -->

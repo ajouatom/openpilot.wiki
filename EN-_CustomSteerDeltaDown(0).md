@@ -16,7 +16,7 @@
 Torque Vehicle — Higher values increase steering wheel release speed
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaDown -->
-<!-- CARROT:AUTO:SOURCE facts="43272be40a4b7c5236f9ebb66cbc7448fb59f42981ac04dea33f9b02aa03200d" semantic="3a4631b4c069572270462f11246712d178942f087b84cb31aae626aefbbeb3b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="43272be40a4b7c5236f9ebb66cbc7448fb59f42981ac04dea33f9b02aa03200d" semantic="3a4631b4c069572270462f11246712d178942f087b84cb31aae626aefbbeb3b8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`
@@ -27,7 +27,30 @@ Torque Vehicle — Higher values increase steering wheel release speed
 <!-- CARROT:AUTO:END CustomSteerDeltaDown -->
 
 <!-- CARROT:MANUAL:BEGIN CustomSteerDeltaDown -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="3a4631b4c069572270462f11246712d178942f087b84cb31aae626aefbbeb3b8" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Torque Vehicle — Higher values increase steering wheel release speed.
+
+- **Higher:** Increases the applicable steering-torque limit or rate.
+- **Lower:** Reduces the limit or rate.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+On supported torque-control vehicles, adjust one item at a time and verify steering ramp-up and ramp-down in normal driving and lane changes.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="CAUTION" -->
+> [!CAUTION]
+> Incorrect values can reduce steering or longitudinal stability and comfort. Change one item in small steps and restore the default if behavior becomes abnormal.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CustomSteerDeltaDown -->
 
 <!-- CARROT:SETTING:END CustomSteerDeltaDown -->

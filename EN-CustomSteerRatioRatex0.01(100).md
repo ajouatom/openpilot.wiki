@@ -16,7 +16,7 @@
 LiveSteerRatio Application Ratio (Requires CustomSR set to 0)
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="15427d8ab1202031fc1e5615694ffc3c88ed6c5c0d1d4ab32fa0d67c968ec746" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="15427d8ab1202031fc1e5615694ffc3c88ed6c5c0d1d4ab32fa0d67c968ec746" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`
@@ -28,7 +28,30 @@ LiveSteerRatio Application Ratio (Requires CustomSR set to 0)
 <!-- CARROT:AUTO:END SteerRatioRate -->
 
 <!-- CARROT:MANUAL:BEGIN SteerRatioRate -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+LiveSteerRatio Application Ratio (Requires CustomSR set to 0).
+
+- **Higher:** Increases the multiplier applied to the learned steering ratio.
+- **Lower:** Decreases that multiplier.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Use small, one-at-a-time changes on the same straight and gentle curve, checking delay, oscillation, and recovery after driver input.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> This multiplier applies to the learned steering ratio only when `CustomSR` is `0`.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END SteerRatioRate -->
 
 <!-- CARROT:SETTING:END SteerRatioRate -->

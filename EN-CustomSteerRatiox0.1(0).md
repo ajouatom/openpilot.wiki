@@ -16,7 +16,7 @@
 Steering Ratio (Refer to Vehicle Specs), 0: Uses LiveSteerRatio
 
 <!-- CARROT:AUTO:BEGIN CustomSR -->
-<!-- CARROT:AUTO:SOURCE facts="018567132cbaa8763f00f7dfaa3d150551aed52924712e6788e30a2d1a7c5e45" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="018567132cbaa8763f00f7dfaa3d150551aed52924712e6788e30a2d1a7c5e45" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`
@@ -27,7 +27,30 @@ Steering Ratio (Refer to Vehicle Specs), 0: Uses LiveSteerRatio
 <!-- CARROT:AUTO:END CustomSR -->
 
 <!-- CARROT:MANUAL:BEGIN CustomSR -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Steering Ratio (Refer to Vehicle Specs).
+
+- **Higher:** Uses a larger fixed steering ratio, changing the steering angle calculated for the same curvature.
+- **Lower:** Uses a smaller fixed steering ratio.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Use small, one-at-a-time changes on the same straight and gentle curve, checking delay, oscillation, and recovery after driver input.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> `0` uses the learned steering ratio. A direct custom value takes precedence over the `SteerRatioRate` multiplier.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CustomSR -->
 
 <!-- CARROT:SETTING:END CustomSR -->

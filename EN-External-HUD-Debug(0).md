@@ -16,7 +16,7 @@
 0: Onroad only 1: Always 2: Always + UI 3: Always + Navi
 
 <!-- CARROT:AUTO:BEGIN ClusterHudDebug -->
-<!-- CARROT:AUTO:SOURCE facts="0d9229b829c0f201fb996d55d05e51dd8653726197fd540dc47c3e19da781473" semantic="f3690826c5fa0e74264bedafa8192c8a74e880f3190c33ebf87d9b5748bcdf27" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0d9229b829c0f201fb996d55d05e51dd8653726197fd540dc47c3e19da781473" semantic="f3690826c5fa0e74264bedafa8192c8a74e880f3190c33ebf87d9b5748bcdf27" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
@@ -27,7 +27,23 @@
 <!-- CARROT:AUTO:END ClusterHudDebug -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudDebug -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="f3690826c5fa0e74264bedafa8192c8a74e880f3190c33ebf87d9b5748bcdf27" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Onroad only
+- `1` — Always
+- `2` — Always + UI
+- `3` — Always + Navi
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Change one item at a time only for diagnosis and verify external-HUD frame stability and system load.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ClusterHudDebug -->
 
 <!-- CARROT:SETTING:END ClusterHudDebug -->

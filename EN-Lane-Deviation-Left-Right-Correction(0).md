@@ -16,7 +16,7 @@
 LaneMode only — (-)Left / (+)Right
 
 <!-- CARROT:AUTO:BEGIN PathOffset -->
-<!-- CARROT:AUTO:SOURCE facts="16243acd6c26080f63be4388c47a94547fdb2d7f734a7f34015a3e88271068f1" semantic="81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="16243acd6c26080f63be4388c47a94547fdb2d7f734a7f34015a3e88271068f1" semantic="81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0cm`
@@ -28,7 +28,21 @@ LaneMode only — (-)Left / (+)Right
 <!-- CARROT:AUTO:END PathOffset -->
 
 <!-- CARROT:MANUAL:BEGIN PathOffset -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+LaneMode only — (-)Left / (+)Right.
+
+- **Negative:** Moves the target path left.
+- **Positive:** Moves the target path right.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Evaluate on a flat, straight road at a steady speed, changing one step at a time and comparing whether left/right bias is reduced.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END PathOffset -->
 
 <!-- CARROT:SETTING:END PathOffset -->

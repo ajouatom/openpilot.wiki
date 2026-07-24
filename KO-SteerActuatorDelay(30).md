@@ -16,7 +16,7 @@
 조향지연값 높을수록 미리 조향 함 0:LiveDelay
 
 <!-- CARROT:AUTO:BEGIN SteerActuatorDelay -->
-<!-- CARROT:AUTO:SOURCE facts="afc4beafb8016e4db72ecbcf745be70663da2b53f4ab85659da07c4f905765ac" semantic="d72d913592441b3ae02dcad9b3d9db17842df189841f5d0a1eabaeac094725c6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="afc4beafb8016e4db72ecbcf745be70663da2b53f4ab85659da07c4f905765ac" semantic="d72d913592441b3ae02dcad9b3d9db17842df189841f5d0a1eabaeac094725c6" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `30`
@@ -27,7 +27,30 @@
 <!-- CARROT:AUTO:END SteerActuatorDelay -->
 
 <!-- CARROT:MANUAL:BEGIN SteerActuatorDelay -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="d72d913592441b3ae02dcad9b3d9db17842df189841f5d0a1eabaeac094725c6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+조향지연값 / 높을수록 미리 조향 함.
+
+- **값을 높이면:** 예상 조향 지연을 크게 보고 더 일찍 조향을 요청합니다.
+- **값을 낮추면:** 조향 요청의 선행 보정이 줄어듭니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 직선과 완만한 커브에서 한 항목씩 작은 단계로 변경하고, 지연·진동·운전자 개입 후 복귀를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> `0`은 고정값 대신 실시간으로 추정한 조향 지연값을 사용합니다.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END SteerActuatorDelay -->
 
 <!-- CARROT:SETTING:END SteerActuatorDelay -->

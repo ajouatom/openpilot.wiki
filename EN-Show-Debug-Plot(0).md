@@ -16,7 +16,7 @@
 0:Off, 1:Accel, 2:Speed+Accel, 3:Model, 4:Lead, 5:Lead2, 6:Steer, 7:SteerA, 8:Curvature
 
 <!-- CARROT:AUTO:BEGIN ShowPlotMode -->
-<!-- CARROT:AUTO:SOURCE facts="12cce5ee6085947287902d38b4153f8ba2987585ebde858a8cb72612a651ef0a" semantic="fed9a1ccaab19da852200d90359bf75c4ff2d2c99e35ed39b63cfd57c001b853" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="12cce5ee6085947287902d38b4153f8ba2987585ebde858a8cb72612a651ef0a" semantic="fed9a1ccaab19da852200d90359bf75c4ff2d2c99e35ed39b63cfd57c001b853" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`
@@ -27,7 +27,28 @@
 <!-- CARROT:AUTO:END ShowPlotMode -->
 
 <!-- CARROT:MANUAL:BEGIN ShowPlotMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="fed9a1ccaab19da852200d90359bf75c4ff2d2c99e35ed39b63cfd57c001b853" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Off
+- `1` — Accel
+- `2` — Speed+Accel
+- `3` — Model
+- `4` — Lead
+- `5` — Lead2
+- `6` — Steer
+- `7` — SteerA
+- `8` — Curvature
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check placement and readability on the driving display and enable only the information you need.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ShowPlotMode -->
 
 <!-- CARROT:SETTING:END ShowPlotMode -->

@@ -16,7 +16,7 @@
 Show Debug Info
 
 <!-- CARROT:AUTO:BEGIN ShowDebugUI -->
-<!-- CARROT:AUTO:SOURCE facts="91da89bf0eefc2a49b8555778b2850db177779df505e126bb8f918a30c36ffd5" semantic="5427f7c6ad263c8644a81441bc61043f741eccdf5c7938a34fb92f7a0320090d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="91da89bf0eefc2a49b8555778b2850db177779df505e126bb8f918a30c36ffd5" semantic="5427f7c6ad263c8644a81441bc61043f741eccdf5c7938a34fb92f7a0320090d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`
@@ -27,7 +27,19 @@ Show Debug Info
 <!-- CARROT:AUTO:END ShowDebugUI -->
 
 <!-- CARROT:MANUAL:BEGIN ShowDebugUI -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="5427f7c6ad263c8644a81441bc61043f741eccdf5c7938a34fb92f7a0320090d" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+- `0` — Hides debug information.
+- `1`, `2` — In the current implementation, both show debug information on the driving display.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check placement and readability on the driving display and enable only the information you need.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ShowDebugUI -->
 
 <!-- CARROT:SETTING:END ShowDebugUI -->

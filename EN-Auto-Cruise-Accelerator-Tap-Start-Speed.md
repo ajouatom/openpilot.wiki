@@ -16,7 +16,7 @@
 Operates only above the set speed — GasTab : Tap the accelerator pedal for 0.6 seconds
 
 <!-- CARROT:AUTO:BEGIN AutoGasTokSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="0190e0082c146f84306bb56095497f75f89a22893d56c4db369eeffb222c746a" semantic="566c9988c19eba63fd6ef647f6a0e4a6d6ba01d071de04c633eb540cc2cf4441" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0190e0082c146f84306bb56095497f75f89a22893d56c4db369eeffb222c746a" semantic="566c9988c19eba63fd6ef647f6a0e4a6d6ba01d071de04c633eb540cc2cf4441" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h`
@@ -28,7 +28,21 @@ Operates only above the set speed — GasTab : Tap the accelerator pedal for 0.6
 <!-- CARROT:AUTO:END AutoGasTokSpeed -->
 
 <!-- CARROT:MANUAL:BEGIN AutoGasTokSpeed -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="566c9988c19eba63fd6ef647f6a0e4a6d6ba01d071de04c633eb540cc2cf4441" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Operates only above the set speed — GasTab : Tap the accelerator pedal for 0.6 seconds.
+
+- **Higher:** Raises the applicable speed or speed threshold.
+- **Lower:** Lowers the speed or threshold.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Change one item at a time and compare the cruise activation point and set speed under the same start, accelerator, and lead-vehicle conditions.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END AutoGasTokSpeed -->
 
 <!-- CARROT:SETTING:END AutoGasTokSpeed -->

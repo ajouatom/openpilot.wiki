@@ -16,7 +16,7 @@
 Sound Volume adjust,Engage(10%)
 
 <!-- CARROT:AUTO:BEGIN SoundVolumeAdjustEngage -->
-<!-- CARROT:AUTO:SOURCE facts="eefdf801d22e18ddaec750dbdbd5c7aba89362a21e373f1692a0649cb44baf87" semantic="2c0c1936a7e5758c219f852284bcce319042d8649a14a8c2409c002003560331" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="eefdf801d22e18ddaec750dbdbd5c7aba89362a21e373f1692a0649cb44baf87" semantic="2c0c1936a7e5758c219f852284bcce319042d8649a14a8c2409c002003560331" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`
@@ -28,7 +28,21 @@ Sound Volume adjust,Engage(10%)
 <!-- CARROT:AUTO:END SoundVolumeAdjustEngage -->
 
 <!-- CARROT:MANUAL:BEGIN SoundVolumeAdjustEngage -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="2c0c1936a7e5758c219f852284bcce319042d8649a14a8c2409c002003560331" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Controls the volume multiplier for engage, disengage, and reverse prompts.
+
+- **Higher:** Makes those state prompts louder.
+- **Lower:** Makes those state prompts quieter.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+While parked, play prompts and verify language, general volume, and engage/disengage volume separately.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END SoundVolumeAdjustEngage -->
 
 <!-- CARROT:SETTING:END SoundVolumeAdjustEngage -->

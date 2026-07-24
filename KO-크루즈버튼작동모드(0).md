@@ -16,7 +16,7 @@
 0:일반 1:사용자1 2:사용자2 3:사용자3(속도 테이블 사용)
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="6a6d5ada9d52579c6f48d887b4d70df0f32a9733d20b1a9f6ead6afaf46d902f" semantic="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6a6d5ada9d52579c6f48d887b4d70df0f32a9733d20b1a9f6ead6afaf46d902f" semantic="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
@@ -27,7 +27,29 @@
 <!-- CARROT:AUTO:END CruiseButtonMode -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseButtonMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+선택값에 따라 다음과 같이 동작합니다.
+
+- `0` — 일반
+- `1` — 사용자1
+- `2` — 사용자2
+- `3` — 사용자3(속도 테이블 사용)
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+정차 상태에서 모드를 선택한 뒤 짧게 누르기·길게 누르기·취소 동작을 각각 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/buttons-presets.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseButtonMode -->
 
 <!-- CARROT:SETTING:END CruiseButtonMode -->

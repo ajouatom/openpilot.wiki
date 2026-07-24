@@ -16,7 +16,7 @@
 0: Auto 1: Dark 2: Light The external navigation app reconnects automatically when changed.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:AUTO:SOURCE facts="3a88d9dba8ca8beae4ad1b7782d7a9a9f112d09e04ec983d0b6e6c2da79795e2" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3a88d9dba8ca8beae4ad1b7782d7a9a9f112d09e04ec983d0b6e6c2da79795e2" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Dark (`1`)
@@ -28,7 +28,31 @@
 <!-- CARROT:AUTO:END ClusterNaviMapTheme -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — Auto
+- `1` — Dark
+- `2` — Light / The external navigation app reconnects automatically when changed
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Change this with the external HUD connected, then verify orientation, brightness, and map connection.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> Changing this automatically reconnects the external navigation source.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END ClusterNaviMapTheme -->
 
 <!-- CARROT:SETTING:END ClusterNaviMapTheme -->

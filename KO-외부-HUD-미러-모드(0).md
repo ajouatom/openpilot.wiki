@@ -16,7 +16,7 @@
 0: 기본 1: 좌우 반전
 
 <!-- CARROT:AUTO:BEGIN ClusterHudMirror -->
-<!-- CARROT:AUTO:SOURCE facts="94bcb7cc9848ae7d62e603ad9be0b24b490719aaf82569276cdccf1be85e9399" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="94bcb7cc9848ae7d62e603ad9be0b24b490719aaf82569276cdccf1be85e9399" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,21 @@
 <!-- CARROT:AUTO:END ClusterHudMirror -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudMirror -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+선택값에 따라 다음과 같이 동작합니다.
+
+- `0` — 기본
+- `1` — 좌우 반전
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+외부 HUD를 연결한 상태에서 변경하고, 화면 방향·밝기·지도 연결 상태를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ClusterHudMirror -->
 
 <!-- CARROT:SETTING:END ClusterHudMirror -->

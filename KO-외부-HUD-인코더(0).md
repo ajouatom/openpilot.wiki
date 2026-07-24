@@ -16,7 +16,7 @@
 0: 자동(하드웨어 H264 -\> 소프트웨어 H264 -\> JPEG) 1: JPEG 2: 하드웨어 H264 3: 소프트웨어 H264(ffmpeg/libx264)
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="505dbaca9428b6d745d75af0fb3b16001100ae37a57cceb5416684dc13f6b4a7" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="505dbaca9428b6d745d75af0fb3b16001100ae37a57cceb5416684dc13f6b4a7" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
@@ -27,7 +27,23 @@
 <!-- CARROT:AUTO:END ClusterHudEncoder -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudEncoder -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+선택값에 따라 다음과 같이 동작합니다.
+
+- `0` — 자동(하드웨어 H264 -> 소프트웨어 H264 -> JPEG)
+- `1` — JPEG
+- `2` — 하드웨어 H264
+- `3` — 소프트웨어 H264(ffmpeg/libx264)
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+외부 HUD에서 화면 지연·선명도·CPU 사용량을 함께 확인하며 모드를 선택합니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END ClusterHudEncoder -->
 
 <!-- CARROT:SETTING:END ClusterHudEncoder -->

@@ -16,7 +16,7 @@
 조향비(차량제원 참고) 0: LiveSteerRatio 사용
 
 <!-- CARROT:AUTO:BEGIN CustomSR -->
-<!-- CARROT:AUTO:SOURCE facts="585e690b39fa3e5e36ceac374096fcf034d9df941375dda0319f8021e45949fd" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="585e690b39fa3e5e36ceac374096fcf034d9df941375dda0319f8021e45949fd" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`
@@ -27,7 +27,30 @@
 <!-- CARROT:AUTO:END CustomSR -->
 
 <!-- CARROT:MANUAL:BEGIN CustomSR -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+조향비(차량제원 참고).
+
+- **값을 높이면:** 고정 조향비가 커져 같은 곡률에 필요한 조향각 계산이 달라집니다.
+- **값을 낮추면:** 고정 조향비가 작아집니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+같은 직선과 완만한 커브에서 한 항목씩 작은 단계로 변경하고, 지연·진동·운전자 개입 후 복귀를 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> `0`이면 학습된 조향비를 사용합니다. 직접 값을 지정하면 `SteerRatioRate` 배율보다 이 값이 우선합니다.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CustomSR -->
 
 <!-- CARROT:SETTING:END CustomSR -->

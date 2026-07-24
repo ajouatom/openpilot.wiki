@@ -16,7 +16,7 @@
 0: 5 FPS 1: 10 FPS (default) 2: 20 FPS 3: 30 FPS This is independent of HUD FPS and map bitrate is selected automatically. The external navigation app reconnects automatically when changed.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapFps -->
-<!-- CARROT:AUTO:SOURCE facts="6cbcc1b52bdf6427de93c35d01f2a79c9221217b04cd2f1ac3096584b0b75504" semantic="60a988eea43a59afc28a79f8db4eb165d0c12f35d06be7d5355a8d51c79c7451" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6cbcc1b52bdf6427de93c35d01f2a79c9221217b04cd2f1ac3096584b0b75504" semantic="60a988eea43a59afc28a79f8db4eb165d0c12f35d06be7d5355a8d51c79c7451" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** 10 FPS (`1`)
@@ -28,7 +28,32 @@
 <!-- CARROT:AUTO:END ClusterNaviMapFps -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterNaviMapFps -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="60a988eea43a59afc28a79f8db4eb165d0c12f35d06be7d5355a8d51c79c7451" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The selected value changes behavior as follows.
+
+- `0` — 5 FPS
+- `1` — 10 FPS (default)
+- `2` — 20 FPS
+- `3` — 30 FPS / This is independent of HUD FPS and map bitrate is selected automatically. / The external navigation app reconnects automatically when changed
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Change this with the external HUD connected, then verify orientation, brightness, and map connection.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> Map FPS is independent of the main HUD FPS, and map bitrate is selected automatically for the chosen rate. Changing it reconnects external navigation.
+<!-- CARROT:NOTICE:END -->
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END ClusterNaviMapFps -->
 
 <!-- CARROT:SETTING:END ClusterNaviMapFps -->

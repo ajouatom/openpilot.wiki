@@ -16,7 +16,7 @@
 크루즈버튼 속도조절 단위(기본단위)
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:AUTO:SOURCE facts="f2a058ce8c5f8eb7ee98e2d54eedaae1e0947b2123c6c2f429c641b5f81f38a3" semantic="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f2a058ce8c5f8eb7ee98e2d54eedaae1e0947b2123c6c2f429c641b5f81f38a3" semantic="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `10km/h`
@@ -28,7 +28,27 @@
 <!-- CARROT:AUTO:END CruiseSpeedUnitBasic -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+크루즈버튼 속도조절 단위(기본단위).
+
+- **값을 높이면:** 기본 버튼 모드에서 한 번에 바뀌는 설정 속도 폭이 커집니다.
+- **값을 낮추면:** 기본 조정 폭이 작아집니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+버튼을 한 번 누를 때와 길게 누를 때 설정 속도가 변하는 폭과 시점을 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/buttons-presets.md)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseSpeedUnitBasic -->
 
 <!-- CARROT:SETTING:END CruiseSpeedUnitBasic -->
