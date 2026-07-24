@@ -48,6 +48,7 @@
 <!-- CARROT:NOTICE level="IMPORTANT" -->
 > [!IMPORTANT]
 > 송출 키와 네트워크가 준비되어야 하며, 송출 중에는 카메라 인코딩·메모리·업로드 대역폭을 사용합니다.
+> https://discord.com/channels/1233051768569598022/1478198002702221333/1521797974114697298
 <!-- CARROT:NOTICE:END -->
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CarrotYouTubeLive -->
