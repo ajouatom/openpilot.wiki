@@ -220,7 +220,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [레이더트랙,SCC레이더설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94%ED%8A%B8%EB%9E%99%2CSCC%EB%A0%88%EC%9D%B4%EB%8D%94%EC%84%A4%EC%A0%95%280%29) — `EnableRadarTracks`
 - [코너레이더 사용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BD%94%EB%84%88%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%82%AC%EC%9A%A9%280%29) — `EnableCornerRadar`
-- [레이더 리드 방식(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94-%EB%A6%AC%EB%93%9C-%EB%B0%A9%EC%8B%9D%280%29) — `RadarLeadModelMode`
+- [당근레이더모드](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%EB%A0%88%EC%9D%B4%EB%8D%94%EB%AA%A8%EB%93%9C) — `CarrotRadarMode`
 
 #### 운전자 모니터링
 
@@ -543,7 +543,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [Enable radar tracks(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-radar-tracks%280%29) — `EnableRadarTracks`
 - [Enable Corner radar(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Corner-radar%280%29) — `EnableCornerRadar`
-- [Radar lead method(0)](https://github.com/ajouatom/openpilot/wiki/EN-Radar-lead-method%280%29) — `RadarLeadModelMode`
+- [Carrot Radar Mode](https://github.com/ajouatom/openpilot/wiki/EN-Carrot-Radar-Mode) — `CarrotRadarMode`
 
 #### Driver Monitor
 
@@ -866,7 +866,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [开启雷达轨迹 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E9%9B%B7%E8%BE%BE%E8%BD%A8%E8%BF%B9-%280%29) — `EnableRadarTracks`
 - [开启角雷达 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E8%A7%92%E9%9B%B7%E8%BE%BE-%280%29) — `EnableCornerRadar`
-- [Radar lead method(0)](https://github.com/ajouatom/openpilot/wiki/ZH-Radar-lead-method%280%29) — `RadarLeadModelMode`
+- [Carrot 雷达模式](https://github.com/ajouatom/openpilot/wiki/ZH-Carrot-%E9%9B%B7%E8%BE%BE%E6%A8%A1%E5%BC%8F) — `CarrotRadarMode`
 
 #### 驾驶员监控
 

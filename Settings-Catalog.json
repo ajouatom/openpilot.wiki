@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "02e63c662fd77e7988654d2ef49612d5bee1cecf",
-  "contentHash": "6ca85493c4dc53d93a051ad9ee6bfafb199eca6186640d20564ce83bdad0ad7d",
-  "generatedAt": "2026-07-24T08:24:38Z",
+  "catalogCommit": "74ef41371a6b01fc574318499f11858c094a16c9",
+  "contentHash": "1dfb9c4ffb7652c99648dd6ba2d3c9f20a8f7c5c322d082a04bfd1c99787380a",
+  "generatedAt": "2026-07-28T00:01:02Z",
   "locales": [
     "ko",
     "en",
@@ -115,6 +115,10 @@
     "EN-Cancel-Button-Mode(0).md": {
       "bytes": 1825,
       "hash": "55acac32dd86581f764b3521df1207bf6b33849164c54d8770e192d31cbd504a"
+    },
+    "EN-Carrot-Radar-Mode.md": {
+      "bytes": 1456,
+      "hash": "8929604c111ecf16d35e4a029c69203b25a3def55534c44b3d3c1a97240a4400"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2245,
@@ -467,10 +471,6 @@
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
-    },
-    "EN-Radar-lead-method(0).md": {
-      "bytes": 2172,
-      "hash": "95c3b4341af71f68d70af8109ad9d0ddafd3e56838d38190ca8c8d26b8534f72"
     },
     "EN-Radar-reaction-factor-(100).md": {
       "bytes": 1964,
@@ -960,6 +960,10 @@
       "bytes": 2090,
       "hash": "b0265a34a657e445d1455c5308a9d9aaf5e1add5cda0e77a7b3ad29d9f103bfa"
     },
+    "KO-당근레이더모드.md": {
+      "bytes": 1553,
+      "hash": "5f10dbc3c08fb184f4e1129b31c562b48c21999283da6bef9e264182b2bdeb54"
+    },
     "KO-당근크루즈감속도ATCx0.01(-1).md": {
       "bytes": 2365,
       "hash": "e081ce7adbbe63e170461ebaf010ce512e00ed185cdf8d60f9e83926f87e094f"
@@ -1003,10 +1007,6 @@
     "KO-디버그플롯(0).md": {
       "bytes": 1806,
       "hash": "b3fbaed244edff544f8e742d413156c8985b0f3d72efc82b5fe1f6d14349b849"
-    },
-    "KO-레이더-리드-방식(0).md": {
-      "bytes": 2268,
-      "hash": "e4980b75b18e4d2a179f72d7b8fc8b2b1b3576fb5b4dc0b97d3fdb7f7b1bbdbd"
     },
     "KO-레이더감지정보(0).md": {
       "bytes": 1697,
@@ -1345,8 +1345,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 80077,
-      "hash": "a715d358c724c769aa3fa73d38f786152ad1e7438746d193dfdfd1e4601a1d3a"
+      "bytes": 80062,
+      "hash": "319bd9a6aef967e7f11e432e1170864d23948b468f50de77abedf48d454e2d2f"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1380,6 +1380,10 @@
       "bytes": 1073,
       "hash": "dc5e4f352fdaf8411519c8862cc913dda2b13e051a8f4b6522586ca306d91574"
     },
+    "ZH-Carrot-雷达模式.md": {
+      "bytes": 1432,
+      "hash": "e2c0d3a4f4653c6e1e627da4815a3d18ad6998cc580a23ae0f5020992245a6c9"
+    },
     "ZH-External-HUD-CPU-Core-Mode(0).md": {
       "bytes": 1226,
       "hash": "54d98e45dffbf6360a7e7c224629328ecdbbd5263a0b3820dd607cf2df7a4a39"
@@ -1403,10 +1407,6 @@
     "ZH-Mapbox-样式.md": {
       "bytes": 1102,
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
-    },
-    "ZH-Radar-lead-method(0).md": {
-      "bytes": 1187,
-      "hash": "4c3a36177605c838c742b4261fdc794ab8a7a4555ae8f44044fcfe866352f4cf"
     },
     "ZH-YouTube-Live.md": {
       "bytes": 1182,
@@ -2797,6 +2797,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "ba7e233d65895feac8118c77053f75720240197ed3ffa0ecf87ea2f953e899d2"
+    },
+    "CarrotRadarMode": {
+      "group": "VEH_RADAR",
+      "locales": {
+        "en": {
+          "anchor": "CarrotRadarMode",
+          "factsHash": "6d7fd4b8d95996a4d6c278b1197b9251710b371122e5a03c2a381551d12e7415",
+          "page": "EN-Carrot-Radar-Mode.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CarrotRadarMode",
+          "factsHash": "173b9d5575efdf5a5a50068f958fba5863b85affcb0a52ac2c184fe2e0abff8b",
+          "page": "KO-당근레이더모드.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CarrotRadarMode",
+          "factsHash": "dc1ed961c814c61d4733cb87c16c107c1e021a6d6cf2feb6dd84d5fbb658a5e0",
+          "page": "ZH-Carrot-雷达模式.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "236dbf1ea96c93fac5d00ef564dcd4cb9e019513dcaaae73b89ddf85c0585ebb"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
@@ -5222,31 +5247,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7"
-    },
-    "RadarLeadModelMode": {
-      "group": "VEH_RADAR",
-      "locales": {
-        "en": {
-          "anchor": "RadarLeadModelMode",
-          "factsHash": "81a91f3a57ce89c704277ac8cc69a3d5cf2f1d530ac0acdb7b50bf66ea7fd8ac",
-          "page": "EN-Radar-lead-method(0).md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "RadarLeadModelMode",
-          "factsHash": "49135992f86aee997c0184fc47f49e1624205e4c98e4b18b02247963afbf1d32",
-          "page": "KO-레이더-리드-방식(0).md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "RadarLeadModelMode",
-          "factsHash": "4d45ab5633ab282d7d5549fc0bfb611c38045932722ca96bdb6931aaaefa544e",
-          "page": "ZH-Radar-lead-method(0).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "1f9b7556d4729d7847722784b52db983f43cb24126f6edfe4aa0602c07218b05"
     },
     "RadarReactionFactor": {
       "group": "CRUISE_LEAD",
