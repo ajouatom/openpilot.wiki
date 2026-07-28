@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "74ef41371a6b01fc574318499f11858c094a16c9",
-  "contentHash": "1dfb9c4ffb7652c99648dd6ba2d3c9f20a8f7c5c322d082a04bfd1c99787380a",
-  "generatedAt": "2026-07-28T00:01:02Z",
+  "catalogCommit": "6175aab7134c3b575852b21f4541027c05f34219",
+  "contentHash": "72bf15c22b0358d3ca8a1fc77b9687be3eb868c5e1f4fa16724578f01d7a466d",
+  "generatedAt": "2026-07-28T02:28:14Z",
   "locales": [
     "ko",
     "en",
@@ -117,8 +117,8 @@
       "hash": "55acac32dd86581f764b3521df1207bf6b33849164c54d8770e192d31cbd504a"
     },
     "EN-Carrot-Radar-Mode.md": {
-      "bytes": 1456,
-      "hash": "8929604c111ecf16d35e4a029c69203b25a3def55534c44b3d3c1a97240a4400"
+      "bytes": 1554,
+      "hash": "8b5d4d5b603de6fde72453059edada2410c80df304aae3ecf1d70378ee51b987"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2245,
@@ -961,8 +961,8 @@
       "hash": "b0265a34a657e445d1455c5308a9d9aaf5e1add5cda0e77a7b3ad29d9f103bfa"
     },
     "KO-당근레이더모드.md": {
-      "bytes": 1553,
-      "hash": "5f10dbc3c08fb184f4e1129b31c562b48c21999283da6bef9e264182b2bdeb54"
+      "bytes": 1663,
+      "hash": "4dc33269200032889e9c1b5f1914f8c4e15ba993ea5c2a02f6d9b06198ccac47"
     },
     "KO-당근크루즈감속도ATCx0.01(-1).md": {
       "bytes": 2365,
@@ -1381,8 +1381,8 @@
       "hash": "dc5e4f352fdaf8411519c8862cc913dda2b13e051a8f4b6522586ca306d91574"
     },
     "ZH-Carrot-雷达模式.md": {
-      "bytes": 1432,
-      "hash": "e2c0d3a4f4653c6e1e627da4815a3d18ad6998cc580a23ae0f5020992245a6c9"
+      "bytes": 1516,
+      "hash": "81810f2b9691ffc4f803e26725feaa8f4eaf372c6363242c44bbc7ddce5fefe4"
     },
     "ZH-External-HUD-CPU-Core-Mode(0).md": {
       "bytes": 1226,
@@ -2803,25 +2803,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotRadarMode",
-          "factsHash": "6d7fd4b8d95996a4d6c278b1197b9251710b371122e5a03c2a381551d12e7415",
+          "factsHash": "139626d5cf4b06b0f1ef35f887a0c2d1064ddc9aebffaa79cf9be3957a280937",
           "page": "EN-Carrot-Radar-Mode.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CarrotRadarMode",
-          "factsHash": "173b9d5575efdf5a5a50068f958fba5863b85affcb0a52ac2c184fe2e0abff8b",
+          "factsHash": "718e45ef401c936770eef2178f6a4a4352b181d3e88743739d5682f438f9fab3",
           "page": "KO-당근레이더모드.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CarrotRadarMode",
-          "factsHash": "dc1ed961c814c61d4733cb87c16c107c1e021a6d6cf2feb6dd84d5fbb658a5e0",
+          "factsHash": "1faf5abacdaed7795354917c78cf0e27e8a096474921effe0d40413e74834f23",
           "page": "ZH-Carrot-雷达模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "236dbf1ea96c93fac5d00ef564dcd4cb9e019513dcaaae73b89ddf85c0585ebb"
+      "semanticHash": "9661db6bf89f3c2ba20eaffcf435ba6d8b1d0541244a5c1fe6c25c6415955202"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
