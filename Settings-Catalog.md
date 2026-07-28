@@ -273,6 +273,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [외부 HUD 활성화(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%99%9C%EC%84%B1%ED%99%94%280%29) — `ClusterHud`
 - [외부 HUD 미러 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%AF%B8%EB%9F%AC-%EB%AA%A8%EB%93%9C%280%29) — `ClusterHudMirror`
 - [외부 HUD 밝기(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%B0%9D%EA%B8%B0%280%29) — `ClusterHudBrightness`
+- [외부 HUD 화면 회전(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%99%94%EB%A9%B4-%ED%9A%8C%EC%A0%84%280%29) — `ClusterHudOrientation`
 - [외부 HUD 테마(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%85%8C%EB%A7%88%280%29) — `ClusterHudTheme`
 - [클러스터 내비 지도 테마(1)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EB%82%B4%EB%B9%84-%EC%A7%80%EB%8F%84-%ED%85%8C%EB%A7%88%281%29) — `ClusterNaviMapTheme`
 - [클러스터 내비 지도 종류(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EB%82%B4%EB%B9%84-%EC%A7%80%EB%8F%84-%EC%A2%85%EB%A5%98%280%29) — `ClusterNaviMapType`
@@ -597,6 +598,7 @@ Per-setting pages generated from the current settings catalog.
 - [External HUD Display(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Display%280%29) — `ClusterHud`
 - [External HUD Mirror Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Mirror-Mode%280%29) — `ClusterHudMirror`
 - [External HUD Brightness(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Brightness%280%29) — `ClusterHudBrightness`
+- [External HUD Screen Rotation(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Screen-Rotation%280%29) — `ClusterHudOrientation`
 - [External HUD Theme(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Theme%280%29) — `ClusterHudTheme`
 - [Cluster Navi Map Theme(1)](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-Navi-Map-Theme%281%29) — `ClusterNaviMapTheme`
 - [Cluster Navi Map Type(0)](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-Navi-Map-Type%280%29) — `ClusterNaviMapType`
@@ -921,6 +923,7 @@ Per-setting pages generated from the current settings catalog.
 - [外部 HUD 显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E6%98%BE%E7%A4%BA%280%29) — `ClusterHud`
 - [外部 HUD 镜像模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E9%95%9C%E5%83%8F%E6%A8%A1%E5%BC%8F%280%29) — `ClusterHudMirror`
 - [外部 HUD 亮度(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E4%BA%AE%E5%BA%A6%280%29) — `ClusterHudBrightness`
+- [外部 HUD 屏幕旋转(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E5%B1%8F%E5%B9%95%E6%97%8B%E8%BD%AC%280%29) — `ClusterHudOrientation`
 - [外部 HUD 主题(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E4%B8%BB%E9%A2%98%280%29) — `ClusterHudTheme`
 - [集群导航地图主题(1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%86%E7%BE%A4%E5%AF%BC%E8%88%AA%E5%9C%B0%E5%9B%BE%E4%B8%BB%E9%A2%98%281%29) — `ClusterNaviMapTheme`
 - [集群导航地图类型(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%86%E7%BE%A4%E5%AF%BC%E8%88%AA%E5%9C%B0%E5%9B%BE%E7%B1%BB%E5%9E%8B%280%29) — `ClusterNaviMapType`

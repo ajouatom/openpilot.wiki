@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "cc656c311cdf623821ba4f072b113403eb82ed2a",
-  "contentHash": "9d60bd9e087b6514afbaf3b9cbde7bad1379e800d9e3a4f4458e2a3c535c779d",
-  "generatedAt": "2026-07-28T10:49:36Z",
+  "catalogCommit": "c0a6773f794a5e4e86aeca8e14515232abc26b1b",
+  "contentHash": "10c398277495a6912a310961d4c346145fd3f81fd441a345ae2797006dec85f1",
+  "generatedAt": "2026-07-28T23:23:21Z",
   "locales": [
     "ko",
     "en",
@@ -311,6 +311,10 @@
     "EN-External-HUD-Screen-Mode(0).md": {
       "bytes": 1791,
       "hash": "f2336b0b144eb7b07899f45cd91805ebc72f27ebcdfc1d1e17e95540d05e94b3"
+    },
+    "EN-External-HUD-Screen-Rotation(0).md": {
+      "bytes": 1407,
+      "hash": "5b813c0901721676c6ab49c71099b0790bc3d5fe614a06a63aeacda8d4966dab"
     },
     "EN-External-HUD-Theme(0).md": {
       "bytes": 1606,
@@ -1156,6 +1160,10 @@
       "bytes": 1861,
       "hash": "d6b7541b3233dc56eb735b1e5da94272c7d2d8d1a54c7714e3f36e30f446e929"
     },
+    "KO-외부-HUD-화면-회전(0).md": {
+      "bytes": 1384,
+      "hash": "aaaf216a7d91dff05acb45723db03b876f763a52501025fdb9755f7a8b6cf96d"
+    },
     "KO-외부-HUD-활성화(0).md": {
       "bytes": 1577,
       "hash": "fc0e767dbff7f6c9c5de3faaee1c1b29b9cc84ffaafc50cd0735308953058547"
@@ -1353,8 +1361,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 80637,
-      "hash": "8a4040c6350dc715741e42ac24548218aa2511da2c2aa5e72c18f67ea67c2c71"
+      "bytes": 81132,
+      "hash": "264cab488c9c0bfe704381a59e97693770059fedab5e809872808da2020587a1"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1567,6 +1575,10 @@
     "ZH-外部-HUD-实时-FPS-限制(1).md": {
       "bytes": 1264,
       "hash": "178324dcf51b0d8d1e6b9252e32be0650aba1e07ab2bfd1cabb459ebb2604fae"
+    },
+    "ZH-外部-HUD-屏幕旋转(0).md": {
+      "bytes": 1354,
+      "hash": "7ed5ede48b3640771a64c2dc17b1524efecdb4c3012103fe363e73edc06b6e35"
     },
     "ZH-外部-HUD-显示(0).md": {
       "bytes": 1073,
@@ -2031,7 +2043,7 @@
   },
   "review": {
     "current": 0,
-    "needs_review": 168
+    "needs_review": 169
   },
   "schemaVersion": 1,
   "settings": {
@@ -3159,6 +3171,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05"
+    },
+    "ClusterHudOrientation": {
+      "group": "HUD_BASIC",
+      "locales": {
+        "en": {
+          "anchor": "ClusterHudOrientation",
+          "factsHash": "7bb73f28c53963de5b97099dfe202f188b3745da40b8a4e897f77aa0495a8914",
+          "page": "EN-External-HUD-Screen-Rotation(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "ClusterHudOrientation",
+          "factsHash": "4f02fd156c7008c7e25cfca22e1f2c6f2a6905f81088c993d246d3218d4ef556",
+          "page": "KO-외부-HUD-화면-회전(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "ClusterHudOrientation",
+          "factsHash": "6a23a079839b266278f378a0daac8ea7a0556dd619970f8afac6463f7f0b1633",
+          "page": "ZH-外部-HUD-屏幕旋转(0).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "4492491970308674d7756fa8c88a58818c90269c4b55397be3460bf61adcc0f2"
     },
     "ClusterHudPriority": {
       "group": "HUD_PERF",
