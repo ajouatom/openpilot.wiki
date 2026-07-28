@@ -218,6 +218,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 #### 레이더
 
+- [당근레이더 컷인 민감도(3)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%BB%B7%EC%9D%B8-%EB%AF%BC%EA%B0%90%EB%8F%84%283%29) — `CarrotRadarCutInSensitivity`
 - [레이더트랙,SCC레이더설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94%ED%8A%B8%EB%9E%99%2CSCC%EB%A0%88%EC%9D%B4%EB%8D%94%EC%84%A4%EC%A0%95%280%29) — `EnableRadarTracks`
 - [코너레이더 사용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BD%94%EB%84%88%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%82%AC%EC%9A%A9%280%29) — `EnableCornerRadar`
 - [당근레이더모드](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%EB%A0%88%EC%9D%B4%EB%8D%94%EB%AA%A8%EB%93%9C) — `CarrotRadarMode`
@@ -541,6 +542,7 @@ Per-setting pages generated from the current settings catalog.
 
 #### Radar
 
+- [Carrot Radar Cut-in Sensitivity(3)](https://github.com/ajouatom/openpilot/wiki/EN-Carrot-Radar-Cut-in-Sensitivity%283%29) — `CarrotRadarCutInSensitivity`
 - [Enable radar tracks(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-radar-tracks%280%29) — `EnableRadarTracks`
 - [Enable Corner radar(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Corner-radar%280%29) — `EnableCornerRadar`
 - [Carrot Radar Mode](https://github.com/ajouatom/openpilot/wiki/EN-Carrot-Radar-Mode) — `CarrotRadarMode`
@@ -864,6 +866,7 @@ Per-setting pages generated from the current settings catalog.
 
 #### 雷达
 
+- [Carrot 雷达切入灵敏度(3)](https://github.com/ajouatom/openpilot/wiki/ZH-Carrot-%E9%9B%B7%E8%BE%BE%E5%88%87%E5%85%A5%E7%81%B5%E6%95%8F%E5%BA%A6%283%29) — `CarrotRadarCutInSensitivity`
 - [开启雷达轨迹 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E9%9B%B7%E8%BE%BE%E8%BD%A8%E8%BF%B9-%280%29) — `EnableRadarTracks`
 - [开启角雷达 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E8%A7%92%E9%9B%B7%E8%BE%BE-%280%29) — `EnableCornerRadar`
 - [Carrot 雷达模式](https://github.com/ajouatom/openpilot/wiki/ZH-Carrot-%E9%9B%B7%E8%BE%BE%E6%A8%A1%E5%BC%8F) — `CarrotRadarMode`
