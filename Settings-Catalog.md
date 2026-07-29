@@ -324,6 +324,10 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [사운드볼륨조절(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B3%BC%EB%A5%A8%EC%A1%B0%EC%A0%88%28100-%29) — `SoundVolumeAdjust`
 - [사운드볼륨조절, 인게이지 볼륨(10%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EC%9A%B4%EB%93%9C%EB%B3%BC%EB%A5%A8%EC%A1%B0%EC%A0%88%2C-%EC%9D%B8%EA%B2%8C%EC%9D%B4%EC%A7%80-%EB%B3%BC%EB%A5%A8%2810-%29) — `SoundVolumeAdjustEngage`
 
+#### 기기 통신
+
+- [Panda SPI 통신 속도](https://github.com/ajouatom/openpilot/wiki/KO-Panda-SPI-%ED%86%B5%EC%8B%A0-%EC%86%8D%EB%8F%84) — `PandaSpiSpeed`
+
 #### 소프트웨어
 
 - [소프트웨어메뉴활성화](https://github.com/ajouatom/openpilot/wiki/KO-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A9%94%EB%89%B4%ED%99%9C%EC%84%B1%ED%99%94) — `SoftwareMenu`
@@ -649,6 +653,10 @@ Per-setting pages generated from the current settings catalog.
 - [Sound Volume adjust(100%)](https://github.com/ajouatom/openpilot/wiki/EN-Sound-Volume-adjust%28100-%29) — `SoundVolumeAdjust`
 - [Sound Volume adjust,Engage(10%)](https://github.com/ajouatom/openpilot/wiki/EN-Sound-Volume-adjust%2CEngage%2810-%29) — `SoundVolumeAdjustEngage`
 
+#### Device Communication
+
+- [Panda SPI Communication Speed](https://github.com/ajouatom/openpilot/wiki/EN-Panda-SPI-Communication-Speed) — `PandaSpiSpeed`
+
 #### Software
 
 - [Enable Software menu](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Software-menu) — `SoftwareMenu`
@@ -973,6 +981,10 @@ Per-setting pages generated from the current settings catalog.
 - [声音语言](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A3%B0%E9%9F%B3%E8%AF%AD%E8%A8%80) — `SoundLanguageSetting`
 - [音量调节 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9F%B3%E9%87%8F%E8%B0%83%E8%8A%82-%28100-%29) — `SoundVolumeAdjust`
 - [音量调节，激活音量 (10%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9F%B3%E9%87%8F%E8%B0%83%E8%8A%82%2C%E6%BF%80%E6%B4%BB%E9%9F%B3%E9%87%8F-%2810-%29) — `SoundVolumeAdjustEngage`
+
+#### 设备通信
+
+- [Panda SPI 通信速度](https://github.com/ajouatom/openpilot/wiki/ZH-Panda-SPI-%E9%80%9A%E4%BF%A1%E9%80%9F%E5%BA%A6) — `PandaSpiSpeed`
 
 #### 软件
 
