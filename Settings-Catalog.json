@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "070c9734ab7febfe94480d82037addee9209791c",
-  "contentHash": "a5761b87d334ac2ca2edbf7b81a88d4a723e08abafa89879d88c32453ffdb99e",
-  "generatedAt": "2026-07-29T04:52:25Z",
+  "catalogCommit": "90facd7b0c3f97ef40e76e457a379466f9431a6b",
+  "contentHash": "621c274d3652350a866f4c2a6a5ae6e935dfd6d88a0867aa00adc31283f0a988",
+  "generatedAt": "2026-07-29T06:27:08Z",
   "locales": [
     "ko",
     "en",
@@ -476,10 +476,6 @@
       "bytes": 1898,
       "hash": "359794608b72984772dba9a886776e1acc0d8780b511cfee934f730b03614fe4"
     },
-    "EN-Panda-SPI-Communication-Speed.md": {
-      "bytes": 1413,
-      "hash": "da30979db16ab0c548cf874333cf43ff212cc16b40ce5b4badb1185dd524bf81"
-    },
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
@@ -803,10 +799,6 @@
     "KO-PCM차량속도제어.md": {
       "bytes": 2124,
       "hash": "24e602a7041a6c3ca1133e8376bc21d4be87679c647e52c9749bc3d7e730483c"
-    },
-    "KO-Panda-SPI-통신-속도.md": {
-      "bytes": 1475,
-      "hash": "114c7bafb4617f21ff650ea4ad12861fe12524dfc383a2ec16963fbbf22f8b70"
     },
     "KO-Radar-reaction-factor-(100).md": {
       "bytes": 2099,
@@ -1369,8 +1361,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 81616,
-      "hash": "f77ce1c3fe2147caf7ed1d982956a817fac5c76ac399a8c49d40fe105444a7f3"
+      "bytes": 81132,
+      "hash": "264cab488c9c0bfe704381a59e97693770059fedab5e809872808da2020587a1"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1435,10 +1427,6 @@
     "ZH-Mapbox-样式.md": {
       "bytes": 1102,
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
-    },
-    "ZH-Panda-SPI-通信速度.md": {
-      "bytes": 1397,
-      "hash": "41f7f000e4a4ee856145e3b378bf87f9e5a7f7772eb84197ebdbff22717475bf"
     },
     "ZH-YouTube-Live.md": {
       "bytes": 1182,
@@ -2055,7 +2043,7 @@
   },
   "review": {
     "current": 0,
-    "needs_review": 170
+    "needs_review": 169
   },
   "schemaVersion": 1,
   "settings": {
@@ -5308,31 +5296,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d"
-    },
-    "PandaSpiSpeed": {
-      "group": "SYS_DEVICE",
-      "locales": {
-        "en": {
-          "anchor": "PandaSpiSpeed",
-          "factsHash": "070926b24f1178b9ee2bc58eb89c7895ca7b9a6795c034a25ed7d8e873acdfe3",
-          "page": "EN-Panda-SPI-Communication-Speed.md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "PandaSpiSpeed",
-          "factsHash": "183d8cb2076ff9470910c5813495652c8393834fb4ae9901d4ae46c0f15f2341",
-          "page": "KO-Panda-SPI-통신-속도.md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "PandaSpiSpeed",
-          "factsHash": "e58790ab6965ec029825a28667d0514b1f299e51ce944be9674bdc8b9280831d",
-          "page": "ZH-Panda-SPI-通信速度.md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "84f1f0770af41abc2e80509a154be32f81e4b75c8b205e7103e25506c382926e"
     },
     "PathOffset": {
       "group": "STEER_CENTER",

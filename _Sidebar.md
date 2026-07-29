@@ -230,8 +230,6 @@
           - [[사운드 언어|KO-사운드-언어]]
           - [[사운드볼륨조절(100%)|KO-사운드볼륨조절(100-)]]
           - [[사운드볼륨조절, 인게이지 볼륨(10%)|KO-사운드볼륨조절,-인게이지-볼륨(10-)]]
-        - 기기 통신
-          - [[Panda SPI 통신 속도|KO-Panda-SPI-통신-속도]]
         - 소프트웨어
           - [[소프트웨어메뉴활성화|KO-소프트웨어메뉴활성화]] <!-- CARROT:SETTINGS-CATALOG:END -->
     - [버튼·프리셋 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/buttons-presets.md)
