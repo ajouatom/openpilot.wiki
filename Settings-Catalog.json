@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "90facd7b0c3f97ef40e76e457a379466f9431a6b",
-  "contentHash": "621c274d3652350a866f4c2a6a5ae6e935dfd6d88a0867aa00adc31283f0a988",
-  "generatedAt": "2026-07-29T06:27:08Z",
+  "catalogCommit": "d7fbe5a418609e541dc3ed926b27e10c429f39ca",
+  "contentHash": "907a35a9310fa00ebf63931fe845371a4f9efd53698160af558a3ffbb629b91e",
+  "generatedAt": "2026-07-29T07:35:02Z",
   "locales": [
     "ko",
     "en",
@@ -309,8 +309,8 @@
       "hash": "753dcc241a1b8ad6d9dbefd3be00ec9bb10bf0f9449c9f09a578d036235fe9ec"
     },
     "EN-External-HUD-Screen-Mode(0).md": {
-      "bytes": 1791,
-      "hash": "f2336b0b144eb7b07899f45cd91805ebc72f27ebcdfc1d1e17e95540d05e94b3"
+      "bytes": 1800,
+      "hash": "37c0759b5081f36716f66e86845cec73fa0fa4fe31336aac41c1dd71e7563c31"
     },
     "EN-External-HUD-Screen-Rotation(0).md": {
       "bytes": 1407,
@@ -1157,8 +1157,8 @@
       "hash": "48cdd0bf7f3e1bc475225a8e96b3671c16a1821dca4b06e43865866fd8379542"
     },
     "KO-외부-HUD-화면-모드(0).md": {
-      "bytes": 1861,
-      "hash": "d6b7541b3233dc56eb735b1e5da94272c7d2d8d1a54c7714e3f36e30f446e929"
+      "bytes": 1886,
+      "hash": "450b3ccacd122be8116f6f106440841d12c85476f779ae580be1682c5e2a0a35"
     },
     "KO-외부-HUD-화면-회전(0).md": {
       "bytes": 1384,
@@ -1585,8 +1585,8 @@
       "hash": "278da6312346a32b93f3c714e681f252217d7c9697e3fdf6e745062ae7d9e3fd"
     },
     "ZH-外部-HUD-画面模式(0).md": {
-      "bytes": 1262,
-      "hash": "0d11a70be99d118e661faa6b63855b5b49d483fb318c88898197bea6977a19d2"
+      "bytes": 1278,
+      "hash": "d615f6ceb75d2c10a14aa067ef025addb6bc9d9a21e426a9042061c2baa1db38"
     },
     "ZH-外部-HUD-编码器(0).md": {
       "bytes": 1269,
@@ -3302,25 +3302,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "50b6d8823c63086ca92bea8fd30df545db398ef4ef24fee837f91c746f86a28d",
+          "factsHash": "d55d3d29f1e3cc0c3b01bdbb60c948728a0a9acb55f80c551a70a32e5dfbcef6",
           "page": "EN-External-HUD-Screen-Mode(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "c822d3395e2c690f5c780746b13db5c48047a1f35864689e6c9e40fa4d4e8140",
+          "factsHash": "89d8c73ea3d4c20b4bd0759cbb23673c3c1fdf2a570941596dc4156a738f0c66",
           "page": "KO-외부-HUD-화면-모드(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "8b7a265e428da4c111afc8806dd8d9985228fb21e4cd9affa1581bfa545d364c",
+          "factsHash": "de9fd142e1f8fdfc729e53a75b2670bd8c21631b5d3f0931a698a441e2c74847",
           "page": "ZH-外部-HUD-画面模式(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "93290ce569ab7330236bf41bf9a88af5f1d79cdd169e593b27349d018798c5b1"
+      "semanticHash": "cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3"
     },
     "ClusterHudTheme": {
       "group": "HUD_BASIC",

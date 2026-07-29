@@ -13,10 +13,10 @@
 
 `ClusterHudScreenMode`
 
-0: Default 1: Debug 2: Debug (system) 3: Debug (graph1) 4: Debug (graph2) 5: Navi Debug
+0: Default 1: Debug 2: Debug (system) 3: Debug (graph1) 4: Debug (graph2) 5: Driving Report
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="50b6d8823c63086ca92bea8fd30df545db398ef4ef24fee837f91c746f86a28d" semantic="93290ce569ab7330236bf41bf9a88af5f1d79cdd169e593b27349d018798c5b1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d55d3d29f1e3cc0c3b01bdbb60c948728a0a9acb55f80c551a70a32e5dfbcef6" semantic="cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`

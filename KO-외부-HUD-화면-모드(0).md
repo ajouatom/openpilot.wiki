@@ -13,10 +13,10 @@
 
 `ClusterHudScreenMode`
 
-0: 기본 1: 디버그 2: 디버그(시스템) 3: 디버그(그래프1) 4: 디버그(그래프2)
+0: 기본 1: 디버그 2: 디버그(시스템) 3: 디버그(그래프1) 4: 디버그(그래프2) 5: 주행 리포트
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="c822d3395e2c690f5c780746b13db5c48047a1f35864689e6c9e40fa4d4e8140" semantic="93290ce569ab7330236bf41bf9a88af5f1d79cdd169e593b27349d018798c5b1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="89d8c73ea3d4c20b4bd0759cbb23673c3c1fdf2a570941596dc4156a738f0c66" semantic="cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `0`

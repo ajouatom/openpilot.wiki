@@ -13,10 +13,10 @@
 
 `ClusterHudScreenMode`
 
-0: 默认 1: 调试 2: 调试(系统) 3: 调试(图表1) 4: 调试(图表2)
+0: 默认 1: 调试 2: 调试(系统) 3: 调试(图表1) 4: 调试(图表2) 5: 驾驶报告
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="8b7a265e428da4c111afc8806dd8d9985228fb21e4cd9affa1581bfa545d364c" semantic="93290ce569ab7330236bf41bf9a88af5f1d79cdd169e593b27349d018798c5b1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="de9fd142e1f8fdfc729e53a75b2670bd8c21631b5d3f0931a698a441e2c74847" semantic="cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`
