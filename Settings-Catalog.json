@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "d7fbe5a418609e541dc3ed926b27e10c429f39ca",
-  "contentHash": "907a35a9310fa00ebf63931fe845371a4f9efd53698160af558a3ffbb629b91e",
-  "generatedAt": "2026-07-29T07:35:02Z",
+  "catalogCommit": "f5667fce659d2fbb3efd824d6fff78cb76503e25",
+  "contentHash": "d1ed8f7aa2d97e0864eb98613be67e66a6d2ce92a2609f32f83ba2331f577539",
+  "generatedAt": "2026-07-30T07:23:17Z",
   "locales": [
     "ko",
     "en",
@@ -291,6 +291,10 @@
     "EN-External-HUD-Mirror-Mode(0).md": {
       "bytes": 1592,
       "hash": "adc7c0012650b79a2ee52d7ad4d2742372e88a1a546d8ade6140988d0cd3c1de"
+    },
+    "EN-External-HUD-Panel-Layout(0).md": {
+      "bytes": 1500,
+      "hash": "2794a605d8043853c26f70068cab6ea92e8e68f120ed1db572da5ac6d431277b"
     },
     "EN-External-HUD-Radar-Display(0).md": {
       "bytes": 1782,
@@ -1148,6 +1152,10 @@
       "bytes": 1905,
       "hash": "c0e288659fe500af36029663a68fc4fb6bd19842453173ff2e0a3a430abbdf44"
     },
+    "KO-외부-HUD-좌우-배치(0).md": {
+      "bytes": 1585,
+      "hash": "4ac710d6ef2a03187e5bd8e57f25753623c3245ac30b15e66bf5ebc4f6013cff"
+    },
     "KO-외부-HUD-카메라-뷰-모드(0).md": {
       "bytes": 1839,
       "hash": "708be8f185a4127abf356ef0e11b6017f4fe77533f8b87e44173f4279f002e2e"
@@ -1361,8 +1369,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 81132,
-      "hash": "264cab488c9c0bfe704381a59e97693770059fedab5e809872808da2020587a1"
+      "bytes": 81589,
+      "hash": "eecc6ff5ec8c06e33b1a7525bc4dc2e9c25d33cdf75f23e3d6f1dc87bb60fe96"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1415,6 +1423,10 @@
     "ZH-External-HUD-Debug(0).md": {
       "bytes": 1186,
       "hash": "30e2f17f9b186d28959f216327d7a1d17f0fed17d7729fae8dea7ba4f9fc7bd9"
+    },
+    "ZH-External-HUD-Panel-Layout(0).md": {
+      "bytes": 1506,
+      "hash": "2d495d8ea4ed8b6b876072ead16093c4576419b25a29a9197814a2d58f6351d1"
     },
     "ZH-External-HUD-Realtime-Priority(10).md": {
       "bytes": 1242,
@@ -2043,7 +2055,7 @@
   },
   "review": {
     "current": 0,
-    "needs_review": 169
+    "needs_review": 170
   },
   "schemaVersion": 1,
   "settings": {
@@ -3196,6 +3208,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "4492491970308674d7756fa8c88a58818c90269c4b55397be3460bf61adcc0f2"
+    },
+    "ClusterHudPanelLayout": {
+      "group": "HUD_SCREEN",
+      "locales": {
+        "en": {
+          "anchor": "ClusterHudPanelLayout",
+          "factsHash": "187d76c23790287eb73a0162bc7e8d9bcc47fb3ecd419f80b414fe35c22a3d9e",
+          "page": "EN-External-HUD-Panel-Layout(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "ClusterHudPanelLayout",
+          "factsHash": "03a9e6b537b2a9da1a328d24b7dbabfa8706ca3f01df255f6043042070bf35b2",
+          "page": "KO-외부-HUD-좌우-배치(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "ClusterHudPanelLayout",
+          "factsHash": "f6621723c75594ee019f0bdf688146678c124f9b6384bb8fe687e50a52409d7b",
+          "page": "ZH-External-HUD-Panel-Layout(0).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "58f4a889106edccede3e6f9085942e8a24f81532c94b684b10cb5a33ee34bbd0"
     },
     "ClusterHudPriority": {
       "group": "HUD_PERF",

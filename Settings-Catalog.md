@@ -284,6 +284,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [외부 HUD 인코더(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%9D%B8%EC%BD%94%EB%8D%94%280%29) — `ClusterHudEncoder`
 - [외부 HUD 라이브 FPS 제한(1)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%9D%BC%EC%9D%B4%EB%B8%8C-FPS-%EC%A0%9C%ED%95%9C%281%29) — `ClusterHudLiveFps`
 - [외부 HUD 화면 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%ED%99%94%EB%A9%B4-%EB%AA%A8%EB%93%9C%280%29) — `ClusterHudScreenMode`
+- [외부 HUD 좌우 배치(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%A2%8C%EC%9A%B0-%EB%B0%B0%EC%B9%98%280%29) — `ClusterHudPanelLayout`
 - [외부 HUD 카메라 뷰 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EB%B7%B0-%EB%AA%A8%EB%93%9C%280%29) — `ClusterHudCameraViewMode`
 
 ##### 레이더 표시
@@ -609,6 +610,7 @@ Per-setting pages generated from the current settings catalog.
 - [External HUD Encoder(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Encoder%280%29) — `ClusterHudEncoder`
 - [External HUD Live FPS Limit(1)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Live-FPS-Limit%281%29) — `ClusterHudLiveFps`
 - [External HUD Screen Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Screen-Mode%280%29) — `ClusterHudScreenMode`
+- [External HUD Panel Layout(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Panel-Layout%280%29) — `ClusterHudPanelLayout`
 - [External HUD Camera View Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Camera-View-Mode%280%29) — `ClusterHudCameraViewMode`
 
 ##### Radar Display
@@ -934,6 +936,7 @@ Per-setting pages generated from the current settings catalog.
 - [外部 HUD 编码器(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E7%BC%96%E7%A0%81%E5%99%A8%280%29) — `ClusterHudEncoder`
 - [外部 HUD 实时 FPS 限制(1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E5%AE%9E%E6%97%B6-FPS-%E9%99%90%E5%88%B6%281%29) — `ClusterHudLiveFps`
 - [外部 HUD 画面模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E7%94%BB%E9%9D%A2%E6%A8%A1%E5%BC%8F%280%29) — `ClusterHudScreenMode`
+- [External HUD Panel Layout(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Panel-Layout%280%29) — `ClusterHudPanelLayout`
 - [External HUD Camera View Mode(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Camera-View-Mode%280%29) — `ClusterHudCameraViewMode`
 
 ##### 雷达显示
