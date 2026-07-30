@@ -16,10 +16,10 @@
 实时转向比应用比例 (需要 CustomSR 设置为 0)
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="f937ec6d94b7877a9ec6874d5dc377a033336799dabe91af3677f3e503f8958a" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fde8643232dc0f4e20a90cf3fdd0038f7add3d7ada29fbec3f0a204801909877" semantic="3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
-- **默认值:** `0%`
+- **默认值:** `100%`
 - **范围:** `30%` ~ `200%`
 - **步长:** `1`
 - **显示单位:** `%`

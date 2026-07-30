@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "f5667fce659d2fbb3efd824d6fff78cb76503e25",
-  "contentHash": "d1ed8f7aa2d97e0864eb98613be67e66a6d2ce92a2609f32f83ba2331f577539",
-  "generatedAt": "2026-07-30T07:23:17Z",
+  "catalogCommit": "99319aa7b0fc76f109f4688e02078cbec2f0356d",
+  "contentHash": "43c9e58ee51885bf753fd9cc1a754301020d30e52fb2f437d9b0a6e19fe791e3",
+  "generatedAt": "2026-07-30T10:02:42Z",
   "locales": [
     "ko",
     "en",
@@ -205,8 +205,8 @@
       "hash": "91fe79a15eb7b3507f9c7957792dc3574cb612ef8673940e3aec0207868957ae"
     },
     "EN-CustomSteerRatioRatex0.01(100).md": {
-      "bytes": 2062,
-      "hash": "76050a5629de1c5397f6f071bdfc8482ae1da81af75b3bd653ccb7e823af558c"
+      "bytes": 2069,
+      "hash": "8a19ab0a93068e83194c1c7037eb25c5e4ed94a0c68a3807e89fff266231e697"
     },
     "EN-CustomSteerRatiox0.1(0).md": {
       "bytes": 2022,
@@ -721,8 +721,8 @@
       "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
-      "bytes": 2142,
-      "hash": "88bbe5393fc7ea280ee6862e8e76502d541492cb2f0627081f8bb68a2b04f7a5"
+      "bytes": 2149,
+      "hash": "9139d91f36248b6cb10608b79648772c63e7f624662d497d2995b662c2415631"
     },
     "KO-CustomSteerRatiox0.1(0).md": {
       "bytes": 2082,
@@ -1921,8 +1921,8 @@
       "hash": "9501069b6c0b768a0ff9c7e2d2c3de2998b42f9a62cf92c1ac1b657da69897e8"
     },
     "ZH-自定义转向比率x0.01(100).md": {
-      "bytes": 1226,
-      "hash": "9825c1655acef5c8b8387c87d4521cccfb7ac2adca8cdd78797bc5904fb8b266"
+      "bytes": 1228,
+      "hash": "428abcc975595971b5d079b68da8766cf8713b05acc47e4ce344f7b4a65414b0"
     },
     "ZH-行车中屏幕亮度(100-).md": {
       "bytes": 1293,
@@ -5964,25 +5964,25 @@
       "locales": {
         "en": {
           "anchor": "SteerRatioRate",
-          "factsHash": "15427d8ab1202031fc1e5615694ffc3c88ed6c5c0d1d4ab32fa0d67c968ec746",
+          "factsHash": "973cbb821a8c9f24e2121d154452c9014d351bfef15f1d658b1295b79a82f5f0",
           "page": "EN-CustomSteerRatioRatex0.01(100).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "SteerRatioRate",
-          "factsHash": "eb2cc13c4b993e7066fbe1036623e11b5b5cbe17e39cc2e2f0fa4b03fdb3a7c7",
+          "factsHash": "40581abc61c961fd27c3f2b1225608a7e62f398b396d79ce060564d8f433a005",
           "page": "KO-CustomSteerRatioRatex0.01(100).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "SteerRatioRate",
-          "factsHash": "f937ec6d94b7877a9ec6874d5dc377a033336799dabe91af3677f3e503f8958a",
+          "factsHash": "fde8643232dc0f4e20a90cf3fdd0038f7add3d7ada29fbec3f0a204801909877",
           "page": "ZH-自定义转向比率x0.01(100).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71"
+      "semanticHash": "3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b"
     },
     "StopDistanceCarrot": {
       "group": "CRUISE_STOPGO",

@@ -16,10 +16,10 @@
 LiveSteerRatio 반영비율 (CustomSR 0으로 설정해야 함)
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="eb2cc13c4b993e7066fbe1036623e11b5b5cbe17e39cc2e2f0fa4b03fdb3a7c7" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="40581abc61c961fd27c3f2b1225608a7e62f398b396d79ce060564d8f433a005" semantic="3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
-- **기본값:** `0%`
+- **기본값:** `100%`
 - **범위:** `30%` ~ `200%`
 - **변경 단위:** `1`
 - **표시 단위:** `%`

@@ -16,10 +16,10 @@
 LiveSteerRatio Application Ratio (Requires CustomSR set to 0)
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="15427d8ab1202031fc1e5615694ffc3c88ed6c5c0d1d4ab32fa0d67c968ec746" semantic="0eff58ad0f89c82b2a311d4b3762da12d7269739483e0bd749c900cc05c74e71" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="973cbb821a8c9f24e2121d154452c9014d351bfef15f1d658b1295b79a82f5f0" semantic="3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `0%`
+- **Default:** `100%`
 - **Range:** `30%` ~ `200%`
 - **Step:** `1`
 - **Display unit:** `%`
