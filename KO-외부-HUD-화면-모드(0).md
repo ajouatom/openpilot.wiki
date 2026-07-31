@@ -13,14 +13,14 @@
 
 `ClusterHudScreenMode`
 
-0: 기본 1: 디버그 2: 디버그(시스템) 3: 디버그(그래프1) 4: 디버그(그래프2) 5: 주행 리포트
+-1: 3D 전체화면 0: 기본(내비/주행 리포트) 1: 디버그 2: 디버그(시스템) 3: 디버그(그래프1) 4: 디버그(그래프2) 5: 주행 리포트
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="89d8c73ea3d4c20b4bd0759cbb23673c3c1fdf2a570941596dc4156a738f0c66" semantic="cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="34bee4d21a750147a35f1200b275a5ea67a3f53913547548d4107b1f38afed79" semantic="627a973ecafa1b31a96e570c3d02499497c8b6d45ab1e2366aa65ab21435fe93" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `0`
-- **범위:** `0` ~ `5`
+- **범위:** `-1` ~ `5`
 - **변경 단위:** `1`
 - **메뉴:** 화면 표시 \> 외부 HUD \> 화면·카메라
 <!-- CARROT:SECTION:END OVERVIEW -->

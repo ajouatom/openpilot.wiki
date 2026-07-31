@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "cd5839912c1491cdb2c10c6c89d6673e1677b9f7",
-  "contentHash": "f96b1d9acb4a6c5fc9aea534c57fdcc76a835c246d5e009550c0045239079eb5",
-  "generatedAt": "2026-07-31T14:55:26Z",
+  "catalogCommit": "d390a47a111519474bb44163ec06886d2c077893",
+  "contentHash": "fb0ae76d05e1786a782cf17aaa933f02f63236ce4d447451f9f1ed9405252ed0",
+  "generatedAt": "2026-07-31T15:29:00Z",
   "locales": [
     "ko",
     "en",
@@ -313,8 +313,8 @@
       "hash": "753dcc241a1b8ad6d9dbefd3be00ec9bb10bf0f9449c9f09a578d036235fe9ec"
     },
     "EN-External-HUD-Screen-Mode(0).md": {
-      "bytes": 2860,
-      "hash": "191f0c5ebb65064933915b2321f1324bc1f04d7861984f9c6bbbb0c561cbb966"
+      "bytes": 2902,
+      "hash": "bba23a0e5f232ba459effdff8c0bcf1cbc6f6b38262341a5c0286ffb156fcaed"
     },
     "EN-External-HUD-Screen-Rotation(0).md": {
       "bytes": 1407,
@@ -467,6 +467,10 @@
     "EN-NaviSpeedLimitRatio(105).md": {
       "bytes": 2121,
       "hash": "a1ced93ba9e8b21c757c42bf9f573d2aff0eb24bcd06eee6e6177d5197c99254"
+    },
+    "EN-On-device-Camera-with-External-HUD(0).md": {
+      "bytes": 1213,
+      "hash": "64948ef09af206e7b7de42d9fa8322fa0fada8b97e7eb777df84ba5f289958db"
     },
     "EN-Onroad-Display-Mode(C4).md": {
       "bytes": 1768,
@@ -1148,6 +1152,10 @@
       "bytes": 2293,
       "hash": "4f8393270b294b19df39bcd605dcc75b5ade458e0ff58021adb08b3adb461d3b"
     },
+    "KO-외부-HUD-연결-시-본체-카메라(0).md": {
+      "bytes": 1260,
+      "hash": "b3451df844c8add6788b4bf32a4794741145071215175db17958095a2c0dae96"
+    },
     "KO-외부-HUD-인코더(0).md": {
       "bytes": 1905,
       "hash": "c0e288659fe500af36029663a68fc4fb6bd19842453173ff2e0a3a430abbdf44"
@@ -1165,8 +1173,8 @@
       "hash": "48cdd0bf7f3e1bc475225a8e96b3671c16a1821dca4b06e43865866fd8379542"
     },
     "KO-외부-HUD-화면-모드(0).md": {
-      "bytes": 3076,
-      "hash": "79eda285542199355e2401bfce519dbab291b798b6f9ebeddfaf598975db79ff"
+      "bytes": 3117,
+      "hash": "674c5d5035d6895736615508331b792d2e719e3bf20bb0b34e912f35532bbb63"
     },
     "KO-외부-HUD-화면-회전(0).md": {
       "bytes": 1384,
@@ -1369,8 +1377,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 81589,
-      "hash": "eecc6ff5ec8c06e33b1a7525bc4dc2e9c25d33cdf75f23e3d6f1dc87bb60fe96"
+      "bytes": 82196,
+      "hash": "3def9ce673a56e1641e4ff7387595edffd52a2ba28b61a820313b5a29e3d412c"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1597,12 +1605,16 @@
       "hash": "278da6312346a32b93f3c714e681f252217d7c9697e3fdf6e745062ae7d9e3fd"
     },
     "ZH-外部-HUD-画面模式(0).md": {
-      "bytes": 2745,
-      "hash": "4bfbb95ed16957878854430623bf9fb3f886a4a510f2dd23cf7aa962bc781995"
+      "bytes": 2775,
+      "hash": "6a45da4eadfba0a2d253072a54fe264472b269630b37b6bfb3bf8cffafe57cb3"
     },
     "ZH-外部-HUD-编码器(0).md": {
       "bytes": 1269,
       "hash": "2d49822d32d6e3f11075aa810d7e2f368d35e3a2ef94e1ab08d6ec4b2f3bad95"
+    },
+    "ZH-外部-HUD-连接时本机摄像头(0).md": {
+      "bytes": 1231,
+      "hash": "77b5017e33a12a836034160a97c97b55b0c4d32da0249d30060af5709b34dadc"
     },
     "ZH-外部-HUD-镜像模式(0).md": {
       "bytes": 1135,
@@ -2054,7 +2066,7 @@
     }
   },
   "review": {
-    "current": 0,
+    "current": 1,
     "needs_review": 170
   },
   "schemaVersion": 1,
@@ -3339,25 +3351,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "d55d3d29f1e3cc0c3b01bdbb60c948728a0a9acb55f80c551a70a32e5dfbcef6",
+          "factsHash": "0aa910bc769d1474ec826faaeec872ccbb10fc6b113377985277e969ed10e5fe",
           "page": "EN-External-HUD-Screen-Mode(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "89d8c73ea3d4c20b4bd0759cbb23673c3c1fdf2a570941596dc4156a738f0c66",
+          "factsHash": "34bee4d21a750147a35f1200b275a5ea67a3f53913547548d4107b1f38afed79",
           "page": "KO-외부-HUD-화면-모드(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "de9fd142e1f8fdfc729e53a75b2670bd8c21631b5d3f0931a698a441e2c74847",
+          "factsHash": "bc0f6143077f46c96b57c50550846a14efa0027b82c8840a82e7b8ccab333fcf",
           "page": "ZH-外部-HUD-画面模式(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3"
+      "reviewStatus": "current",
+      "semanticHash": "627a973ecafa1b31a96e570c3d02499497c8b6d45ab1e2366aa65ab21435fe93"
     },
     "ClusterHudTheme": {
       "group": "HUD_BASIC",
@@ -5408,6 +5420,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "ae86d8c67fad0c96a2cfaad63d1ccea6d5408fea17c62cd5a549ab67faf97d69"
+    },
+    "ShowCameraWithCluster": {
+      "group": "DISP_BRIGHT",
+      "locales": {
+        "en": {
+          "anchor": "ShowCameraWithCluster",
+          "factsHash": "27268118760521cf4181cd3b51320309f4338b542114b4044bc92959575656cd",
+          "page": "EN-On-device-Camera-with-External-HUD(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "ShowCameraWithCluster",
+          "factsHash": "14160e961f59390f0501f2f71349d38ac773e93c436e42ca208ca6b4e989a7d7",
+          "page": "KO-외부-HUD-연결-시-본체-카메라(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "ShowCameraWithCluster",
+          "factsHash": "068fa318d9c3de708a3d385a3d50821a27935b6ecf1840356ce7b2431b7e8931",
+          "page": "ZH-外部-HUD-连接时本机摄像头(0).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "cb07d787a206ed0c9c66eaf62ca3170efa28de1265201489f3709f93bb8947a3"
     },
     "ShowCustomBrightness": {
       "group": "DISP_BRIGHT",
