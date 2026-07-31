@@ -13,14 +13,14 @@
 
 `ClusterHudScreenMode`
 
--1: 3D fullscreen 0: Default (navigation/driving report) 1: Debug 2: Debug (system) 3: Debug (graph1) 4: Debug (graph2) 5: Driving Report
+0: Default 1: Debug 2: Debug (system) 3: Debug (graph1) 4: Debug (graph2) 5: Driving Report
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="0aa910bc769d1474ec826faaeec872ccbb10fc6b113377985277e969ed10e5fe" semantic="627a973ecafa1b31a96e570c3d02499497c8b6d45ab1e2366aa65ab21435fe93" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d55d3d29f1e3cc0c3b01bdbb60c948728a0a9acb55f80c551a70a32e5dfbcef6" semantic="cc1a045313b4ba0726d1721ef6e4477364092818edc300f2d634824c1b8f82c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`
-- **Range:** `-1` ~ `5`
+- **Range:** `0` ~ `5`
 - **Step:** `1`
 - **Menu:** Display \> External HUD \> Screen & Camera
 <!-- CARROT:SECTION:END OVERVIEW -->
