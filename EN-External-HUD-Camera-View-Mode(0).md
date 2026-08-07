@@ -13,15 +13,16 @@
 
 `ClusterHudCameraViewMode`
 
-0: Default 1: Mode 1 (bottom view) 2: Road camera background
+0: Default 1: Mode 1 (bottom view) 2: Narrow road camera 3: Wide road camera 4: Automatic narrow/wide camera by speed
 
 <!-- CARROT:AUTO:BEGIN ClusterHudCameraViewMode -->
-<!-- CARROT:AUTO:SOURCE facts="e9dbe630705373d87c4382d07f7312f7cfbef09ad0eb214ecab184d514229ab5" semantic="51f165f147cfa0802afd9fc04c05b0e2a5dbfbeb17f955788f4c25e38081161a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="199d96556b5c900fee6efa688f514e6d40283d35837f643d62852bbb6a495fd6" semantic="35d781e68c05fc9dbe8e7642c13afeb1840aded4639a7c1cb0927ab54d42d2eb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **Type:** Segmented choice
-- **Default:** `0`
-- **Range:** `0` ~ `2`
+- **Type:** Select
+- **Default:** Default (`0`)
+- **Range:** Default (`0`) ~ Speed automatic (`4`)
 - **Step:** `1`
+- **Options:** `0` Default, `1` Bottom view, `2` Narrow camera, `3` Wide camera, `4` Speed automatic
 - **Menu:** Display \> External HUD \> Screen & Camera
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END ClusterHudCameraViewMode -->

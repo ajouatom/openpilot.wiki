@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "d390a47a111519474bb44163ec06886d2c077893",
-  "contentHash": "fb0ae76d05e1786a782cf17aaa933f02f63236ce4d447451f9f1ed9405252ed0",
-  "generatedAt": "2026-07-31T15:29:00Z",
+  "catalogCommit": "3c0f40efe9666a7e625eef0b2aa6b918793ad0d3",
+  "contentHash": "9c251066ed4aa166a5bf1c546e944a6bde297931932d1791224ac37b5951079e",
+  "generatedAt": "2026-08-07T11:13:46Z",
   "locales": [
     "ko",
     "en",
@@ -269,8 +269,8 @@
       "hash": "c96a96b7c10ad7e1e8ec4162d234185d6c87f6cd9f902ecfd71e1bf09d36c64e"
     },
     "EN-External-HUD-Camera-View-Mode(0).md": {
-      "bytes": 1788,
-      "hash": "4a72f0667c725166ba64c5ff15a865fc3b713865bbdff132c7de452b1096d403"
+      "bytes": 1979,
+      "hash": "b476391a2c33ebdabdea56d7cbdeade3f647d59b4218814763fa9db3c8afc66d"
     },
     "EN-External-HUD-Debug(0).md": {
       "bytes": 1704,
@@ -1165,8 +1165,8 @@
       "hash": "4ac710d6ef2a03187e5bd8e57f25753623c3245ac30b15e66bf5ebc4f6013cff"
     },
     "KO-외부-HUD-카메라-뷰-모드(0).md": {
-      "bytes": 1839,
-      "hash": "708be8f185a4127abf356ef0e11b6017f4fe77533f8b87e44173f4279f002e2e"
+      "bytes": 2053,
+      "hash": "2696d8d6de47dfd4f4d15ca09a9653c078c613b46bf721feb005895c9facdf5c"
     },
     "KO-외부-HUD-테마(0).md": {
       "bytes": 1663,
@@ -1425,8 +1425,8 @@
       "hash": "54d98e45dffbf6360a7e7c224629328ecdbbd5263a0b3820dd607cf2df7a4a39"
     },
     "ZH-External-HUD-Camera-View-Mode(0).md": {
-      "bytes": 1301,
-      "hash": "f15df93ecad285e0a8611fb6b38327fb6112ffe63c663cebc4c39a6b8962c883"
+      "bytes": 1490,
+      "hash": "b26cadb557dd45aa39c82345f69eab193932d68e854bb0b717f8d2cd6bcf6538"
     },
     "ZH-External-HUD-Debug(0).md": {
       "bytes": 1186,
@@ -3051,25 +3051,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHudCameraViewMode",
-          "factsHash": "e9dbe630705373d87c4382d07f7312f7cfbef09ad0eb214ecab184d514229ab5",
+          "factsHash": "199d96556b5c900fee6efa688f514e6d40283d35837f643d62852bbb6a495fd6",
           "page": "EN-External-HUD-Camera-View-Mode(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ClusterHudCameraViewMode",
-          "factsHash": "a8a47b3ea9b4411b01cc513613d2f0d4f46cbe867f1d2ff0e76add91a8321222",
+          "factsHash": "03b6410d8ceec12cd6c0a5986af900ca94c837b488ecafa1056502f7ad8ef57f",
           "page": "KO-외부-HUD-카메라-뷰-모드(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ClusterHudCameraViewMode",
-          "factsHash": "2ea9bc41c58de4c65ff211280b1ae6583cbe9a6e1a4e9bbd14ac7795a4da89c0",
+          "factsHash": "e8fad2e96c1a516915f40993280a9351bdf22ae7f43469b6bcdc5a329be72e6b",
           "page": "ZH-External-HUD-Camera-View-Mode(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "51f165f147cfa0802afd9fc04c05b0e2a5dbfbeb17f955788f4c25e38081161a"
+      "semanticHash": "35d781e68c05fc9dbe8e7642c13afeb1840aded4639a7c1cb0927ab54d42d2eb"
     },
     "ClusterHudCoreMode": {
       "group": "HUD_PERF",
