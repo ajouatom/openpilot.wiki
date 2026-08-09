@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "3c0f40efe9666a7e625eef0b2aa6b918793ad0d3",
-  "contentHash": "9c251066ed4aa166a5bf1c546e944a6bde297931932d1791224ac37b5951079e",
-  "generatedAt": "2026-08-07T11:13:46Z",
+  "catalogCommit": "a0de977a8f345db7bd7285abdcd1f9dd9cb79bc7",
+  "contentHash": "d66b0d29436a2a7400b05642290f8a89e9fc3c8152cc11304de114773ac3cb57",
+  "generatedAt": "2026-08-09T02:09:56Z",
   "locales": [
     "ko",
     "en",
@@ -628,6 +628,10 @@
       "bytes": 1838,
       "hash": "4f4353e2ecbf746c0190397ef5900269b792529af57f5d4ac9381e33328fc8f1"
     },
+    "EN-Use-Wide-Road-Camera.md": {
+      "bytes": 1330,
+      "hash": "c46bd05a181d3716e0cf9f2b9a2c6f8228d3ec62822c87bf88499153bd732735"
+    },
     "EN-VEgoStopping(50)x0.01.md": {
       "bytes": 2170,
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
@@ -967,6 +971,10 @@
     "KO-과속카메라감속-완료-시간(6초).md": {
       "bytes": 2234,
       "hash": "ae2302e2f360a4198849dce214fab740ea6e31e5647fbb47fd84ef7a904e3db2"
+    },
+    "KO-광각-전방-카메라-사용.md": {
+      "bytes": 1430,
+      "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
     "KO-네비게이션감속모드(2).md": {
       "bytes": 2409,
@@ -1377,8 +1385,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 82196,
-      "hash": "3def9ce673a56e1641e4ff7387595edffd52a2ba28b61a820313b5a29e3d412c"
+      "bytes": 82725,
+      "hash": "49049915f9cfe2f2963032e60e2138bccaff7311116b60ba03659f656f4c54f1"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1471,6 +1479,10 @@
     "ZH-使用-HDP-(CCNC).md": {
       "bytes": 1054,
       "hash": "b6d90023c0f65d02364abc6615ee90a61b9ec366bdb64e3d3e111d6e262b6816"
+    },
+    "ZH-使用广角前置摄像头.md": {
+      "bytes": 1342,
+      "hash": "da9cc8ccf7c727def791b29996204426d72e140ffccb38377f68ffa0c47d816e"
     },
     "ZH-停止-启动灵敏度(50)x0.01.md": {
       "bytes": 1231,
@@ -2067,7 +2079,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 170
+    "needs_review": 171
   },
   "schemaVersion": 1,
   "settings": {
@@ -6320,6 +6332,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043"
+    },
+    "UseWideCamera": {
+      "group": "SYS_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "UseWideCamera",
+          "factsHash": "90df3f1573d165b6970e3a78a959d6d6c94822f732a3e3aac992c6e5c4e5ab28",
+          "page": "EN-Use-Wide-Road-Camera.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "UseWideCamera",
+          "factsHash": "665fdac7ed8e35177c50179944546b75d0b2731d89d0ce5d11be94bdc928a105",
+          "page": "KO-광각-전방-카메라-사용.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "UseWideCamera",
+          "factsHash": "89bf2275fc0668c17a336c1ffcd87d825352f96506e03a74f7860860bea435a5",
+          "page": "ZH-使用广角前置摄像头.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "98f6143429525738b1a1748e10af5089802e78c1eeeb632ec050ee74ca08fd18"
     },
     "VEgoStopping": {
       "group": "CRUISE_STOPGO",

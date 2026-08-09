@@ -315,6 +315,10 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [YouTube 화질](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%ED%99%94%EC%A7%88) — `CarrotYouTubeQuality`
 - [YouTube 시간 자막](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%EC%8B%9C%EA%B0%84-%EC%9E%90%EB%A7%89) — `CarrotYouTubeTimestamp`
 
+#### 카메라
+
+- [광각 전방 카메라 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B4%91%EA%B0%81-%EC%A0%84%EB%B0%A9-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%82%AC%EC%9A%A9) — `UseWideCamera`
+
 #### 네트워크·지도
 
 - [맵박스 스타일](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A7%B5%EB%B0%95%EC%8A%A4-%EC%8A%A4%ED%83%80%EC%9D%BC) — `MapboxStyle`
@@ -642,6 +646,10 @@ Per-setting pages generated from the current settings catalog.
 - [YouTube Quality](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Quality) — `CarrotYouTubeQuality`
 - [YouTube Time Caption](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Time-Caption) — `CarrotYouTubeTimestamp`
 
+#### Camera
+
+- [Use Wide Road Camera](https://github.com/ajouatom/openpilot/wiki/EN-Use-Wide-Road-Camera) — `UseWideCamera`
+
 #### Network & Map
 
 - [MapboxStyle](https://github.com/ajouatom/openpilot/wiki/EN-MapboxStyle) — `MapboxStyle`
@@ -968,6 +976,10 @@ Per-setting pages generated from the current settings catalog.
 - [YouTube Live](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Live) — `CarrotYouTubeLive`
 - [YouTube Quality](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Quality) — `CarrotYouTubeQuality`
 - [YouTube Time Caption](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Time-Caption) — `CarrotYouTubeTimestamp`
+
+#### 摄像头
+
+- [使用广角前置摄像头](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8%E5%B9%BF%E8%A7%92%E5%89%8D%E7%BD%AE%E6%91%84%E5%83%8F%E5%A4%B4) — `UseWideCamera`
 
 #### 网络与地图
 
