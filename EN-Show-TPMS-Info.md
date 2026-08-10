@@ -13,10 +13,10 @@
 
 `ShowTpms`
 
-0:None, 1: Upper, 2:Lower, 3: Both
+0:None, 1: Upper, 2:Lower, 3: Both ※ Not applicable to C4 (MICI)
 
 <!-- CARROT:AUTO:BEGIN ShowTpms -->
-<!-- CARROT:AUTO:SOURCE facts="eac3cb8168534819ef194077a813b2228d5009509ac0c166d4b640b0f2a852a9" semantic="8c41eb6b830837957be0bde4715e8c09993f67ca59b986365e08d8eab5ed8999" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f8ed5c2efdf83fbcb38a1ee5bebeae57632b0357475be95e7e85f93180040c42" semantic="fd79f1bf1968efdfc0592e51e5336d2ab76734d8ffd69c233cc4444a22b4c036" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`

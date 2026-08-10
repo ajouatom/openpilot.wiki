@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a0de977a8f345db7bd7285abdcd1f9dd9cb79bc7",
-  "contentHash": "d66b0d29436a2a7400b05642290f8a89e9fc3c8152cc11304de114773ac3cb57",
-  "generatedAt": "2026-08-09T02:09:56Z",
+  "catalogCommit": "9c7cc7ff0e4d4a88ebafad61bdb23851ec55326c",
+  "contentHash": "e053ef2e929e1c0a0c08ebc9e4953e98fdc5c2cd6b0fecb247dae0c4476ee5dd",
+  "generatedAt": "2026-08-10T08:19:41Z",
   "locales": [
     "ko",
     "en",
@@ -549,8 +549,8 @@
       "hash": "11d7d8453e0c5930a7d63dffe7b5097b4956b9fd06fb8a264de05a72a1a453b7"
     },
     "EN-Show-TPMS-Info.md": {
-      "bytes": 1538,
-      "hash": "5b0414f1070bb201b6e3797bb14e077c20bfb6ef1eb276e74dc2cd9c08b6d516"
+      "bytes": 1575,
+      "hash": "89e097b735cfea1aba828795f52010e92f8976731c6c43e3d827b8586b1392f0"
     },
     "EN-Show-Time-Info.md": {
       "bytes": 1578,
@@ -845,8 +845,8 @@
       "hash": "e848391a91abf9414846fb72d669889d9c96e479b59280aedd95e0db6514ae43"
     },
     "KO-TPMS정보-표시.md": {
-      "bytes": 1613,
-      "hash": "d14f1a3c32336d60801f77f7f5b767dc66bdeef2360125c2d98edcffdaf7c886"
+      "bytes": 1648,
+      "hash": "2818bd4eeabd596a4bc99d3757235e9a8123685fb3c9091a1bcd7d056fdf3757"
     },
     "KO-TrafficStopDistanceAdjust(-150).md": {
       "bytes": 2265,
@@ -1769,8 +1769,8 @@
       "hash": "709fe34db86738bf2a2407d5f144eae5a4545bd94b574b7e5eee1e3b49de1046"
     },
     "ZH-显示胎压-(TPMS)-信息.md": {
-      "bytes": 1089,
-      "hash": "f52b1641154f288e7168d8046fe4d45090b153a371c8255c40f79fededbe7e74"
+      "bytes": 1116,
+      "hash": "db8bedcc56ba33e05740a10bfce3f675e7eb95a6823397e4f5b6eaffa400c88f"
     },
     "ZH-显示设备信息.md": {
       "bytes": 1091,
@@ -5838,25 +5838,25 @@
       "locales": {
         "en": {
           "anchor": "ShowTpms",
-          "factsHash": "eac3cb8168534819ef194077a813b2228d5009509ac0c166d4b640b0f2a852a9",
+          "factsHash": "f8ed5c2efdf83fbcb38a1ee5bebeae57632b0357475be95e7e85f93180040c42",
           "page": "EN-Show-TPMS-Info.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ShowTpms",
-          "factsHash": "959d1da4d5b6be8b58c59ba0c52a5513270bafd5abcee4b0164a65482c8bf4f0",
+          "factsHash": "63708f2c2c09ba1bd3c78d7f82201b2aeede7d67a5d73aa9a815c4b6986a5ace",
           "page": "KO-TPMS정보-표시.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ShowTpms",
-          "factsHash": "dca6df4c7c8ccc50eae0f7b40a9aa033f634ccbe56643dd47b3bd7628acb9018",
+          "factsHash": "781e4f2a99e0e1191f79e0565b169dc0fa79d913a2c0deac9d1a66fb73362b16",
           "page": "ZH-显示胎压-(TPMS)-信息.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "8c41eb6b830837957be0bde4715e8c09993f67ca59b986365e08d8eab5ed8999"
+      "semanticHash": "fd79f1bf1968efdfc0592e51e5336d2ab76734d8ffd69c233cc4444a22b4c036"
     },
     "SoftwareMenu": {
       "group": "SYS_SW",

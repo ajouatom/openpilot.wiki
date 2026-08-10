@@ -13,10 +13,10 @@
 
 `ShowTpms`
 
-0:표시안함 1: 위 2: 아래 3: 둘다
+0:표시안함 1: 위 2: 아래 3: 둘다 ※ C4(MICI)는 해당 없음
 
 <!-- CARROT:AUTO:BEGIN ShowTpms -->
-<!-- CARROT:AUTO:SOURCE facts="959d1da4d5b6be8b58c59ba0c52a5513270bafd5abcee4b0164a65482c8bf4f0" semantic="8c41eb6b830837957be0bde4715e8c09993f67ca59b986365e08d8eab5ed8999" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="63708f2c2c09ba1bd3c78d7f82201b2aeede7d67a5d73aa9a815c4b6986a5ace" semantic="fd79f1bf1968efdfc0592e51e5336d2ab76734d8ffd69c233cc4444a22b4c036" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `1`
