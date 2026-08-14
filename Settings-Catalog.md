@@ -119,7 +119,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [과속카메라감속 완료 시간(6초)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%8B%9C%EA%B0%84%286%EC%B4%88%29) — `AutoNaviSpeedCtrlEnd`
 - [네비게이션감속모드(2)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%EA%B0%90%EC%86%8D%EB%AA%A8%EB%93%9C%282%29) — `AutoNaviSpeedCtrlMode`
 - [차량 수신 과속카메라 감속(항상 적용)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EC%88%98%EC%8B%A0-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%28%ED%95%AD%EC%83%81-%EC%A0%81%EC%9A%A9%29) — `VehicleSpeedCameraControlMode`
-- [차량 과속카메라 가상거리 배수(6)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%80%EC%83%81%EA%B1%B0%EB%A6%AC-%EB%B0%B0%EC%88%98%286%29) — `VehicleSpeedCameraDistanceFactor`
+- [차량 과속카메라 가상거리 시간(6.0초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%80%EC%83%81%EA%B1%B0%EB%A6%AC-%EC%8B%9C%EA%B0%84%286.0%EC%B4%88%29) — `VehicleSpeedCameraDistanceTime`
 - [과속카메라 감속율 x0.01m/s^2(200)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%EC%9C%A8-x0.01m-s%5E2%28200%29) — `AutoNaviSpeedDecelRate`
 - [네비알림 카운트다운 방법](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EC%95%8C%EB%A6%BC-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EB%B0%A9%EB%B2%95) — `AutoNaviCountDownMode`
 - [과속카메라 제한속도적용율(105)%](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A0%9C%ED%95%9C%EC%86%8D%EB%8F%84%EC%A0%81%EC%9A%A9%EC%9C%A8%28105%29) — `AutoNaviSpeedSafetyFactor`
@@ -452,7 +452,7 @@ Per-setting pages generated from the current settings catalog.
 - [NaviSpeedEndingPoint(6s)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedEndingPoint%286s%29) — `AutoNaviSpeedCtrlEnd`
 - [NaviSpeedControlMode(2)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedControlMode%282%29) — `AutoNaviSpeedCtrlMode`
 - [Vehicle-received Speed Camera Deceleration(Always apply)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-received-Speed-Camera-Deceleration%28Always-apply%29) — `VehicleSpeedCameraControlMode`
-- [Vehicle Speed Camera Virtual Distance Factor(6)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Speed-Camera-Virtual-Distance-Factor%286%29) — `VehicleSpeedCameraDistanceFactor`
+- [Vehicle Speed Camera Virtual Distance Time (6.0 s)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Speed-Camera-Virtual-Distance-Time-%286.0-s%29) — `VehicleSpeedCameraDistanceTime`
 - [NaviSpeedDecelRate 0.01m/s^2x(200)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedDecelRate-0.01m-s%5E2x%28200%29) — `AutoNaviSpeedDecelRate`
 - [NaviCountDownMode](https://github.com/ajouatom/openpilot/wiki/EN-NaviCountDownMode) — `AutoNaviCountDownMode`
 - [NaviSpeedLimitRatio(105)%](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedLimitRatio%28105%29) — `AutoNaviSpeedSafetyFactor`
@@ -785,7 +785,7 @@ Per-setting pages generated from the current settings catalog.
 - [导航减速结束点 (6秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E7%BB%93%E6%9D%9F%E7%82%B9-%286%E7%A7%92%29) — `AutoNaviSpeedCtrlEnd`
 - [导航减速模式 (2)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%A8%A1%E5%BC%8F-%282%29) — `AutoNaviSpeedCtrlMode`
 - [车辆接收测速摄像头减速（始终应用）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%8E%A5%E6%94%B6%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E5%87%8F%E9%80%9F%28%E5%A7%8B%E7%BB%88%E5%BA%94%E7%94%A8%29) — `VehicleSpeedCameraControlMode`
-- [车辆测速摄像头虚拟距离倍数（6）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E8%99%9A%E6%8B%9F%E8%B7%9D%E7%A6%BB%E5%80%8D%E6%95%B0%286%29) — `VehicleSpeedCameraDistanceFactor`
+- [车辆测速摄像头虚拟距离时间（6.0秒）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E8%99%9A%E6%8B%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4%286.0%E7%A7%92%29) — `VehicleSpeedCameraDistanceTime`
 - [导航减速效率 0.01m/s^2x(200)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%95%88%E7%8E%87-0.01m-s%5E2x%28200%29) — `AutoNaviSpeedDecelRate`
 - [导航倒计时模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%80%92%E8%AE%A1%E6%97%B6%E6%A8%A1%E5%BC%8F) — `AutoNaviCountDownMode`
 - [导航限速比例 (105)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E9%99%90%E9%80%9F%E6%AF%94%E4%BE%8B-%28105%29) — `AutoNaviSpeedSafetyFactor`

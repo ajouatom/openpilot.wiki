@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "412300b2bfb7360baa26b0c6f27c7db93172f288",
-  "contentHash": "a37f48a1633e503f3058b104f2b04e8c73b388488ed274d508da9dac227fbc5d",
-  "generatedAt": "2026-08-14T02:48:14Z",
+  "catalogCommit": "604c724eb9f1bca5150af1c3aff62767b7820fa1",
+  "contentHash": "ce2ca5ac5a82feb858842e208db6129fc31d1768c18dd0bb8082f0d824854891",
+  "generatedAt": "2026-08-14T05:58:12Z",
   "locales": [
     "ko",
     "en",
@@ -636,9 +636,9 @@
       "bytes": 2170,
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
-    "EN-Vehicle-Speed-Camera-Virtual-Distance-Factor(6).md": {
-      "bytes": 1624,
-      "hash": "84b9c7c31b8ffb06167b04820afdaa47b668d112f5ab6d488d2fb099a1865cda"
+    "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
+      "bytes": 1677,
+      "hash": "b9d94a37e41baa098c3cdb8779383c30b50c21e8da262fddf6643361f3c9ee07"
     },
     "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md": {
       "bytes": 1872,
@@ -1240,9 +1240,9 @@
       "bytes": 1900,
       "hash": "7b69474406726da42b8790aacf9da19609f0db81d536784f90df7b6e6f0ba0a6"
     },
-    "KO-차량-과속카메라-가상거리-배수(6).md": {
-      "bytes": 1658,
-      "hash": "a8cce9a1ea3ac5bbce53da4917dd12160c533db3a8b55bf052938a74f22cac96"
+    "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
+      "bytes": 1707,
+      "hash": "4626ba58276ea15b3b3d972e6d06304123acbcf8834827e30ae829bc5c68e862"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 1966,
@@ -1401,8 +1401,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84212,
-      "hash": "653fec8c77ac64a695c3ba81ab03b314da412b381b687af992e5e1bbc16ddc2c"
+      "bytes": 84244,
+      "hash": "b03cfeea62d2e10f4881310818d7dbc9aa50aead7d865a3db4e824c3fee89e70"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -2004,9 +2004,9 @@
       "bytes": 1832,
       "hash": "4c156ecaf4f9aa320bf26993df04ff45e255b949fc510889eb7f74c9a5c4a804"
     },
-    "ZH-车辆测速摄像头虚拟距离倍数(6).md": {
-      "bytes": 1600,
-      "hash": "b80f6a837445f79f5470f71f676c00475790db9baee00ae6541487a02fdd0363"
+    "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md": {
+      "bytes": 1673,
+      "hash": "e87213c036d4699ae841a89de04df287dcda122dd75ce216d39136518a1d8fcb"
     },
     "ZH-车道偏移左右修正(0).md": {
       "bytes": 1177,
@@ -6432,30 +6432,30 @@
       "reviewStatus": "needs_review",
       "semanticHash": "cd3d756ab59ef65e998f3d9e6872744dbf40126e1021f7062926763fac41997d"
     },
-    "VehicleSpeedCameraDistanceFactor": {
+    "VehicleSpeedCameraDistanceTime": {
       "group": "SPEED_CAMERA",
       "locales": {
         "en": {
-          "anchor": "VehicleSpeedCameraDistanceFactor",
-          "factsHash": "bbb2443b6a04c9c5a804cf04278d690a418de4f156c5008f3884e5d1a6db183e",
-          "page": "EN-Vehicle-Speed-Camera-Virtual-Distance-Factor(6).md",
+          "anchor": "VehicleSpeedCameraDistanceTime",
+          "factsHash": "dd77f926700429fc4a90b246f195810aa0758d32a3cc216bff8394d97b1b57d2",
+          "page": "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
-          "anchor": "VehicleSpeedCameraDistanceFactor",
-          "factsHash": "9a048f31cd6cd8ba02e5102aaadfc9ece6bd7795bd6e0be4cce8e41ce16aeb57",
-          "page": "KO-차량-과속카메라-가상거리-배수(6).md",
+          "anchor": "VehicleSpeedCameraDistanceTime",
+          "factsHash": "e125a06892fc50ef47c38f7a9f744c2b11ef0c4c3245e2729a7946a320c4711c",
+          "page": "KO-차량-과속카메라-가상거리-시간(6.0초).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
-          "anchor": "VehicleSpeedCameraDistanceFactor",
-          "factsHash": "186e3573973670c1a348133ed69a7464640cda9a157937aff86a10746faf27f1",
-          "page": "ZH-车辆测速摄像头虚拟距离倍数(6).md",
+          "anchor": "VehicleSpeedCameraDistanceTime",
+          "factsHash": "9efdd7c57e1cba503c5e5ad045251d5b8bd177c4077e167172cbff366e32849b",
+          "page": "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "cd5de85167a777b7ddd6fdd92c3c3a1be40f81b5b74a4de2fbf0c18d7c78e8e6"
+      "semanticHash": "6d25fef66a5d786f4697f112cab4f722e4f23b477903196b47011b5f83c14889"
     }
   }
 }
