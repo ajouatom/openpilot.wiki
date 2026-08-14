@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "9c7cc7ff0e4d4a88ebafad61bdb23851ec55326c",
-  "contentHash": "e053ef2e929e1c0a0c08ebc9e4953e98fdc5c2cd6b0fecb247dae0c4476ee5dd",
-  "generatedAt": "2026-08-10T08:19:41Z",
+  "catalogCommit": "412300b2bfb7360baa26b0c6f27c7db93172f288",
+  "contentHash": "a37f48a1633e503f3058b104f2b04e8c73b388488ed274d508da9dac227fbc5d",
+  "generatedAt": "2026-08-14T02:48:14Z",
   "locales": [
     "ko",
     "en",
@@ -636,6 +636,14 @@
       "bytes": 2170,
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
+    "EN-Vehicle-Speed-Camera-Virtual-Distance-Factor(6).md": {
+      "bytes": 1624,
+      "hash": "84b9c7c31b8ffb06167b04820afdaa47b668d112f5ab6d488d2fb099a1865cda"
+    },
+    "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md": {
+      "bytes": 1872,
+      "hash": "64e1b5990bc53596bc294779a53665b2c38dca611356d67918aee7c289f1becc"
+    },
     "EN-YouTube-Live.md": {
       "bytes": 1919,
       "hash": "7284c2c83acfd178db8495889675ff7f5fdc354acb699bc73c0c79151634a318"
@@ -1232,6 +1240,14 @@
       "bytes": 1900,
       "hash": "7b69474406726da42b8790aacf9da19609f0db81d536784f90df7b6e6f0ba0a6"
     },
+    "KO-차량-과속카메라-가상거리-배수(6).md": {
+      "bytes": 1658,
+      "hash": "a8cce9a1ea3ac5bbce53da4917dd12160c533db3a8b55bf052938a74f22cac96"
+    },
+    "KO-차량-수신-과속카메라-감속(항상-적용).md": {
+      "bytes": 1966,
+      "hash": "602a5ebdc2d86af5990fe47c1382c8fde63076d992e5854606f6272a6f96fc34"
+    },
     "KO-차선변경-BSD.md": {
       "bytes": 1804,
       "hash": "5a01d23aca51fb7211782afa569dec7a2e38795117f6506fa436e7c9c047e819"
@@ -1385,8 +1401,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 82725,
-      "hash": "49049915f9cfe2f2963032e60e2138bccaff7311116b60ba03659f656f4c54f1"
+      "bytes": 84212,
+      "hash": "653fec8c77ac64a695c3ba81ab03b314da412b381b687af992e5e1bbc16ddc2c"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1984,6 +2000,14 @@
       "bytes": 1157,
       "hash": "071d52b54983c885b30b295ee903292e6c6c9fd7371189a2001b2e969326540a"
     },
+    "ZH-车辆接收测速摄像头减速(始终应用).md": {
+      "bytes": 1832,
+      "hash": "4c156ecaf4f9aa320bf26993df04ff45e255b949fc510889eb7f74c9a5c4a804"
+    },
+    "ZH-车辆测速摄像头虚拟距离倍数(6).md": {
+      "bytes": 1600,
+      "hash": "b80f6a837445f79f5470f71f676c00475790db9baee00ae6541487a02fdd0363"
+    },
     "ZH-车道偏移左右修正(0).md": {
       "bytes": 1177,
       "hash": "8f9e226ffffd1aec6d88d1cd0b7cf2f5a715978cdbbfa8bfa163bf261a008858"
@@ -2079,7 +2103,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 171
+    "needs_review": 173
   },
   "schemaVersion": 1,
   "settings": {
@@ -6382,6 +6406,56 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90"
+    },
+    "VehicleSpeedCameraControlMode": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleSpeedCameraControlMode",
+          "factsHash": "fc042e1741262c3780bf200759debec7ea3b7fc30acf1dafa9f714853ad0994c",
+          "page": "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleSpeedCameraControlMode",
+          "factsHash": "59dd8a15c21f63b29b295f4615e057d7405bcb1b99be2cbba3411b3968f96dc5",
+          "page": "KO-차량-수신-과속카메라-감속(항상-적용).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleSpeedCameraControlMode",
+          "factsHash": "43d0e17f913db46da91d477a55d4ab16e10e98cdcd5b8bded7754c2e27bf2f59",
+          "page": "ZH-车辆接收测速摄像头减速(始终应用).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "cd3d756ab59ef65e998f3d9e6872744dbf40126e1021f7062926763fac41997d"
+    },
+    "VehicleSpeedCameraDistanceFactor": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleSpeedCameraDistanceFactor",
+          "factsHash": "bbb2443b6a04c9c5a804cf04278d690a418de4f156c5008f3884e5d1a6db183e",
+          "page": "EN-Vehicle-Speed-Camera-Virtual-Distance-Factor(6).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleSpeedCameraDistanceFactor",
+          "factsHash": "9a048f31cd6cd8ba02e5102aaadfc9ece6bd7795bd6e0be4cce8e41ce16aeb57",
+          "page": "KO-차량-과속카메라-가상거리-배수(6).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleSpeedCameraDistanceFactor",
+          "factsHash": "186e3573973670c1a348133ed69a7464640cda9a157937aff86a10746faf27f1",
+          "page": "ZH-车辆测速摄像头虚拟距离倍数(6).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "cd5de85167a777b7ddd6fdd92c3c3a1be40f81b5b74a4de2fbf0c18d7c78e8e6"
     }
   }
 }
