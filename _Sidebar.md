@@ -48,8 +48,6 @@
             - [[SteerActuatorDelay(30)|KO-SteerActuatorDelay(30)]]
             - [[LatSmoothSec(13)x0.01|KO-LatSmoothSec(13)x0.01]]
             - [[자동조향일시중지각도(300)|KO-자동조향일시중지각도(300)]]
-            - [[수동조향해제대기시간(20)|KO-수동조향해제대기시간(20)]]
-            - [[수동조향복구시간(0)|KO-수동조향복구시간(0)]]
             - [[CustomSteerRatiox0.1(0)|KO-CustomSteerRatiox0.1(0)]]
             - [[CustomSteerRatioRatex0.01(100)|KO-CustomSteerRatioRatex0.01(100)]]
           - 차로 변경 (자동 턴)
