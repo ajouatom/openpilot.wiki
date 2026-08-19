@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraDistanceTime`
 
-차량이 과속카메라 거리 없이 단속속도만 보낼 때 가상 감속거리를 만듭니다. 저장값은 0.1초 단위이며 60은 6.0초, 62는 6.2초입니다. 가상거리(m) = 단속속도(km/h) × 설정시간(초)으로 계산하므로 50 km/h에서 62는 310 m입니다. 변경값은 주행 중 약 1초 이내에 적용됩니다.
+차량이 과속카메라 거리 없이 단속속도만 보낼 때 가상 감속거리를 만듭니다. 저장값은 0.1초 단위이며 60은 6.0초, 62는 6.2초입니다. 가상거리(m) = 단속속도(km/h) × 설정시간(초)으로 계산하므로 50 km/h에서 62는 310 m입니다. 설정값이 작을수록 가상거리가 짧아져 감속을 더 일찍 또는 더 강하게 시작할 수 있습니다. 변경값은 주행 중 약 1초 이내에 적용됩니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:AUTO:SOURCE facts="e125a06892fc50ef47c38f7a9f744c2b11ef0c4c3245e2729a7946a320c4711c" semantic="6d25fef66a5d786f4697f112cab4f722e4f23b477903196b47011b5f83c14889" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0b73cb68411ef22d41142152375473845f16594807fe4dd5ae2b80cbe4cd1e67" semantic="b37b9b22e557b8f095cf5fee3875831c94a0b723ea57c692a246699b9497ab1d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `60`

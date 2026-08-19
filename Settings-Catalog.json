@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "47059f9ba2aadd072035f979f5fa4646c01d8495",
-  "contentHash": "5d782bc6e6b30a650e14dc2f518f73569a8c44c4eb8cc801a0c241ef74c11b91",
-  "generatedAt": "2026-08-17T05:02:46Z",
+  "catalogCommit": "c5ff95a59ecfde3e09444c0b934241d436cbfd26",
+  "contentHash": "b6e1a5566987379b54c254198359f02caafaa4b9ceffb98adb3b15e032cb48a1",
+  "generatedAt": "2026-08-19T07:58:25Z",
   "locales": [
     "ko",
     "en",
@@ -637,8 +637,8 @@
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
     "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
-      "bytes": 1677,
-      "hash": "b9d94a37e41baa098c3cdb8779383c30b50c21e8da262fddf6643361f3c9ee07"
+      "bytes": 1776,
+      "hash": "5dd76a46be28afb8d4f05d01a43ee3c21ea254d9a1120b001492763e47793db2"
     },
     "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md": {
       "bytes": 1872,
@@ -1241,8 +1241,8 @@
       "hash": "7b69474406726da42b8790aacf9da19609f0db81d536784f90df7b6e6f0ba0a6"
     },
     "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
-      "bytes": 1707,
-      "hash": "4626ba58276ea15b3b3d972e6d06304123acbcf8834827e30ae829bc5c68e862"
+      "bytes": 1829,
+      "hash": "900b57b159a68b8805195ecf1444fb61cbeeda1abbf589c09c2beffecb9ca925"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 1966,
@@ -2005,8 +2005,8 @@
       "hash": "4c156ecaf4f9aa320bf26993df04ff45e255b949fc510889eb7f74c9a5c4a804"
     },
     "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md": {
-      "bytes": 1673,
-      "hash": "e87213c036d4699ae841a89de04df287dcda122dd75ce216d39136518a1d8fcb"
+      "bytes": 1760,
+      "hash": "f53d8d9e96fdf46b40740eb976cf2d06fbc6a9707e15d7eda93a37a538b82700"
     },
     "ZH-车道偏移左右修正(0).md": {
       "bytes": 1177,
@@ -6437,25 +6437,25 @@
       "locales": {
         "en": {
           "anchor": "VehicleSpeedCameraDistanceTime",
-          "factsHash": "dd77f926700429fc4a90b246f195810aa0758d32a3cc216bff8394d97b1b57d2",
+          "factsHash": "4d13117a7a7ee79120d37733a43423096339a3dbdeb494e240913225c215c725",
           "page": "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleSpeedCameraDistanceTime",
-          "factsHash": "e125a06892fc50ef47c38f7a9f744c2b11ef0c4c3245e2729a7946a320c4711c",
+          "factsHash": "0b73cb68411ef22d41142152375473845f16594807fe4dd5ae2b80cbe4cd1e67",
           "page": "KO-차량-과속카메라-가상거리-시간(6.0초).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleSpeedCameraDistanceTime",
-          "factsHash": "9efdd7c57e1cba503c5e5ad045251d5b8bd177c4077e167172cbff366e32849b",
+          "factsHash": "3fee6f8aae93d673c74f09847c91e3a2bf31a00a82f508f08f10e606cb98c7c5",
           "page": "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "6d25fef66a5d786f4697f112cab4f722e4f23b477903196b47011b5f83c14889"
+      "semanticHash": "b37b9b22e557b8f095cf5fee3875831c94a0b723ea57c692a246699b9497ab1d"
     }
   }
 }

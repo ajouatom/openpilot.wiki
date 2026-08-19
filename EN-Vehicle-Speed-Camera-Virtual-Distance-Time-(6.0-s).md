@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraDistanceTime`
 
-Creates a virtual deceleration distance when the vehicle sends only a speed-camera enforcement speed without distance. The stored value uses 0.1-second units: 60 means 6.0 s and 62 means 6.2 s. Virtual distance (m) = enforcement speed (km/h) × configured time (s), so 62 produces 310 m at 50 km/h. Changes take effect within about one second while driving.
+Creates a virtual deceleration distance when the vehicle sends only a speed-camera enforcement speed without distance. The stored value uses 0.1-second units: 60 means 6.0 s and 62 means 6.2 s. Virtual distance (m) = enforcement speed (km/h) × configured time (s), so 62 produces 310 m at 50 km/h. A smaller value shortens the virtual distance, so deceleration may begin earlier or more strongly. Changes take effect within about one second while driving.
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:AUTO:SOURCE facts="dd77f926700429fc4a90b246f195810aa0758d32a3cc216bff8394d97b1b57d2" semantic="6d25fef66a5d786f4697f112cab4f722e4f23b477903196b47011b5f83c14889" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4d13117a7a7ee79120d37733a43423096339a3dbdeb494e240913225c215c725" semantic="b37b9b22e557b8f095cf5fee3875831c94a0b723ea57c692a246699b9497ab1d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `60`
