@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "c5ff95a59ecfde3e09444c0b934241d436cbfd26",
-  "contentHash": "b6e1a5566987379b54c254198359f02caafaa4b9ceffb98adb3b15e032cb48a1",
-  "generatedAt": "2026-08-19T07:58:25Z",
+  "catalogCommit": "b5f5aa5125999090b9779ff0532e26e9d25a1c39",
+  "contentHash": "e22368cdf1176c7962fbbb7eacc0c94895453db8793aea8b33e547ed41aa162a",
+  "generatedAt": "2026-08-22T01:39:52Z",
   "locales": [
     "ko",
     "en",
@@ -373,20 +373,20 @@
       "hash": "9cf6bca1b6fdcadea633303a6cf774b3389bb19dee6a331d1f2ca24a5e3f100a"
     },
     "EN-LaneChange-BSD.md": {
-      "bytes": 1741,
-      "hash": "f6fb619c35dd2c250957010faaab117379316d7452838725f45ad8434a54b908"
+      "bytes": 2022,
+      "hash": "dc71eafea3e822f8181dcc69bf04818868225022e1f9c4da6661af3973488010"
     },
     "EN-LaneChange-LineCheck.md": {
-      "bytes": 1753,
-      "hash": "6d85f4307d0faff8e5a7b2e53199b5bf60a46db5567a2b9fd5489c4bcb191f51"
+      "bytes": 2080,
+      "hash": "c7d9c26e83c7232429fa6177b08bfb58b307c91b47a1aea1aca99febff96157a"
     },
     "EN-LaneChange-delayx0.1s(0).md": {
-      "bytes": 1790,
-      "hash": "8bbc2e562b3cd0d094cfc912f5b33352972f5da39dbb7a6bdfe03ccf25661e40"
+      "bytes": 2097,
+      "hash": "e494cac8c8486e0bb5e91b0210fc50c3b58c192652a51ab66e83b3c3f113005f"
     },
     "EN-LaneChange-use-steering-torque.md": {
-      "bytes": 1814,
-      "hash": "b46beede4daaa58857daa506e9589a3cf5901a7bc4856a653a04c6b219c8e733"
+      "bytes": 2092,
+      "hash": "bc6d73d2dbe0489aac3745e4bc9581e9a050619daf3cc438aacd14fd9f2ecef0"
     },
     "EN-LaneLine-AdjustLaneOffset-(0)cm.md": {
       "bytes": 2129,
@@ -1249,20 +1249,20 @@
       "hash": "602a5ebdc2d86af5990fe47c1382c8fde63076d992e5854606f6272a6f96fc34"
     },
     "KO-차선변경-BSD.md": {
-      "bytes": 1804,
-      "hash": "5a01d23aca51fb7211782afa569dec7a2e38795117f6506fa436e7c9c047e819"
+      "bytes": 2071,
+      "hash": "b43fe0c4f355d8f176bc318d4601c9fa8195cafff0eac0207a934eee058fcacf"
     },
     "KO-차선변경-조향토크-사용.md": {
-      "bytes": 1896,
-      "hash": "ffefc1c1080349be54d1c30c97b856705d268eca3bcd28835307af29b88705ed"
+      "bytes": 2130,
+      "hash": "5eb4347119bc1c8a3d78623d534544f77b469b9a6aefc420ae1dc3ab9ee31992"
     },
     "KO-차선변경-지연시간x0.1s(0).md": {
-      "bytes": 1916,
-      "hash": "25c247ebfb330874f5c7072ca7a616e9542874cd690b35c505920255810e6d37"
+      "bytes": 2206,
+      "hash": "98d725a71fb69a2061a96dbef2077e332e6ec8a1f9d5de445b37dca346a63a73"
     },
     "KO-차선변경-차선판단.md": {
-      "bytes": 1863,
-      "hash": "0c2cb9ce0fb2fadd37327d2bf4fa6cb7dc91aa82a62c02096d97de93eabd8318"
+      "bytes": 2193,
+      "hash": "322421a97c480ee92d7b667a242032d11423d66f1f54ff1fb45f7f5ab782f0ec"
     },
     "KO-차선정보.md": {
       "bytes": 1651,
