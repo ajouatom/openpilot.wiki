@@ -27,7 +27,7 @@ Changes lanes after the set time once the turn signal is activated
 <!-- CARROT:AUTO:END LaneChangeDelay -->
 
 <!-- CARROT:MANUAL:BEGIN LaneChangeDelay -->
-<!-- CARROT:REVIEW reviewed-for="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" reviewed-at="2026-08-22T10:36:15+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -42,6 +42,12 @@ Changes lanes after the set time once the turn signal is activated.
 
 Test where lane markings are clear and nearby traffic is absent, checking the wait, lane validation, and completion timing after signaling.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+This setting changes the wait before entry, not the speed of a lane change already in progress. See [Understanding Lane Changes](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/lane-change.md).
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LaneChangeDelay -->
 
 <!-- CARROT:SETTING:END LaneChangeDelay -->

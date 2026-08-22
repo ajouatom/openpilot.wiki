@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LaneChangeDelay -->
 
 <!-- CARROT:MANUAL:BEGIN LaneChangeDelay -->
-<!-- CARROT:REVIEW reviewed-for="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" reviewed-at="2026-08-22T10:36:15+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -42,6 +42,12 @@
 
 차선이 명확하고 주변 차량이 없는 구간에서 방향지시등 작동 후 대기·차선 확인·완료 시점을 확인합니다.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+이 설정이 바꾸는 것은 진입 전 대기시간이며 진행 중 차로 변경 속도가 아닙니다. 자세한 내용은 [[차로 변경 이해하기|Guide-Lane-Change]]를 참고하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LaneChangeDelay -->
 
 <!-- CARROT:SETTING:END LaneChangeDelay -->

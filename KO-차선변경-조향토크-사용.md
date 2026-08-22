@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LaneChangeNeedTorque -->
 
 <!-- CARROT:MANUAL:BEGIN LaneChangeNeedTorque -->
-<!-- CARROT:REVIEW reviewed-for="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" reviewed-at="2026-08-22T10:36:15+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -43,6 +43,12 @@
 
 차선이 명확하고 주변 차량이 없는 구간에서 방향지시등 작동 후 대기·차선 확인·완료 시점을 확인합니다.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+차로 변경 경로를 누가 결정하는지와 안전 확인 책임은 [[차로 변경 이해하기|Guide-Lane-Change]]를 참고하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LaneChangeNeedTorque -->
 
 <!-- CARROT:SETTING:END LaneChangeNeedTorque -->

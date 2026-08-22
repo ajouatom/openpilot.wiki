@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LaneChangeBsd -->
 
 <!-- CARROT:MANUAL:BEGIN LaneChangeBsd -->
-<!-- CARROT:REVIEW reviewed-for="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" reviewed-at="2026-08-22T10:36:15+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -43,6 +43,12 @@
 
 차선이 명확하고 주변 차량이 없는 구간에서 방향지시등 작동 후 대기·차선 확인·완료 시점을 확인합니다.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+BSD는 운전자의 사각지대와 뒤차 안전 확인을 대신하지 않습니다. 자세한 내용은 [[차로 변경 이해하기|Guide-Lane-Change]]를 참고하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LaneChangeBsd -->
 
 <!-- CARROT:SETTING:END LaneChangeBsd -->

@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LaneChangeNeedTorque -->
 
 <!-- CARROT:MANUAL:BEGIN LaneChangeNeedTorque -->
-<!-- CARROT:REVIEW reviewed-for="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" reviewed-at="2026-08-22T10:36:15+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -43,6 +43,12 @@ The selected value changes behavior as follows.
 
 Test where lane markings are clear and nearby traffic is absent, checking the wait, lane validation, and completion timing after signaling.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+See [Understanding Lane Changes](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/lane-change.md) for who determines the path and the driver's safety responsibility.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LaneChangeNeedTorque -->
 
 <!-- CARROT:SETTING:END LaneChangeNeedTorque -->

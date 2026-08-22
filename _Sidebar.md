@@ -242,6 +242,7 @@
     - [속도·감속 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/speed-deceleration.md)
     - [크루즈·차간 상세](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
     - [레이더트랙·코너레이더](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/radar.md)
+    - [[차로 변경 이해하기|Guide-Lane-Change]]
   - [[Carrot Web|Guide-Carrot-Web]]
     - [[대시캠 분석 로그 전송|Guide-Dashcam-Log-Sharing]]
   - [[튜닝 입문|Guide-Tuning]]

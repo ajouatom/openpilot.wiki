@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LaneLineCheck -->
 
 <!-- CARROT:MANUAL:BEGIN LaneLineCheck -->
-<!-- CARROT:REVIEW reviewed-for="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" reviewed-at="2026-08-22T10:36:15+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -43,6 +43,12 @@ The selected value changes behavior as follows.
 
 Test where lane markings are clear and nearby traffic is absent, checking the wait, lane validation, and completion timing after signaling.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+The camera or vehicle can misclassify markings, and a solid-line override does not make the crossing safe or legal. See [Understanding Lane Changes](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/lane-change.md).
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LaneLineCheck -->
 
 <!-- CARROT:SETTING:END LaneLineCheck -->

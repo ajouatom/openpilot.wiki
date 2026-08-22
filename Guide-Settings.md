@@ -11,5 +11,6 @@
 - [속도·감속](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/speed-deceleration.md) · [English](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/speed-deceleration.md)
 - [크루즈·차간](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md) · [English](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
 - [레이더트랙·코너레이더](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/radar.md) · [English](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/radar.md)
+- [[차로 변경 이해하기|Guide-Lane-Change]] · [English](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/lane-change.md)
 
 현재 사용자 설정은 **Carrot Web**을 기준으로 하며, 당근맨(CarrotMan)과 CarrotLink는 지원하지 않습니다.
