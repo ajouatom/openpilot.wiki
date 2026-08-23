@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b5f5aa5125999090b9779ff0532e26e9d25a1c39",
-  "contentHash": "e22368cdf1176c7962fbbb7eacc0c94895453db8793aea8b33e547ed41aa162a",
-  "generatedAt": "2026-08-22T01:39:52Z",
+  "catalogCommit": "a4c97f28c58ceef1722ed04eff191c9c5f44b800",
+  "contentHash": "1056572bf7a505adaa9c6930286466f49e4730d1140e18630cd64c18749891b5",
+  "generatedAt": "2026-08-23T01:54:39Z",
   "locales": [
     "ko",
     "en",
@@ -57,8 +57,8 @@
       "hash": "d4efe54f95872f65c8b8b69dd8ad14ecb22a6b3b2479f5519df8b1f11a73b8ed"
     },
     "EN-Always-Lateral.md": {
-      "bytes": 2322,
-      "hash": "10ccb0704f4bc925e32bc66861e127fd8c8466ad1960343e45c175eecd83af56"
+      "bytes": 2548,
+      "hash": "256c5cca351c662efe1091f5abedd3f204bf79ba61a6a6754f659fe3d0fcc042"
     },
     "EN-Auto-Cruise-Accelerator-Tap-Start-Speed.md": {
       "bytes": 1902,
@@ -69,12 +69,12 @@
       "hash": "61989ad69ad644056632b4149a860b9e9930417878b5b38637429dd813780820"
     },
     "EN-Auto-Cruise-control(HKG-only).md": {
-      "bytes": 1894,
-      "hash": "3ce61761ba3832b032af48de624e3309e966f10b65e44223c833c846da36bd31"
+      "bytes": 2852,
+      "hash": "be146864d1a76c12968b51e717aaee675f773db3fda199fb63ba171ce4debc2b"
     },
     "EN-Auto-Engage-on-onroad.md": {
-      "bytes": 1999,
-      "hash": "64531116bbdb9b7a4f654b1b4b7fd4f6e6b31683f9c1de9bff0f61e6383cd4d1"
+      "bytes": 2494,
+      "hash": "50a7ddb692474379d8dd5a52558f20dab869654509fa52f7cd9ce7ecc62b755f"
     },
     "EN-Auto-update-Cruise-speed.md": {
       "bytes": 1799,
@@ -1097,8 +1097,8 @@
       "hash": "3d1ae419798959b73fdafc072d49cc3b87e738b8631ba6ba2058833d89f9c80e"
     },
     "KO-상시-조향.md": {
-      "bytes": 2427,
-      "hash": "7c9364b092159a5daa03aea1d9fd8b658c0eca9c031f51ee193c721e883f90da"
+      "bytes": 2778,
+      "hash": "ed8e1a7322f46e7e1f8d6793d3e1fe5cea8d41a9ad016e76ad160a6cecdfe84c"
     },
     "KO-소프트웨어메뉴활성화.md": {
       "bytes": 2078,
@@ -1121,16 +1121,16 @@
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
     },
     "KO-오토인게이지.md": {
-      "bytes": 2131,
-      "hash": "03a268f6223837492861997c2754eb748e4214df9fd56f99f6447739d4e7038e"
+      "bytes": 2667,
+      "hash": "b10423ab7d019fc37d8adafc68858a5a2a35b634a8db03c1b69f2fd3c56eb14e"
     },
     "KO-오토크루즈-엑셀톡-시작속도.md": {
       "bytes": 1990,
       "hash": "0e71fa5c858b5d584165824b6a4aa5749427def59cbf443b92df034ba5095f04"
     },
     "KO-오토크루즈제어(HKG-only).md": {
-      "bytes": 2093,
-      "hash": "207e0b471c6643dd4e996159320df274a9bc80f0e3d565a2f647a988a4e691dd"
+      "bytes": 3163,
+      "hash": "fd752ebadc8f7599994cbf6a384c74988bb9a0f5ef4a08005224d5150f6de949"
     },
     "KO-외부-HUD-CPU-코어-지정(0).md": {
       "bytes": 2060,
