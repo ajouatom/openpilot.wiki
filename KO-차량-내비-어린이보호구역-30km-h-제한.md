@@ -1,0 +1,32 @@
+<!-- CARROT:GENERATED schema="1" locale="ko" group="SPEED_CAMERA" param="VehicleNaviSchoolZoneControl" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# 차량 내비 어린이보호구역 30km/h 제한
+
+**메뉴:** 주행 제어 \> 속도·감속 \> 과속카메라
+
+---
+
+<!-- CARROT:SETTING:BEGIN VehicleNaviSchoolZoneControl -->
+<a id="VehicleNaviSchoolZoneControl"></a>
+
+## 차량 내비 어린이보호구역 30km/h 제한
+
+`VehicleNaviSchoolZoneControl`
+
+차량 순정 내비 CAN에서 확인된 30km/h 제한구역 진입 신호를 받으면 제한구역을 벗어날 때까지 목표 속도를 30km/h 이하로 제한합니다. 일반 30km/h 제한구역에도 적용될 수 있는 실험 기능입니다.
+
+<!-- CARROT:AUTO:BEGIN VehicleNaviSchoolZoneControl -->
+<!-- CARROT:AUTO:SOURCE facts="a7f44618452e27ef832fc584b0429ecfaef68547712e18c8d161b118239719e3" semantic="6d1a5ffa447a2ddc8a2bd92e4fe5fa5c6d306ab32b30b0b451bf8ca55e7e6dd8" review="needs_review" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **종류:** 토글
+- **기본값:** `0`
+- **범위:** `0` ~ `1`
+- **메뉴:** 주행 제어 \> 속도·감속 \> 과속카메라
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END VehicleNaviSchoolZoneControl -->
+
+<!-- CARROT:MANUAL:BEGIN VehicleNaviSchoolZoneControl -->
+<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:MANUAL:END VehicleNaviSchoolZoneControl -->
+
+<!-- CARROT:SETTING:END VehicleNaviSchoolZoneControl -->

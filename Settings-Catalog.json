@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "f79e649b7056fafaa8dee12b3c5c14679fd89ead",
-  "contentHash": "cca62d955855b677d733d9e7145f9344e38fd1bf5f17a505628c74db92266c36",
-  "generatedAt": "2026-08-23T08:12:55Z",
+  "catalogCommit": "9a0636aedac80b7238c6580dc727d2b947d97afd",
+  "contentHash": "d3e3ce26a3bdf419b038a8e62b68c2792c17548c65bbfe886fcea05fa38fa65d",
+  "generatedAt": "2026-08-23T08:32:36Z",
   "locales": [
     "ko",
     "en",
@@ -583,6 +583,10 @@
     "EN-SteerActuatorDelay(30).md": {
       "bytes": 2057,
       "hash": "a90bab5bf8094cd9f2f79735187fd4c06bb306fbacde914938c8f042cdfd867b"
+    },
+    "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
+      "bytes": 1443,
+      "hash": "891fd707f554107f11e443a8415dfaa2508fb355dc3bcdeadb4a194a22eb91d2"
     },
     "EN-StopDistance(600)cm.md": {
       "bytes": 2237,
@@ -1252,6 +1256,10 @@
       "bytes": 1515,
       "hash": "40666ed43a4aca28792ba99f38ab81ee8598229536231c8a27edc8127355a344"
     },
+    "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
+      "bytes": 1561,
+      "hash": "e78774a7cd195529465dccc16a1e7f9e64bcfdd1a5b908b74863a4d133512cd4"
+    },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 1966,
       "hash": "602a5ebdc2d86af5990fe47c1382c8fde63076d992e5854606f6272a6f96fc34"
@@ -1409,8 +1417,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84909,
-      "hash": "52dc90d472560c3ba0fed513cd7e532195ed81ffbc711aa2637a3a4190358604"
+      "bytes": 85533,
+      "hash": "cc750aba57620ccfd4d569afe295a6ed737a08aed55287777813e359e5eaf403"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1575,6 +1583,10 @@
     "ZH-动态跟车时间.md": {
       "bytes": 1169,
       "hash": "61dcf9751e9813a819fbe9f040a435fd22ffc2742461734774d8f29704361adf"
+    },
+    "ZH-原车导航-30-km-h-区域限速.md": {
+      "bytes": 1483,
+      "hash": "1633deea01edf8754b40445be32721950314fdfc8f37960deea236cb9495483b"
     },
     "ZH-取消按钮模式(0).md": {
       "bytes": 1171,
@@ -2115,7 +2127,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 174
+    "needs_review": 175
   },
   "schemaVersion": 1,
   "settings": {
@@ -6443,6 +6455,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "2de01606d67ad7580eea9ae4e792ce89e8a28481fc5df578a4aa5974281f64c0"
+    },
+    "VehicleNaviSchoolZoneControl": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviSchoolZoneControl",
+          "factsHash": "38fb7e0182943730bb9c2e4321c36d2ef36ab78c2c05413fea9918e0622d4887",
+          "page": "EN-Stock-Navigation-30-km-h-Zone-Limit.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviSchoolZoneControl",
+          "factsHash": "a7f44618452e27ef832fc584b0429ecfaef68547712e18c8d161b118239719e3",
+          "page": "KO-차량-내비-어린이보호구역-30km-h-제한.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviSchoolZoneControl",
+          "factsHash": "1a06927cd71dc4f9200fdc0c5be2084c64897d00a27de33b7d2ed4e276433b14",
+          "page": "ZH-原车导航-30-km-h-区域限速.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "6d1a5ffa447a2ddc8a2bd92e4fe5fa5c6d306ab32b30b0b451bf8ca55e7e6dd8"
     },
     "VehicleSpeedCameraControlMode": {
       "group": "SPEED_CAMERA",
