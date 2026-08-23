@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a4c97f28c58ceef1722ed04eff191c9c5f44b800",
-  "contentHash": "1056572bf7a505adaa9c6930286466f49e4730d1140e18630cd64c18749891b5",
-  "generatedAt": "2026-08-23T01:54:39Z",
+  "catalogCommit": "f79e649b7056fafaa8dee12b3c5c14679fd89ead",
+  "contentHash": "cca62d955855b677d733d9e7145f9344e38fd1bf5f17a505628c74db92266c36",
+  "generatedAt": "2026-08-23T08:12:55Z",
   "locales": [
     "ko",
     "en",
@@ -636,6 +636,10 @@
       "bytes": 2170,
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
+    "EN-Vehicle-Navigation-CAN-Camera-&-Bump-Control.md": {
+      "bytes": 1426,
+      "hash": "f7fa5ece4a0610233919f9cb249c11ae91e046cf0e149d9864eadc5d936db8b2"
+    },
     "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
       "bytes": 1776,
       "hash": "5dd76a46be28afb8d4f05d01a43ee3c21ea254d9a1120b001492763e47793db2"
@@ -1244,6 +1248,10 @@
       "bytes": 1829,
       "hash": "900b57b159a68b8805195ecf1444fb61cbeeda1abbf589c09c2beffecb9ca925"
     },
+    "KO-차량-내비-CAN-카메라·방지턱-제어.md": {
+      "bytes": 1515,
+      "hash": "40666ed43a4aca28792ba99f38ab81ee8598229536231c8a27edc8127355a344"
+    },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 1966,
       "hash": "602a5ebdc2d86af5990fe47c1382c8fde63076d992e5854606f6272a6f96fc34"
@@ -1401,8 +1409,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84244,
-      "hash": "b03cfeea62d2e10f4881310818d7dbc9aa50aead7d865a3db4e824c3fee89e70"
+      "bytes": 84909,
+      "hash": "52dc90d472560c3ba0fed513cd7e532195ed81ffbc711aa2637a3a4190358604"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -2000,6 +2008,10 @@
       "bytes": 1157,
       "hash": "071d52b54983c885b30b295ee903292e6c6c9fd7371189a2001b2e969326540a"
     },
+    "ZH-车辆导航-CAN-摄像头和减速带控制.md": {
+      "bytes": 1424,
+      "hash": "1c0314ef412320e60cff17af6f8425f1afaa79d3624e4af52e9ea3950753ed43"
+    },
     "ZH-车辆接收测速摄像头减速(始终应用).md": {
       "bytes": 1832,
       "hash": "4c156ecaf4f9aa320bf26993df04ff45e255b949fc510889eb7f74c9a5c4a804"
@@ -2103,7 +2115,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 173
+    "needs_review": 174
   },
   "schemaVersion": 1,
   "settings": {
@@ -6406,6 +6418,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90"
+    },
+    "VehicleNaviCanControl": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviCanControl",
+          "factsHash": "54d426afda8807a57c4c3525063e0bb9a181beebe71da2aca0dae490d50bac2e",
+          "page": "EN-Vehicle-Navigation-CAN-Camera-&-Bump-Control.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviCanControl",
+          "factsHash": "34d7b758afa2d1cf776e5f95257c2fd85bcf38ae6e5ed51437a8a11344b5632a",
+          "page": "KO-차량-내비-CAN-카메라·방지턱-제어.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviCanControl",
+          "factsHash": "9ebc99c32df3b8491274da1395e498aa0657981ed24e97bdbadf8a8d064f88ec",
+          "page": "ZH-车辆导航-CAN-摄像头和减速带控制.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "2de01606d67ad7580eea9ae4e792ce89e8a28481fc5df578a4aa5974281f64c0"
     },
     "VehicleSpeedCameraControlMode": {
       "group": "SPEED_CAMERA",
