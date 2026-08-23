@@ -26,20 +26,20 @@ Allow lateral control even when cruise is not active. 0: OFF, 1: ON
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" reviewed-at="2026-08-23T10:46:56+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-- **On:** When lateral control is enabled in a forward-driving gear, steering can continue to follow the lane path while cruise is inactive.
+- **On:** When lateral control is enabled in a forward-driving gear, steering can continue while cruise is off or after braking disengages cruise while driving.
 - **Off:** Steering is available only while driving control is active.
 
-This setting does not affect acceleration or braking.
+This setting separates the steering and cruise activation states; it does not affect acceleration or braking.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Change this while safely parked, then confirm at the next drive start that the steering and cruise states switch as intended.
+To start with steering available while keeping cruise manual, use `AutoEngage=1`, `AlwaysLateral=1`, and `AutoCruiseControl=0`. On the next drive, check steering once with cruise off and once while pressing the brake during motion.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
@@ -47,10 +47,10 @@ Change this while safely parked, then confirm at the next drive start that the s
 
 <!-- CARROT:NOTICE level="IMPORTANT" -->
 > [!IMPORTANT]
-> This setting does not force lateral control on. If lateral control is off, enable it first with the applicable vehicle button or automatic-engagement setting.
+> This setting does not turn lateral control on by itself. Lateral control must first be enabled by `AutoEngage` or the applicable vehicle button.
 <!-- CARROT:NOTICE:END -->
 
-Steering output remains limited at standstill, below the vehicle-specific minimum steering speed, during steering faults, and while driver steering input temporarily suspends lateral control.
+Steering can stop below the vehicle-specific minimum steering speed even before the vehicle fully stops. It also remains off during steering faults, in a non-driving gear, or after a vehicle-button or cancel-button setting turns lateral control off.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AlwaysLateral -->
 

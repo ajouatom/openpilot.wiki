@@ -26,20 +26,20 @@
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" reviewed-at="2026-08-23T10:46:56+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-- **켜짐:** 전진 가능한 기어에서 조향 상태가 켜져 있으면, 크루즈가 비활성화되어도 차선 경로를 따라 조향할 수 있습니다.
+- **켜짐:** 전진 가능한 기어에서 조향 상태가 켜져 있으면, 크루즈가 꺼져 있거나 주행 중 브레이크로 크루즈가 해제되어도 조향을 계속할 수 있습니다.
 - **꺼짐:** 주행 제어가 활성 상태일 때만 조향할 수 있습니다.
 
-가속과 제동은 이 설정의 영향을 받지 않습니다.
+이 설정은 조향과 크루즈의 활성 상태를 분리할 뿐이며 가속과 제동에는 영향을 주지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-차량을 안전하게 정차한 상태에서 변경하고, 다음 주행 시작 시 조향·크루즈 상태가 의도대로 전환되는지 확인합니다.
+주행 시작부터 조향을 사용하되 크루즈는 수동으로만 켜려면 `AutoEngage=1`, `AlwaysLateral=1`, `AutoCruiseControl=0`을 사용합니다. 변경 후 다음 주행에서 크루즈가 꺼진 상태와 주행 중 브레이크를 밟은 상태의 조향 동작을 각각 확인합니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
@@ -47,10 +47,10 @@
 
 <!-- CARROT:NOTICE level="IMPORTANT" -->
 > [!IMPORTANT]
-> 이 설정은 조향 상태를 강제로 켜지 않습니다. 조향 상태가 꺼져 있으면 차량 버튼이나 자동 활성화 설정으로 먼저 켜야 합니다.
+> 이 설정만으로 조향을 켜지는 않습니다. `AutoEngage` 또는 차량 버튼으로 조향 상태가 먼저 켜져 있어야 합니다.
 <!-- CARROT:NOTICE:END -->
 
-정차·차량별 최소 조향 속도·조향 고장·운전자 조향으로 인한 일시 정지 조건에서는 조향 출력이 제한됩니다.
+완전히 정차하지 않았더라도 차량별 최소 조향 속도 이하에서는 조향이 중지될 수 있습니다. 조향 고장, 전진할 수 없는 기어, 차량 버튼이나 취소 버튼 설정으로 조향 상태가 꺼진 경우에도 조향하지 않습니다.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AlwaysLateral -->
 

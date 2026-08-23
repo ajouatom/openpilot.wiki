@@ -27,27 +27,34 @@
 <!-- CARROT:AUTO:END AutoEngage -->
 
 <!-- CARROT:MANUAL:BEGIN AutoEngage -->
-<!-- CARROT:REVIEW reviewed-for="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" reviewed-at="2026-08-23T10:46:56+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-- `0` — 주행 시작 시 조향 상태를 자동으로 켜지 않습니다.
-- `1` — 조향 상태를 켭니다.
-- `2` — 조향 상태를 켜고 크루즈 대기 상태로 시작합니다.
+이 설정은 주행을 시작할 때의 조향 상태와 크루즈 대기 상태를 정합니다. 실제 조향과 가속·제동을 즉시 시작하는 설정은 아닙니다.
+
+- `0` — 조향 상태와 크루즈 대기 상태를 자동으로 켜지 않습니다.
+- `1` — 조향 상태만 켭니다.
+- `2` — 조향 상태를 켜고, 지원되는 차량에서는 크루즈 대기 상태도 켭니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-차량을 안전하게 정차한 상태에서 변경하고, 다음 주행 시작 시 조향·크루즈 상태가 의도대로 전환되는지 확인합니다.
+차량을 안전하게 정차한 상태에서 변경하고 다음 주행에서 동작을 확인합니다.
+
+| 원하는 동작 | 함께 사용할 설정 |
+|---|---|
+| 시작부터 조향, 크루즈는 수동 사용 | `AutoEngage=1`, `AlwaysLateral=1`, `AutoCruiseControl=0` |
+| 시작부터 조향, 조건에 따라 크루즈 자동 활성화 | `AutoEngage=2`, `AlwaysLateral=1`, `AutoCruiseControl=1` |
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-<!-- CARROT:NOTICE level="NOTE" -->
-> [!NOTE]
-> 이 설정은 주행 시작 시 조향 상태의 초기값을 정합니다. 크루즈 활성화 조건과 가속·제동 제어는 별도로 판단됩니다.
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> `1` 또는 `2`를 선택해도 `AlwaysLateral=0`이면 크루즈가 비활성화된 동안에는 실제 조향이 작동하지 않습니다. 크루즈와 관계없이 조향하려면 `AlwaysLateral=1`이 함께 필요합니다.
 <!-- CARROT:NOTICE:END -->
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoEngage -->

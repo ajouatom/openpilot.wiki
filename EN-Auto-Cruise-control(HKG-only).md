@@ -27,21 +27,34 @@
 <!-- CARROT:AUTO:END AutoCruiseControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCruiseControl -->
-<!-- CARROT:REVIEW reviewed-for="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" reviewed-at="2026-08-23T10:46:56+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-- `0` — Disables automatic cruise and soft hold.
-- `1` — Enables automatic cruise and soft hold.
-- `2` — Labeled for vehicles that report a soft-hold error.
-- `3` — The current control path treats this like other positive values and permits automatic cruise.
+This setting automatically activates cruise acceleration and braking when its conditions are met. It does not directly enable lateral control or limit steering torque.
+
+- `0` — Disables automatic cruise and soft hold. Manual cruise and Always Lateral remain available.
+- `1` — Enables automatic cruise with the standard soft-hold behavior.
+- `2` — Enables automatic cruise with the soft-hold behavior intended for vehicles that report an error with the standard mode.
+- `3` — The current control path uses the same automatic-cruise and soft-hold behavior as `2`.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Change one item at a time and compare the cruise activation point and set speed under the same start, accelerator, and lead-vehicle conditions.
+Use `0` when automatic cruise is not wanted and `1` for normal automatic-cruise operation. Use `2` only when the vehicle reports a soft-hold error with `1`, then compare the activation point under the same start, accelerator, and lead-vehicle conditions.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+<!-- CARROT:NOTICE level="NOTE" -->
+> [!NOTE]
+> With `AlwaysLateral=1`, steering continues while lateral control is enabled even when automatic cruise is off. With `AlwaysLateral=0`, steering uses the same active driving state as cruise, so steering can appear to switch with automatic cruise.
+<!-- CARROT:NOTICE:END -->
+
+This setting is for Hyundai and Kia vehicles; actual availability depends on the vehicle's longitudinal-control configuration.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoCruiseControl -->
 
 <!-- CARROT:SETTING:END AutoCruiseControl -->

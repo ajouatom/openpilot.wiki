@@ -27,27 +27,34 @@
 <!-- CARROT:AUTO:END AutoEngage -->
 
 <!-- CARROT:MANUAL:BEGIN AutoEngage -->
-<!-- CARROT:REVIEW reviewed-for="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" reviewed-at="2026-08-23T10:46:56+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-- `0` — Does not automatically enable lateral control at drive start.
-- `1` — Enables lateral control.
-- `2` — Enables lateral control and starts with cruise ready.
+This setting selects the initial lateral-control and cruise-ready states at drive start. It does not immediately start steering, acceleration, or braking by itself.
+
+- `0` — Does not automatically enable lateral control or cruise standby.
+- `1` — Enables lateral control only.
+- `2` — Enables lateral control and, on supported vehicles, cruise standby.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Change this while safely parked, then confirm at the next drive start that the steering and cruise states switch as intended.
+Change this while safely parked and verify the result on the next drive.
+
+| Desired behavior | Settings to use together |
+|---|---|
+| Steering from drive start, manual cruise only | `AutoEngage=1`, `AlwaysLateral=1`, `AutoCruiseControl=0` |
+| Steering from drive start, automatic cruise when conditions allow | `AutoEngage=2`, `AlwaysLateral=1`, `AutoCruiseControl=1` |
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-<!-- CARROT:NOTICE level="NOTE" -->
-> [!NOTE]
-> This setting selects the initial lateral-control state at drive start. Cruise engagement and longitudinal control are evaluated separately.
+<!-- CARROT:NOTICE level="IMPORTANT" -->
+> [!IMPORTANT]
+> With `AlwaysLateral=0`, selecting `1` or `2` still does not provide actual steering while cruise is inactive. Use `AlwaysLateral=1` when steering must remain available independently of cruise.
 <!-- CARROT:NOTICE:END -->
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoEngage -->
