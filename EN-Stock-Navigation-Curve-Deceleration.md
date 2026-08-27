@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveControl`
 
-Use the stock-navigation CAN 0x4BA forward-curvature profile for automatic curve deceleration. Control is applied only when 0x4B9 confirms a calculated destination route, preventing deceleration for an incorrectly predicted branch. This is experimental and should only be enabled on a validated vehicle.
+Use the stock-navigation CAN 0x4BA forward-curvature profile for automatic curve deceleration. By default, control is applied only when 0x4B9 confirms a calculated destination route. This is experimental and should only be enabled on a validated vehicle.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="1adfaeaa78526dd45fd50f579339c4309d6e2a58f6f052e796811f20b50dd125" semantic="544b6b0c1b44279e7382c7467e16554556b357f329178de606b48aad1178fd7e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7dfaa24b6824442a873b848f4636ea8e715944444a7932a1718ae067e4348033" semantic="a627f0c7068330878882447d2b0c5063fa025d3104d7f6229999205b1f2c9ff3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

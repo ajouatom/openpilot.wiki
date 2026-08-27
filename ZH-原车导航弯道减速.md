@@ -16,7 +16,7 @@
 使用原车导航 CAN 的 0x4BA 前方曲率信息进行弯道自动减速。该功能仍处于实验阶段，仅建议在已验证车辆上启用。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="120971cf13d824bc70696f6c87518057abe858bedaa7ddbfb36a31c904229bab" semantic="544b6b0c1b44279e7382c7467e16554556b357f329178de606b48aad1178fd7e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b5c1546867c845030bc5ebc086f7ff1477a985d88ef277e1279fcbd39a3e259c" semantic="a627f0c7068330878882447d2b0c5063fa025d3104d7f6229999205b1f2c9ff3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
