@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "054f1a7f20c83d7130b0cb75cb6da01149d7aa8d",
-  "contentHash": "da28cd85c896a15fc6589c861595eb812ac2d8636c252ac1d706435f3351be37",
-  "generatedAt": "2026-08-27T05:10:44Z",
+  "catalogCommit": "72d44346f134769a8796a59f4aa255bbccd49386",
+  "contentHash": "e17a239facb473ff15fe5d69366123511868f72f1724d7433561ba8317a4e533",
+  "generatedAt": "2026-08-28T00:33:17Z",
   "locales": [
     "ko",
     "en",
@@ -591,6 +591,10 @@
     "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
       "bytes": 1443,
       "hash": "891fd707f554107f11e443a8415dfaa2508fb355dc3bcdeadb4a194a22eb91d2"
+    },
+    "EN-Stock-Navigation-Curve-Decel-End-(3s).md": {
+      "bytes": 1404,
+      "hash": "db0219143348dc91630a3784d726cc13f092db827267bb91d4814753bfc37c68"
     },
     "EN-Stock-Navigation-Curve-Deceleration.md": {
       "bytes": 1460,
@@ -1280,6 +1284,10 @@
       "bytes": 1499,
       "hash": "f115f2545264dfa7e6ff4fcf3bab6c2c7dce83544ef7937450460d87fabfc5a7"
     },
+    "KO-차량-내비-커브-감속완료-시간(3초).md": {
+      "bytes": 1503,
+      "hash": "94b13c7a17190be6024b15bbb81902c87ff3b64512eee6f593cac7ea7a59a062"
+    },
     "KO-차량-내비-커브-속도-비율(100-).md": {
       "bytes": 1565,
       "hash": "6980532bb67956d8a8b54f871345ca185c6a906e39d7db1d5bf0bc6c460e4cc0"
@@ -1441,8 +1449,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 87329,
-      "hash": "b1f4ec4bd5affe3a3e6a85fb405f7303698db09c4338f0eda3f78071305a88b9"
+      "bytes": 87998,
+      "hash": "faa036143f5d6a9a699adc94d5587c95434e4a7d6538696aa2265fdae0734290"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1615,6 +1623,10 @@
     "ZH-原车导航弯道减速.md": {
       "bytes": 1363,
       "hash": "b0a8f1bf5a8b8fa312bec5b1f9cc519d581adad6c05ce714051a8ed536f73f2d"
+    },
+    "ZH-原车导航弯道减速完成时间-(3秒).md": {
+      "bytes": 1385,
+      "hash": "4888995a1140e2ae1cfe843dfb8f502789d5a01e55724a688f818e1b0c91cfc5"
     },
     "ZH-原车导航弯道速度比例-(100-).md": {
       "bytes": 1449,
@@ -2163,7 +2175,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 178
+    "needs_review": 179
   },
   "schemaVersion": 1,
   "settings": {
@@ -6516,6 +6528,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "a627f0c7068330878882447d2b0c5063fa025d3104d7f6229999205b1f2c9ff3"
+    },
+    "VehicleNaviCurveCtrlEnd": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviCurveCtrlEnd",
+          "factsHash": "c3d3df253ad35a0e44abef6a289bd4263cea496c6a37f5de7331372ef96482f1",
+          "page": "EN-Stock-Navigation-Curve-Decel-End-(3s).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviCurveCtrlEnd",
+          "factsHash": "ac6a200b8c8b64fa84f2841c8b12db43a5c217eb97b1df84e53ee54bbc796efb",
+          "page": "KO-차량-내비-커브-감속완료-시간(3초).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviCurveCtrlEnd",
+          "factsHash": "8e35acdaa492bba3e0a8a4c761f17f86762d42ae999f7a71abcff083963d2423",
+          "page": "ZH-原车导航弯道减速完成时间-(3秒).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "4650a07ce3804bdf76b4ed69bafc351a812a9a1e2e1a64f1db4aa3b22e54b9db"
     },
     "VehicleNaviCurveMppControl": {
       "group": "SPEED_CURVE",

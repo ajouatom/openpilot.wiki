@@ -144,6 +144,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [차량 내비 커브 감속](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D) — `VehicleNaviCurveControl`
 - [목적지 없는 예상 경로 커브 감속](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A9%EC%A0%81%EC%A7%80-%EC%97%86%EB%8A%94-%EC%98%88%EC%83%81-%EA%B2%BD%EB%A1%9C-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D) — `VehicleNaviCurveMppControl`
 - [차량 내비 커브 속도 비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EC%86%8D%EB%8F%84-%EB%B9%84%EC%9C%A8%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [차량 내비 커브 감속완료 시간(3초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D%EC%99%84%EB%A3%8C-%EC%8B%9C%EA%B0%84%283%EC%B4%88%29) — `VehicleNaviCurveCtrlEnd`
 - [커브속도 최저속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%B5%9C%EC%A0%80%EC%86%8D%EB%8F%84%2830%29) — `AutoCurveSpeedLowerLimit`
 - [턴속도제어방법](https://github.com/ajouatom/openpilot/wiki/KO-%ED%84%B4%EC%86%8D%EB%8F%84%EC%A0%9C%EC%96%B4%EB%B0%A9%EB%B2%95) — `TurnSpeedControlMode`
 - [경로턴속도반영비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9C%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EB%B9%84%EC%9C%A8%28100-%29) — `MapTurnSpeedFactor`
@@ -482,6 +483,7 @@ Per-setting pages generated from the current settings catalog.
 - [Stock Navigation Curve Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Curve-Deceleration) — `VehicleNaviCurveControl`
 - [Curve Deceleration Without a Destination](https://github.com/ajouatom/openpilot/wiki/EN-Curve-Deceleration-Without-a-Destination) — `VehicleNaviCurveMppControl`
 - [Stock Navigation Curve Speed Factor (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Curve-Speed-Factor-%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [Stock Navigation Curve Decel End (3s)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Curve-Decel-End-%283s%29) — `VehicleNaviCurveCtrlEnd`
 - [AutoCurveSpeed LowerLimit(30)](https://github.com/ajouatom/openpilot/wiki/EN-AutoCurveSpeed-LowerLimit%2830%29) — `AutoCurveSpeedLowerLimit`
 - [TurnSpeedControlMode](https://github.com/ajouatom/openpilot/wiki/EN-TurnSpeedControlMode) — `TurnSpeedControlMode`
 - [MapTurnSpeedFactor](https://github.com/ajouatom/openpilot/wiki/EN-MapTurnSpeedFactor) — `MapTurnSpeedFactor`
@@ -820,6 +822,7 @@ Per-setting pages generated from the current settings catalog.
 - [原车导航弯道减速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F) — `VehicleNaviCurveControl`
 - [无目的地预测路线弯道减速](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%97%A0%E7%9B%AE%E7%9A%84%E5%9C%B0%E9%A2%84%E6%B5%8B%E8%B7%AF%E7%BA%BF%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F) — `VehicleNaviCurveMppControl`
 - [原车导航弯道速度比例 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E9%80%9F%E5%BA%A6%E6%AF%94%E4%BE%8B-%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [原车导航弯道减速完成时间 (3秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E5%AE%8C%E6%88%90%E6%97%B6%E9%97%B4-%283%E7%A7%92%29) — `VehicleNaviCurveCtrlEnd`
 - [弯道自动减速下限 (30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E8%87%AA%E5%8A%A8%E5%87%8F%E9%80%9F%E4%B8%8B%E9%99%90-%2830%29) — `AutoCurveSpeedLowerLimit`
 - [转向速度控制模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%BC%8F) — `TurnSpeedControlMode`
 - [地图转向速度因子](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%9C%B0%E5%9B%BE%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E5%9B%A0%E5%AD%90) — `MapTurnSpeedFactor`
