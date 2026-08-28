@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "72d44346f134769a8796a59f4aa255bbccd49386",
-  "contentHash": "e17a239facb473ff15fe5d69366123511868f72f1724d7433561ba8317a4e533",
-  "generatedAt": "2026-08-28T00:33:17Z",
+  "catalogCommit": "27fac1228e929d0f6b4000808ecfeeb2c5967704",
+  "contentHash": "7970eb720a7bba9ac1b541c0cd1de03c02ccc556269f5273fd26fb9e44ca10f1",
+  "generatedAt": "2026-08-28T09:36:36Z",
   "locales": [
     "ko",
     "en",
@@ -55,6 +55,10 @@
     "EN-AccelSet6-140km-h(60).md": {
       "bytes": 1929,
       "hash": "d4efe54f95872f65c8b8b69dd8ad14ecb22a6b3b2479f5519df8b1f11a73b8ed"
+    },
+    "EN-Allow-Soft-Hold-After-Cancel(0).md": {
+      "bytes": 1245,
+      "hash": "3aa2a950e33b8bcd0bcbf412bc818de4a95f7fa1a49dc9c30065faba2ff85d58"
     },
     "EN-Always-Lateral.md": {
       "bytes": 2548,
@@ -1324,6 +1328,10 @@
       "bytes": 1833,
       "hash": "19436390d69337dc8712005b269081d66d11640a92a1513ae452026ca759d2d1"
     },
+    "KO-캔슬-상태-소프트홀드-허용(0).md": {
+      "bytes": 1310,
+      "hash": "ec19854b80a2da7055cacc6f7ee9b6f8711afbc51bebd350d5d9fcf66abced20"
+    },
     "KO-캔슬버튼작동모드(0).md": {
       "bytes": 1892,
       "hash": "f8fe1fedd68ff4edc742903555d6c56e260b2d3cde46867ac6b50b2674258ac5"
@@ -1449,8 +1457,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 87998,
-      "hash": "faa036143f5d6a9a699adc94d5587c95434e4a7d6538696aa2265fdae0734290"
+      "bytes": 88546,
+      "hash": "7dd6de711c7638ec711f22ab6253b0b7237bf4b73a140232a01d5bb476a85a23"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1631,6 +1639,10 @@
     "ZH-原车导航弯道速度比例-(100-).md": {
       "bytes": 1449,
       "hash": "0598a1efe5e85674713e55ec3168c3971bcb266e6d4cac14d38ff6b092118571"
+    },
+    "ZH-取消后允许软驻车(0).md": {
+      "bytes": 1239,
+      "hash": "7e865313129f4113701ae6d63bcd63ba2e532ea86de668fab382c572d677bed3"
     },
     "ZH-取消按钮模式(0).md": {
       "bytes": 1171,
@@ -2175,7 +2187,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 179
+    "needs_review": 180
   },
   "schemaVersion": 1,
   "settings": {
@@ -5953,6 +5965,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "fd79f1bf1968efdfc0592e51e5336d2ab76734d8ffd69c233cc4444a22b4c036"
+    },
+    "SoftHoldOnCancel": {
+      "group": "BASIC_AUTOCRUISE",
+      "locales": {
+        "en": {
+          "anchor": "SoftHoldOnCancel",
+          "factsHash": "4094656e1ebd49fd8c2fa09a9047313faf9d08858ecc861cffa5a7bbeab75b62",
+          "page": "EN-Allow-Soft-Hold-After-Cancel(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "SoftHoldOnCancel",
+          "factsHash": "ceb5bc3e7cc066bf6b2a548c281c71c0a0699284919fe72635dab313309ba4db",
+          "page": "KO-캔슬-상태-소프트홀드-허용(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "SoftHoldOnCancel",
+          "factsHash": "e24b96d050f91991b1f41abd09ae9562566b39efa397d1e78568674189985094",
+          "page": "ZH-取消后允许软驻车(0).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "590e616f0e81ff032f8354026f245e4155c562a634079ab0b9f8939b1043bc20"
     },
     "SoftwareMenu": {
       "group": "SYS_SW",

@@ -21,6 +21,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [크루즈ON거리(0cm)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88ON%EA%B1%B0%EB%A6%AC%280cm%29) — `CruiseOnDist`
 - [오토크루즈제어(HKG only)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%98%A4%ED%86%A0%ED%81%AC%EB%A3%A8%EC%A6%88%EC%A0%9C%EC%96%B4%28HKG-only%29) — `AutoCruiseControl`
+- [캔슬 상태 소프트홀드 허용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BA%94%EC%8A%AC-%EC%83%81%ED%83%9C-%EC%86%8C%ED%94%84%ED%8A%B8%ED%99%80%EB%93%9C-%ED%97%88%EC%9A%A9%280%29) — `SoftHoldOnCancel`
 - [오토크루즈: 엑셀톡 시작속도](https://github.com/ajouatom/openpilot/wiki/KO-%EC%98%A4%ED%86%A0%ED%81%AC%EB%A3%A8%EC%A6%88-%EC%97%91%EC%85%80%ED%86%A1-%EC%8B%9C%EC%9E%91%EC%86%8D%EB%8F%84) — `AutoGasTokSpeed`
 - [가속페달 해제 시 크루즈 해제 속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%80%EC%86%8D%ED%8E%98%EB%8B%AC-%ED%95%B4%EC%A0%9C-%EC%8B%9C-%ED%81%AC%EB%A3%A8%EC%A6%88-%ED%95%B4%EC%A0%9C-%EC%86%8D%EB%8F%84%2830%29) — `AutoGasCancelSpeed`
 - [자동크루즈속도 업데이트](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%ED%81%AC%EB%A3%A8%EC%A6%88%EC%86%8D%EB%8F%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8) — `AutoGasSyncSpeed`
@@ -360,6 +361,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [CruiseOnDist(0cm)](https://github.com/ajouatom/openpilot/wiki/EN-CruiseOnDist%280cm%29) — `CruiseOnDist`
 - [Auto Cruise control(HKG only)](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Cruise-control%28HKG-only%29) — `AutoCruiseControl`
+- [Allow Soft Hold After Cancel(0)](https://github.com/ajouatom/openpilot/wiki/EN-Allow-Soft-Hold-After-Cancel%280%29) — `SoftHoldOnCancel`
 - [Auto Cruise: Accelerator Tap Start Speed](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Cruise-Accelerator-Tap-Start-Speed) — `AutoGasTokSpeed`
 - [Auto Cruise: Gas Release Cancel Speed](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Cruise-Gas-Release-Cancel-Speed) — `AutoGasCancelSpeed`
 - [Auto update Cruise speed](https://github.com/ajouatom/openpilot/wiki/EN-Auto-update-Cruise-speed) — `AutoGasSyncSpeed`
@@ -699,6 +701,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [巡航开启距离(0cm)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E5%BC%80%E5%90%AF%E8%B7%9D%E7%A6%BB%280cm%29) — `CruiseOnDist`
 - [自动巡航控制 (仅限现代/起亚)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%B7%A1%E8%88%AA%E6%8E%A7%E5%88%B6-%28%E4%BB%85%E9%99%90%E7%8E%B0%E4%BB%A3-%E8%B5%B7%E4%BA%9A%29) — `AutoCruiseControl`
+- [取消后允许软驻车(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%96%E6%B6%88%E5%90%8E%E5%85%81%E8%AE%B8%E8%BD%AF%E9%A9%BB%E8%BD%A6%280%29) — `SoftHoldOnCancel`
 - [自动巡航: 踩油门起步速度](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%B7%A1%E8%88%AA-%E8%B8%A9%E6%B2%B9%E9%97%A8%E8%B5%B7%E6%AD%A5%E9%80%9F%E5%BA%A6) — `AutoGasTokSpeed`
 - [自动巡航: 松开油门取消速度](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E5%B7%A1%E8%88%AA-%E6%9D%BE%E5%BC%80%E6%B2%B9%E9%97%A8%E5%8F%96%E6%B6%88%E9%80%9F%E5%BA%A6) — `AutoGasCancelSpeed`
 - [自动更新巡航速度](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E5%B7%A1%E8%88%AA%E9%80%9F%E5%BA%A6) — `AutoGasSyncSpeed`
