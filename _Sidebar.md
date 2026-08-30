@@ -147,8 +147,6 @@
             - [[감속TFollow부스트비율(50)|KO-감속TFollow부스트비율(50)]]
           - 선행차 반응
             - [[선행차 반응 모드(0)|KO-선행차-반응-모드(0)]]
-            - [[JerkLeadFactor(0)|KO-JerkLeadFactor(0)]]
-            - [[Radar reaction factor (100)%|KO-Radar-reaction-factor-(100)]]
           - 당근 크루즈
             - [[크루즈연비제어(2km/h)|KO-크루즈연비제어(2km-h)]]
             - [[당근크루즈감속도x0.01(-1)|KO-당근크루즈감속도x0.01(-1)]]

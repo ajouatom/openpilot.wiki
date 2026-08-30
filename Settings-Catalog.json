@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "292e17a369abc91c022afe5ee09c02c13154663c",
-  "contentHash": "1e1ff3852a2bfb57d3d7008190881ca6320cf87b95b22788533588fa7481b73f",
-  "generatedAt": "2026-08-30T11:15:19Z",
+  "catalogCommit": "3a81a3b4694dc6391361aa66e7fb9e4371099906",
+  "contentHash": "e15666df3d2010cb9379c4cded061db55ad857feece5679b3148db4e77be086c",
+  "generatedAt": "2026-08-30T12:16:13Z",
   "locales": [
     "ko",
     "en",
@@ -340,10 +340,6 @@
       "bytes": 2174,
       "hash": "c259263b066ff8622f805521d3fa729514c5f8e1b948a8d4dfabbe76ef622750"
     },
-    "EN-JerkLeadFactor(0).md": {
-      "bytes": 1967,
-      "hash": "9a204cb95dc7e45640e5c2e33bcff00e26831b9f993f5325751d09e7b391cb3f"
-    },
     "EN-LATMPC.AccelCost(120).md": {
       "bytes": 2169,
       "hash": "b9c69b3512601dca7c4dfbf4d2ba603268a57fb57f4dfacc4d4ecffc3b86b3d2"
@@ -495,10 +491,6 @@
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
-    },
-    "EN-Radar-reaction-factor-(100).md": {
-      "bytes": 1964,
-      "hash": "5033446c1ca0acfdae2bd34e701442d0e724bb98ff7f51a7596f0261cc665934"
     },
     "EN-Record-RoadCam.md": {
       "bytes": 1905,
@@ -776,10 +768,6 @@
       "bytes": 2007,
       "hash": "c6701acbd4e35b683d0107c516a8eb9f5712b457dad6d6dec6ebd9b84ebcdb81"
     },
-    "KO-JerkLeadFactor(0).md": {
-      "bytes": 2030,
-      "hash": "1564a8465b45ab17839bc9d9e644eb5282c953d91df074a84feb0017b45b7f4b"
-    },
     "KO-LATMPC.AccelCost(120).md": {
       "bytes": 2271,
       "hash": "f1bdc5d0285d787fca3928268ae55e39fbc1bacc7da8227683c956d0552dbfe5"
@@ -835,10 +823,6 @@
     "KO-PCM차량속도제어.md": {
       "bytes": 2124,
       "hash": "24e602a7041a6c3ca1133e8376bc21d4be87679c647e52c9749bc3d7e730483c"
-    },
-    "KO-Radar-reaction-factor-(100).md": {
-      "bytes": 2099,
-      "hash": "2b1297d75571d59e38b85bbc94a1f881bae5e9ec152867ceb2f7598654dbf57c"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2045,
@@ -1433,8 +1417,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 86535,
-      "hash": "a04aa16e6d9430036b80ca085bf44cd45ec6c1fd5ede0a1be338822fbc8f5c9f"
+      "bytes": 85717,
+      "hash": "93d6ef94a6a5b97aa035e8747bce6a661bf4255bf916c0912bdbda771c6e1ffe"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1563,10 +1547,6 @@
     "ZH-减速带速度-(35km-h).md": {
       "bytes": 1276,
       "hash": "09b2efec65b8206f7861548c34ae22df190eb9e4cc2eaf10207af2cf4e71ec11"
-    },
-    "ZH-前车冲击因子(0).md": {
-      "bytes": 1174,
-      "hash": "e5546fd51134be0dc058ff4f522d4f768488b0141a9aef4df9fe4b49ddd4a9d8"
     },
     "ZH-前车响应模式(0).md": {
       "bytes": 1409,
@@ -2128,10 +2108,6 @@
       "bytes": 1325,
       "hash": "49dc0956f6dd70d47c2d2ec6bb7317e822e537bed7a1435760ebcc94b61a9568"
     },
-    "ZH-雷达反应因子-(100).md": {
-      "bytes": 1258,
-      "hash": "6f5ffecb123f818916fbd75821ba281c70b35a4c6fd581509c0397eec65df633"
-    },
     "ZH-音量调节,激活音量-(10-).md": {
       "bytes": 1241,
       "hash": "2af03d80ee98c47b97302e0c35a5ce30ccaad45f761674971aeddc740fb31c72"
@@ -2151,7 +2127,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 177
+    "needs_review": 175
   },
   "schemaVersion": 1,
   "settings": {
@@ -4555,31 +4531,6 @@
       "reviewStatus": "needs_review",
       "semanticHash": "34f98ba7f7fd321a9bdd1b0e97bda0d45664cf5d320a3024bcfddb0784f5c889"
     },
-    "JLeadFactor3": {
-      "group": "CRUISE_LEAD",
-      "locales": {
-        "en": {
-          "anchor": "JLeadFactor3",
-          "factsHash": "04f8d67bea43af83469b0594cc7bf0944a8f6974f903fa56bcfa18137da3ceaf",
-          "page": "EN-JerkLeadFactor(0).md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "JLeadFactor3",
-          "factsHash": "14e7931f7a54d28d18bfb8d35f5dfc7ae3d3bfc696bcb170d564fcf74412a7a0",
-          "page": "KO-JerkLeadFactor(0).md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "JLeadFactor3",
-          "factsHash": "febc13e639c2d401d1ba86cc44f0824ba612816d95b1e076c58d08437d2c9055",
-          "page": "ZH-前车冲击因子(0).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "d6ca8ecf22f471f3ee3bf31ac1f4bde19143eda8a40ac45e522e839c0fa4a847"
-    },
     "LaneChangeBsd": {
       "group": "STEER_LANECHANGE",
       "locales": {
@@ -5479,31 +5430,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7"
-    },
-    "RadarReactionFactor": {
-      "group": "CRUISE_LEAD",
-      "locales": {
-        "en": {
-          "anchor": "RadarReactionFactor",
-          "factsHash": "0623922821f08ad1b5c42e92b94c2d519e3c2b439f81e77c41c47ec4826a5ab3",
-          "page": "EN-Radar-reaction-factor-(100).md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "RadarReactionFactor",
-          "factsHash": "3a5c6e8fbd2886d4ed16af7df0165c31f40919bcb0fce6cb8f48f399e59d9f19",
-          "page": "KO-Radar-reaction-factor-(100).md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "RadarReactionFactor",
-          "factsHash": "33a55af955cbc09f7e7c826142d6e52b05670fb11814a3d845a6750ccb7f534a",
-          "page": "ZH-雷达反应因子-(100).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "66c4d931bea9264885fc2d8e0898f57fdf0257d158430494c19c613b707466f7"
     },
     "RecordRoadCam": {
       "group": "SYS_RECORD_BASIC",

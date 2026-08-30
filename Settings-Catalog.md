@@ -199,8 +199,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 ##### 선행차 반응
 
 - [선행차 반응 모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%84%A0%ED%96%89%EC%B0%A8-%EB%B0%98%EC%9D%91-%EB%AA%A8%EB%93%9C%280%29) — `LeadResponseMode`
-- [JerkLeadFactor(0)](https://github.com/ajouatom/openpilot/wiki/KO-JerkLeadFactor%280%29) — `JLeadFactor3`
-- [Radar reaction factor (100)%](https://github.com/ajouatom/openpilot/wiki/KO-Radar-reaction-factor-%28100%29) — `RadarReactionFactor`
 
 ##### 당근 크루즈
 
@@ -536,8 +534,6 @@ Per-setting pages generated from the current settings catalog.
 ##### Lead Response
 
 - [Lead Response Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-Lead-Response-Mode%280%29) — `LeadResponseMode`
-- [JerkLeadFactor(0)](https://github.com/ajouatom/openpilot/wiki/EN-JerkLeadFactor%280%29) — `JLeadFactor3`
-- [Radar reaction factor (100)%](https://github.com/ajouatom/openpilot/wiki/EN-Radar-reaction-factor-%28100%29) — `RadarReactionFactor`
 
 ##### Carrot Cruise
 
@@ -873,8 +869,6 @@ Per-setting pages generated from the current settings catalog.
 ##### 前车响应
 
 - [前车响应模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%93%8D%E5%BA%94%E6%A8%A1%E5%BC%8F%280%29) — `LeadResponseMode`
-- [前车冲击因子(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%86%B2%E5%87%BB%E5%9B%A0%E5%AD%90%280%29) — `JLeadFactor3`
-- [雷达反应因子 (100)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%B7%E8%BE%BE%E5%8F%8D%E5%BA%94%E5%9B%A0%E5%AD%90-%28100%29) — `RadarReactionFactor`
 
 ##### Carrot巡航
 
