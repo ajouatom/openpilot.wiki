@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a43ffe07e0bdb152e17208879b7abf48ebfea686",
-  "contentHash": "c209e26df400f5ec5d0764234467046bbdbc16c57ebed2f8cfee3bff2e8a5af5",
-  "generatedAt": "2026-08-29T05:53:49Z",
+  "catalogCommit": "292e17a369abc91c022afe5ee09c02c13154663c",
+  "contentHash": "1e1ff3852a2bfb57d3d7008190881ca6320cf87b95b22788533588fa7481b73f",
+  "generatedAt": "2026-08-30T11:15:19Z",
   "locales": [
     "ko",
     "en",
@@ -407,6 +407,10 @@
     "EN-LatSmoothSec(13).md": {
       "bytes": 2029,
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
+    },
+    "EN-Lead-Response-Mode(0).md": {
+      "bytes": 1398,
+      "hash": "5000c71ac02247587df5a2beb087ccfca9ddfca95530de78226d4befc27f444f"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2207,
@@ -1112,6 +1116,10 @@
       "bytes": 2778,
       "hash": "ed8e1a7322f46e7e1f8d6793d3e1fe5cea8d41a9ad016e76ad160a6cecdfe84c"
     },
+    "KO-선행차-반응-모드(0).md": {
+      "bytes": 1517,
+      "hash": "5992ce9cda92bd4ca4abe5245dc7ef7ece39b7483a0897704fc800c7124a7993"
+    },
     "KO-소프트웨어메뉴활성화.md": {
       "bytes": 2078,
       "hash": "a54e7748ea2db8dbc8e06868675008cedb1362a832b90b77d5b8a470106e0a76"
@@ -1425,8 +1433,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 86081,
-      "hash": "3ada25489ab9a6c6033fefd452a6d90ab8887eb662ec6e2d1f01470bfc4187db"
+      "bytes": 86535,
+      "hash": "a04aa16e6d9430036b80ca085bf44cd45ec6c1fd5ede0a1be338822fbc8f5c9f"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1559,6 +1567,10 @@
     "ZH-前车冲击因子(0).md": {
       "bytes": 1174,
       "hash": "e5546fd51134be0dc058ff4f522d4f768488b0141a9aef4df9fe4b49ddd4a9d8"
+    },
+    "ZH-前车响应模式(0).md": {
+      "bytes": 1409,
+      "hash": "d3b68ab4193b14c20b5ff1443957eebfd7487d2673d2add10b8a71aec6a9f771"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -2139,7 +2151,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 176
+    "needs_review": 177
   },
   "schemaVersion": 1,
   "settings": {
@@ -5042,6 +5054,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "03a3a5b716a1a1c2a0bb05b45da9e8adcadcf2e1c1a3232e2fbc606fc1ab928a"
+    },
+    "LeadResponseMode": {
+      "group": "CRUISE_LEAD",
+      "locales": {
+        "en": {
+          "anchor": "LeadResponseMode",
+          "factsHash": "6f6a2e68b846cc640409fcc3f3a862498e4d9a1d4cbc7fdb0ed54177139156c5",
+          "page": "EN-Lead-Response-Mode(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "LeadResponseMode",
+          "factsHash": "fa16c5f622e98f94843b434462f787f0ef4fdc20e5ffa4e1e4c65ef1760de2ed",
+          "page": "KO-선행차-반응-모드(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "LeadResponseMode",
+          "factsHash": "ce72a520c7e5d7860eeab33aef5dd80dea12ef89b8f1c98e649ab7c449cb4988",
+          "page": "ZH-前车响应模式(0).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "2431d5548070f4f4b76d0f06fecd4153db44c5999e21990fb6510aa0f5d532b0"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",

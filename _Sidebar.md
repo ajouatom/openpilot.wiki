@@ -146,6 +146,7 @@
             - [[동적 차간거리 설정 차선변경(100)%|KO-동적-차간거리-설정-차선변경(100)]]
             - [[감속TFollow부스트비율(50)|KO-감속TFollow부스트비율(50)]]
           - 선행차 반응
+            - [[선행차 반응 모드(0)|KO-선행차-반응-모드(0)]]
             - [[JerkLeadFactor(0)|KO-JerkLeadFactor(0)]]
             - [[Radar reaction factor (100)%|KO-Radar-reaction-factor-(100)]]
           - 당근 크루즈
