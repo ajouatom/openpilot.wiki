@@ -13,10 +13,10 @@
 
 `CarrotRadarCutInSensitivity`
 
-당근레이더모드 전용 끼어들기 감도입니다. 0: 끼어들기 사용 안 함, 1: 둔감, 2: 약간 둔감, 3: 보통(현재 기준), 4: 민감, 5: 아주 민감. 기존 레이더모드와 코너레이더활성화 설정에는 영향을 주지 않습니다. 변경 후 현재 주행을 끝내고 차량을 재시동하거나 기기를 재부팅해야 적용됩니다.
+당근레이더의 끼어들기 감도입니다. 0: 끼어들기 사용 안 함, 1: 둔감, 2: 약간 둔감, 3: 보통(현재 기준), 4: 민감, 5: 아주 민감. 코너레이더활성화 설정에는 영향을 주지 않습니다. 변경 후 현재 주행을 끝내고 차량을 재시동하거나 기기를 재부팅해야 적용됩니다.
 
 <!-- CARROT:AUTO:BEGIN CarrotRadarCutInSensitivity -->
-<!-- CARROT:AUTO:SOURCE facts="21833a47283914c93f775fa8f187a870c29272046710226b8df4c816de127ede" semantic="f7c4f208efca9f1e28b220a5d00c8f7524044c693ad04c8b95d0ef069db9ebaf" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="aa8cdb9c528fffe7bb28ae2b96f616cca2c7d5a42299c665f7eba27120d8ff62" semantic="99d0faf15de6b15a98d03e49cf730bcd9aa4d622802201b342999e3bf0d98ea3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 보통 (`3`)

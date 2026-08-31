@@ -13,10 +13,10 @@
 
 `CarrotRadarCutInSensitivity`
 
-Cut-in sensitivity used only by Carrot Radar Mode. 0: disabled, 1: insensitive, 2: slightly insensitive, 3: normal (current behavior), 4: sensitive, 5: very sensitive. It does not affect conventional radar mode or the Enable Corner Radar setting. End the current drive, then restart the vehicle or reboot the device after changing this setting.
+Carrot Radar cut-in sensitivity. 0: disabled, 1: insensitive, 2: slightly insensitive, 3: normal (current behavior), 4: sensitive, 5: very sensitive. It does not affect the Enable Corner Radar setting. End the current drive, then restart the vehicle or reboot the device after changing this setting.
 
 <!-- CARROT:AUTO:BEGIN CarrotRadarCutInSensitivity -->
-<!-- CARROT:AUTO:SOURCE facts="233c608648092179e11817edbcc689439602d37f0caf820b55cf28c4e6dd287c" semantic="f7c4f208efca9f1e28b220a5d00c8f7524044c693ad04c8b95d0ef069db9ebaf" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="afa98b871bfda027cda5eb02bd38beeacd0c8c3a332023f66537b9d29b12c0a8" semantic="99d0faf15de6b15a98d03e49cf730bcd9aa4d622802201b342999e3bf0d98ea3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Normal (`3`)
