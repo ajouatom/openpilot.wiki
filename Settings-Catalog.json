@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "34d480a63a0de5ebd96aeea1ad26653635e40f28",
-  "contentHash": "2153b4193b28c04ef667e57d87e6f6e9346566a58645498ab2385ddbf556b43e",
-  "generatedAt": "2026-08-31T09:37:57Z",
+  "catalogCommit": "d6177c2336093453e4680f3d6e379faa2d780b56",
+  "contentHash": "0d492657c84e30c1726a3800ac25a679487b5551591a75998a8eecd3b3f5cf9b",
+  "generatedAt": "2026-08-31T09:50:36Z",
   "locales": [
     "ko",
     "en",
@@ -119,10 +119,6 @@
     "EN-Cancel-Button-Mode(0).md": {
       "bytes": 1825,
       "hash": "55acac32dd86581f764b3521df1207bf6b33849164c54d8770e192d31cbd504a"
-    },
-    "EN-Carrot-Radar-Cut-in-Sensitivity(3).md": {
-      "bytes": 1682,
-      "hash": "d1fc52a52172ebb84a4f3b706bb9224801e0c9dfd090f3120348e3f8b0459dea"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2245,
@@ -1000,10 +996,6 @@
       "bytes": 2090,
       "hash": "b0265a34a657e445d1455c5308a9d9aaf5e1add5cda0e77a7b3ad29d9f103bfa"
     },
-    "KO-당근레이더-컷인-민감도(3).md": {
-      "bytes": 1755,
-      "hash": "245cc853ac75cc489b29836dc009ab38ad5e8fa5636d782b1dd3db306bb6b24b"
-    },
     "KO-당근크루즈감속도ATCx0.01(-1).md": {
       "bytes": 2365,
       "hash": "e081ce7adbbe63e170461ebaf010ce512e00ed185cdf8d60f9e83926f87e094f"
@@ -1417,8 +1409,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 85676,
-      "hash": "dfc0e86834cc21f7b21efd896c00f35fa9447f8af0aa197c337ab20db9394649"
+      "bytes": 85101,
+      "hash": "1998f80b236b6d0566590b22b93d2947dbbaf4f3b5ab599582329992c6afa6ac"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1451,10 +1443,6 @@
     "ZH-CANFD-调试-(0).md": {
       "bytes": 1073,
       "hash": "dc5e4f352fdaf8411519c8862cc913dda2b13e051a8f4b6522586ca306d91574"
-    },
-    "ZH-Carrot-雷达切入灵敏度(3).md": {
-      "bytes": 1615,
-      "hash": "b38872d84ee97df08440c130693f068afb9006fe00d1bf0e1615262ffb003276"
     },
     "ZH-External-HUD-CPU-Core-Mode(0).md": {
       "bytes": 1226,
@@ -2127,7 +2115,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 175
+    "needs_review": 174
   },
   "schemaVersion": 1,
   "settings": {
@@ -2905,31 +2893,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "ba7e233d65895feac8118c77053f75720240197ed3ffa0ecf87ea2f953e899d2"
-    },
-    "CarrotRadarCutInSensitivity": {
-      "group": "VEH_RADAR",
-      "locales": {
-        "en": {
-          "anchor": "CarrotRadarCutInSensitivity",
-          "factsHash": "afa98b871bfda027cda5eb02bd38beeacd0c8c3a332023f66537b9d29b12c0a8",
-          "page": "EN-Carrot-Radar-Cut-in-Sensitivity(3).md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "CarrotRadarCutInSensitivity",
-          "factsHash": "aa8cdb9c528fffe7bb28ae2b96f616cca2c7d5a42299c665f7eba27120d8ff62",
-          "page": "KO-당근레이더-컷인-민감도(3).md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "CarrotRadarCutInSensitivity",
-          "factsHash": "10b4599a621ce77edb46e5622093e13296046970e4770d61b013847eb129fa98",
-          "page": "ZH-Carrot-雷达切入灵敏度(3).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "99d0faf15de6b15a98d03e49cf730bcd9aa4d622802201b342999e3bf0d98ea3"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
