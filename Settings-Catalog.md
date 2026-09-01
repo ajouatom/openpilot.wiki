@@ -196,11 +196,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [동적 차간거리 설정 차선변경(100)%](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8F%99%EC%A0%81-%EC%B0%A8%EA%B0%84%EA%B1%B0%EB%A6%AC-%EC%84%A4%EC%A0%95-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD%28100%29) — `DynamicTFollowLC`
 - [감속TFollow부스트비율(50)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8DTFollow%EB%B6%80%EC%8A%A4%ED%8A%B8%EB%B9%84%EC%9C%A8%2850%29) — `TFollowDecelBoost`
 
-##### 선행차 반응
-
-- [JerkLeadFactor(0)](https://github.com/ajouatom/openpilot/wiki/KO-JerkLeadFactor%280%29) — `JLeadFactor3`
-- [Radar reaction factor (100)%](https://github.com/ajouatom/openpilot/wiki/KO-Radar-reaction-factor-%28100%29) — `RadarReactionFactor`
-
 ##### 당근 크루즈
 
 - [크루즈연비제어(2km/h)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%97%B0%EB%B9%84%EC%A0%9C%EC%96%B4%282km-h%29) — `CruiseEcoControl`
@@ -530,11 +525,6 @@ Per-setting pages generated from the current settings catalog.
 - [Dynamic TFollow LaneChange(100)%](https://github.com/ajouatom/openpilot/wiki/EN-Dynamic-TFollow-LaneChange%28100%29) — `DynamicTFollowLC`
 - [Decel TF Boost Ratio (50)](https://github.com/ajouatom/openpilot/wiki/EN-Decel-TF-Boost-Ratio-%2850%29) — `TFollowDecelBoost`
 
-##### Lead Response
-
-- [JerkLeadFactor(0)](https://github.com/ajouatom/openpilot/wiki/EN-JerkLeadFactor%280%29) — `JLeadFactor3`
-- [Radar reaction factor (100)%](https://github.com/ajouatom/openpilot/wiki/EN-Radar-reaction-factor-%28100%29) — `RadarReactionFactor`
-
 ##### Carrot Cruise
 
 - [CruiseEcoControl(2km/h)](https://github.com/ajouatom/openpilot/wiki/EN-CruiseEcoControl%282km-h%29) — `CruiseEcoControl`
@@ -863,11 +853,6 @@ Per-setting pages generated from the current settings catalog.
 - [开启基于速度的跟车时间 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E5%9F%BA%E4%BA%8E%E9%80%9F%E5%BA%A6%E7%9A%84%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4-%280%29) — `EnableSpeedTF`
 - [变道动态跟车时间 (100)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%8A%A8%E6%80%81%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4-%28100%29) — `DynamicTFollowLC`
 - [减速TF增益比例(50)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9FTF%E5%A2%9E%E7%9B%8A%E6%AF%94%E4%BE%8B%2850%29) — `TFollowDecelBoost`
-
-##### 前车响应
-
-- [前车冲击因子(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%86%B2%E5%87%BB%E5%9B%A0%E5%AD%90%280%29) — `JLeadFactor3`
-- [雷达反应因子 (100)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%B7%E8%BE%BE%E5%8F%8D%E5%BA%94%E5%9B%A0%E5%AD%90-%28100%29) — `RadarReactionFactor`
 
 ##### Carrot巡航
 

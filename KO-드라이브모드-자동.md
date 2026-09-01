@@ -13,14 +13,15 @@
 
 `MyDrivingModeAuto`
 
-정체조건에서는 자동으로 안전모드로 전환, 앞차가속이 빠르거나 20kmh이상의 속도에서는 일반모드로 전환
+0:수동 1:일반↔안전 자동전환 2:에코↔안전 자동전환
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="73c30145da2f793b782de0c08295873ea3f87b2ffde997007a696c830c4c3af5" semantic="ae52b80773856cf55a5fb17ec28e407ac05508f02b88f3d4fbdd7dc3f86a7693" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="bf5d3d54f72907aa98d32c7f1f85479a41a3dec157e6129460a5a5600881cb48" semantic="05efc7b23ee5345abc72fbb884e5743e4e07aa0494b30a00a011fcae32642113" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **종류:** 토글
+- **종류:** 구간 선택
 - **기본값:** `0`
-- **범위:** `0` ~ `1`
+- **범위:** `0` ~ `2`
+- **변경 단위:** `1`
 - **메뉴:** 주행 제어 \> 크루즈·차간 \> 가속 성향 \> 드라이브 모드
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->

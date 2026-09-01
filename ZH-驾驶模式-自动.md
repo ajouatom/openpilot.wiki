@@ -13,14 +13,15 @@
 
 `MyDrivingModeAuto`
 
-拥堵路况进入安全模式；前车加速快或速度超过 20km/h 时进入普通模式
+0: 手动 1: 普通↔安全自动切换 2: 经济↔安全自动切换
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="2db5047d862c783960e1a3f1aa9e37da8018a6e1989d922232295b6e6223ecf3" semantic="ae52b80773856cf55a5fb17ec28e407ac05508f02b88f3d4fbdd7dc3f86a7693" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e4967c46e73bdcf65f033e003039cf48213a726400735afc147498c813223fe3" semantic="05efc7b23ee5345abc72fbb884e5743e4e07aa0494b30a00a011fcae32642113" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **类型:** 开关
+- **类型:** 分段选择
 - **默认值:** `0`
-- **范围:** `0` ~ `1`
+- **范围:** `0` ~ `2`
+- **步长:** `1`
 - **菜单:** 驾驶控制 \> 巡航与车距 \> 加速特性 \> 驾驶模式
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->

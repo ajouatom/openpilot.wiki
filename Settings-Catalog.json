@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2fba0bdec07114382b153402e2057f5f0d7fe390",
-  "contentHash": "511388cfe96fc28c341e41e92a69682fd6dc861896213ee5bb1d25b13e38243c",
-  "generatedAt": "2026-09-01T06:21:37Z",
+  "catalogCommit": "b6c33354eb191349d56eb3c25b1b2c6bd01608b9",
+  "contentHash": "4950db58af47a1ac38eeb4f61aa57add19ba3521c3d45bd8d897e0f8107f8dba",
+  "generatedAt": "2026-09-01T10:16:49Z",
   "locales": [
     "ko",
     "en",
@@ -221,8 +221,8 @@
       "hash": "244efe9ba56aa1d525e2582403b61c1c77cf42c03cde0b27688895d91a0b36dc"
     },
     "EN-DrivingMode-Auto.md": {
-      "bytes": 2219,
-      "hash": "1d684d8e6cc49eecee680098e8ddfcaf5a82bba832e3dab3a92233c3629c7d4e"
+      "bytes": 2232,
+      "hash": "02ee3a9ebc87a4fef8e1957c5553f5039d608c0db534b56c68e2cfe154837483"
     },
     "EN-DrivingMode-Init(3).md": {
       "bytes": 2125,
@@ -331,10 +331,6 @@
     "EN-HapticFeedbackSpeedCamera(0).md": {
       "bytes": 2174,
       "hash": "c259263b066ff8622f805521d3fa729514c5f8e1b948a8d4dfabbe76ef622750"
-    },
-    "EN-JerkLeadFactor(0).md": {
-      "bytes": 1172,
-      "hash": "35153dfa8622651b4bdde40462a7124d95dce9957b20250e8864dd95cbff2f15"
     },
     "EN-LATMPC.AccelCost(120).md": {
       "bytes": 2169,
@@ -483,10 +479,6 @@
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
-    },
-    "EN-Radar-reaction-factor-(100).md": {
-      "bytes": 1243,
-      "hash": "299b70d5fe5d322da4798923f7d90b1d06f1a4e2f180df8d1249b776d0cc0d26"
     },
     "EN-Record-RoadCam.md": {
       "bytes": 1905,
@@ -764,10 +756,6 @@
       "bytes": 2007,
       "hash": "c6701acbd4e35b683d0107c516a8eb9f5712b457dad6d6dec6ebd9b84ebcdb81"
     },
-    "KO-JerkLeadFactor(0).md": {
-      "bytes": 1210,
-      "hash": "46c1940dd83f7f9ebd8b3e6f1a9f30bc2b23c8196c5f313aa92c7c2fd23cd8f1"
-    },
     "KO-LATMPC.AccelCost(120).md": {
       "bytes": 2271,
       "hash": "f1bdc5d0285d787fca3928268ae55e39fbc1bacc7da8227683c956d0552dbfe5"
@@ -823,10 +811,6 @@
     "KO-PCM차량속도제어.md": {
       "bytes": 2124,
       "hash": "24e602a7041a6c3ca1133e8376bc21d4be87679c647e52c9749bc3d7e730483c"
-    },
-    "KO-Radar-reaction-factor-(100).md": {
-      "bytes": 1310,
-      "hash": "e22b27b7a0fe24c76534fad92a65b1bf3c748c7f1f5237ac4b986a89521f454b"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2045,
@@ -1025,8 +1009,8 @@
       "hash": "df57a6c14d05676ea750a431ad61d7d07bf8faafd929d645144eab3a3ab98ad2"
     },
     "KO-드라이브모드-자동.md": {
-      "bytes": 2400,
-      "hash": "ddda39e12fec0eec1092bccc20bafd8785dda17341d52bd7f635f7c67047e951"
+      "bytes": 2366,
+      "hash": "776683dd48edf01f1377ebb4e694a263418306e4dbcb047320c425145965f594"
     },
     "KO-디바이스정보-표시.md": {
       "bytes": 1701,
@@ -1409,8 +1393,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 85101,
-      "hash": "1998f80b236b6d0566590b22b93d2947dbbaf4f3b5ab599582329992c6afa6ac"
+      "bytes": 84215,
+      "hash": "5517b8abd438f08bd09674e94e2a257f2c1d8369370e0bc2de09142e72272696"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1531,10 +1515,6 @@
     "ZH-减速带速度-(35km-h).md": {
       "bytes": 1276,
       "hash": "09b2efec65b8206f7861548c34ae22df190eb9e4cc2eaf10207af2cf4e71ec11"
-    },
-    "ZH-前车冲击因子(0).md": {
-      "bytes": 1174,
-      "hash": "e5546fd51134be0dc058ff4f522d4f768488b0141a9aef4df9fe4b49ddd4a9d8"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -2092,10 +2072,6 @@
       "bytes": 1325,
       "hash": "49dc0956f6dd70d47c2d2ec6bb7317e822e537bed7a1435760ebcc94b61a9568"
     },
-    "ZH-雷达反应因子-(100).md": {
-      "bytes": 1258,
-      "hash": "6f5ffecb123f818916fbd75821ba281c70b35a4c6fd581509c0397eec65df633"
-    },
     "ZH-音量调节,激活音量-(10-).md": {
       "bytes": 1241,
       "hash": "2af03d80ee98c47b97302e0c35a5ce30ccaad45f761674971aeddc740fb31c72"
@@ -2109,13 +2085,13 @@
       "hash": "e64f5e70e987b44375dc85a4ed89e7450e7a457275031d8daa3542fdf6725a51"
     },
     "ZH-驾驶模式-自动.md": {
-      "bytes": 1275,
-      "hash": "fbd054c3b5c30769dbf9e2bd09b843bab24c44df6408d7fc6b3ee807cef45f56"
+      "bytes": 1278,
+      "hash": "6ea280c9c948f4d7ce0ecbfeda662bbb62031f0d738865081988b446df7bc117"
     }
   },
   "review": {
     "current": 1,
-    "needs_review": 174
+    "needs_review": 172
   },
   "schemaVersion": 1,
   "settings": {
@@ -4469,31 +4445,6 @@
       "reviewStatus": "needs_review",
       "semanticHash": "34f98ba7f7fd321a9bdd1b0e97bda0d45664cf5d320a3024bcfddb0784f5c889"
     },
-    "JLeadFactor3": {
-      "group": "CRUISE_LEAD",
-      "locales": {
-        "en": {
-          "anchor": "JLeadFactor3",
-          "factsHash": "04f8d67bea43af83469b0594cc7bf0944a8f6974f903fa56bcfa18137da3ceaf",
-          "page": "EN-JerkLeadFactor(0).md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "JLeadFactor3",
-          "factsHash": "14e7931f7a54d28d18bfb8d35f5dfc7ae3d3bfc696bcb170d564fcf74412a7a0",
-          "page": "KO-JerkLeadFactor(0).md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "JLeadFactor3",
-          "factsHash": "febc13e639c2d401d1ba86cc44f0824ba612816d95b1e076c58d08437d2c9055",
-          "page": "ZH-前车冲击因子(0).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "d6ca8ecf22f471f3ee3bf31ac1f4bde19143eda8a40ac45e522e839c0fa4a847"
-    },
     "LaneChangeBsd": {
       "group": "STEER_LANECHANGE",
       "locales": {
@@ -5299,25 +5250,25 @@
       "locales": {
         "en": {
           "anchor": "MyDrivingModeAuto",
-          "factsHash": "6de5b70a1b1bdbae23d2f8b3233fc7e42dc65bd997196de3d5fa499269775300",
+          "factsHash": "7fe6b65f2b8244bed5ce48078aaa7712f3aecbdd381ae24bc94ec41d5306627c",
           "page": "EN-DrivingMode-Auto.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "MyDrivingModeAuto",
-          "factsHash": "73c30145da2f793b782de0c08295873ea3f87b2ffde997007a696c830c4c3af5",
+          "factsHash": "bf5d3d54f72907aa98d32c7f1f85479a41a3dec157e6129460a5a5600881cb48",
           "page": "KO-드라이브모드-자동.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "MyDrivingModeAuto",
-          "factsHash": "2db5047d862c783960e1a3f1aa9e37da8018a6e1989d922232295b6e6223ecf3",
+          "factsHash": "e4967c46e73bdcf65f033e003039cf48213a726400735afc147498c813223fe3",
           "page": "ZH-驾驶模式-自动.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "ae52b80773856cf55a5fb17ec28e407ac05508f02b88f3d4fbdd7dc3f86a7693"
+      "semanticHash": "05efc7b23ee5345abc72fbb884e5743e4e07aa0494b30a00a011fcae32642113"
     },
     "PaddleMode": {
       "group": "BUTTON_MODE",
@@ -5368,31 +5319,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7"
-    },
-    "RadarReactionFactor": {
-      "group": "CRUISE_LEAD",
-      "locales": {
-        "en": {
-          "anchor": "RadarReactionFactor",
-          "factsHash": "0623922821f08ad1b5c42e92b94c2d519e3c2b439f81e77c41c47ec4826a5ab3",
-          "page": "EN-Radar-reaction-factor-(100).md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "RadarReactionFactor",
-          "factsHash": "3a5c6e8fbd2886d4ed16af7df0165c31f40919bcb0fce6cb8f48f399e59d9f19",
-          "page": "KO-Radar-reaction-factor-(100).md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "RadarReactionFactor",
-          "factsHash": "33a55af955cbc09f7e7c826142d6e52b05670fb11814a3d845a6750ccb7f534a",
-          "page": "ZH-雷达反应因子-(100).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "66c4d931bea9264885fc2d8e0898f57fdf0257d158430494c19c613b707466f7"
     },
     "RecordRoadCam": {
       "group": "SYS_RECORD_BASIC",

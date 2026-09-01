@@ -13,14 +13,15 @@
 
 `MyDrivingModeAuto`
 
-Safety mode in Congested Conditions; Normal mode when lead vehicle accelerates quickly or 20+km/h.
+0: Manual 1: Normal↔Safe automatic switching 2: Eco↔Safe automatic switching
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="6de5b70a1b1bdbae23d2f8b3233fc7e42dc65bd997196de3d5fa499269775300" semantic="ae52b80773856cf55a5fb17ec28e407ac05508f02b88f3d4fbdd7dc3f86a7693" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7fe6b65f2b8244bed5ce48078aaa7712f3aecbdd381ae24bc94ec41d5306627c" semantic="05efc7b23ee5345abc72fbb884e5743e4e07aa0494b30a00a011fcae32642113" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **Type:** Toggle
+- **Type:** Segmented choice
 - **Default:** `0`
-- **Range:** `0` ~ `1`
+- **Range:** `0` ~ `2`
+- **Step:** `1`
 - **Menu:** Driving \> Cruise & Gap \> Accel Profile \> Drive Mode
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
