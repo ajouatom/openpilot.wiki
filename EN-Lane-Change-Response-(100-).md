@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="en" group="CRUISE_GAP" param="DynamicTFollowLC" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# Dynamic TFollow LaneChange(100)%
+# Lane Change Response (100%)
 
 **Menu:** Driving \> Cruise & Gap \> Follow Gap
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN DynamicTFollowLC -->
 <a id="DynamicTFollowLC"></a>
 
-## Dynamic TFollow LaneChange(100)%
+## Lane Change Response (100%)
 
 `DynamicTFollowLC`
 
-Temporarily reduces the gap between vehicles when starting a lane change
+Reduces the target gap for about 1.5 seconds when a lane change starts to reduce hesitation. 100% makes no change; lower values respond faster but reduce space and comfort.
 
 <!-- CARROT:AUTO:BEGIN DynamicTFollowLC -->
-<!-- CARROT:AUTO:SOURCE facts="d81b541a06bf40a71e66187a43ebaad3e320ee0a66eba511a624403478d36ea4" semantic="1229fb145d9bc90d61910e91b3212056d68edf4d3ed64b4ae10274fa3e8270ef" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8b9efc53f379d9f01fc63abb6de17f08c23df0610896377fefa692caa6ab6a41" semantic="fd6d7dcac01c7358846f73d6d06ea83d4571745afa9aa0560dc273ed57afd169" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `0%`
+- **Default:** `100%`
 - **Range:** `20%` ~ `100%`
 - **Step:** `5`
 - **Display unit:** `%`

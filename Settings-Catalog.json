@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b6c33354eb191349d56eb3c25b1b2c6bd01608b9",
-  "contentHash": "4950db58af47a1ac38eeb4f61aa57add19ba3521c3d45bd8d897e0f8107f8dba",
-  "generatedAt": "2026-09-01T10:16:49Z",
+  "catalogCommit": "3c76651260e5c365d4ba6e4b2ef0166bd117c090",
+  "contentHash": "055f804b81a72d9a2a97fa27b6017e5ad75e59f94cab968d31f33257d03fe0fd",
+  "generatedAt": "2026-09-01T22:51:13Z",
   "locales": [
     "ko",
     "en",
@@ -208,9 +208,9 @@
       "bytes": 2022,
       "hash": "cc41f8d7e849b4b06add5f3f3651b8997f7e7501d1237c57cb64fffb233fa8d4"
     },
-    "EN-Decel-TF-Boost-Ratio-(50).md": {
-      "bytes": 2084,
-      "hash": "7c81d31b1122a0adc6b97e9dc6058f2249a5fdcebacca4f74950df2cb7ba5315"
+    "EN-Deceleration-Gap-Margin-(50-).md": {
+      "bytes": 2111,
+      "hash": "9f4b292c13658f27dda8b07d562dd2ce9e202fdaea2856685c324265d167a51e"
     },
     "EN-DisableDM.md": {
       "bytes": 1895,
@@ -225,16 +225,8 @@
       "hash": "02ee3a9ebc87a4fef8e1957c5553f5039d608c0db534b56c68e2cfe154837483"
     },
     "EN-DrivingMode-Init(3).md": {
-      "bytes": 2125,
-      "hash": "8b8ede2354ca2541ca3797a5e32bc470a8cdcdcf6b13674bfa0598dca2f66fcd"
-    },
-    "EN-Dynamic-TFollow-LaneChange(100).md": {
-      "bytes": 2032,
-      "hash": "cf56a8a695824e1475f637be0231e1f276bb820006f22317f86f62f66fa87694"
-    },
-    "EN-Dynamic-TFollow.md": {
-      "bytes": 1955,
-      "hash": "cc78da174523e2c88cc7a1a77deca262637b80079bb63df9e6e2c2db7d067df3"
+      "bytes": 2316,
+      "hash": "737af271a7364e30608617d75c3fe34685ae3ad88ad0892c8022feecb63d3e59"
     },
     "EN-Enable-Corner-radar(0).md": {
       "bytes": 2129,
@@ -360,6 +352,10 @@
       "bytes": 1868,
       "hash": "275a7bf3823c4f4ddeae647d4c4fbbee1ef1d32f10edc984ff52bcce2d7a479b"
     },
+    "EN-Lane-Change-Response-(100-).md": {
+      "bytes": 2129,
+      "hash": "046794b2e949f953c027a2b07f12c8fba2ca8dcecd22ed953f4c528645ebefe3"
+    },
     "EN-Lane-Deviation-Left-Right-Correction(0).md": {
       "bytes": 1700,
       "hash": "9cf6bca1b6fdcadea633303a6cf774b3389bb19dee6a331d1f2ca24a5e3f100a"
@@ -395,6 +391,10 @@
     "EN-LatSmoothSec(13).md": {
       "bytes": 2029,
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
+    },
+    "EN-Lead-Accel-Decel-Response-(0-).md": {
+      "bytes": 2096,
+      "hash": "6ceaf097bf5361420a0ad26eb1b241f37043787ba0b146972415d1cf1d922ded"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2207,
@@ -940,9 +940,9 @@
       "bytes": 2081,
       "hash": "8d09c360825eeff404bfa780b4720062c87ddd57bb1b5d1a97d8c71f5a3df09a"
     },
-    "KO-감속TFollow부스트비율(50).md": {
-      "bytes": 2181,
-      "hash": "4c30713f5a613c82c12ffc6db08e0fff1e9adb73401450bc78b0a3bd63f343ec"
+    "KO-감속-시-차간-여유(50-).md": {
+      "bytes": 2227,
+      "hash": "c38e4dc136c613e74d2a1fcc5fda0ed97621911cf4d91d01cf7731b5ad644537"
     },
     "KO-경로AR표시(0).md": {
       "bytes": 1660,
@@ -996,17 +996,9 @@
       "bytes": 1945,
       "hash": "cb6685d31d62a36d02ce2b69430e67b81750b7abf8859619b3be224775d70685"
     },
-    "KO-동적-차간거리-설정(0).md": {
-      "bytes": 2065,
-      "hash": "3b2c11b4a47d130850e10296ad94f73890bfb90b7c513638a12cf2db59c551dc"
-    },
-    "KO-동적-차간거리-설정-차선변경(100).md": {
-      "bytes": 2134,
-      "hash": "d5cae63cc21ee8677990595f962b036a7401dcb93192a67966a44e7ec04e2fee"
-    },
     "KO-드라이브모드-(3).md": {
-      "bytes": 2145,
-      "hash": "df57a6c14d05676ea750a431ad61d7d07bf8faafd929d645144eab3a3ab98ad2"
+      "bytes": 2428,
+      "hash": "077e6fff65f052c3a9f128d3ac00decdd6d96d1f17bc02fe380bd62ec41be231"
     },
     "KO-드라이브모드-자동.md": {
       "bytes": 2366,
@@ -1099,6 +1091,10 @@
     "KO-안전벨트감지안함.md": {
       "bytes": 2033,
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
+    },
+    "KO-앞차-가감속-반응(0-).md": {
+      "bytes": 2213,
+      "hash": "073b06fd9828ab48e6767096de07ca36e4a61f8e60b97292528b5b5630d203cc"
     },
     "KO-오토인게이지.md": {
       "bytes": 2667,
@@ -1239,6 +1235,10 @@
     "KO-차선변경-BSD.md": {
       "bytes": 2071,
       "hash": "b43fe0c4f355d8f176bc318d4601c9fa8195cafff0eac0207a934eee058fcacf"
+    },
+    "KO-차선변경-반응(100-).md": {
+      "bytes": 2234,
+      "hash": "a7ebe26a3132b88d5ceae21722671cd5f4a25a248f8d69a57a403c110fba59d4"
     },
     "KO-차선변경-조향토크-사용.md": {
       "bytes": 2130,
@@ -1393,8 +1393,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84215,
-      "hash": "5517b8abd438f08bd09674e94e2a257f2c1d8369370e0bc2de09142e72272696"
+      "bytes": 84148,
+      "hash": "2917668f1cce14db04517ceab817e182919b2f1bb644fb305c73167f4e082e60"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1504,10 +1504,6 @@
       "bytes": 1270,
       "hash": "281c5ab3c2285a01489fe261ccc3806ecb5c18ea5b2a1af99ed6f1b0ac750f41"
     },
-    "ZH-减速TF增益比例(50).md": {
-      "bytes": 1281,
-      "hash": "ddf1dcc854f94d1e8b09785c426f7891a3e52e7e424b8dd7dc502cc841d63d43"
-    },
     "ZH-减速带结束点-(1秒).md": {
       "bytes": 1255,
       "hash": "49930e98e56faf2bddd089ef474f7e7b30088a6e56e1984219814b11084c176a"
@@ -1515,6 +1511,14 @@
     "ZH-减速带速度-(35km-h).md": {
       "bytes": 1276,
       "hash": "09b2efec65b8206f7861548c34ae22df190eb9e4cc2eaf10207af2cf4e71ec11"
+    },
+    "ZH-减速时车距余量-(50-).md": {
+      "bytes": 1309,
+      "hash": "b06b7d28a6511a7c413c54dd71cd80f31416c8453b71eb0684988ca29d45fbee"
+    },
+    "ZH-前车加减速响应-(0-).md": {
+      "bytes": 1308,
+      "hash": "37e3185c0a76ef64844c972db56bf4a5ff256629b8ce4f91eb384543c09eeb49"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -1544,10 +1548,6 @@
       "bytes": 1231,
       "hash": "c732dc376cefc0ae1c37d32d081083b2c1281c90e3cd61b8361a06c6afb10d33"
     },
-    "ZH-动态跟车时间.md": {
-      "bytes": 1169,
-      "hash": "61dcf9751e9813a819fbe9f040a435fd22ffc2742461734774d8f29704361adf"
-    },
     "ZH-原车导航-30-km-h-区域限速.md": {
       "bytes": 1483,
       "hash": "1633deea01edf8754b40445be32721950314fdfc8f37960deea236cb9495483b"
@@ -1564,9 +1564,9 @@
       "bytes": 1275,
       "hash": "f0e2a56b7a0b6dc6870360e9fede41dd6666b8ce09d15c60ee3e5de1f907c818"
     },
-    "ZH-变道动态跟车时间-(100).md": {
-      "bytes": 1226,
-      "hash": "d77389db35ef89ff76a5b7cfd9176aab905cdd8baa2b0ecc2f69d2c95e81da6a"
+    "ZH-变道响应-(100-).md": {
+      "bytes": 1331,
+      "hash": "9c225dd5055fe6f83577cce05b91d1aa0dd30523c7c483bb0aa4431484fb381f"
     },
     "ZH-变道延迟-x0.1s(0).md": {
       "bytes": 1197,
@@ -2081,8 +2081,8 @@
       "hash": "ee7fdc24c8e6b716fd1cf6dc22a861e51cbb4e425d9be2f70609229323787766"
     },
     "ZH-驾驶模式-初始-(3).md": {
-      "bytes": 1329,
-      "hash": "e64f5e70e987b44375dc85a4ed89e7450e7a457275031d8daa3542fdf6725a51"
+      "bytes": 1464,
+      "hash": "edd1b549f2f2f35bcc5bfa14939540ff704483fad47a94b192fd23a612843445"
     },
     "ZH-驾驶模式-自动.md": {
       "bytes": 1278,
@@ -4175,50 +4175,50 @@
       "locales": {
         "en": {
           "anchor": "DynamicTFollow",
-          "factsHash": "7f7a39fec4fedbd7847b5b4304afb624f026fad83ff727c77a3ad0cacd5d0b31",
-          "page": "EN-Dynamic-TFollow.md",
-          "reviewStatus": "current"
+          "factsHash": "4d2fbabfdf3dcdf072e57154d880ef7531acd96c282862adb3f0a1726bab3c7b",
+          "page": "EN-Lead-Accel-Decel-Response-(0-).md",
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "DynamicTFollow",
-          "factsHash": "95b4f3799040200fe4491b7206b19a2a54101a56e5779f0cff0eafb17cd9d823",
-          "page": "KO-동적-차간거리-설정(0).md",
-          "reviewStatus": "current"
+          "factsHash": "911e89976037f974583ca51193870bf5aaa6c3dafe08d70ea8532ff4638b0845",
+          "page": "KO-앞차-가감속-반응(0-).md",
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "DynamicTFollow",
-          "factsHash": "051ed1cbcde90f6fbd9fd53923115b5869a1d0c82a646a157f0b55356e2386c2",
-          "page": "ZH-动态跟车时间.md",
+          "factsHash": "e37ab009b828817d971f24ce9fa5dadc47a1059ac4f6744456a7eb5395864c42",
+          "page": "ZH-前车加减速响应-(0-).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "9d9e2e225dfd7417577412b278c01c28a450f80f03b8f6858402d1702b70581c"
+      "semanticHash": "68c671e1c641525273d20892ae9d9f2237c3e29e6be32eb834fa850ac25d5553"
     },
     "DynamicTFollowLC": {
       "group": "CRUISE_GAP",
       "locales": {
         "en": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "d81b541a06bf40a71e66187a43ebaad3e320ee0a66eba511a624403478d36ea4",
-          "page": "EN-Dynamic-TFollow-LaneChange(100).md",
-          "reviewStatus": "current"
+          "factsHash": "8b9efc53f379d9f01fc63abb6de17f08c23df0610896377fefa692caa6ab6a41",
+          "page": "EN-Lane-Change-Response-(100-).md",
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "7f03e0fd54084e021efa956a4236e8b558b7582519cf2b20c148bd0b50661de7",
-          "page": "KO-동적-차간거리-설정-차선변경(100).md",
-          "reviewStatus": "current"
+          "factsHash": "67d816ba352747ad607bb1d6b102b85a84b727f20af5079f4d10b548f9d6f9d2",
+          "page": "KO-차선변경-반응(100-).md",
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "803fe4311f9a8f878a17f6b949cdb4f3cf808515853caf2db1048c8dd1788fe4",
-          "page": "ZH-变道动态跟车时间-(100).md",
+          "factsHash": "b8a70b127c5a24c1233b09d410ad8b458e82e700d643ba651ead8a1348fa1ae8",
+          "page": "ZH-变道响应-(100-).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "1229fb145d9bc90d61910e91b3212056d68edf4d3ed64b4ae10274fa3e8270ef"
+      "semanticHash": "fd6d7dcac01c7358846f73d6d06ea83d4571745afa9aa0560dc273ed57afd169"
     },
     "EnableCornerRadar": {
       "group": "VEH_RADAR",
@@ -5225,25 +5225,25 @@
       "locales": {
         "en": {
           "anchor": "MyDrivingMode",
-          "factsHash": "8f1f293751a72b5e0421c53ad7185ad7a0dec62289cd487f189f80e632e2c4eb",
+          "factsHash": "b6f8dbaa43ee69824bbb34e0cac19c23aa0c64715c17ccdd05b960526662e504",
           "page": "EN-DrivingMode-Init(3).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "MyDrivingMode",
-          "factsHash": "c06c6901b94e7b5306f55efc45b8080e2f8d8f3f5db7b8d949e6c5cb9e22ea4b",
+          "factsHash": "f388adcb69460fa51b0bfd23f0e766697b8f2cc8b20e6f9d0848c41514788e26",
           "page": "KO-드라이브모드-(3).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "MyDrivingMode",
-          "factsHash": "9e5210162faea915f0f095dd01eb24079980dd9311f9f7672b003e7efa59fead",
+          "factsHash": "7b4240f2662605adaf49a7ea756626dcfd6fb9e6e6ba653e4308e0287f842fd0",
           "page": "ZH-驾驶模式-初始-(3).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "52022cc8bb552396cb1723740f050b9cf9350d614be77951e505f4617c4d7c28"
+      "semanticHash": "9dd23b080bbc024a75c13f07ca180df02efbf9ffcf1f2e92c582822be32ee871"
     },
     "MyDrivingModeAuto": {
       "group": "CRUISE_DRIVE_MODE",
@@ -6025,25 +6025,25 @@
       "locales": {
         "en": {
           "anchor": "TFollowDecelBoost",
-          "factsHash": "aff37dbcdbda9f24f367b3268f3a9ae0733b6d8356754673b74cbd2f40a09796",
-          "page": "EN-Decel-TF-Boost-Ratio-(50).md",
-          "reviewStatus": "current"
+          "factsHash": "ebe60b37079e931ecb0f2021fc125ddd4537e058973540a2d9fa21c4aa4ba330",
+          "page": "EN-Deceleration-Gap-Margin-(50-).md",
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "TFollowDecelBoost",
-          "factsHash": "d3f58111523f1383a1cfcd064a65bb2b8157eb6a35b10aee77d4d9adcfd766ea",
-          "page": "KO-감속TFollow부스트비율(50).md",
-          "reviewStatus": "current"
+          "factsHash": "c26ad14cc66721b2c58c1301548ddda430519f6eabcc99beaba84875a5f6825e",
+          "page": "KO-감속-시-차간-여유(50-).md",
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "TFollowDecelBoost",
-          "factsHash": "7e331d846d4168288ee8020ba4c2a4a1f1868c490815a34d92ae32dcc55309d4",
-          "page": "ZH-减速TF增益比例(50).md",
+          "factsHash": "e87e1071b24f3dfadf0d7c2cb099b47c5b0949de3805eab533acf06be35888a8",
+          "page": "ZH-减速时车距余量-(50-).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "9493dd0ff4befe5e35ffc436bcbc535b10b46aca8cdbdf1fb36175790b4e10b7"
+      "semanticHash": "0bbe11783cd3c5031d084a6ba97daacd45878c21cc05e44a704c3fe522c64cd6"
     },
     "TFollowGap1": {
       "group": "CRUISE_GAP",

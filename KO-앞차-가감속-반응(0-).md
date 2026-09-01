@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="ko" group="CRUISE_GAP" param="DynamicTFollow" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 동적 차간거리 설정(0)
+# 앞차 가감속 반응(0%)
 
 **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 
@@ -9,19 +9,20 @@
 <!-- CARROT:SETTING:BEGIN DynamicTFollow -->
 <a id="DynamicTFollow"></a>
 
-## 동적 차간거리 설정(0)
+## 앞차 가감속 반응(0%)
 
 `DynamicTFollow`
 
-선행차의 움직임 변화에 따라 차간거리를 동적으로 조절
+앞차가 감속할 때 목표 간격을 늘리고 가속할 때 줄여 움직임을 따라갑니다. 0%는 사용 안 함, 값이 클수록 민첩하지만 가감속이 거칠 수 있습니다.
 
 <!-- CARROT:AUTO:BEGIN DynamicTFollow -->
-<!-- CARROT:AUTO:SOURCE facts="95b4f3799040200fe4491b7206b19a2a54101a56e5779f0cff0eafb17cd9d823" semantic="9d9e2e225dfd7417577412b278c01c28a450f80f03b8f6858402d1702b70581c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="911e89976037f974583ca51193870bf5aaa6c3dafe08d70ea8532ff4638b0845" semantic="68c671e1c641525273d20892ae9d9f2237c3e29e6be32eb834fa850ac25d5553" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
-- **기본값:** `0`
-- **범위:** `0` ~ `100`
+- **기본값:** `0%`
+- **범위:** `0%` ~ `100%`
 - **변경 단위:** `1`
+- **표시 단위:** `%`
 - **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END DynamicTFollow -->

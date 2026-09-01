@@ -13,10 +13,10 @@
 
 `MyDrivingMode`
 
-1: Fuel Economy (ComfortBrake, 10% accel. reduction), 2: Safety (ComfortBrake, 20% accel. reduction), 3: Normal, 4: High Speed (Ignores signals, 20% accel. increase).
+1: Eco - Smooths acceleration and keeps a little more space from the lead vehicle. 2: Safe - Uses the smoothest acceleration, keeps a larger gap, and slows gradually from farther away. 3: Normal - Balanced response for everyday driving. 4: High - Prioritizes faster response and stronger acceleration. Automatic stopping for traffic lights is disabled.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="8f1f293751a72b5e0421c53ad7185ad7a0dec62289cd487f189f80e632e2c4eb" semantic="52022cc8bb552396cb1723740f050b9cf9350d614be77951e505f4617c4d7c28" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b6f8dbaa43ee69824bbb34e0cac19c23aa0c64715c17ccdd05b960526662e504" semantic="9dd23b080bbc024a75c13f07ca180df02efbf9ffcf1f2e92c582822be32ee871" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `3`

@@ -13,10 +13,10 @@
 
 `MyDrivingMode`
 
-1: 经济 (舒适刹车, 加速度减少 10%), 2: 安全 (舒适刹车, 加速度减少 20%), 3: 普通, 4: 高速 (忽略信号, 加速度增加 20%)
+1: 经济 - 加速更平顺，并与前车保持稍大的距离。 2: 安全 - 加速最平顺，保持更宽裕的车距，并提前缓慢减速。 3: 普通 - 适合日常驾驶的均衡响应。 4: 高速 - 优先更快响应和更强加速，不使用交通信号灯自动停车。
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="9e5210162faea915f0f095dd01eb24079980dd9311f9f7672b003e7efa59fead" semantic="52022cc8bb552396cb1723740f050b9cf9350d614be77951e505f4617c4d7c28" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7b4240f2662605adaf49a7ea756626dcfd6fb9e6e6ba653e4308e0287f842fd0" semantic="9dd23b080bbc024a75c13f07ca180df02efbf9ffcf1f2e92c582822be32ee871" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `3`
