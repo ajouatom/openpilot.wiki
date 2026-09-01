@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--1: 始终使用 SCC 0: 使用 SCC 雷达 1: 使用雷达轨迹 2: 雷达轨迹 + 低速 SCC 3: 雷达轨迹 + 低速 SCC + 切入车辆 + 隐形车辆
+-1: 始终使用 SCC 0: 使用 SCC 雷达 1: 使用雷达轨迹 2: 雷达轨迹 + 低速 SCC 3: 雷达轨迹 + 始终使用 SCC + 切入车辆 + 隐形车辆
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="3cc1556401662bece29dcf31790aef195d819e4ff8b8171b1ca907fd7f156bac" semantic="3cf7c6bc1b0e46e53e8ec354e204b3ccc27240cc271b8b53c5acf6007208e881" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d8319cc861d59b2f0c951b7c26c9a25ac3ecfbc496af7dd85fb87776035503d5" semantic="4cf6a58afa44dabeeb6f6bf38a2c578c4db534dc670f23f3465055b92c57649e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`

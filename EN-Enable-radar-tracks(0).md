@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--2: VOACC vision-only test -1: Always use SCC 0: Use SCC radar 1: Use radar tracks 2: Radar tracks + low-speed SCC 3: Radar tracks + low-speed SCC + cut-in vehicles + stealth vehicles
+-2: VOACC vision-only test -1: Always use SCC 0: Use SCC radar 1: Use radar tracks 2: Radar tracks + low-speed SCC 3: Radar tracks + always use SCC + cut-in vehicles + stealth vehicles
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="c5654eb8a43fc4cf0bbfecb5ce23d9b22eee3800b81fbfac82b07b42bb07dcc0" semantic="3cf7c6bc1b0e46e53e8ec354e204b3ccc27240cc271b8b53c5acf6007208e881" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8c2990c07a8971653a7831d0999978afda03d068bf403314743db80986ccfb91" semantic="4cf6a58afa44dabeeb6f6bf38a2c578c4db534dc670f23f3465055b92c57649e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`
