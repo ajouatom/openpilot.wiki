@@ -13,10 +13,10 @@
 
 `VehicleNaviSchoolZoneControl`
 
-Cap the target speed at 30 km/h from a confirmed stock-navigation 30 km/h zone entry until the corresponding exit signal. This experimental control may also apply to non-school 30 km/h zones.
+Cap the target speed at 30 km/h from a confirmed stock-navigation 30 km/h zone entry until the corresponding exit signal. This experimental control may also apply to non-school 30 km/h zones and is not yet supported on the PV5.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviSchoolZoneControl -->
-<!-- CARROT:AUTO:SOURCE facts="38fb7e0182943730bb9c2e4321c36d2ef36ab78c2c05413fea9918e0622d4887" semantic="6d1a5ffa447a2ddc8a2bd92e4fe5fa5c6d306ab32b30b0b451bf8ca55e7e6dd8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b4b630725e16c00127655f48e4ee9a7beb157b51769d42f5188445b12d4653e5" semantic="4678ac3c62ca1568a1fe250959257b72c685363b3e39dc25d19ed01902272dec" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

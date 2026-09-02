@@ -13,10 +13,10 @@
 
 `VehicleNaviSchoolZoneControl`
 
-차량 순정 내비 CAN에서 확인된 30km/h 제한구역 진입 신호를 받으면 제한구역을 벗어날 때까지 목표 속도를 30km/h 이하로 제한합니다. 일반 30km/h 제한구역에도 적용될 수 있는 실험 기능입니다.
+차량 순정 내비 CAN에서 확인된 30km/h 제한구역 진입 신호를 받으면 제한구역을 벗어날 때까지 목표 속도를 30km/h 이하로 제한합니다. 일반 30km/h 제한구역에도 적용될 수 있는 실험 기능이며 PV5에서는 아직 동작하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviSchoolZoneControl -->
-<!-- CARROT:AUTO:SOURCE facts="a7f44618452e27ef832fc584b0429ecfaef68547712e18c8d161b118239719e3" semantic="6d1a5ffa447a2ddc8a2bd92e4fe5fa5c6d306ab32b30b0b451bf8ca55e7e6dd8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="70a106f20f4e61728490dfc0023b83d5e47783df8a7d01e5111a88d73eb6969e" semantic="4678ac3c62ca1568a1fe250959257b72c685363b3e39dc25d19ed01902272dec" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

@@ -13,10 +13,10 @@
 
 `VehicleNaviCanControl`
 
-使用原车导航 CAN 接收的测速摄像头和减速带实际距离进行自动减速。不支持的车辆不会生效。此功能为实验功能，请仅在已验证车辆上启用。
+使用原车导航 CAN 接收的测速摄像头和减速带实际距离进行自动减速。PV5 目前支持普通测速摄像头和减速带，但尚不支持区间测速。不支持的车辆不会生效。此功能为实验功能，请仅在已验证车辆上启用。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="9ebc99c32df3b8491274da1395e498aa0657981ed24e97bdbadf8a8d064f88ec" semantic="2de01606d67ad7580eea9ae4e792ce89e8a28481fc5df578a4aa5974281f64c0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="11e84c71ba1d14286b34482d49bb5fae2b72a32090b3708381933cb5e307547e" semantic="716c2506fed55250084f5bfdf8181718c9c812faa3a7d1aa94bf14b09eae1619" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

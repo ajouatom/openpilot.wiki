@@ -13,10 +13,10 @@
 
 `VehicleNaviSchoolZoneControl`
 
-收到已确认的原车导航 30 km/h 限速区域进入信号后，将目标车速限制在 30 km/h，直到收到离开信号。此实验功能也可能适用于非学校区域的 30 km/h 限速路段。
+收到已确认的原车导航 30 km/h 限速区域进入信号后，将目标车速限制在 30 km/h，直到收到离开信号。此实验功能也可能适用于非学校区域的 30 km/h 限速路段，目前尚不支持 PV5。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviSchoolZoneControl -->
-<!-- CARROT:AUTO:SOURCE facts="1a06927cd71dc4f9200fdc0c5be2084c64897d00a27de33b7d2ed4e276433b14" semantic="6d1a5ffa447a2ddc8a2bd92e4fe5fa5c6d306ab32b30b0b451bf8ca55e7e6dd8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="bb76a46b473f3d354c6668fe836885ba0d15c7393ced66bbeb815c7a7bd21d0c" semantic="4678ac3c62ca1568a1fe250959257b72c685363b3e39dc25d19ed01902272dec" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
