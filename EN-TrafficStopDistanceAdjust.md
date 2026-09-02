@@ -13,10 +13,10 @@
 
 `TrafficStopDistanceAdjust`
 
-TrafficStopDistanceAdjust
+Adjusts signal-stop position. A confirmed stationary vehicle just ahead of the stop endpoint is corrected automatically to vehicle-relative spacing.
 
 <!-- CARROT:AUTO:BEGIN TrafficStopDistanceAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="36e2e7f8339a1b5f1958497d4cbf3efce92ff96b0177b0b6a1e687b385b529f1" semantic="97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a7320536f231c217ec95f4d80b0474e86d0a4765f3d1438b464fcd8fe3957bf9" semantic="2c0307757de5931be931759240b41c4dbfa911d065c2e58f09356222e3b41eaa" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-150cm`

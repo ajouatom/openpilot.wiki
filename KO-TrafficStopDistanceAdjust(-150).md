@@ -13,10 +13,10 @@
 
 `TrafficStopDistanceAdjust`
 
-신호정지위치 보정
+신호정지위치 보정. 정지점 바로 앞의 정지차가 확인되면 자동으로 차량 기준 보정
 
 <!-- CARROT:AUTO:BEGIN TrafficStopDistanceAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="44a2265106bef671907e296f292f014a0179aaec30e8a305bcd8be6fa6024307" semantic="97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="bd497d61e61650ac64cfd54e948d27756cb0d56ba85c7fd316f2803ea727e5e4" semantic="2c0307757de5931be931759240b41c4dbfa911d065c2e58f09356222e3b41eaa" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-150cm`

@@ -16,7 +16,7 @@
 交通信号停止距离调整
 
 <!-- CARROT:AUTO:BEGIN TrafficStopDistanceAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="fff71138f946da2452cd12f790aa1b8bd362460eb5404813144247445ba603d0" semantic="97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e2095555b297810d18c13a612e2179caf7fe2f88adbf536d40a36f48350aa07d" semantic="2c0307757de5931be931759240b41c4dbfa911d065c2e58f09356222e3b41eaa" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-150cm`

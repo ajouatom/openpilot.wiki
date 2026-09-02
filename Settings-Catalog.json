@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b12262a0d91f1fd6848bfb51e4e39bba39b2bd2f",
-  "contentHash": "b009ecc79b628ed32579cde08e83b9b34792f995691e1a637fc007161ec966f4",
-  "generatedAt": "2026-09-02T22:54:22Z",
+  "catalogCommit": "9081364f1d1aaa76c4816dafa1a800664dff0d3b",
+  "contentHash": "35fb323c2b2b0501ae3ca17ddadc05f51e42863c45263a4c7b246a3937663aeb",
+  "generatedAt": "2026-09-02T23:13:38Z",
   "locales": [
     "ko",
     "en",
@@ -613,8 +613,8 @@
       "hash": "06b17eb12417ec7de41581d382067b51af57f896d8bb8809337f018a14ac3994"
     },
     "EN-TrafficStopDistanceAdjust.md": {
-      "bytes": 2168,
-      "hash": "e0ae0e7b49bc58f0439f38b57c6eb15b0eeaf3b23d183aef72b113939454778d"
+      "bytes": 2296,
+      "hash": "adea2dc0f79c9d088a0c626c023b8363eaf3830a208135616b851225e552119f"
     },
     "EN-TurnSpeedControlMode.md": {
       "bytes": 1975,
@@ -853,8 +853,8 @@
       "hash": "2818bd4eeabd596a4bc99d3757235e9a8123685fb3c9091a1bcd7d056fdf3757"
     },
     "KO-TrafficStopDistanceAdjust(-150).md": {
-      "bytes": 2265,
-      "hash": "2444467710c094449d947f84a363ba12fe85d3839fde80f5268e84e056b6448e"
+      "bytes": 2355,
+      "hash": "883e56d19a52ed9076c41fa8d418d00f6510cf815960b1725eb7086549c24fb7"
     },
     "KO-YouTube-송출.md": {
       "bytes": 2129,
@@ -1486,7 +1486,7 @@
     },
     "ZH-交通信号停止距离调整.md": {
       "bytes": 1322,
-      "hash": "0cf2cc581bbd97501f9a12ab5006f315e68e2358eb7495f40d82d0efe58fec35"
+      "hash": "21d8a2ca72b2eb0c00d98ca561e113e5c6ad043fe2921da232fb750dbd219332"
     },
     "ZH-使用-HDP-(CCNC).md": {
       "bytes": 1054,
@@ -6212,25 +6212,25 @@
       "locales": {
         "en": {
           "anchor": "TrafficStopDistanceAdjust",
-          "factsHash": "36e2e7f8339a1b5f1958497d4cbf3efce92ff96b0177b0b6a1e687b385b529f1",
+          "factsHash": "a7320536f231c217ec95f4d80b0474e86d0a4765f3d1438b464fcd8fe3957bf9",
           "page": "EN-TrafficStopDistanceAdjust.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "TrafficStopDistanceAdjust",
-          "factsHash": "44a2265106bef671907e296f292f014a0179aaec30e8a305bcd8be6fa6024307",
+          "factsHash": "bd497d61e61650ac64cfd54e948d27756cb0d56ba85c7fd316f2803ea727e5e4",
           "page": "KO-TrafficStopDistanceAdjust(-150).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "TrafficStopDistanceAdjust",
-          "factsHash": "fff71138f946da2452cd12f790aa1b8bd362460eb5404813144247445ba603d0",
+          "factsHash": "e2095555b297810d18c13a612e2179caf7fe2f88adbf536d40a36f48350aa07d",
           "page": "ZH-交通信号停止距离调整.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "97928b4e4d95a660327b16834bf290d7c92ac14c300939e11ba569c177f25244"
+      "semanticHash": "2c0307757de5931be931759240b41c4dbfa911d065c2e58f09356222e3b41eaa"
     },
     "TurnSpeedControlMode": {
       "group": "SPEED_CURVE",
