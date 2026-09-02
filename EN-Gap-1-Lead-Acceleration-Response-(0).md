@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-Sets how quickly the vehicle follows a lead that starts or accelerates while following-distance level 1 is selected. It applies equally in every drive mode and does not change braking response or the target gap. Level 5 is an intentionally forceful test setting.
+Sets how quickly the vehicle follows a lead that starts or accelerates while following-distance level 1 is selected. Levels 1–4 do not change the target gap. Test level 5 prioritizes TFollowGap1 and may release braking early with bounded extra acceleration as the lead pulls away.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="df7f46a53c46d8bda876bd2e1a240c4b38d91d4443d24f1436b02f60d2d6d7de" semantic="dedc61527059f3f722cb7c5d8440cd077156be504ab88ed7b2223180b655250f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f95e03fbe03e827d1d85206d2b5e401cab5eab31fec682e9aff53266e0bce0de" semantic="d0cad9869caa4ef9eed0278b7e95d148cb9b2022d10b8caeeef150dc0e681361" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)
