@@ -13,16 +13,16 @@
 
 `LeadAccelResponse`
 
-Sets how quickly the vehicle follows a lead that starts or accelerates while following-distance level 1 is selected. Levels 1–4 do not change the target gap. Test level 5 prioritizes TFollowGap1 and may release braking early with bounded extra acceleration as the lead pulls away.
+Sets how quickly the vehicle follows a lead that starts or accelerates at following-distance level 1. Levels 1–2 are gentle, 3 is the everyday balance, and 4 strongly maintains distance without direct overshoot. Test level 5 prioritizes TFollowGap1 only during positive lead acceleration, permits up to 0.2 m/s² acceleration overshoot, and immediately returns to normal control when lead acceleration ends.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="f95e03fbe03e827d1d85206d2b5e401cab5eab31fec682e9aff53266e0bce0de" semantic="d0cad9869caa4ef9eed0278b7e95d148cb9b2022d10b8caeeef150dc0e681361" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4069a858494455d45d84868e8714f9ddd649858d980261ec4f654ce620823f75" semantic="619b9c4e68aad146b998f149c6c0da8930f0a302aaa980a394988c614e1cd384" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)
-- **Range:** Disabled (`0`) ~ 5 Immediate (test) (`5`)
+- **Range:** Disabled (`0`) ~ 5 Acceleration tracking (test) (`5`)
 - **Step:** `1`
-- **Options:** `0` Disabled, `1` 1 Quick, `2` 2 Agile, `3` 3 Assertive, `4` 4 Very agile, `5` 5 Immediate (test)
+- **Options:** `0` Disabled, `1` 1 Gentle, `2` 2 Smooth, `3` 3 Balanced (recommended), `4` 4 Strong gap control, `5` 5 Acceleration tracking (test)
 - **Menu:** Driving \> Cruise & Gap \> Follow Gap
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END LeadAccelResponse -->
