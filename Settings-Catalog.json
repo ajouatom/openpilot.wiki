@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "6b8f282a6fc3488eb11f0949f9d66d2e24def806",
-  "contentHash": "8365c570cdd7a4d4be4fbe07fe914c9f664754f0510df9cdf579235c66a0d4b3",
-  "generatedAt": "2026-09-03T10:20:08Z",
+  "catalogCommit": "ffdc2d12fcd94b61e27087e5c215a5b3d342aeaf",
+  "contentHash": "3ffded5cfc9f60cc6cb0ff343cc7376799e00fb5814953b76c5cbace6b0562e3",
+  "generatedAt": "2026-09-03T10:54:20Z",
   "locales": [
     "ko",
     "en",
@@ -641,8 +641,8 @@
       "hash": "5dd76a46be28afb8d4f05d01a43ee3c21ea254d9a1120b001492763e47793db2"
     },
     "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md": {
-      "bytes": 1872,
-      "hash": "64e1b5990bc53596bc294779a53665b2c38dca611356d67918aee7c289f1becc"
+      "bytes": 1992,
+      "hash": "9516cc611da172f0a5040346af69cf424769779cc2063383b60084c2eac9f7fb"
     },
     "EN-YouTube-Live.md": {
       "bytes": 1919,
@@ -1237,8 +1237,8 @@
       "hash": "c8fb36e0993f28aa9abfa9227902dcbef1d3945362e8eb4cc09ae7e28a57b378"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
-      "bytes": 1966,
-      "hash": "602a5ebdc2d86af5990fe47c1382c8fde63076d992e5854606f6272a6f96fc34"
+      "bytes": 2103,
+      "hash": "dabfb466a61bb349791e081de594cf4cbe7251abf999eafae9dc0ad6a1313190"
     },
     "KO-차선변경-BSD.md": {
       "bytes": 2071,
@@ -2005,8 +2005,8 @@
       "hash": "40c69731a83cd3dd251e2abb54db8469c5ec906e069fb93d984d4fded3d4a01a"
     },
     "ZH-车辆接收测速摄像头减速(始终应用).md": {
-      "bytes": 1832,
-      "hash": "4c156ecaf4f9aa320bf26993df04ff45e255b949fc510889eb7f74c9a5c4a804"
+      "bytes": 1916,
+      "hash": "ae7e68d472d3f3b6798f81fbac279a89e55dd410fa6ff145f5ab0ad83b54039d"
     },
     "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md": {
       "bytes": 1760,
@@ -6412,25 +6412,25 @@
       "locales": {
         "en": {
           "anchor": "VehicleSpeedCameraControlMode",
-          "factsHash": "fc042e1741262c3780bf200759debec7ea3b7fc30acf1dafa9f714853ad0994c",
+          "factsHash": "f3846280246d9f2cfda1ef44ce443092f66471fe6015dc834ecf6c13485d45a2",
           "page": "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleSpeedCameraControlMode",
-          "factsHash": "59dd8a15c21f63b29b295f4615e057d7405bcb1b99be2cbba3411b3968f96dc5",
+          "factsHash": "e7deb8783bed6eb3bcd40763fb18850b138c9d91ced1a7c055cdac74c37a68af",
           "page": "KO-차량-수신-과속카메라-감속(항상-적용).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleSpeedCameraControlMode",
-          "factsHash": "43d0e17f913db46da91d477a55d4ab16e10e98cdcd5b8bded7754c2e27bf2f59",
+          "factsHash": "3fb4a4aa30b11221f10afe616a8e0b07d61930ef27a63c0f893037abde1e0ccf",
           "page": "ZH-车辆接收测速摄像头减速(始终应用).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "cd3d756ab59ef65e998f3d9e6872744dbf40126e1021f7062926763fac41997d"
+      "semanticHash": "5b82748ada45dc4b63170508f29f593dcfb871273e16864af77fc60bff51491c"
     },
     "VehicleSpeedCameraDistanceTime": {
       "group": "SPEED_CAMERA",

@@ -13,16 +13,16 @@
 
 `VehicleSpeedCameraControlMode`
 
-选择如何将通过车辆 CAN 接收的测速摄像头执法速度用于自动减速。此设置不影响从 Carrot Navi 接收的测速摄像头信息。 0：禁用 1：无论加速踏板输入如何都始终应用 2：将踩加速踏板后达到的速度保持为减速目标下限 3：踩下加速踏板期间暂停车辆接收的测速摄像头减速
+选择如何将通过车辆 CAN 接收的测速摄像头执法速度用于自动减速。此设置不影响从 Carrot Navi 接收的测速摄像头信息。 0：禁用 1：无论加速踏板输入如何都始终应用 2：车辆接收的摄像头减速开始后，新踩下加速踏板会忽略当前事件，并将覆盖期间达到的最高车速保持为减速下限 3：踩下加速踏板期间暂停车辆接收的测速摄像头减速
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="43d0e17f913db46da91d477a55d4ab16e10e98cdcd5b8bded7754c2e27bf2f59" semantic="cd3d756ab59ef65e998f3d9e6872744dbf40126e1021f7062926763fac41997d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3fb4a4aa30b11221f10afe616a8e0b07d61930ef27a63c0f893037abde1e0ccf" semantic="5b82748ada45dc4b63170508f29f593dcfb871273e16864af77fc60bff51491c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 始终应用 (`1`)
 - **范围:** 禁用 (`0`) ~ 加速时暂停 (`3`)
 - **步长:** `1`
-- **选项:** `0` 禁用, `1` 始终应用, `2` 加速踏板速度下限, `3` 加速时暂停
+- **选项:** `0` 禁用, `1` 始终应用, `2` 加速踏板忽略减速, `3` 加速时暂停
 - **菜单:** 驾驶控制 \> 速度与减速 \> 测速摄像头
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleSpeedCameraControlMode -->
