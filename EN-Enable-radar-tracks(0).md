@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--2: VOACC vision-only test -1: Always use SCC without vision matching; vision if absent 0: Match SCC to vision; vision if it fails 1: Match front radar without SCC; vision if it fails 2: Match front radar + low-speed SCC; vision if it fails 3: If front-radar vision matching fails, always use SCC; vision if absent New vision requires prob \>= 0.40; forced SCC ignores lateral position
+-2: VOACC vision-only test -1: Always use SCC without vision matching; vision if absent 0: Match SCC to vision; vision if it fails 1: Match front radar without SCC; vision if it fails 2: Match front radar + low-speed SCC; vision if it fails 3: If front-radar vision matching fails, always use SCC; vision if absent New vision requires prob \>= 0.40; forced SCC ignores lateral position Legacy Mando 32/64-slot variants are detected automatically
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="d1ac64bb8f7e56ce245d4934cc37c3fbd293d60f48d390d357214a85e75cd2a1" semantic="431569381a0ad40e958fc8b995d1da920b0da93c10d611d9748a596ff1453796" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3e11a2ff87ace7cc6267cfc93c90ea06e7ca9c567da91cf451ac8e90c6fe7d63" semantic="838d81486748755534ae9b3220ce2fdba3cbdd36e00058ce8af5e0820c03b8c0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`
