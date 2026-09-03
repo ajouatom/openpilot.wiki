@@ -16,10 +16,10 @@
 纵向前馈修正 — HKG: 推荐 100
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="97d65dff024260b49810cb94a2b7435b1c1da8b026c7615dd2626c33f0d48053" semantic="5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="422383e6ee18f5b5b9d6a53ddc4f6016c8ea92d70faa64d95393fa9e94194a5f" semantic="86477220e8a1f90d2417cedef07da106849d92131372543f88e6728bd18be3d0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
-- **默认值:** `0`
+- **默认值:** `100`
 - **范围:** `0` ~ `200`
 - **步长:** `5`
 - **菜单:** 驾驶控制 \> 巡航与车距 \> 加减速调校

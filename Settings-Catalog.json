@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "9081364f1d1aaa76c4816dafa1a800664dff0d3b",
-  "contentHash": "35fb323c2b2b0501ae3ca17ddadc05f51e42863c45263a4c7b246a3937663aeb",
-  "generatedAt": "2026-09-02T23:13:38Z",
+  "catalogCommit": "ca82b71b600712a29e3f75e66065aed860c81b45",
+  "contentHash": "482d3b9ebeb6590c9cf0c74ed75d2446876d951257379b0b7a7f7b66a9b80596",
+  "generatedAt": "2026-09-03T05:20:13Z",
   "locales": [
     "ko",
     "en",
@@ -401,8 +401,8 @@
       "hash": "6ceaf097bf5361420a0ad26eb1b241f37043787ba0b146972415d1cf1d922ded"
     },
     "EN-Long-Kf(100)x0.01.md": {
-      "bytes": 2207,
-      "hash": "fba09a03c798823be6c52fab50060e4b1d4d2f01960485af3bf59d810e35819b"
+      "bytes": 2214,
+      "hash": "775c7b4fea2e0f96de90110f4707090cd33b4ecf82655e0d974b1960d87a9d13"
     },
     "EN-Long-KiV(0)x0.01.md": {
       "bytes": 2219,
@@ -797,8 +797,8 @@
       "hash": "31121611ce9f6649e9cfd16bc24448f24945b052496782a5d03d6883b36b0577"
     },
     "KO-Long-Kf(100)x0.01.md": {
-      "bytes": 2309,
-      "hash": "e51e43765cdb775c5fadd1e9c84529b03cba275935b6e936243068d71bb1476d"
+      "bytes": 2316,
+      "hash": "10615afff27de2bf395e30d498cee134eac63035c4055f7945b6d4905a1724a5"
     },
     "KO-Long-KiV(0)x0.01.md": {
       "bytes": 2320,
@@ -1893,8 +1893,8 @@
       "hash": "cb26356004d1d426163cd9f6060bc836f8e0886b710973f14068f6c28a552210"
     },
     "ZH-纵向-Kf(100)x0.01.md": {
-      "bytes": 1166,
-      "hash": "88cb711cdbe21f3037918078c6d8cf93cc8131517f7ca7a66289cf82bc3c97c5"
+      "bytes": 1168,
+      "hash": "e9c450c47c9797f78b5b012640b6d38bdce0b701850f3273a9d6dbb66152dbc5"
     },
     "ZH-纵向-KiV(0)x0.01.md": {
       "bytes": 1193,
@@ -5012,25 +5012,25 @@
       "locales": {
         "en": {
           "anchor": "LongTuningKf",
-          "factsHash": "bd302f247a7725e930767b0bd9483aede1fea7d107f73c893535e4a2f0b71e80",
+          "factsHash": "a11ffc9e0b3e08f16d3aeaf5b07bba410ab8577605ef9be4deede312ce143da6",
           "page": "EN-Long-Kf(100)x0.01.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LongTuningKf",
-          "factsHash": "c7622984588a47c4812656dd95eda8771b38db6d96ad12d5d3bc8628bcc7feb5",
+          "factsHash": "63218e3d35e4f7086b7cacd1085e14a60dcec44fe1237e9b52af1e8bcf0c4015",
           "page": "KO-Long-Kf(100)x0.01.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LongTuningKf",
-          "factsHash": "97d65dff024260b49810cb94a2b7435b1c1da8b026c7615dd2626c33f0d48053",
+          "factsHash": "422383e6ee18f5b5b9d6a53ddc4f6016c8ea92d70faa64d95393fa9e94194a5f",
           "page": "ZH-纵向-Kf(100)x0.01.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262"
+      "semanticHash": "86477220e8a1f90d2417cedef07da106849d92131372543f88e6728bd18be3d0"
     },
     "LongTuningKiV": {
       "group": "CRUISE_LONGTUNE",

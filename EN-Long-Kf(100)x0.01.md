@@ -16,10 +16,10 @@
 Longitudinal Feedforward Correction — HKG: 100 Recommended
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="bd302f247a7725e930767b0bd9483aede1fea7d107f73c893535e4a2f0b71e80" semantic="5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a11ffc9e0b3e08f16d3aeaf5b07bba410ab8577605ef9be4deede312ce143da6" semantic="86477220e8a1f90d2417cedef07da106849d92131372543f88e6728bd18be3d0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `0`
+- **Default:** `100`
 - **Range:** `0` ~ `200`
 - **Step:** `5`
 - **Menu:** Driving \> Cruise & Gap \> Accel/Brake Tuning

@@ -16,10 +16,10 @@
 롱컨 예측기반 보정 HKG: 100으로 설정 권장
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="c7622984588a47c4812656dd95eda8771b38db6d96ad12d5d3bc8628bcc7feb5" semantic="5004472e38cc756bb604a5a4c35d40c315d3860b6ccf2456ed9d47b5c36e5262" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="63218e3d35e4f7086b7cacd1085e14a60dcec44fe1237e9b52af1e8bcf0c4015" semantic="86477220e8a1f90d2417cedef07da106849d92131372543f88e6728bd18be3d0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
-- **기본값:** `0`
+- **기본값:** `100`
 - **범위:** `0` ~ `200`
 - **변경 단위:** `5`
 - **메뉴:** 주행 제어 \> 크루즈·차간 \> 가감속 튜닝
