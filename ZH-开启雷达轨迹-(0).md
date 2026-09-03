@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--1: 始终使用 SCC 0: 使用 SCC 雷达 1: 使用雷达轨迹 2: 雷达轨迹 + 低速 SCC 3: 雷达轨迹 + 始终使用 SCC + 切入车辆 + 隐形车辆
+-2: VOACC 纯视觉测试 -1: 无视觉匹配始终使用 SCC；无 SCC 时使用视觉 0: SCC 与视觉匹配；失败时使用视觉 1: 仅前雷达与视觉匹配；失败时使用视觉 2: 前雷达 + 低速 SCC 与视觉匹配；失败时使用视觉 3: 前雷达视觉匹配失败后始终使用 SCC；无 SCC 时使用视觉 新视觉目标要求 prob \>= 0.40；强制 SCC 忽略横向位置
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="d8319cc861d59b2f0c951b7c26c9a25ac3ecfbc496af7dd85fb87776035503d5" semantic="4cf6a58afa44dabeeb6f6bf38a2c578c4db534dc670f23f3465055b92c57649e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a2c7ff6752b160c6c62254234e1fab12a59a3dc282b9ae222b8503991109d864" semantic="431569381a0ad40e958fc8b995d1da920b0da93c10d611d9748a596ff1453796" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`

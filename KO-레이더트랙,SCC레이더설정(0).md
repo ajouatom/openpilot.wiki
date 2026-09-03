@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--2: VOACC 비전 only 시험 -1: SCC 항상 사용 0: SCC 레이더 사용 1: 레이더트랙 사용 2: 레이더트랙 + 저속 SCC 함께 사용 3: 레이더트랙 + SCC 항상 사용 + 끼어드는 차량 + 스텔스 차량
+-2: VOACC 비전 only 시험 -1: 비전매치 없이 SCC 항상 사용, SCC 없으면 비전 0: SCC 비전매치, 실패하면 비전 1: SCC 없이 프런트 레이더 비전매치, 실패하면 비전 2: 프런트 레이더 + 저속 SCC 비전매치, 실패하면 비전 3: 프런트 레이더 비전매치 실패 시 SCC 항상 사용, SCC 없으면 비전 ※ 새 비전은 prob 0.40 이상, 강제 SCC는 횡좌표 무시
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="bbd03395fc1755f9dfccac2dc90b89a041d709942c854de30d36f211e5a2e2c4" semantic="4cf6a58afa44dabeeb6f6bf38a2c578c4db534dc670f23f3465055b92c57649e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="582090f581c0e36e1a384f54fae6a83b6ab359e4b5c76daad560caf0131d57a7" semantic="431569381a0ad40e958fc8b995d1da920b0da93c10d611d9748a596ff1453796" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `0`

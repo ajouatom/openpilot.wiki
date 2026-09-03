@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "ca82b71b600712a29e3f75e66065aed860c81b45",
-  "contentHash": "482d3b9ebeb6590c9cf0c74ed75d2446876d951257379b0b7a7f7b66a9b80596",
-  "generatedAt": "2026-09-03T05:20:13Z",
+  "catalogCommit": "6b8f282a6fc3488eb11f0949f9d66d2e24def806",
+  "contentHash": "8365c570cdd7a4d4be4fbe07fe914c9f664754f0510df9cdf579235c66a0d4b3",
+  "generatedAt": "2026-09-03T10:20:08Z",
   "locales": [
     "ko",
     "en",
@@ -241,8 +241,8 @@
       "hash": "147e668d39ab3d2d08bafb4015e6042a7e79d4702f25c2d7120a9519c0909586"
     },
     "EN-Enable-radar-tracks(0).md": {
-      "bytes": 2390,
-      "hash": "e7adb2601f7cc4fa52da0301ce085f05d909f16b90e3e3830e97cb0a93b8ae7b"
+      "bytes": 2591,
+      "hash": "7747a24c24022517481f69bdaf9b87bbcd0d4d5b47848efcd736296ae031a8d2"
     },
     "EN-EnableSpeedTF(0).md": {
       "bytes": 1959,
@@ -1029,8 +1029,8 @@
       "hash": "4cac71c2a4b8ca4e12c7865b937df6757d25a9dcf7ac178e4058ffbb58b5bb76"
     },
     "KO-레이더트랙,SCC레이더설정(0).md": {
-      "bytes": 2586,
-      "hash": "7bc23058ed0814bd8b4936ac71c251d5af68c1e042de34e2b66a31daaf4e4f11"
+      "bytes": 2785,
+      "hash": "4d4beb15a3cbeedb44f77d1cf710a5a3a5f526472207a560fd6bd02b1e1abe29"
     },
     "KO-레인모드-속도(0).md": {
       "bytes": 2222,
@@ -1761,8 +1761,8 @@
       "hash": "83e5dbdc21bfdaaf707cf43ba0f241ffc4a02e405617be76cb76564b7a943639"
     },
     "ZH-开启雷达轨迹-(0).md": {
-      "bytes": 1279,
-      "hash": "a0b2518c57dea1ddbd2465108a93dc7b44f8839d40aa3402d790c7cf40e96681"
+      "bytes": 1521,
+      "hash": "859bcfecb2fdbf47ee3ee9c5199192fe428de919f003738d8a094a179becee1f"
     },
     "ZH-弯道自动减速下限-(30).md": {
       "bytes": 1318,
@@ -4262,25 +4262,25 @@
       "locales": {
         "en": {
           "anchor": "EnableRadarTracks",
-          "factsHash": "8c2990c07a8971653a7831d0999978afda03d068bf403314743db80986ccfb91",
+          "factsHash": "d1ac64bb8f7e56ce245d4934cc37c3fbd293d60f48d390d357214a85e75cd2a1",
           "page": "EN-Enable-radar-tracks(0).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "EnableRadarTracks",
-          "factsHash": "bbd03395fc1755f9dfccac2dc90b89a041d709942c854de30d36f211e5a2e2c4",
+          "factsHash": "582090f581c0e36e1a384f54fae6a83b6ab359e4b5c76daad560caf0131d57a7",
           "page": "KO-레이더트랙,SCC레이더설정(0).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "EnableRadarTracks",
-          "factsHash": "d8319cc861d59b2f0c951b7c26c9a25ac3ecfbc496af7dd85fb87776035503d5",
+          "factsHash": "a2c7ff6752b160c6c62254234e1fab12a59a3dc282b9ae222b8503991109d864",
           "page": "ZH-开启雷达轨迹-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "4cf6a58afa44dabeeb6f6bf38a2c578c4db534dc670f23f3465055b92c57649e"
+      "semanticHash": "431569381a0ad40e958fc8b995d1da920b0da93c10d611d9748a596ff1453796"
     },
     "EnableSpeedTF": {
       "group": "CRUISE_GAP",
