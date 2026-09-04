@@ -13,10 +13,10 @@
 
 `LongTuningKpV`
 
-Longitudinal Control Proportional Gain (Immediate Error Response) — HKG: 100 Recommended
+Longitudinal proportional gain for immediate error response. Hyundai, Kia, and Genesis are fixed at Kp 1.0 for safety, so this setting is hidden and ignored on those vehicles.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="cabf4b34231d9666b015c40ba733da2ae001dcd602165d8562cd1e62428f293e" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c91d0491c92e103072e77ba006f7b6f31584f0299aa4339f90cafe953b3e1674" semantic="ea9fc8a4a90726cea7b6887d7a8c05a149fc8cb360a33a2ca747ece9fb1fe55f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

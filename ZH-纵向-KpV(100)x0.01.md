@@ -13,10 +13,10 @@
 
 `LongTuningKpV`
 
-纵向控制比例增益 (瞬时误差响应) — HKG: 推荐 100
+纵向控制比例增益。现代、起亚和捷尼赛思车型为确保安全固定为 Kp 1.0，因此不会显示或应用此设置。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="910b2a4d360c5563ff180ac69a599e3a426b8158bb80f02e265b04481b93eefe" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7c217242e6e0b413816276aec44f7859ec0d39781aea79df889b52d40a2b44b4" semantic="ea9fc8a4a90726cea7b6887d7a8c05a149fc8cb360a33a2ca747ece9fb1fe55f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

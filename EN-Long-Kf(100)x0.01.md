@@ -13,10 +13,10 @@
 
 `LongTuningKf`
 
-Longitudinal Feedforward Correction — HKG: 100 Recommended
+Feeds target acceleration forward in both acceleration and braking directions. Hyundai, Kia, and Genesis are fixed at Kf 1.0 for safety, so this setting is hidden and ignored on those vehicles.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="a11ffc9e0b3e08f16d3aeaf5b07bba410ab8577605ef9be4deede312ce143da6" semantic="86477220e8a1f90d2417cedef07da106849d92131372543f88e6728bd18be3d0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="dfded2885da4aa92f307c92067ba000f014ea8c86dd3b717a5a82baf8a66c420" semantic="e1af577a82ea48dc2fa4032f19efd1634ebb3f7f986193b27673e42165b5ee72" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

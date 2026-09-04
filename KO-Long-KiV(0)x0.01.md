@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-롱컨 적분게인(누적오차 보정) HKG: 0으로 설정 권장
+롱컨 적분게인(누적오차 보정)입니다. 현대·기아·제네시스는 안전상 Ki 0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="8071bdc38af02bce8fbb309f8efa7f0d397f9e60aa2376a93b6fc43d37e3612e" semantic="b31cd315b7002a8bc4a861e5b2804b821c7f09c24cd3172e109eca7e21703493" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="556356a382590aa6f31d34e9b07f1f48bf6bcfe28364afc18fa512329dfe6cbc" semantic="b0182158ff5d544d89a7fc28c9fad7deef4f8c79948b1304b1c0614fb5561d05" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

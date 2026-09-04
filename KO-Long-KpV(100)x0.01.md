@@ -13,10 +13,10 @@
 
 `LongTuningKpV`
 
-롱컨 비례게인(오차 즉각 반응) HKG: 100 권장
+롱컨 비례게인(오차 즉각 반응). 현대·기아·제네시스는 안전상 Kp 1.0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="f74b9dab38c2e5c78907c335840d66d6a117dca41ff7aa63babf1fe7dd327314" semantic="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4fb99d8081e32bcb449e5a4d3758b994a869da17a58832d39d398dfa010aa1d4" semantic="ea9fc8a4a90726cea7b6887d7a8c05a149fc8cb360a33a2ca747ece9fb1fe55f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

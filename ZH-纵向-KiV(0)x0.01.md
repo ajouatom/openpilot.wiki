@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-纵向积分增益 (累积误差修正) — HKG: 推荐 0
+纵向控制积分增益。现代、起亚和捷尼赛思车型为确保安全固定为 Ki 0，因此不会显示或应用此设置。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="b36f5be69d87ec7367ff3186d44d40ff8c301e477730f6ba06890f75622623b7" semantic="b31cd315b7002a8bc4a861e5b2804b821c7f09c24cd3172e109eca7e21703493" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f36145a4cc9b5909d2e43f2af0f2b765d396e5f7187c52e59bbaeae1d14d303a" semantic="b0182158ff5d544d89a7fc28c9fad7deef4f8c79948b1304b1c0614fb5561d05" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

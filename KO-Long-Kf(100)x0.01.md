@@ -13,10 +13,10 @@
 
 `LongTuningKf`
 
-롱컨 예측기반 보정 HKG: 100으로 설정 권장
+목표 가속도를 가속과 감속 양쪽에 미리 반영하는 피드포워드입니다. 현대·기아·제네시스는 안전상 Kf 1.0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="63218e3d35e4f7086b7cacd1085e14a60dcec44fe1237e9b52af1e8bcf0c4015" semantic="86477220e8a1f90d2417cedef07da106849d92131372543f88e6728bd18be3d0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6d1bfc2e0540ea616d38f863bb313cb6e427a26db869a5550dec5bc207f16346" semantic="e1af577a82ea48dc2fa4032f19efd1634ebb3f7f986193b27673e42165b5ee72" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`
