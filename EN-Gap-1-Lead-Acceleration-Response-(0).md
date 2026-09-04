@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-Sets response to a lead starting or accelerating at following-distance level 1. Levels 1–2 are weak or mild and level 3 is the brisk everyday choice. When a stable radar lead remains but MPC changes to cruise, levels 3/4/5 use opening distance and relative speed and may use up to 65/95/100% of the final CruiseMaxVals envelope. Level 4 urgently recovers toward TFollowGap1 and level 5 is maximum-response test mode. Normal control resumes immediately when lead acceleration or set-speed headroom ends.
+Sets MPC response to a lead starting or accelerating at following-distance level 1. Active aChangeCost by level is 170/130/80/36/10 and the additional multiplier on existing jerk cost is 95/80/60/35/15%. Levels 1–2 are mild, level 3 is brisk for everyday use, level 4 is urgent follow, and level 5 is maximum test follow. With a stable radar lead, levels 3/4/5 also operate when MPC source is cruise. No acceleration is added after MPC; CruiseMaxVals, curve, cut-in, and danger-distance limits remain intact. Normal MPC costs and deceleration return immediately when lead acceleration ends or the gap closes.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="0c36ae64c2e2ee4193a9db706570d23c27059ae1dac4f4da8308b1903f8f1d6f" semantic="606d4cd579f9405ea3fa8e3a15b1c7c4b609b87482265d15630d6e28a451fb5e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="10f2673e80061004889d20e70502222016b007715492a64100e60f4d2d2a63ed" semantic="0538aaa065bf4966f4e91e802f95e4c0229e5c8f870f15e69282473d37a1ccb3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)
