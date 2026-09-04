@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "67765ebe624ce9b84dc9f06ef52fcb50f4e7c80e",
-  "contentHash": "d8ffa6abb4619bcfac9a98fe0d9538bd72da11e26c32ccd46e50a08682ab8046",
-  "generatedAt": "2026-09-04T10:42:48Z",
+  "catalogCommit": "46ade0e1f7bc71fa16b7ede227a6980b8b438f7f",
+  "contentHash": "805439326516c60dc44151e444901e8da77c2de1ff914cf052c39e2c29b334f6",
+  "generatedAt": "2026-09-04T11:21:15Z",
   "locales": [
     "ko",
     "en",
@@ -313,8 +313,8 @@
       "hash": "26cb2384ab285e3da463602c4c5bb47a710cdb27f5e4666d5ff7c4e068ec1f42"
     },
     "EN-Gap-1-Lead-Acceleration-Response-(0).md": {
-      "bytes": 1950,
-      "hash": "e0710180996f51721468fc5b36aa7b480396bac8c7e21521604b22a06652ef61"
+      "bytes": 1960,
+      "hash": "b3c76d41689ae70414fe99255e8b55e168c10ecfc4dd95181e7ce0f5249892fd"
     },
     "EN-HYUNDAI-CAMERA-SCC(0).md": {
       "bytes": 2327,
@@ -705,8 +705,8 @@
       "hash": "d4f5161a6a1975e6720c7fac70306af8d752f060ed172812ac41579b7d6aee27"
     },
     "KO-1단계-앞차-가속반응(0).md": {
-      "bytes": 2106,
-      "hash": "3a74a54ac6dc33de77a0865ec54463e6411622534cfad66f997ab9bf0808a95a"
+      "bytes": 2112,
+      "hash": "a30ac7886d63578d719184dbfe6d7b1f5d5129410f2b5413a344e39ae0ba7ddc"
     },
     "KO-AChangeCostStarting.md": {
       "bytes": 2354,
@@ -1405,8 +1405,8 @@
       "hash": "492b822485d6d165503e6d54d245dd682d3af8a20b7ed6fa16c6997ec5bf358d"
     },
     "ZH-1-级车距前车加速响应-(0).md": {
-      "bytes": 1943,
-      "hash": "4d7bd511832f0cc268305c95fe191e0715ef29406fedefb7afea2f731b93e2e2"
+      "bytes": 1941,
+      "hash": "d182c261f7864f0a31912c2c900fac4d3eeeefc3cc5e987f765138efd5427312"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -4937,25 +4937,25 @@
       "locales": {
         "en": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "10f2673e80061004889d20e70502222016b007715492a64100e60f4d2d2a63ed",
+          "factsHash": "daa447b525f016aeee93c17c61d30307307d36f77d18d57d379b9ccd62c8b6c3",
           "page": "EN-Gap-1-Lead-Acceleration-Response-(0).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "e3a29ed5717995ee4323d828b92e39f7924c2280a84a6176841b9b0f445efef3",
+          "factsHash": "fcf71a96d22459a9808b3cd57516c09f7a1c3a1d486a871497585f866abc712f",
           "page": "KO-1단계-앞차-가속반응(0).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "8fd654b922e1c01e9ba1d715bdf390fa5665c233335507fb239c1c7c3abbbebf",
+          "factsHash": "ccf6c8c93b6c593775d285d7b25a804cf54417c51519bfbaa631a5adb1926119",
           "page": "ZH-1-级车距前车加速响应-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "0538aaa065bf4966f4e91e802f95e4c0229e5c8f870f15e69282473d37a1ccb3"
+      "semanticHash": "d9b79ad7d398db26de208fd755fb6301820d04f30bb289b2c0ba80487aa2efe7"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",
