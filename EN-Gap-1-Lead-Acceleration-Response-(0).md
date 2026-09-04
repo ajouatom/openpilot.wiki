@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-Sets how quickly the vehicle follows a lead that starts or accelerates at following-distance level 1. Levels 1–2 are gentle, 3 is the everyday balance, and 4 strongly maintains distance without direct overshoot. Test level 5 prioritizes TFollowGap1 only during positive lead acceleration, permits up to 0.2 m/s² acceleration overshoot, and immediately returns to normal control when lead acceleration ends.
+Sets response to a lead starting or accelerating at following-distance level 1. When a stable radar lead remains but MPC changes to cruise, levels 3/4/5 may use up to 55/80/100% of the final CruiseMaxVals envelope. Levels 4–5 prioritize configured TFollowGap1 as the base target during positive lead acceleration. Normal control resumes immediately when lead acceleration or set-speed headroom ends.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="4069a858494455d45d84868e8714f9ddd649858d980261ec4f654ce620823f75" semantic="619b9c4e68aad146b998f149c6c0da8930f0a302aaa980a394988c614e1cd384" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0eefeaf8cf3d2a89f1e5c466662ba294c9afe3f8075c52788f340cf543632e4c" semantic="8048f0b6d8375c3d111badcb04c2807e115fdb067121ab62b6bc4ebb39a38950" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)
