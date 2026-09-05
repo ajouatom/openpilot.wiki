@@ -43,6 +43,8 @@ The selected value determines the L1 radar sources and vision matching policy.
 A new stationary front-radar object becomes L1 only after corresponding vision or a matching corner object confirms it. Long-range observation age and high track quality alone cannot authorize it; corner confirmation requires continuous agreement in range, lateral position, and speed.
 
 When a separate measured moving target agrees with the visual position and speed, that vision cannot authorize or retain a different stationary reflection. A nearby high-quality stationary return needs its own matching corner evidence when its speed contradicts that moving vehicle. Corner confirmation belongs to the selected object itself. A front-only return whose range and speed both diverge from vision is released even when it is closer.
+
+If an unconfirmed stationary front without corresponding corner corroboration loses visual support beyond the permitted 0.10-second hold, both its pending identity and confirmation start time reset. Renewed detection must complete three supported frames and a fresh 0.25-second confirmation; elapsed time from the interrupted detection is not reused.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

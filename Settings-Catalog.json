@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "5de19eabcec09d8695a90a8d7991bd72a19d9bff",
-  "contentHash": "a03557802852398af909c67b9f73008460f9eb91eb76a874034a1f54ddc55cb6",
-  "generatedAt": "2026-09-05T07:38:52Z",
+  "catalogCommit": "2dd560adcd21d4c2791b8517c1b597c7c7c45af4",
+  "contentHash": "0f7d505da9825aea779eeec72e9dda69db58662b3f9ff8c30175a32399eb97ff",
+  "generatedAt": "2026-09-05T07:58:48Z",
   "locales": [
     "ko",
     "en",
@@ -241,8 +241,8 @@
       "hash": "147e668d39ab3d2d08bafb4015e6042a7e79d4702f25c2d7120a9519c0909586"
     },
     "EN-Enable-radar-tracks(0).md": {
-      "bytes": 3625,
-      "hash": "204b5189c79d7f46a4474677ba9afdd122996fe5ca9441b4bdb97f0004ba1d0e"
+      "bytes": 3977,
+      "hash": "261ae7ffc05fb386666b25d66f54a196175ebc2c371a0616dcc5d8394541e9a6"
     },
     "EN-EnableSpeedTF(0).md": {
       "bytes": 1959,
@@ -1029,8 +1029,8 @@
       "hash": "4cac71c2a4b8ca4e12c7865b937df6757d25a9dcf7ac178e4058ffbb58b5bb76"
     },
     "KO-레이더트랙,SCC레이더설정(0).md": {
-      "bytes": 3989,
-      "hash": "7ecb95d93a0f70bc571e6f9017aad62f5a272ca6f1fbd753de22849c6af2e764"
+      "bytes": 4333,
+      "hash": "cf021c6da7163915e9920434136b88e6f678c7142399caf3324f810af877d9db"
     },
     "KO-레인모드-속도(0).md": {
       "bytes": 2222,
