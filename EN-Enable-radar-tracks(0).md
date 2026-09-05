@@ -45,6 +45,8 @@ A new stationary front-radar object becomes L1 only after corresponding vision o
 When a separate measured moving target agrees with the visual position and speed, that vision cannot authorize or retain a different stationary reflection. A nearby high-quality stationary return needs its own matching corner evidence when its speed contradicts that moving vehicle. Corner confirmation belongs to the selected object itself. A front-only return whose range and speed both diverge from vision is released even when it is closer.
 
 If an unconfirmed stationary front without corresponding corner corroboration loses visual support beyond the permitted 0.10-second hold, both its pending identity and confirmation start time reset. Renewed detection must complete three supported frames and a fresh 0.25-second confirmation; elapsed time from the interrupted detection is not reused.
+
+For an already selected moving front vehicle, the range guard uses the model’s distance uncertainty instead of discarding radar solely because it is more than 8 m farther away. Both radar and vision must indicate motion above 4 m/s and remain central to the model path. The same front must stay measured and physically continuous, with no gap longer than 0.15 seconds. Its allowed farther-than-vision difference is `max(8 m, min(15 m, 15% of vision distance, 1.5 × xStd))`. Fresh IDs, missing matches, invalid paths, position or speed jumps, and precise nearer vision do not inherit that allowance. This adds no confirmation delay and does not prevent a better matching nearer front vehicle from becoming L1. A retained lead uses radar distance and speed; it does not average them with the visual estimates.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
