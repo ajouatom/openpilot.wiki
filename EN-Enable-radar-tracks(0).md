@@ -31,14 +31,16 @@
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-The selected value changes behavior as follows.
+The selected value determines the L1 radar sources and vision matching policy.
 
-- `-2` — VOACC vision-only test
-- `-1` — Always use SCC
-- `0` — Use SCC radar
-- `1` — Use radar tracks
-- `2` — Radar tracks + low-speed SCC
-- `3` — Radar tracks + low-speed SCC + cut-in vehicles + stealth vehicles
+- `-2` — Test vision-only control.
+- `-1` — Use SCC without vision matching; use vision when SCC is absent.
+- `0` — Match SCC to vision; use vision when matching fails.
+- `1` — Match front radar without SCC to vision; use vision when matching fails.
+- `2` — Match front radar and low-speed SCC to vision; use vision when matching fails.
+- `3` — Use SCC when front-radar/vision matching fails; use vision when SCC is absent.
+
+A new stationary front-radar object becomes L1 only after corresponding vision or a matching corner object confirms it. Long-range observation age and high track quality alone cannot authorize it; corner confirmation requires continuous agreement in range, lateral position, and speed.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
