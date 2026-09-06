@@ -1,7 +1,7 @@
 {
   "catalogCommit": "81ec6dd65f944d25b8a103501da7de6af3e9e08f",
-  "contentHash": "c3d3490cf043a1acedc3ab7d9b10606f294960e9c6f53d45ec184332864a7a4a",
-  "generatedAt": "2026-09-06T10:16:48Z",
+  "contentHash": "84d49f1f68d5226f14d858b39c2322038c9fff2b13570fa6828bde6e790686b1",
+  "generatedAt": "2026-09-06T10:17:51Z",
   "locales": [
     "ko",
     "en",
@@ -465,8 +465,8 @@
       "hash": "a1ced93ba9e8b21c757c42bf9f573d2aff0eb24bcd06eee6e6177d5197c99254"
     },
     "EN-ONNX-Lane-and-BSD-Detection.md": {
-      "bytes": 1374,
-      "hash": "9307378440719de82cf43d7af96314f1bceb33fe776e59397063d8ee676ae7d0"
+      "bytes": 2715,
+      "hash": "6a84b5129f991a57ecffb5056aad1c26abdd6d52b6531ac3938cff1657980b16"
     },
     "EN-On-device-Camera-with-External-HUD(0).md": {
       "bytes": 1213,
@@ -817,8 +817,8 @@
       "hash": "2e3c0893ba5e17d50e6010a8378f22e8076d37edab2a7c158cdd5fe8ac5e0140"
     },
     "KO-ONNX-차선·BSD-인식.md": {
-      "bytes": 1465,
-      "hash": "e85f547019949cae832ccde5918eb8622de0e1d020f114af7184a46005ffd83e"
+      "bytes": 2934,
+      "hash": "0eaa33b6756d216acd81856084ce61749e819b7de7b2490f739d6f33addf54ea"
     },
     "KO-PCM차량속도제어.md": {
       "bytes": 2124,
@@ -1473,8 +1473,8 @@
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
     },
     "ZH-ONNX-车道与盲点识别.md": {
-      "bytes": 1374,
-      "hash": "77a169f1df83d7d4592365847b6ccd6450533feed783a3aa7034b0ccad9d8e67"
+      "bytes": 2580,
+      "hash": "4f56053c054e08fe8ee0ca66491b18e6dcfc4c46dd68266ba5f14792cd86188b"
     },
     "ZH-YouTube-Live.md": {
       "bytes": 1182,
@@ -2114,8 +2114,8 @@
     }
   },
   "review": {
-    "current": 1,
-    "needs_review": 174
+    "current": 2,
+    "needs_review": 173
   },
   "schemaVersion": 1,
   "settings": {
@@ -5401,22 +5401,22 @@
           "anchor": "ShareData",
           "factsHash": "bb55821b81647ad3228ae9d07a577fccd16efce25900c2d9ccdf488ace31932f",
           "page": "EN-ONNX-Lane-and-BSD-Detection.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ShareData",
           "factsHash": "03e5cf8872f6dcaad5d24384ac27b2233569c09f65fdc3afa6f0f26813ff1ba7",
           "page": "KO-ONNX-차선·BSD-인식.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ShareData",
           "factsHash": "2c701f26dd1544d0d5ca4123c435aca4bf368259fddc15212e99a93543f6eac3",
           "page": "ZH-ONNX-车道与盲点识别.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50"
     },
     "ShowCameraWithCluster": {

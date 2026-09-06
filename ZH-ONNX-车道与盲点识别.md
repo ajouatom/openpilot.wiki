@@ -16,7 +16,7 @@
 开启后在 comma 设备上识别实线、虚线和摄像头盲点。BSD 仅在车速 30–120 km/h、已指定变道方向且目标车道宽度至少 3 m 时检查该侧。关闭后停止视觉服务，保留车辆原有 BSD。mici 显示车道类型、处理耗时和 BSD 状态。
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="2c701f26dd1544d0d5ca4123c435aca4bf368259fddc15212e99a93543f6eac3" semantic="a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2c701f26dd1544d0d5ca4123c435aca4bf368259fddc15212e99a93543f6eac3" semantic="a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,32 @@
 <!-- CARROT:AUTO:END ShareData -->
 
 <!-- CARROT:MANUAL:BEGIN ShareData -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50" reviewed-at="2026-09-06T10:17:21+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启后 comma 设备使用摄像头图像识别实线、虚线和盲点。关闭后停止视觉服务，车辆原有 BSD 保持有效。
+
+- 有摄像头图像时持续识别车道线类型。
+- 摄像头 BSD 仅在车速 30–120 km/h、已指定变道方向且目标车道宽度至少 3 m 时检查该侧。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+通过 Carrot Web 中的此开关启用或关闭。保留已有设置值，设置和 mici 显示会在几秒后更新。
+
+mici 的 VISION 卡片显示左右车道线类型、最近一次处理耗时和 BSD 状态。隐藏摄像头画面后，卡片和 BSD 警告仍可见。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+更新中包含 OpenCV，设备正常启动时自动安装到本地可写目录，无需单独运行 pip。
+
+BSD 待机表示当前没有检查该侧。未检出不代表整个盲区安全；关闭服务后，最后的结果会在有效期结束时消失。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END ShareData -->
 
 <!-- CARROT:SETTING:END ShareData -->
