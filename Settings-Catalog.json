@@ -1,7 +1,7 @@
 {
   "catalogCommit": "e79bfd5d64bbb06da76cf5d1b769236f748a4188",
-  "contentHash": "33a62d3bf43cc33361e2cd9295cffbdded529b0f75173e3f86b0d674f856db00",
-  "generatedAt": "2026-09-06T04:34:55Z",
+  "contentHash": "3ee48710bc3f4bc9fd35301d64e3b33eb1e73a885641def546ccd068c573bfa5",
+  "generatedAt": "2026-09-06T04:36:56Z",
   "locales": [
     "ko",
     "en",
@@ -585,8 +585,8 @@
       "hash": "2dd0ebde055a448586b8d7dc11d06db90efa93517c0c220486d567e97f79c6e7"
     },
     "EN-StoppingStartAccelx0.01(-50).md": {
-      "bytes": 2311,
-      "hash": "76626cf8c3180b8a77568de4692f25c2a1932ece7f3f341087be2a4c770f2c36"
+      "bytes": 2630,
+      "hash": "3dd083270399fbe529ae4cb5af7eb4480eea8b323449de4c3795f74dc81ad0cd"
     },
     "EN-TF(1)-TimeFollow1x0.01s(110).md": {
       "bytes": 1841,
@@ -1209,8 +1209,8 @@
       "hash": "4ae63e97001ed2a1fce09b4b6c5fbe434238c97e1140554e03f89315aef5d19a"
     },
     "KO-정지시작가속도x0.01(-50).md": {
-      "bytes": 2455,
-      "hash": "3265527cca6ca092e5230b51b1c91f6d3a8acc1b8b96226e9b363f22036b95f8"
+      "bytes": 2803,
+      "hash": "028eacf946ff2467739e65482e045305078eef34c905ed5fbc93e0ec610b2180"
     },
     "KO-정지출발민감도(50)x0.01.md": {
       "bytes": 2302,
@@ -6039,13 +6039,13 @@
           "anchor": "StoppingAccel",
           "factsHash": "c1daa22caea292d004fa95f67391033512e7bbbd5716346452356ad3bcadc8a7",
           "page": "EN-StoppingStartAccelx0.01(-50).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "StoppingAccel",
           "factsHash": "920b6d4565ba3bce0a382489be667a84d575d83b6a015676eb40c75fc918af98",
           "page": "KO-정지시작가속도x0.01(-50).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "StoppingAccel",

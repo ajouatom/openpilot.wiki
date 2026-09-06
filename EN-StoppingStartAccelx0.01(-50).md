@@ -16,7 +16,7 @@
 Adjust stopping acceleration. Hyundai, Kia, and Genesis automatically change 0 to -50 when vehicle control initializes after boot. For other brands, 0 uses the traditional method.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="c1daa22caea292d004fa95f67391033512e7bbbd5716346452356ad3bcadc8a7" semantic="cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c1daa22caea292d004fa95f67391033512e7bbbd5716346452356ad3bcadc8a7" semantic="cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-50`
@@ -27,20 +27,20 @@ Adjust stopping acceleration. Hyundai, Kia, and Genesis automatically change 0 t
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e" reviewed-at="2026-09-06T04:36:53+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-stopping acceleration.
+Hyundai, Kia, and Genesis restore a saved `0` to `-50` when vehicle control initializes after boot and preserve existing negative values. Other brands use their vehicle-specific legacy stopping target for `0`.
 
-- **Closer to `0`:** Moves toward the legacy stopping behavior.
-- **More negative:** Requests stronger deceleration when entering a stop.
+- **Closer to `0` within the negative range:** Weakens the stopped-state brake target.
+- **More negative:** Allows earlier stop-state entry and a stronger stopping brake target.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Adjust one item at a time under the same lead-vehicle stop-and-go condition, checking final stop position and restart response.
+If `0` is saved again on Hyundai, Kia, or Genesis, it is corrected at the next vehicle-control initialization. When adjusting, check final stop position and restart response under the same lead-vehicle stop-and-go condition.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
