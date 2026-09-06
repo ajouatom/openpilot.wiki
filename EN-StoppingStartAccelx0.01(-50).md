@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-stopping acceleration, 0: Traditional method
+Adjust stopping acceleration. Hyundai, Kia, and Genesis automatically change 0 to -50 when vehicle control initializes after boot. For other brands, 0 uses the traditional method.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="d2ecc3833e4b2623c864bc5479772ddc5182e4e5c4ead3ff981177319a4a43b5" semantic="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c1daa22caea292d004fa95f67391033512e7bbbd5716346452356ad3bcadc8a7" semantic="cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-50`

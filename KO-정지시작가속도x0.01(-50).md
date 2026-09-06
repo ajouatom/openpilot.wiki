@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-정지시작가속도 조정, 0: 기존방식
+정지시작가속도 조정. 현대·기아·제네시스는 부팅 후 차량 제어 초기화 시 0을 -50으로 자동 변경합니다. 다른 차종의 0은 기존방식입니다.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="bc5735fa8b1f94cbbaad484b6bea6326cda32caa8a7523412279d181b3fea927" semantic="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="920b6d4565ba3bce0a382489be667a84d575d83b6a015676eb40c75fc918af98" semantic="cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-50`

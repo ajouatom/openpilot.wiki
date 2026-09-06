@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-停止加速度，0: 传统方式
+调整停止加速度。现代、起亚和捷尼赛思在启动后初始化车辆控制时自动将0改为-50。其他品牌设为0时使用传统方式。
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="58ea153804cc9f62332de451a5fe60afe30e70907e433bad4758bce33872f0c4" semantic="ca4f9932986a6c1860a13413543aea6606cb6ef34f2b928754d76b8924752f77" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e5953cc5b9b6f0ad2954cf088070e31b5259fd09ff5ab50a6f093ffb51e07a3d" semantic="cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-50`
