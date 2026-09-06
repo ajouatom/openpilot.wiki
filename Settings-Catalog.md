@@ -79,6 +79,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [차선변경 조향토크 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A1%B0%ED%96%A5%ED%86%A0%ED%81%AC-%EC%82%AC%EC%9A%A9) — `LaneChangeNeedTorque`
 - [차선변경 지연시간x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A7%80%EC%97%B0%EC%8B%9C%EA%B0%84x0.1s%280%29) — `LaneChangeDelay`
 - [차선변경 BSD](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-BSD) — `LaneChangeBsd`
+- [ONNX 차선·BSD 인식](https://github.com/ajouatom/openpilot/wiki/KO-ONNX-%EC%B0%A8%EC%84%A0%C2%B7BSD-%EC%9D%B8%EC%8B%9D) — `ShareData`
 - [차선변경 차선판단](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%B0%A8%EC%84%A0%ED%8C%90%EB%8B%A8) — `LaneLineCheck`
 
 ##### 레인모드
@@ -409,6 +410,7 @@ Per-setting pages generated from the current settings catalog.
 - [LaneChange use steering torque](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-use-steering-torque) — `LaneChangeNeedTorque`
 - [LaneChange delayx0.1s(0)](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-delayx0.1s%280%29) — `LaneChangeDelay`
 - [LaneChange BSD](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-BSD) — `LaneChangeBsd`
+- [ONNX Lane and BSD Detection](https://github.com/ajouatom/openpilot/wiki/EN-ONNX-Lane-and-BSD-Detection) — `ShareData`
 - [LaneChange LineCheck](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-LineCheck) — `LaneLineCheck`
 
 ##### Lane Mode
@@ -739,6 +741,7 @@ Per-setting pages generated from the current settings catalog.
 - [变道使用转向力矩](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E4%BD%BF%E7%94%A8%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9) — `LaneChangeNeedTorque`
 - [变道延迟 x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%BB%B6%E8%BF%9F-x0.1s%280%29) — `LaneChangeDelay`
 - [变道盲点监测 (BSD)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E7%9B%B2%E7%82%B9%E7%9B%91%E6%B5%8B-%28BSD%29) — `LaneChangeBsd`
+- [ONNX 车道与盲点识别](https://github.com/ajouatom/openpilot/wiki/ZH-ONNX-%E8%BD%A6%E9%81%93%E4%B8%8E%E7%9B%B2%E7%82%B9%E8%AF%86%E5%88%AB) — `ShareData`
 - [变道车道判断](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%BD%A6%E9%81%93%E5%88%A4%E6%96%AD) — `LaneLineCheck`
 
 ##### 车道模式

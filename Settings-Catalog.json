@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "80987ee77695745684081b82c503a88aed3913c9",
-  "contentHash": "a8b8cedb436a59b6a188965034f5d641c374ac197e35055c1b44e2dfdd74a21f",
-  "generatedAt": "2026-09-06T06:44:28Z",
+  "catalogCommit": "81ec6dd65f944d25b8a103501da7de6af3e9e08f",
+  "contentHash": "c3d3490cf043a1acedc3ab7d9b10606f294960e9c6f53d45ec184332864a7a4a",
+  "generatedAt": "2026-09-06T10:16:48Z",
   "locales": [
     "ko",
     "en",
@@ -464,6 +464,10 @@
       "bytes": 2121,
       "hash": "a1ced93ba9e8b21c757c42bf9f573d2aff0eb24bcd06eee6e6177d5197c99254"
     },
+    "EN-ONNX-Lane-and-BSD-Detection.md": {
+      "bytes": 1374,
+      "hash": "9307378440719de82cf43d7af96314f1bceb33fe776e59397063d8ee676ae7d0"
+    },
     "EN-On-device-Camera-with-External-HUD(0).md": {
       "bytes": 1213,
       "hash": "64948ef09af206e7b7de42d9fa8322fa0fada8b97e7eb777df84ba5f289958db"
@@ -811,6 +815,10 @@
     "KO-MaxAngleFrames(89).md": {
       "bytes": 2114,
       "hash": "2e3c0893ba5e17d50e6010a8378f22e8076d37edab2a7c158cdd5fe8ac5e0140"
+    },
+    "KO-ONNX-차선·BSD-인식.md": {
+      "bytes": 1465,
+      "hash": "e85f547019949cae832ccde5918eb8622de0e1d020f114af7184a46005ffd83e"
     },
     "KO-PCM차량속도제어.md": {
       "bytes": 2124,
@@ -1401,8 +1409,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84611,
-      "hash": "c416b66dbc7c617da6cd9f8b4e126114ac7c18f66046f36f3f39ef66fc4ffa23"
+      "bytes": 85040,
+      "hash": "2035db393ef6f2b09e0f0bc5b8b10f63fa4a1eab25c605a272b72dbee4599dd1"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1463,6 +1471,10 @@
     "ZH-Mapbox-样式.md": {
       "bytes": 1102,
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
+    },
+    "ZH-ONNX-车道与盲点识别.md": {
+      "bytes": 1374,
+      "hash": "77a169f1df83d7d4592365847b6ccd6450533feed783a3aa7034b0ccad9d8e67"
     },
     "ZH-YouTube-Live.md": {
       "bytes": 1182,
@@ -2103,7 +2115,7 @@
   },
   "review": {
     "current": 1,
-    "needs_review": 173
+    "needs_review": 174
   },
   "schemaVersion": 1,
   "settings": {
@@ -5381,6 +5393,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "ae86d8c67fad0c96a2cfaad63d1ccea6d5408fea17c62cd5a549ab67faf97d69"
+    },
+    "ShareData": {
+      "group": "STEER_LANECHANGE",
+      "locales": {
+        "en": {
+          "anchor": "ShareData",
+          "factsHash": "bb55821b81647ad3228ae9d07a577fccd16efce25900c2d9ccdf488ace31932f",
+          "page": "EN-ONNX-Lane-and-BSD-Detection.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "ShareData",
+          "factsHash": "03e5cf8872f6dcaad5d24384ac27b2233569c09f65fdc3afa6f0f26813ff1ba7",
+          "page": "KO-ONNX-차선·BSD-인식.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "ShareData",
+          "factsHash": "2c701f26dd1544d0d5ca4123c435aca4bf368259fddc15212e99a93543f6eac3",
+          "page": "ZH-ONNX-车道与盲点识别.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50"
     },
     "ShowCameraWithCluster": {
       "group": "DISP_BRIGHT",
