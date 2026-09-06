@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="zh" group="CRUISE_GAP" param="LeadAccelResponse" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 1 级车距前车加速响应 (0)
+# 前车加速响应 (0)
 
 **菜单:** 驾驶控制 \> 巡航与车距 \> 车距
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponse -->
 <a id="LeadAccelResponse"></a>
 
-## 1 级车距前车加速响应 (0)
+## 前车加速响应 (0)
 
 `LeadAccelResponse`
 
-选择 1 级跟车距离时，设置 MPC 对前车起步或加速的响应。各级激活 aChangeCost 为 170/130/80/36/10，现有 jerk 代价的附加倍率为 95/80/60/35/15%。1～2 级较柔和，3 级适合日常轻快跟车，4 级为急迫跟车，5 级为最大测试跟车。稳定雷达前车存在时，3/4/5 级在 MPC 来源为 cruise 时也可工作。不会在 MPC 之后额外增加加速度，并继续遵守 CruiseMaxVals、弯道、插入预减速和危险距离限制；达到设定 TF 或前车停止加速时立即恢复默认 MPC 代价和减速控制。
+在所有跟车距离级别中，根据驾驶者偏好设置 MPC 对前车起步或加速的响应。以当前车距级别的 TF 为目标；响应强度 4～5 级在前车加速时优先采用该车距级别的 TFollowGap 设置。各级激活 aChangeCost 为 170/130/80/36/10，现有 jerk 代价的附加倍率为 95/80/60/35/15%。1～2 级较柔和，3 级适合日常轻快跟车，4 级为急迫跟车，5 级为最大测试跟车。稳定雷达前车存在时，3/4/5 级在 MPC 来源为 cruise 时也可工作。不会在 MPC 之后额外增加加速度，并继续遵守 CruiseMaxVals、弯道、插入预减速和危险距离限制；达到设定 TF 或前车停止加速时立即恢复默认 MPC 代价和减速控制。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="ccf6c8c93b6c593775d285d7b25a804cf54417c51519bfbaa631a5adb1926119" semantic="d9b79ad7d398db26de208fd755fb6301820d04f30bb289b2c0ba80487aa2efe7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="22d934c1b79a1a13f8735991023c3b39b2660d3cbc8612eec99b3ba0dc8f748e" semantic="fdc08bb8a1e3a3c1792982938d3ca2f5d6872027794fb0fdd73432f773becd93" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 关闭 (`0`)

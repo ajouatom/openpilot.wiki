@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "e79bfd5d64bbb06da76cf5d1b769236f748a4188",
-  "contentHash": "3ee48710bc3f4bc9fd35301d64e3b33eb1e73a885641def546ccd068c573bfa5",
-  "generatedAt": "2026-09-06T04:36:56Z",
+  "catalogCommit": "80987ee77695745684081b82c503a88aed3913c9",
+  "contentHash": "a8b8cedb436a59b6a188965034f5d641c374ac197e35055c1b44e2dfdd74a21f",
+  "generatedAt": "2026-09-06T06:44:28Z",
   "locales": [
     "ko",
     "en",
@@ -312,10 +312,6 @@
       "bytes": 1606,
       "hash": "26cb2384ab285e3da463602c4c5bb47a710cdb27f5e4666d5ff7c4e068ec1f42"
     },
-    "EN-Gap-1-Lead-Acceleration-Response-(0).md": {
-      "bytes": 1960,
-      "hash": "b3c76d41689ae70414fe99255e8b55e168c10ecfc4dd95181e7ce0f5249892fd"
-    },
     "EN-HYUNDAI-CAMERA-SCC(0).md": {
       "bytes": 2327,
       "hash": "fd30158b8da34d3768881aba8b99ba5d3c2c8288e5320b054f61050f9994fde6"
@@ -399,6 +395,10 @@
     "EN-Lead-Accel-Decel-Response-(0-).md": {
       "bytes": 2096,
       "hash": "6ceaf097bf5361420a0ad26eb1b241f37043787ba0b146972415d1cf1d922ded"
+    },
+    "EN-Lead-Acceleration-Response-(0).md": {
+      "bytes": 2110,
+      "hash": "b64bed654ffa81d4051640d6807b544cc18c3013b1c05106c1c81b7003b6a80d"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2347,
@@ -703,10 +703,6 @@
     "EN-_LateralTorqueKp-0.01(100).md": {
       "bytes": 2200,
       "hash": "d4f5161a6a1975e6720c7fac70306af8d752f060ed172812ac41579b7d6aee27"
-    },
-    "KO-1단계-앞차-가속반응(0).md": {
-      "bytes": 2112,
-      "hash": "a30ac7886d63578d719184dbfe6d7b1f5d5129410f2b5413a344e39ae0ba7ddc"
     },
     "KO-AChangeCostStarting.md": {
       "bytes": 2354,
@@ -1104,6 +1100,10 @@
       "bytes": 2213,
       "hash": "073b06fd9828ab48e6767096de07ca36e4a61f8e60b97292528b5b5630d203cc"
     },
+    "KO-앞차-가속반응(0).md": {
+      "bytes": 2268,
+      "hash": "f65b683fd761e3487afc1c71439df4ea8e88c1bedaaab5d7b02348456cb0d771"
+    },
     "KO-오토인게이지.md": {
       "bytes": 2667,
       "hash": "b10423ab7d019fc37d8adafc68858a5a2a35b634a8db03c1b69f2fd3c56eb14e"
@@ -1401,12 +1401,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84691,
-      "hash": "492b822485d6d165503e6d54d245dd682d3af8a20b7ed6fa16c6997ec5bf358d"
-    },
-    "ZH-1-级车距前车加速响应-(0).md": {
-      "bytes": 1941,
-      "hash": "d182c261f7864f0a31912c2c900fac4d3eeeefc3cc5e987f765138efd5427312"
+      "bytes": 84611,
+      "hash": "c416b66dbc7c617da6cd9f8b4e126114ac7c18f66046f36f3f39ef66fc4ffa23"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1531,6 +1527,10 @@
     "ZH-前车加减速响应-(0-).md": {
       "bytes": 1308,
       "hash": "37e3185c0a76ef64844c972db56bf4a5ff256629b8ce4f91eb384543c09eeb49"
+    },
+    "ZH-前车加速响应-(0).md": {
+      "bytes": 2074,
+      "hash": "fce307ad3edf13a88e4495a795b49d2dfbc8bf0e771b2f8b22d97c5a430f8314"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -4937,25 +4937,25 @@
       "locales": {
         "en": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "daa447b525f016aeee93c17c61d30307307d36f77d18d57d379b9ccd62c8b6c3",
-          "page": "EN-Gap-1-Lead-Acceleration-Response-(0).md",
+          "factsHash": "ea9a9feafd620fa3628f43f624d13e463c1a1b7cf7a7b9bc88b0f2476a753298",
+          "page": "EN-Lead-Acceleration-Response-(0).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "fcf71a96d22459a9808b3cd57516c09f7a1c3a1d486a871497585f866abc712f",
-          "page": "KO-1단계-앞차-가속반응(0).md",
+          "factsHash": "c5eca27a10d54d956d999bca8fca0ec02d5557b30c88fe8a9684e9832c7eb8f3",
+          "page": "KO-앞차-가속반응(0).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "ccf6c8c93b6c593775d285d7b25a804cf54417c51519bfbaa631a5adb1926119",
-          "page": "ZH-1-级车距前车加速响应-(0).md",
+          "factsHash": "22d934c1b79a1a13f8735991023c3b39b2660d3cbc8612eec99b3ba0dc8f748e",
+          "page": "ZH-前车加速响应-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "d9b79ad7d398db26de208fd755fb6301820d04f30bb289b2c0ba80487aa2efe7"
+      "semanticHash": "fdc08bb8a1e3a3c1792982938d3ca2f5d6872027794fb0fdd73432f773becd93"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",

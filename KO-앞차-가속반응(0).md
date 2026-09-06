@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="ko" group="CRUISE_GAP" param="LeadAccelResponse" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 1단계 앞차 가속반응(0)
+# 앞차 가속반응(0)
 
 **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponse -->
 <a id="LeadAccelResponse"></a>
 
-## 1단계 앞차 가속반응(0)
+## 앞차 가속반응(0)
 
 `LeadAccelResponse`
 
-차간거리 1단계에서 앞차가 출발하거나 가속할 때 MPC 추종 민첩성을 설정합니다. 단계별 활성 aChangeCost는 170/130/80/36/10, 기존 jerk 비용 추가 배율은 95/80/60/35/15%입니다. 1~2단계는 완만하고 3단계는 일상적으로 경쾌하며, 4단계는 급한 추종, 5단계는 최대 시험 추종입니다. 안정된 레이더 앞차가 있으면 3/4/5단계는 MPC 소스가 cruise여도 동작합니다. MPC 뒤에 가속을 별도로 더하지 않으며 CruiseMaxVals, 곡선, 끼어들기와 위험거리 제한은 유지합니다. 설정 TF에 도달하거나 앞차 가속이 끝나면 즉시 기존 MPC 비용과 감속 제어로 돌아갑니다.
+모든 차간거리 단계에서 운전자 성향에 맞게 앞차 출발·가속의 MPC 추종 민첩성을 설정합니다. 선택한 차간 단계의 TF를 기준으로 동작하며, 반응 강도 4~5는 앞차 가속 중 해당 단계의 TFollowGap 설정을 우선합니다. 단계별 활성 aChangeCost는 170/130/80/36/10, 기존 jerk 비용 추가 배율은 95/80/60/35/15%입니다. 1~2단계는 완만하고 3단계는 일상적으로 경쾌하며, 4단계는 급한 추종, 5단계는 최대 시험 추종입니다. 안정된 레이더 앞차가 있으면 3/4/5단계는 MPC 소스가 cruise여도 동작합니다. MPC 뒤에 가속을 별도로 더하지 않으며 CruiseMaxVals, 곡선, 끼어들기와 위험거리 제한은 유지합니다. 설정 TF에 도달하거나 앞차 가속이 끝나면 즉시 기존 MPC 비용과 감속 제어로 돌아갑니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="fcf71a96d22459a9808b3cd57516c09f7a1c3a1d486a871497585f866abc712f" semantic="d9b79ad7d398db26de208fd755fb6301820d04f30bb289b2c0ba80487aa2efe7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c5eca27a10d54d956d999bca8fca0ec02d5557b30c88fe8a9684e9832c7eb8f3" semantic="fdc08bb8a1e3a3c1792982938d3ca2f5d6872027794fb0fdd73432f773becd93" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 사용 안 함 (`0`)
