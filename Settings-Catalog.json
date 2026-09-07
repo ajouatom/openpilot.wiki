@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "81ec6dd65f944d25b8a103501da7de6af3e9e08f",
-  "contentHash": "84d49f1f68d5226f14d858b39c2322038c9fff2b13570fa6828bde6e790686b1",
-  "generatedAt": "2026-09-06T10:17:51Z",
+  "catalogCommit": "6f4c00e625dc3d41d3776427a272a5c3fed75e6c",
+  "contentHash": "2404ff409592620d91fc11166971b75daccf0c4bf20408641a6a5df83bc02f15",
+  "generatedAt": "2026-09-07T11:29:21Z",
   "locales": [
     "ko",
     "en",
@@ -637,8 +637,8 @@
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
     "EN-Vehicle-Navigation-CAN-Camera-&-Bump-Control.md": {
-      "bytes": 1532,
-      "hash": "75449a3a17298cd5c434ada9b1942e815df454e24e3e80083a4109b4afb943df"
+      "bytes": 1616,
+      "hash": "c3b3452e97abac1cb38110fb8aad72abe088f08879f420e2531d2237e7058694"
     },
     "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
       "bytes": 1776,
@@ -1237,8 +1237,8 @@
       "hash": "900b57b159a68b8805195ecf1444fb61cbeeda1abbf589c09c2beffecb9ca925"
     },
     "KO-차량-내비-CAN-카메라·방지턱-제어.md": {
-      "bytes": 1630,
-      "hash": "c8615856c1b81c2eb3a708870c9d5ce5442e4b28a76dd72700c772e26f5618b7"
+      "bytes": 1699,
+      "hash": "23783e52cb3f9dff1469007c61a24c11e8b28210d3f0a9ccf0252302b4bc911c"
     },
     "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
       "bytes": 1604,
@@ -2013,8 +2013,8 @@
       "hash": "071d52b54983c885b30b295ee903292e6c6c9fd7371189a2001b2e969326540a"
     },
     "ZH-车辆导航-CAN-摄像头和减速带控制.md": {
-      "bytes": 1506,
-      "hash": "40c69731a83cd3dd251e2abb54db8469c5ec906e069fb93d984d4fded3d4a01a"
+      "bytes": 1584,
+      "hash": "4184455b66ad2d4310b6169cb97385588f595479aead1ff695527af7795e5acd"
     },
     "ZH-车辆接收测速摄像头减速(始终应用).md": {
       "bytes": 1916,
@@ -6399,25 +6399,25 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "6d3779c46e9ecdbd20dccd0134625a6cadd55b5e0bfc3d2b4ef96a557c1d5024",
+          "factsHash": "59296e5a964aa23ddfe496e39cf4be0979373f399a4a7405c8e2076a45064b27",
           "page": "EN-Vehicle-Navigation-CAN-Camera-&-Bump-Control.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "652dc0c0c4807b096a95e776af579a75a175d89748294af8c31e90ae31de4d19",
+          "factsHash": "f9dab9d7fb7f5833a6848c087b781c295888a980412d5351d613f0dbce169250",
           "page": "KO-차량-내비-CAN-카메라·방지턱-제어.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "11e84c71ba1d14286b34482d49bb5fae2b72a32090b3708381933cb5e307547e",
+          "factsHash": "c751580679359c4f7850d6099f11aa42f7c2c6293bf5eaaef9eda8424f4d26ac",
           "page": "ZH-车辆导航-CAN-摄像头和减速带控制.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "716c2506fed55250084f5bfdf8181718c9c812faa3a7d1aa94bf14b09eae1619"
+      "semanticHash": "db6c3238d27ed493c4b75c79fbe96076d641e8844cdfa5fee55d4c327996b244"
     },
     "VehicleNaviSchoolZoneControl": {
       "group": "SPEED_CAMERA",

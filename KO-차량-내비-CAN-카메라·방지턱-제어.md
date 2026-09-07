@@ -13,10 +13,10 @@
 
 `VehicleNaviCanControl`
 
-차량 순정 내비게이션의 CAN 데이터에서 과속카메라와 과속방지턱의 실제 거리를 읽어 자동 감속에 사용합니다. PV5에서는 일반 과속카메라와 방지턱만 지원하며 구간단속은 아직 지원하지 않습니다. 지원하지 않는 차량에서는 동작하지 않습니다. 실험 기능이므로 검증된 차량에서만 사용하세요.
+차량 순정 내비 CAN의 카메라·방지턱 실제 거리를 자동 감속에 사용합니다. PV5는 구간단속 알림 이후 제한속도를 유지하고 내비 단속 상태 종료·이탈 또는 신호 유실 시 해제합니다. 평균속도·남은거리 계산은 지원하지 않으며, 재시작·신호 유실·설정 재활성화 후에는 새 구간 알림이 필요합니다. 실험 기능이므로 검증된 차량에서만 사용하세요.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="652dc0c0c4807b096a95e776af579a75a175d89748294af8c31e90ae31de4d19" semantic="716c2506fed55250084f5bfdf8181718c9c812faa3a7d1aa94bf14b09eae1619" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f9dab9d7fb7f5833a6848c087b781c295888a980412d5351d613f0dbce169250" semantic="db6c3238d27ed493c4b75c79fbe96076d641e8844cdfa5fee55d4c327996b244" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

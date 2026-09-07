@@ -13,10 +13,10 @@
 
 `VehicleNaviCanControl`
 
-Use exact speed-camera and speed-bump distances received from the stock navigation CAN for automatic deceleration. On the PV5, regular cameras and speed bumps are supported, but average-speed zones are not yet supported. This has no effect on unsupported vehicles. This is experimental; enable it only on a validated vehicle.
+Use exact stock-navigation CAN camera and bump distances for deceleration. The PV5 also holds the section speed limit after a section alert and releases it when navigation enforcement ends, on exit, or on signal loss. Average speed and remaining distance are not calculated. A new section alert is required after restart, signal loss, or re-enabling the setting. Experimental; use only on a validated vehicle.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="6d3779c46e9ecdbd20dccd0134625a6cadd55b5e0bfc3d2b4ef96a557c1d5024" semantic="716c2506fed55250084f5bfdf8181718c9c812faa3a7d1aa94bf14b09eae1619" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="59296e5a964aa23ddfe496e39cf4be0979373f399a4a7405c8e2076a45064b27" semantic="db6c3238d27ed493c4b75c79fbe96076d641e8844cdfa5fee55d4c327996b244" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
