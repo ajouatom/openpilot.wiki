@@ -1,7 +1,7 @@
 {
   "catalogCommit": "20c7bb7152aaa50998ae44867904e59a6595b761",
-  "contentHash": "3ce3247548256db8c682444525f812e06b7bf426ccfebdb58d1d5767404454c1",
-  "generatedAt": "2026-09-08T03:39:09Z",
+  "contentHash": "235e42f30a5e7916e519189836dd73dc35ff91871ffee97356773d425028f2c8",
+  "generatedAt": "2026-09-08T03:39:47Z",
   "locales": [
     "ko",
     "en",
@@ -6494,6 +6494,5 @@
       "reviewStatus": "needs_review",
       "semanticHash": "b37b9b22e557b8f095cf5fee3875831c94a0b723ea57c692a246699b9497ab1d"
     }
-  },
-  "wikiCommit": "2ff05ee932002d15c68000b0ef56c7dfb65377b9"
+  }
 }
