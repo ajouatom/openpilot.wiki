@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-即使巡航未激活，也允许横向控制。 0: 关闭, 1: 开启
+即使巡航未激活，也允许横向控制。 Tesla 在实际静止时可以转向；低速移动时仍遵守最低转向速度限制。 0: 关闭, 1: 开启
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="d09b0b28daf72bd1704bf68ed8bb96d67c11552a7bac28f6df7eb5399f78ea44" semantic="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="36632ddc1db12cbb7501375605c8fb95a05e56d0136a4528c753e0f9b2e8526b" semantic="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

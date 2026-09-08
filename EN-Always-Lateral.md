@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-Allow lateral control even when cruise is not active. 0: OFF, 1: ON
+Allow lateral control even when cruise is not active. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. 0: OFF, 1: ON
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="09ee5a30d618f38afd66e614cc2d6a86b9623f7b31bea2b33f964e6e04e97cf8" semantic="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="96e5327c40d63a02102ee6898a7c94ba1324aa59f77febcdf14a8efb15cc64f3" semantic="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

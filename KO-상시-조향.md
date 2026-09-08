@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-크루즈가 켜져있지 않아도 조향제어를 허용합니다. 0: 끄기, 1: 켜기
+크루즈가 켜져있지 않아도 조향제어를 허용합니다. Tesla는 실제 정차 시에도 조향할 수 있으며, 저속 이동 중 조향 제한은 유지됩니다. 0: 끄기, 1: 켜기
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="ecec783ff8c574789fa0e15aa10cf918f4efa9dcc8267029a534bbc7a7b9fd65" semantic="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8fa9edb3717ac7cbb32adbc0eed54da25121a327eb55fd2b1e34affe6e498ea4" semantic="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
