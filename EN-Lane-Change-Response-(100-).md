@@ -28,20 +28,20 @@ Reduces the target gap for about 1.5 seconds when a lane change starts to reduce
 <!-- CARROT:AUTO:END DynamicTFollowLC -->
 
 <!-- CARROT:MANUAL:BEGIN DynamicTFollowLC -->
-<!-- CARROT:REVIEW reviewed-for="1229fb145d9bc90d61910e91b3212056d68edf4d3ed64b4ae10274fa3e8270ef" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="1ed36e6a0d1f89b6163c828e97a53bb90073e86d6613049bbbaa566d3a68c113" reviewed-at="2026-09-08T22:51:07.200609+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Temporarily reduces the gap between vehicles when starting a lane change.
+Keeps base TF and permits bounded post-clearance relief for the old lead only when measured lateral movement, predicted body clearance and destination-lead spacing are confirmed. Destination leads retain normal spacing.
 
-- **Higher:** Retains more of the normal gap during a lane change.
-- **Lower:** Reduces the gap more at lane-change start.
+- **Higher:** Less additional relief; the maximum disables it.
+- **Lower:** More relief in confirmed intervals, subject to the same cap for low legacy values.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-At the same speed and lead-vehicle condition, compare the displayed gap level with the maintained following interval.
+Establish baseline behavior at the default, then adjust one step at a time. Missing sensor or target confirmation, or a blind-spot warning, blocks relief even at a lower setting.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

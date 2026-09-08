@@ -28,7 +28,7 @@ Sets the driver’s preferred MPC response to a lead starting or accelerating at
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="25482ccb4a27e4afd689397ead6f7cb8fbdc8fd67e0b6313e9acc12b57916f80" reviewed-at="2026-09-08T22:51:07.209617+00:00" -->
 <!-- CARROT:MANUAL:END LeadAccelResponse -->
 
 <!-- CARROT:SETTING:END LeadAccelResponse -->
