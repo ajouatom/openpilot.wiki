@@ -13,10 +13,10 @@
 
 `DynamicTFollowLC`
 
-Reduces the target gap for about 1.5 seconds when a lane change starts to reduce hesitation. 100% makes no change; lower values respond faster but reduce space and comfort.
+Keeps the base TF during lane changes. Only after measured lateral movement, predicted body clearance and sufficient destination-lead spacing are confirmed, the old lead receives bounded post-clearance relief. 100 disables additional relief; lower values increase it, with the same cap at 80 and below. Relief is limited to 0.25 seconds and 4 metres. Destination leads retain normal spacing. Missing sensor/target confirmation or a blind-spot warning blocks relief.
 
 <!-- CARROT:AUTO:BEGIN DynamicTFollowLC -->
-<!-- CARROT:AUTO:SOURCE facts="8b9efc53f379d9f01fc63abb6de17f08c23df0610896377fefa692caa6ab6a41" semantic="fd6d7dcac01c7358846f73d6d06ea83d4571745afa9aa0560dc273ed57afd169" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="efe598e1c49d8f2aebd1877c85513f470cf7889d5ceb1d3a87beb90c5fcf95fc" semantic="1ed36e6a0d1f89b6163c828e97a53bb90073e86d6613049bbbaa566d3a68c113" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`

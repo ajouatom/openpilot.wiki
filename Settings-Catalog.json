@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "20c7bb7152aaa50998ae44867904e59a6595b761",
-  "contentHash": "235e42f30a5e7916e519189836dd73dc35ff91871ffee97356773d425028f2c8",
-  "generatedAt": "2026-09-08T03:39:47Z",
+  "catalogCommit": "c909ac3bcd68b1fcd2cce6332d1eef71f92bd1ec",
+  "contentHash": "e4281ded3cfffcd28d4d37c22f80674eeda3afcd0c3a38eb36e0b9a14d3b274b",
+  "generatedAt": "2026-09-08T22:54:48Z",
   "locales": [
     "ko",
     "en",
@@ -353,8 +353,8 @@
       "hash": "275a7bf3823c4f4ddeae647d4c4fbbee1ef1d32f10edc984ff52bcce2d7a479b"
     },
     "EN-Lane-Change-Response-(100-).md": {
-      "bytes": 2129,
-      "hash": "046794b2e949f953c027a2b07f12c8fba2ca8dcecd22ed953f4c528645ebefe3"
+      "bytes": 2667,
+      "hash": "092ec30c98fcf75a09cfadf399a82c99ce763cb1461ed14b6ca06846d0f8afd7"
     },
     "EN-Lane-Deviation-Left-Right-Correction(0).md": {
       "bytes": 1700,
@@ -397,8 +397,8 @@
       "hash": "6ceaf097bf5361420a0ad26eb1b241f37043787ba0b146972415d1cf1d922ded"
     },
     "EN-Lead-Acceleration-Response-(0).md": {
-      "bytes": 2110,
-      "hash": "b64bed654ffa81d4051640d6807b544cc18c3013b1c05106c1c81b7003b6a80d"
+      "bytes": 2357,
+      "hash": "2815cf34825ae94739df6a29bcad0dbafe0967a4668d1c1fa07093ff10bebf06"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2347,
@@ -1109,8 +1109,8 @@
       "hash": "073b06fd9828ab48e6767096de07ca36e4a61f8e60b97292528b5b5630d203cc"
     },
     "KO-앞차-가속반응(0).md": {
-      "bytes": 2268,
-      "hash": "f65b683fd761e3487afc1c71439df4ea8e88c1bedaaab5d7b02348456cb0d771"
+      "bytes": 2515,
+      "hash": "afe3d48b9f1776087f48b1267a649988a9a00c46c21f0305a10b5a22b0a02c50"
     },
     "KO-오토인게이지.md": {
       "bytes": 2667,
@@ -1253,8 +1253,8 @@
       "hash": "b43fe0c4f355d8f176bc318d4601c9fa8195cafff0eac0207a934eee058fcacf"
     },
     "KO-차선변경-반응(100-).md": {
-      "bytes": 2234,
-      "hash": "a7ebe26a3132b88d5ceae21722671cd5f4a25a248f8d69a57a403c110fba59d4"
+      "bytes": 2935,
+      "hash": "ae737225f312cb4f17ef8ab93a043b3bd1eae3b16bf5d9af7b8d9f6619682d5d"
     },
     "KO-차선변경-조향토크-사용.md": {
       "bytes": 2130,
@@ -1541,8 +1541,8 @@
       "hash": "37e3185c0a76ef64844c972db56bf4a5ff256629b8ce4f91eb384543c09eeb49"
     },
     "ZH-前车加速响应-(0).md": {
-      "bytes": 2074,
-      "hash": "fce307ad3edf13a88e4495a795b49d2dfbc8bf0e771b2f8b22d97c5a430f8314"
+      "bytes": 2288,
+      "hash": "dc661e9f7f5d905b17825b30595c6f94f049895bce5a4890952e02283d3a7b28"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -1589,8 +1589,8 @@
       "hash": "f0e2a56b7a0b6dc6870360e9fede41dd6666b8ce09d15c60ee3e5de1f907c818"
     },
     "ZH-变道响应-(100-).md": {
-      "bytes": 1331,
-      "hash": "9c225dd5055fe6f83577cce05b91d1aa0dd30523c7c483bb0aa4431484fb381f"
+      "bytes": 1674,
+      "hash": "35dd67e1979609e616534fdc0a013cfed2bca31aca8160a41d5d382a616c23d9"
     },
     "ZH-变道延迟-x0.1s(0).md": {
       "bytes": 1197,
@@ -2114,8 +2114,8 @@
     }
   },
   "review": {
-    "current": 3,
-    "needs_review": 172
+    "current": 5,
+    "needs_review": 170
   },
   "schemaVersion": 1,
   "settings": {
@@ -4224,25 +4224,25 @@
       "locales": {
         "en": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "8b9efc53f379d9f01fc63abb6de17f08c23df0610896377fefa692caa6ab6a41",
+          "factsHash": "efe598e1c49d8f2aebd1877c85513f470cf7889d5ceb1d3a87beb90c5fcf95fc",
           "page": "EN-Lane-Change-Response-(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "67d816ba352747ad607bb1d6b102b85a84b727f20af5079f4d10b548f9d6f9d2",
+          "factsHash": "217bc4dd9359ceda13a1be63c09e41fdbf4d61b801e493eaebdf0f01e71942d2",
           "page": "KO-차선변경-반응(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "b8a70b127c5a24c1233b09d410ad8b458e82e700d643ba651ead8a1348fa1ae8",
+          "factsHash": "cb34b96582535a5f244774fde34675ad4827246675e77d30af2d8d4766da0006",
           "page": "ZH-变道响应-(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "fd6d7dcac01c7358846f73d6d06ea83d4571745afa9aa0560dc273ed57afd169"
+      "reviewStatus": "current",
+      "semanticHash": "1ed36e6a0d1f89b6163c828e97a53bb90073e86d6613049bbbaa566d3a68c113"
     },
     "EnableCornerRadar": {
       "group": "VEH_RADAR",
@@ -4949,25 +4949,25 @@
       "locales": {
         "en": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "ea9a9feafd620fa3628f43f624d13e463c1a1b7cf7a7b9bc88b0f2476a753298",
+          "factsHash": "4afe6b2e64210fc774a2bfb8a6b89c8a42f0bfc74118dd3aca653c2c1c4b6d26",
           "page": "EN-Lead-Acceleration-Response-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "c5eca27a10d54d956d999bca8fca0ec02d5557b30c88fe8a9684e9832c7eb8f3",
+          "factsHash": "327d25fe7723ce53bf30920d0d16161343c8bec4aca558389c6d9fb99abbcf5c",
           "page": "KO-앞차-가속반응(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "22d934c1b79a1a13f8735991023c3b39b2660d3cbc8612eec99b3ba0dc8f748e",
+          "factsHash": "6bb83a8c48544cc9e0153185b787f63ca7cdac02c0c795f76a0489fb6016a7f1",
           "page": "ZH-前车加速响应-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "fdc08bb8a1e3a3c1792982938d3ca2f5d6872027794fb0fdd73432f773becd93"
+      "reviewStatus": "current",
+      "semanticHash": "25482ccb4a27e4afd689397ead6f7cb8fbdc8fd67e0b6313e9acc12b57916f80"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",

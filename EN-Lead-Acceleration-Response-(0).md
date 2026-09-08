@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-Sets the driver’s preferred MPC response to a lead starting or accelerating at every following-distance level. It uses the selected gap’s TF; response levels 4–5 prioritize that gap’s TFollowGap setting during positive lead acceleration. Active aChangeCost by level is 170/130/80/36/10 and the additional multiplier on existing jerk cost is 95/80/60/35/15%. Levels 1–2 are mild, level 3 is brisk for everyday use, level 4 is urgent follow, and level 5 is maximum test follow. With a stable radar lead, levels 3/4/5 also operate when MPC source is cruise. No acceleration is added after MPC; CruiseMaxVals, curve, cut-in, and danger-distance limits remain intact. Normal MPC costs and deceleration return immediately when configured TF is reached or lead acceleration ends.
+Sets the driver’s preferred MPC response to a lead starting or accelerating at every following-distance level. It uses the selected gap’s TF; response levels 4–5 prioritize that gap’s TFollowGap setting during positive lead acceleration. Active aChangeCost by level is 170/130/80/36/10 and the additional multiplier on existing jerk cost is 95/80/60/35/15%. Levels 1–2 are mild, level 3 is brisk for everyday use, level 4 is urgent follow, and level 5 is maximum test follow. With a stable radar lead, levels 3/4/5 also operate when MPC source is cruise. No acceleration is added after MPC; CruiseMaxVals, curve, cut-in, and danger-distance limits remain intact. Normal MPC costs and deceleration return immediately when configured TF is reached or lead acceleration ends. During lane-change starting and finishing, this response boost and the level 4–5 TF exception are disabled, retaining normal base spacing.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="ea9a9feafd620fa3628f43f624d13e463c1a1b7cf7a7b9bc88b0f2476a753298" semantic="fdc08bb8a1e3a3c1792982938d3ca2f5d6872027794fb0fdd73432f773becd93" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4afe6b2e64210fc774a2bfb8a6b89c8a42f0bfc74118dd3aca653c2c1c4b6d26" semantic="25482ccb4a27e4afd689397ead6f7cb8fbdc8fd67e0b6313e9acc12b57916f80" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)
