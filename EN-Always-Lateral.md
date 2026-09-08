@@ -16,7 +16,7 @@
 Allow lateral control even when cruise is not active. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. 0: OFF, 1: ON
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="96e5327c40d63a02102ee6898a7c94ba1324aa59f77febcdf14a8efb15cc64f3" semantic="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="96e5327c40d63a02102ee6898a7c94ba1324aa59f77febcdf14a8efb15cc64f3" semantic="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Allow lateral control even when cruise is not active. Tesla can steer at true st
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="38681f75ee63f695b5060214c5ba1cc0a756f2637ebb3b25e6a7f938d45d22b6" reviewed-at="2026-08-23T10:46:56+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" reviewed-at="2026-09-08T18:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -34,6 +34,7 @@ Allow lateral control even when cruise is not active. Tesla can steer at true st
 - **Off:** Steering is available only while driving control is active.
 
 This setting separates the steering and cruise activation states; it does not affect acceleration or braking.
+On supported Tesla vehicles, steering can remain available at true standstill in a forward-driving gear when lateral control is already enabled. Minimum steering-speed limits still apply while moving; steering faults and a disabled lateral state still prevent steering.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

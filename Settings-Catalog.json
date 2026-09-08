@@ -1,7 +1,7 @@
 {
   "catalogCommit": "20c7bb7152aaa50998ae44867904e59a6595b761",
-  "contentHash": "dea4d57bf10b4e28e88b23f6e334cf4c21b5761f253bb122038b2dba86fbc24b",
-  "generatedAt": "2026-09-08T03:37:54Z",
+  "contentHash": "3ce3247548256db8c682444525f812e06b7bf426ccfebdb58d1d5767404454c1",
+  "generatedAt": "2026-09-08T03:39:09Z",
   "locales": [
     "ko",
     "en",
@@ -61,8 +61,8 @@
       "hash": "3aa2a950e33b8bcd0bcbf412bc818de4a95f7fa1a49dc9c30065faba2ff85d58"
     },
     "EN-Always-Lateral.md": {
-      "bytes": 2645,
-      "hash": "c47e70f18542e3bed37fa8f37390f9545a1242aa60d442bd02eab3f035cb5f2a"
+      "bytes": 2910,
+      "hash": "7cec99a538d18860a2e37d5fb246ff4de30bc260a3c4d65c950665714b77acad"
     },
     "EN-Auto-Cruise-Accelerator-Tap-Start-Speed.md": {
       "bytes": 1902,
@@ -1081,8 +1081,8 @@
       "hash": "3d1ae419798959b73fdafc072d49cc3b87e738b8631ba6ba2058833d89f9c80e"
     },
     "KO-상시-조향.md": {
-      "bytes": 2893,
-      "hash": "123d24b6d140351ee98ddd00f15396fc89e6b7a6c00f1d99fcd50bcea19bd966"
+      "bytes": 3180,
+      "hash": "7fe47048e0627bfd71260b89ce2b1ce7867de7a275258417ba69d404cdeb4525"
     },
     "KO-소프트웨어메뉴활성화.md": {
       "bytes": 2078,
@@ -1517,8 +1517,8 @@
       "hash": "bf05c09a1e0bc63672b3362989f4761cde7269ea1aea959635262300c334c2bc"
     },
     "ZH-全时横向控制.md": {
-      "bytes": 1263,
-      "hash": "29949e286c546cc11bee280d27fd1a415ec64a2308e48fb1055a3667870064cf"
+      "bytes": 1906,
+      "hash": "89585f0d5a029a6a967da45a2599cd32fae2c3efbe13d88eb63bf4f43171c6a4"
     },
     "ZH-关机时间-(分钟).md": {
       "bytes": 1270,
@@ -2114,8 +2114,8 @@
     }
   },
   "review": {
-    "current": 2,
-    "needs_review": 173
+    "current": 3,
+    "needs_review": 172
   },
   "schemaVersion": 1,
   "settings": {
@@ -2176,22 +2176,22 @@
           "anchor": "AlwaysLateral",
           "factsHash": "96e5327c40d63a02102ee6898a7c94ba1324aa59f77febcdf14a8efb15cc64f3",
           "page": "EN-Always-Lateral.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AlwaysLateral",
           "factsHash": "8fa9edb3717ac7cbb32adbc0eed54da25121a327eb55fd2b1e34affe6e498ea4",
           "page": "KO-상시-조향.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AlwaysLateral",
           "factsHash": "36632ddc1db12cbb7501375605c8fb95a05e56d0136a4528c753e0f9b2e8526b",
           "page": "ZH-全时横向控制.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e"
     },
     "ApplyModelSpeed": {
@@ -6494,5 +6494,6 @@
       "reviewStatus": "needs_review",
       "semanticHash": "b37b9b22e557b8f095cf5fee3875831c94a0b723ea57c692a246699b9497ab1d"
     }
-  }
+  },
+  "wikiCommit": "2ff05ee932002d15c68000b0ef56c7dfb65377b9"
 }
