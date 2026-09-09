@@ -16,7 +16,7 @@
 1: 에코 - 가속을 부드럽게 하고, 앞차와 조금 더 여유 있는 간격을 유지합니다. 2: 안전 - 기본 가속 상한을 줄이고 차간 여유 계수를 적용합니다. 3: 일반 - 일상 주행에 맞춘 균형 잡힌 반응입니다. 4: 고속 - 빠른 반응과 강한 가속을 우선합니다. 신호등 자동 정지는 사용하지 않습니다. Safe 모드의 4~5단계는 기존 출발 반응과 가속 강화 시작을 유지합니다. 자차가 앞차보다 강하게 가속하면서 목표 간격을 따라잡을 때만 미래의 양의 가속 상한을 점진적으로 낮춥니다. 앞차가 다시 가속하거나 간격이 충분히 벌어지면 추가 제한을 해제합니다. 새 차간 여유는 추가하지 않으며, 기존 Safe 가속 상한·TF 처리와 제동 제한은 유지합니다.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="adfa6c583cf8a93f365ddc11a82c0582fcd1093b6ba619c83a1e48486557c9db" semantic="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="adfa6c583cf8a93f365ddc11a82c0582fcd1093b6ba619c83a1e48486557c9db" semantic="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `3`

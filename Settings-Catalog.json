@@ -1,7 +1,7 @@
 {
   "catalogCommit": "234e2ee7979d3b562bb1e09fb650c06775cbf8fb",
-  "contentHash": "553539facacc5575302a08cb06f251a6efe1a3bc7f5c1fb2f40a54b92ad507ae",
-  "generatedAt": "2026-09-09T10:08:16Z",
+  "contentHash": "f534d13556312c075f56b00fa4c1e6549c6715f1f9aecc5a2c1bb286182c2645",
+  "generatedAt": "2026-09-09T10:09:36Z",
   "locales": [
     "ko",
     "en",
@@ -225,8 +225,8 @@
       "hash": "02ee3a9ebc87a4fef8e1957c5553f5039d608c0db534b56c68e2cfe154837483"
     },
     "EN-DrivingMode-Init(3).md": {
-      "bytes": 2700,
-      "hash": "cd9c0eda8f9703dd2e8b1184fbfb1bced12e713be0bace727931ad839cbedd64"
+      "bytes": 3097,
+      "hash": "20b5a03ffaf2fe68dec6eae67c4cb1a0ded066fac9676a7cf6fc9addc686d29c"
     },
     "EN-Enable-Corner-radar(0).md": {
       "bytes": 2129,
@@ -393,8 +393,8 @@
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
     },
     "EN-Lead-Acceleration-Response-(0).md": {
-      "bytes": 4457,
-      "hash": "c6826861bb73ab05642f356525aef02a28f6bbd87d6c40c60241392e2bbd07cc"
+      "bytes": 4847,
+      "hash": "07934988e940f5da3dd96da59bb68519e02150874f49a2bb230c0f465288e393"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2347,
@@ -1005,8 +1005,8 @@
       "hash": "cb6685d31d62a36d02ce2b69430e67b81750b7abf8859619b3be224775d70685"
     },
     "KO-드라이브모드-(3).md": {
-      "bytes": 2841,
-      "hash": "b0bd0d3b666390d8b14d054d3c2433b5a981e42abcd27a35c752623af3e4d2d7"
+      "bytes": 3305,
+      "hash": "2f0e09a8e2067db6056e8d75c1afaf4daf4a9d73ed74cbd9ae09603573590c61"
     },
     "KO-드라이브모드-자동.md": {
       "bytes": 2366,
@@ -1101,8 +1101,8 @@
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
     },
     "KO-앞차-가속반응(0).md": {
-      "bytes": 4777,
-      "hash": "7bf74cbb27809017ae57bc6ef4b9b35b69d07d0427c51e0cabc171e9351dc349"
+      "bytes": 5234,
+      "hash": "63439b4a69159fc6a226a39935bf1c8229423dacebfa8e08d0e6ee7b59113050"
     },
     "KO-오토인게이지.md": {
       "bytes": 2667,
@@ -1529,8 +1529,8 @@
       "hash": "74697d8c8c3b34134f282f4b03f4ea3ee59dc71438114c8f5db5b5e4443f2328"
     },
     "ZH-前车加速响应-(0).md": {
-      "bytes": 3926,
-      "hash": "0450a0858e6c2979d27d194157382d57dbbf9577012e28efcebfa74a41694c45"
+      "bytes": 4265,
+      "hash": "ae4b4f5bf5cca844ebf0d9f03514bedbb5284ab70f08ab8e445b082d2137388b"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -2093,8 +2093,8 @@
       "hash": "ee7fdc24c8e6b716fd1cf6dc22a861e51cbb4e425d9be2f70609229323787766"
     },
     "ZH-驾驶模式-初始-(3).md": {
-      "bytes": 1799,
-      "hash": "e2ff04b1495723446333c54a6c53111bd7ee69fbf4f960d0750d521e74c39203"
+      "bytes": 2343,
+      "hash": "13e3eafe94ff27f77c3153a62a5de880032b81ab4c33dbebf658a09e983278a0"
     },
     "ZH-驾驶模式-自动.md": {
       "bytes": 1278,
@@ -2102,8 +2102,8 @@
     }
   },
   "review": {
-    "current": 5,
-    "needs_review": 169
+    "current": 7,
+    "needs_review": 167
   },
   "schemaVersion": 1,
   "settings": {
@@ -4914,22 +4914,22 @@
           "anchor": "LeadAccelResponse",
           "factsHash": "4d590d13ea6ef10bec7fa1d46a8e855a5c4b18eef9b2de709e56674bcc13a331",
           "page": "EN-Lead-Acceleration-Response-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
           "factsHash": "8fcf0a2e5ab1d59093899c8cb428ea400935078e883e4b5a32d53efbc7358d20",
           "page": "KO-앞차-가속반응(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
           "factsHash": "30552523ce4d946dabebc5cc859484d402168a1bc3833a3b4367f01eae5b7546",
           "page": "ZH-前车加速响应-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "800b4964644a18c0032ca308130abdc798af7db0e1674cff682d4e708e7d45e1"
     },
     "LfaButtonMode": {
@@ -5239,22 +5239,22 @@
           "anchor": "MyDrivingMode",
           "factsHash": "139f4b672f1c56f186edd122937e1278e8d3fbc04bc41c37d04f862df787cf62",
           "page": "EN-DrivingMode-Init(3).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "MyDrivingMode",
           "factsHash": "adfa6c583cf8a93f365ddc11a82c0582fcd1093b6ba619c83a1e48486557c9db",
           "page": "KO-드라이브모드-(3).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "MyDrivingMode",
           "factsHash": "31a916cc3f2aefd9c0f101f488763b1f0b5af69c6aebaa354da100929c7b8f9c",
           "page": "ZH-驾驶模式-初始-(3).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78"
     },
     "MyDrivingModeAuto": {
