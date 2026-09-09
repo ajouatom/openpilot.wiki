@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "c909ac3bcd68b1fcd2cce6332d1eef71f92bd1ec",
-  "contentHash": "e4281ded3cfffcd28d4d37c22f80674eeda3afcd0c3a38eb36e0b9a14d3b274b",
-  "generatedAt": "2026-09-08T22:54:48Z",
+  "catalogCommit": "2dac67cc4ad5486a4ceddf42f66208ee6763acbd",
+  "contentHash": "2b05e5719645842b0663f58df245387527d6deb83a5ec1d57b1dfafa6ddf8927",
+  "generatedAt": "2026-09-09T03:23:03Z",
   "locales": [
     "ko",
     "en",
@@ -353,8 +353,8 @@
       "hash": "275a7bf3823c4f4ddeae647d4c4fbbee1ef1d32f10edc984ff52bcce2d7a479b"
     },
     "EN-Lane-Change-Response-(100-).md": {
-      "bytes": 2667,
-      "hash": "092ec30c98fcf75a09cfadf399a82c99ce763cb1461ed14b6ca06846d0f8afd7"
+      "bytes": 2636,
+      "hash": "b8c70ec5f8d9a29777208fd877f0f9287a9f55aba05d23ce1ba785a0543839f0"
     },
     "EN-Lane-Deviation-Left-Right-Correction(0).md": {
       "bytes": 1700,
@@ -1253,8 +1253,8 @@
       "hash": "b43fe0c4f355d8f176bc318d4601c9fa8195cafff0eac0207a934eee058fcacf"
     },
     "KO-차선변경-반응(100-).md": {
-      "bytes": 2935,
-      "hash": "ae737225f312cb4f17ef8ab93a043b3bd1eae3b16bf5d9af7b8d9f6619682d5d"
+      "bytes": 2867,
+      "hash": "5e5949777074b2d9b8690b2d7d1e26c3f137985ad376ee6c509b203908cf5db3"
     },
     "KO-차선변경-조향토크-사용.md": {
       "bytes": 2130,
@@ -1589,8 +1589,8 @@
       "hash": "f0e2a56b7a0b6dc6870360e9fede41dd6666b8ce09d15c60ee3e5de1f907c818"
     },
     "ZH-变道响应-(100-).md": {
-      "bytes": 1674,
-      "hash": "35dd67e1979609e616534fdc0a013cfed2bca31aca8160a41d5d382a616c23d9"
+      "bytes": 2418,
+      "hash": "2499fd5ee856783d8c9bc96d4662b7bc171cf817c0c9a6d8a366a2e4e20a17df"
     },
     "ZH-变道延迟-x0.1s(0).md": {
       "bytes": 1197,
@@ -4224,25 +4224,25 @@
       "locales": {
         "en": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "efe598e1c49d8f2aebd1877c85513f470cf7889d5ceb1d3a87beb90c5fcf95fc",
+          "factsHash": "af67289372b58e262ede3c58c5681dc25db111c865765f6268da503dc4356b44",
           "page": "EN-Lane-Change-Response-(100-).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "217bc4dd9359ceda13a1be63c09e41fdbf4d61b801e493eaebdf0f01e71942d2",
+          "factsHash": "b82da292e51e50d7e7683318effd4f363073d41a4ea99e76fd8a3de267e97204",
           "page": "KO-차선변경-반응(100-).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "DynamicTFollowLC",
-          "factsHash": "cb34b96582535a5f244774fde34675ad4827246675e77d30af2d8d4766da0006",
+          "factsHash": "24e38b8a53233b94dc2d3f34790f4172aeeeae21d944fed8db93f46355cc5c08",
           "page": "ZH-变道响应-(100-).md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "1ed36e6a0d1f89b6163c828e97a53bb90073e86d6613049bbbaa566d3a68c113"
+      "semanticHash": "50c56f4f2de5df94d98f4e119aa5b15e7798602f30b9dfa55b943d4e48280693"
     },
     "EnableCornerRadar": {
       "group": "VEH_RADAR",
