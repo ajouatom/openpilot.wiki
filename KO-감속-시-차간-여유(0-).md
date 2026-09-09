@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="ko" group="CRUISE_GAP" param="TFollowDecelBoost" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 감속 시 차간 여유(50%)
+# 감속 시 차간 여유(0%)
 
 **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN TFollowDecelBoost -->
 <a id="TFollowDecelBoost"></a>
 
-## 감속 시 차간 여유(50%)
+## 감속 시 차간 여유(0%)
 
 `TFollowDecelBoost`
 
-앞차를 따라 감속할 때 목표 간격을 일시적으로 늘립니다. 값이 클수록 감속 중 앞차와 거리를 더 여유 있게 확보합니다.
+앞차를 따라 감속할 때 목표 간격을 일시적으로 늘립니다. 값이 클수록 감속 중 앞차와 거리를 더 여유 있게 확보합니다. 0%는 추가 차간 여유를 끄지만 감속 중 차간 축소 보류는 유지합니다.
 
 <!-- CARROT:AUTO:BEGIN TFollowDecelBoost -->
-<!-- CARROT:AUTO:SOURCE facts="c26ad14cc66721b2c58c1301548ddda430519f6eabcc99beaba84875a5f6825e" semantic="0bbe11783cd3c5031d084a6ba97daacd45878c21cc05e44a704c3fe522c64cd6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d1e12eb8e2d07aef722c4182a1d0736314ffd3cfed4a9c5e9e6a9e4ce5e91db6" semantic="2bd244a5d31a617023280cebe73ed76e6707504c1aa55fb88a54a1ce79844121" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
-- **기본값:** `50%`
+- **기본값:** `0%`
 - **범위:** `0%` ~ `100%`
 - **변경 단위:** `10`
 - **표시 단위:** `%`

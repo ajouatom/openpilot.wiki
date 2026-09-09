@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2dac67cc4ad5486a4ceddf42f66208ee6763acbd",
-  "contentHash": "2b05e5719645842b0663f58df245387527d6deb83a5ec1d57b1dfafa6ddf8927",
-  "generatedAt": "2026-09-09T03:23:03Z",
+  "catalogCommit": "84666328c3656d6f6dae8687911034eda8ebfad4",
+  "contentHash": "a4c62f88396d9d38cf2100aebda633859131b7594fa9e19928827c328d5efe5c",
+  "generatedAt": "2026-09-09T08:12:47Z",
   "locales": [
     "ko",
     "en",
@@ -208,9 +208,9 @@
       "bytes": 2022,
       "hash": "cc41f8d7e849b4b06add5f3f3651b8997f7e7501d1237c57cb64fffb233fa8d4"
     },
-    "EN-Deceleration-Gap-Margin-(50-).md": {
-      "bytes": 2111,
-      "hash": "9f4b292c13658f27dda8b07d562dd2ce9e202fdaea2856685c324265d167a51e"
+    "EN-Deceleration-Gap-Margin-(0-).md": {
+      "bytes": 2194,
+      "hash": "a7732d2b41d5066e3e8bda145cfb74b2aee8a58d826e9ff32974eebfc571e4c7"
     },
     "EN-DisableDM.md": {
       "bytes": 1895,
@@ -952,9 +952,9 @@
       "bytes": 2081,
       "hash": "8d09c360825eeff404bfa780b4720062c87ddd57bb1b5d1a97d8c71f5a3df09a"
     },
-    "KO-감속-시-차간-여유(50-).md": {
-      "bytes": 2227,
-      "hash": "c38e4dc136c613e74d2a1fcc5fda0ed97621911cf4d91d01cf7731b5ad644537"
+    "KO-감속-시-차간-여유(0-).md": {
+      "bytes": 2316,
+      "hash": "a35ec645e116389cf5f8f45e0d5540c93d80a97fbe6a524f1ffd29ca9efddf0e"
     },
     "KO-경로AR표시(0).md": {
       "bytes": 1660,
@@ -1409,8 +1409,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 85040,
-      "hash": "2035db393ef6f2b09e0f0bc5b8b10f63fa4a1eab25c605a272b72dbee4599dd1"
+      "bytes": 85034,
+      "hash": "a247829df66743b4685c7061443164340080e48c3eaceef7c530db02e277bb02"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1532,9 +1532,9 @@
       "bytes": 1276,
       "hash": "09b2efec65b8206f7861548c34ae22df190eb9e4cc2eaf10207af2cf4e71ec11"
     },
-    "ZH-减速时车距余量-(50-).md": {
-      "bytes": 1309,
-      "hash": "b06b7d28a6511a7c413c54dd71cd80f31416c8453b71eb0684988ca29d45fbee"
+    "ZH-减速时车距余量-(0-).md": {
+      "bytes": 1377,
+      "hash": "36540c24fd207d4a9c24536564d0448d0a53f884bad3408352733f8c9a3ef5c4"
     },
     "ZH-前车加减速响应-(0-).md": {
       "bytes": 1308,
@@ -6099,25 +6099,25 @@
       "locales": {
         "en": {
           "anchor": "TFollowDecelBoost",
-          "factsHash": "ebe60b37079e931ecb0f2021fc125ddd4537e058973540a2d9fa21c4aa4ba330",
-          "page": "EN-Deceleration-Gap-Margin-(50-).md",
+          "factsHash": "02b022a87215d34af29d1309c6a43c16a465197900fe3c1528a9a9f218b6eb43",
+          "page": "EN-Deceleration-Gap-Margin-(0-).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "TFollowDecelBoost",
-          "factsHash": "c26ad14cc66721b2c58c1301548ddda430519f6eabcc99beaba84875a5f6825e",
-          "page": "KO-감속-시-차간-여유(50-).md",
+          "factsHash": "d1e12eb8e2d07aef722c4182a1d0736314ffd3cfed4a9c5e9e6a9e4ce5e91db6",
+          "page": "KO-감속-시-차간-여유(0-).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "TFollowDecelBoost",
-          "factsHash": "e87e1071b24f3dfadf0d7c2cb099b47c5b0949de3805eab533acf06be35888a8",
-          "page": "ZH-减速时车距余量-(50-).md",
+          "factsHash": "216f3926f027b7bc559d652c891c3b28c3d34908910cc7e8a1ece820a1256681",
+          "page": "ZH-减速时车距余量-(0-).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "0bbe11783cd3c5031d084a6ba97daacd45878c21cc05e44a704c3fe522c64cd6"
+      "semanticHash": "2bd244a5d31a617023280cebe73ed76e6707504c1aa55fb88a54a1ce79844121"
     },
     "TFollowGap1": {
       "group": "CRUISE_GAP",

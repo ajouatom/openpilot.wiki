@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="en" group="CRUISE_GAP" param="TFollowDecelBoost" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# Deceleration Gap Margin (50%)
+# Deceleration Gap Margin (0%)
 
 **Menu:** Driving \> Cruise & Gap \> Follow Gap
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN TFollowDecelBoost -->
 <a id="TFollowDecelBoost"></a>
 
-## Deceleration Gap Margin (50%)
+## Deceleration Gap Margin (0%)
 
 `TFollowDecelBoost`
 
-Temporarily increases the target gap while slowing behind a lead vehicle. Higher values leave more space during deceleration.
+Temporarily increases the target gap while slowing behind a lead vehicle. Higher values leave more space during deceleration. 0% disables the extra gap margin while retaining the deceleration gap-reduction hold.
 
 <!-- CARROT:AUTO:BEGIN TFollowDecelBoost -->
-<!-- CARROT:AUTO:SOURCE facts="ebe60b37079e931ecb0f2021fc125ddd4537e058973540a2d9fa21c4aa4ba330" semantic="0bbe11783cd3c5031d084a6ba97daacd45878c21cc05e44a704c3fe522c64cd6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="02b022a87215d34af29d1309c6a43c16a465197900fe3c1528a9a9f218b6eb43" semantic="2bd244a5d31a617023280cebe73ed76e6707504c1aa55fb88a54a1ce79844121" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `50%`
+- **Default:** `0%`
 - **Range:** `0%` ~ `100%`
 - **Step:** `10`
 - **Display unit:** `%`

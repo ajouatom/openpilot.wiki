@@ -196,7 +196,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [앞차 가속반응(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D%EB%B0%98%EC%9D%91%280%29) — `LeadAccelResponse`
 - [속도별 차간거리 설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%86%8D%EB%8F%84%EB%B3%84-%EC%B0%A8%EA%B0%84%EA%B1%B0%EB%A6%AC-%EC%84%A4%EC%A0%95%280%29) — `EnableSpeedTF`
 - [차선변경 반응(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EB%B0%98%EC%9D%91%28100-%29) — `DynamicTFollowLC`
-- [감속 시 차간 여유(50%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%8B%9C-%EC%B0%A8%EA%B0%84-%EC%97%AC%EC%9C%A0%2850-%29) — `TFollowDecelBoost`
+- [감속 시 차간 여유(0%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%8B%9C-%EC%B0%A8%EA%B0%84-%EC%97%AC%EC%9C%A0%280-%29) — `TFollowDecelBoost`
 
 ##### 당근 크루즈
 
@@ -527,7 +527,7 @@ Per-setting pages generated from the current settings catalog.
 - [Lead Acceleration Response (0)](https://github.com/ajouatom/openpilot/wiki/EN-Lead-Acceleration-Response-%280%29) — `LeadAccelResponse`
 - [EnableSpeedTF(0)](https://github.com/ajouatom/openpilot/wiki/EN-EnableSpeedTF%280%29) — `EnableSpeedTF`
 - [Lane Change Response (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Change-Response-%28100-%29) — `DynamicTFollowLC`
-- [Deceleration Gap Margin (50%)](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Gap-Margin-%2850-%29) — `TFollowDecelBoost`
+- [Deceleration Gap Margin (0%)](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Gap-Margin-%280-%29) — `TFollowDecelBoost`
 
 ##### Carrot Cruise
 
@@ -858,7 +858,7 @@ Per-setting pages generated from the current settings catalog.
 - [前车加速响应 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94-%280%29) — `LeadAccelResponse`
 - [开启基于速度的跟车时间 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E5%9F%BA%E4%BA%8E%E9%80%9F%E5%BA%A6%E7%9A%84%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4-%280%29) — `EnableSpeedTF`
 - [变道响应 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%93%8D%E5%BA%94-%28100-%29) — `DynamicTFollowLC`
-- [减速时车距余量 (50%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E6%97%B6%E8%BD%A6%E8%B7%9D%E4%BD%99%E9%87%8F-%2850-%29) — `TFollowDecelBoost`
+- [减速时车距余量 (0%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E6%97%B6%E8%BD%A6%E8%B7%9D%E4%BD%99%E9%87%8F-%280-%29) — `TFollowDecelBoost`
 
 ##### Carrot巡航
 
