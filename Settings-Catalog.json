@@ -1,7 +1,7 @@
 {
   "catalogCommit": "3ab411061da9da7f69fa08640d65cb671a89619b",
-  "contentHash": "b1ed8578703bc58db66db1528e0330663c67ffcb142bc98bfcde7b4d77866648",
-  "generatedAt": "2026-09-09T09:02:22Z",
+  "contentHash": "4ffbe5781422a4ed21c0a923b6e83d975e06b19ea30b3cb2985265b18dd5700d",
+  "generatedAt": "2026-09-09T09:03:48Z",
   "locales": [
     "ko",
     "en",
@@ -209,8 +209,8 @@
       "hash": "cc41f8d7e849b4b06add5f3f3651b8997f7e7501d1237c57cb64fffb233fa8d4"
     },
     "EN-Deceleration-Gap-Margin-(0-).md": {
-      "bytes": 2324,
-      "hash": "e32cda593d7d13d2986278fb5bea5a8b2198867ac07979af240e9bf04dfaf565"
+      "bytes": 2326,
+      "hash": "33900cca0a9623a81ee1ec025fd58de31d333aefa72d9b1ffb7abd34e3008663"
     },
     "EN-DisableDM.md": {
       "bytes": 1895,
@@ -393,8 +393,8 @@
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
     },
     "EN-Lead-Acceleration-Response-(0).md": {
-      "bytes": 2337,
-      "hash": "9889f00dacd1fe7022e62019e441ce9210ce52bb64e9ed28c00e8873704f490b"
+      "bytes": 3196,
+      "hash": "0eac5a37c05a92be8da8de6778f1e0738de94323f16a5c22879a8a267cdcc0be"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2347,
@@ -949,8 +949,8 @@
       "hash": "8d09c360825eeff404bfa780b4720062c87ddd57bb1b5d1a97d8c71f5a3df09a"
     },
     "KO-감속-시-차간-여유(0-).md": {
-      "bytes": 2475,
-      "hash": "3abe58ad66c7bb5e2f5550e50346646949e51016ea4b8f083fe5a1dcd729eb0a"
+      "bytes": 2519,
+      "hash": "ab6b7d3b70e4f707c5a904af586c8adefd4705a1303f30d74e120323b5932833"
     },
     "KO-경로AR표시(0).md": {
       "bytes": 1660,
@@ -1101,8 +1101,8 @@
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
     },
     "KO-앞차-가속반응(0).md": {
-      "bytes": 2471,
-      "hash": "be829de353ffbd6fa5d2de4f5668fbcbfb0a119d635ea23d1855461a0736685b"
+      "bytes": 3353,
+      "hash": "bbce80e18b5d95e4d311f76e621d0819107779af0bb55ab3f85c189ce0b151d5"
     },
     "KO-오토인게이지.md": {
       "bytes": 2667,
@@ -1525,12 +1525,12 @@
       "hash": "09b2efec65b8206f7861548c34ae22df190eb9e4cc2eaf10207af2cf4e71ec11"
     },
     "ZH-减速时车距余量-(0-).md": {
-      "bytes": 1461,
-      "hash": "1dde92c9ecb93f0860ac25f25f4e9c4bd58343a11360e2586ef22c428312e36a"
+      "bytes": 2154,
+      "hash": "74697d8c8c3b34134f282f4b03f4ea3ee59dc71438114c8f5db5b5e4443f2328"
     },
     "ZH-前车加速响应-(0).md": {
-      "bytes": 2161,
-      "hash": "bad1674f6cb3befdd06e54c4aab5484df51e3c873f00a7967cf75196f7fc0bca"
+      "bytes": 2883,
+      "hash": "b003e814a5b7aaffd16ef29d5d67e9d5f408ae5c6bced4dfe46aef354f8c18f2"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -2102,8 +2102,8 @@
     }
   },
   "review": {
-    "current": 4,
-    "needs_review": 170
+    "current": 6,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -4914,22 +4914,22 @@
           "anchor": "LeadAccelResponse",
           "factsHash": "3a0edd5cad3acbb79811dc2736b4bd5f97c03bdc8632c4fbb477d5f38cf855e0",
           "page": "EN-Lead-Acceleration-Response-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
           "factsHash": "ec8500ab1990d0a9cf65935a48c0e8b630deeeaaee5982a86b7a32ebecc87853",
           "page": "KO-앞차-가속반응(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
           "factsHash": "7bf03fb0fcfc30d7573ae708d4913ceb3066f07f684f5560da73aa3ee60cf7f4",
           "page": "ZH-前车加速响应-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185"
     },
     "LfaButtonMode": {
@@ -6064,22 +6064,22 @@
           "anchor": "TFollowDecelBoost",
           "factsHash": "862b1817f57d0dab48edffd1eaefd7233d215176bab065e0348aff47fb78594a",
           "page": "EN-Deceleration-Gap-Margin-(0-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "TFollowDecelBoost",
           "factsHash": "3b503844092eb188a7454f4a9ecbb5a25ad990c492ef2354d7ac4927460ad5a0",
           "page": "KO-감속-시-차간-여유(0-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "TFollowDecelBoost",
           "factsHash": "f1b36d3b21adc1cc90dfe82e0295417216866d9d8b56ad112c13ff035ad89950",
           "page": "ZH-减速时车距余量-(0-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "a003496b606637110045bb4c8096e6fd7af91b9b8c2778f41be61772125c46ca"
     },
     "TFollowGap1": {

@@ -16,7 +16,7 @@
 设置所有车距级别的前车起步及加速跟随强度。1～3级减弱小幅变化和目标车距附近的响应，4级快速响应，5级保持原有的即时最大响应。1～4级增强在0.80/0.60/0.40/0.15秒内逐渐增加，输入减弱时立即减小。最大增强时aChangeCost为190/170/130/36/10，jerk代价为原值的95/85/70/35/15%。3～5级在稳定雷达前车存在时也适用于cruise来源；4～5级在前车加速时优先采用所选TFollowGap。达到目标车距、前车停止加速或接近过快时立即取消增强。MPC之后不额外增加加速度，并保留CruiseMaxVals、弯道、切入和危险距离限制。变道开始和结束时禁用增强及4～5级TF例外。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="7bf03fb0fcfc30d7573ae708d4913ceb3066f07f684f5560da73aa3ee60cf7f4" semantic="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7bf03fb0fcfc30d7573ae708d4913ceb3066f07f684f5560da73aa3ee60cf7f4" semantic="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 关闭 (`0`)
