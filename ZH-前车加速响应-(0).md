@@ -28,13 +28,16 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" reviewed-at="2026-09-09T08:56:50.279078+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b6a511d3a55691f9e1686da1d212cb1e37d6ab63869e52650c81898c6d646abd" reviewed-at="2026-09-09T09:41:43.256080+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 工作方式
 
 调整对前车起步和加速的跟随响应。低级别减弱小幅加速变化及目标车距附近的反应，并逐渐启用增强；高级别跟随更快，最高级别保持原有的即时最大响应。
 
 前车减速、间距不足、接近过快或目标丢失时立即取消增强。变道开始和结束时也禁用增强。最高两个级别保留所选TF优先条件，同时保留原有的车距和加速度限制。
+接近较慢前车时，级别越低，MPC距离偏好的临时余量越大。1–4级在同速后取消此余量，0和5级不增加接近修正。
+
+识别新前车时逐步应用余量；接近静止车辆等已需要较强制动的情况下，额外余量会减小。原有TF、实际前车位置和危险距离约束保持有效，不会将制动限制为固定的轻微减速。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

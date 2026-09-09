@@ -28,13 +28,16 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" reviewed-at="2026-09-09T08:56:50.225630+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b6a511d3a55691f9e1686da1d212cb1e37d6ab63869e52650c81898c6d646abd" reviewed-at="2026-09-09T09:41:41.009399+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Adjusts response to a lead starting or accelerating. Lower levels soften small acceleration changes and response near the target gap, with gradual boost entry. Higher levels follow more quickly; the maximum level retains the existing immediate maximum response.
 
 Lead braking, insufficient gap, excessive closing speed or target loss immediately remove the boost. Lane-change starting and finishing also disable it. The upper two levels retain selected-TF priority conditions, and existing distance and acceleration limits remain active.
+While closing on a slower lead, lower levels add more temporary clearance to the MPC distance preference. Levels 1–4 remove this allowance at matched speed; levels 0 and 5 add no approach preference.
+
+Allowance ramps in for a new lead and fades when substantial braking is already needed, such as a nearby stationary vehicle. Existing TF, physical lead positions and danger constraints remain active; this does not limit braking to a fixed gentle value.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
