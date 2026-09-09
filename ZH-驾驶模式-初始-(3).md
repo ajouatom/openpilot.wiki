@@ -13,10 +13,10 @@
 
 `MyDrivingMode`
 
-1: 经济 - 加速更平顺，并与前车保持稍大的距离。 2: 安全 - 加速最平顺，保持更宽裕的车距，并提前缓慢减速。 3: 普通 - 适合日常驾驶的均衡响应。 4: 高速 - 优先更快响应和更强加速，不使用交通信号灯自动停车。
+1: 经济 - 加速更平顺，并与前车保持稍大的距离。 2: 安全 - 降低基础加速度上限，并应用车距余量系数。 3: 普通 - 适合日常驾驶的均衡响应。 4: 高速 - 优先更快响应和更强加速，不使用交通信号灯自动停车。 安全模式的4–5级保留原有起步响应和加速增强启动方式。仅当本车加速强于前车、即将追上目标车距时，逐步降低未来的正加速度上限。前车再次加速或车距充分拉开时取消额外限制。不增加新的车距余量，保留安全模式原有的加速上限、TF处理和制动限制。
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="7b4240f2662605adaf49a7ea756626dcfd6fb9e6e6ba653e4308e0287f842fd0" semantic="9dd23b080bbc024a75c13f07ca180df02efbf9ffcf1f2e92c582822be32ee871" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="31a916cc3f2aefd9c0f101f488763b1f0b5af69c6aebaa354da100929c7b8f9c" semantic="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `3`
