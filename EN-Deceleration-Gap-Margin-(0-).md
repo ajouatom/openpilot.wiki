@@ -13,10 +13,10 @@
 
 `TFollowDecelBoost`
 
-Temporarily increases the target gap while slowing behind a lead vehicle. Higher values leave more space during deceleration. 0% disables the extra gap margin while retaining the deceleration gap-reduction hold.
+Adds a single deceleration-dependent margin to the baseline target gap without accumulating it during sustained braking. Higher values add more space. Extra margin releases progressively as braking eases. 0% disables added margin; any already-applied margin releases gradually. Baseline gap-reduction hold during deceleration remains active.
 
 <!-- CARROT:AUTO:BEGIN TFollowDecelBoost -->
-<!-- CARROT:AUTO:SOURCE facts="02b022a87215d34af29d1309c6a43c16a465197900fe3c1528a9a9f218b6eb43" semantic="2bd244a5d31a617023280cebe73ed76e6707504c1aa55fb88a54a1ce79844121" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="862b1817f57d0dab48edffd1eaefd7233d215176bab065e0348aff47fb78594a" semantic="a003496b606637110045bb4c8096e6fd7af91b9b8c2778f41be61772125c46ca" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`
