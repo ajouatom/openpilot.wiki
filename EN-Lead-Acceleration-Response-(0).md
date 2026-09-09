@@ -28,7 +28,21 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="25482ccb4a27e4afd689397ead6f7cb8fbdc8fd67e0b6313e9acc12b57916f80" reviewed-at="2026-09-08T22:51:07.209617+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" reviewed-at="2026-09-09T08:56:50.225630+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Adjusts response to a lead starting or accelerating. Lower levels soften small acceleration changes and response near the target gap, with gradual boost entry. Higher levels follow more quickly; the maximum level retains the existing immediate maximum response.
+
+Lead braking, insufficient gap, excessive closing speed or target loss immediately remove the boost. Lane-change starting and finishing also disable it. The upper two levels retain selected-TF priority conditions, and existing distance and acceleration limits remain active.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Start at a lower level when evaluating comfortable following, then adjust one level at a time. The maximum level adds no acceleration-boost entry delay.
+<!-- CARROT:SECTION:END USAGE -->
+
 <!-- CARROT:MANUAL:END LeadAccelResponse -->
 
 <!-- CARROT:SETTING:END LeadAccelResponse -->

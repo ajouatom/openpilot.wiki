@@ -28,27 +28,21 @@ Adds a single deceleration-dependent margin to the baseline target gap without a
 <!-- CARROT:AUTO:END TFollowDecelBoost -->
 
 <!-- CARROT:MANUAL:BEGIN TFollowDecelBoost -->
-<!-- CARROT:REVIEW reviewed-for="9493dd0ff4befe5e35ffc436bcbc535b10b46aca8cdbdf1fb36175790b4e10b7" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="a003496b606637110045bb4c8096e6fd7af91b9b8c2778f41be61772125c46ca" reviewed-at="2026-09-09T08:56:50.212594+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Extra t_follow boost ratio during deceleration. Higher values keep more following distance while slowing down.
+Adds one deceleration-dependent margin to the baseline target gap without repeatedly accumulating it during sustained braking. Higher values add more space; lower values add less.
 
-- **Higher:** Adds more time gap during deceleration.
-- **Lower:** Reduces the extra deceleration gap.
+The extra margin releases progressively as braking eases and updates promptly when braking strengthens. Disabling the setting gradually releases already-applied margin while preserving baseline gap-reduction hold during braking.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-At the same speed and lead-vehicle condition, compare the displayed gap level with the maintained following interval.
+Use this to adjust spacing during deceleration. Changing the value does not change the configured base following gaps.
 <!-- CARROT:SECTION:END USAGE -->
 
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### Reference
-
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
-<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END TFollowDecelBoost -->
 
 <!-- CARROT:SETTING:END TFollowDecelBoost -->

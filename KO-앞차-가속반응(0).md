@@ -28,7 +28,21 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="25482ccb4a27e4afd689397ead6f7cb8fbdc8fd67e0b6313e9acc12b57916f80" reviewed-at="2026-09-08T22:51:07.229696+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" reviewed-at="2026-09-09T08:56:50.255910+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+앞차 출발·가속 추종을 조절합니다. 낮은 단계는 작은 가속 변화와 목표 간격 근처의 반응을 줄이고 강화 시작을 완만하게 적용합니다. 높은 단계는 더 빠르게 따라가며 최대 단계는 기존 최대 강도로 즉시 반응합니다.
+
+앞차 감속, 거리 부족, 빠른 접근이나 대상 상실 때는 강화를 즉시 해제합니다. 차로 변경 시작·마무리 중에도 강화를 끄며, 상위 두 단계의 선택 TF 우선 조건과 기존 거리·가속 제한을 유지합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+편안한 추종은 낮은 단계에서 확인하고 한 단계씩 조절합니다. 최대 단계는 가속 강화의 시작 지연을 추가하지 않습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
 <!-- CARROT:MANUAL:END LeadAccelResponse -->
 
 <!-- CARROT:SETTING:END LeadAccelResponse -->

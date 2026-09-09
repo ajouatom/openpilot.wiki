@@ -28,7 +28,21 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="25482ccb4a27e4afd689397ead6f7cb8fbdc8fd67e0b6313e9acc12b57916f80" reviewed-at="2026-09-08T22:51:07.248310+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="2f0913f9a9623a985c15f39a63802e7007818c374e3892491e7b8ae0626be185" reviewed-at="2026-09-09T08:56:50.279078+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 工作方式
+
+调整对前车起步和加速的跟随响应。低级别减弱小幅加速变化及目标车距附近的反应，并逐渐启用增强；高级别跟随更快，最高级别保持原有的即时最大响应。
+
+前车减速、间距不足、接近过快或目标丢失时立即取消增强。变道开始和结束时也禁用增强。最高两个级别保留所选TF优先条件，同时保留原有的车距和加速度限制。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+评估舒适跟车时从较低级别开始，每次调整一级。最高级别不会增加加速增强启动延迟。
+<!-- CARROT:SECTION:END USAGE -->
+
 <!-- CARROT:MANUAL:END LeadAccelResponse -->
 
 <!-- CARROT:SETTING:END LeadAccelResponse -->
