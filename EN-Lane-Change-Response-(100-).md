@@ -28,27 +28,21 @@ Keeps the base TF during lane changes. Only after measured lateral movement, pre
 <!-- CARROT:AUTO:END DynamicTFollowLC -->
 
 <!-- CARROT:MANUAL:BEGIN DynamicTFollowLC -->
-<!-- CARROT:REVIEW reviewed-for="1ed36e6a0d1f89b6163c828e97a53bb90073e86d6613049bbbaa566d3a68c113" reviewed-at="2026-09-08T22:51:07.200609+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="50c56f4f2de5df94d98f4e119aa5b15e7798602f30b9dfa55b943d4e48280693" reviewed-at="2026-09-09T03:21:39.035344+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Keeps base TF and permits bounded post-clearance relief for the old lead only when measured lateral movement, predicted body clearance and destination-lead spacing are confirmed. Destination leads retain normal spacing.
+The normally selected leadOne/leadTwo at lane-change entry form the reference pair. If either selected lead changes or disappears, additional acceleration relief stops for the rest of that maneuver. Braking uses only the currently selected leads; side radar candidates and stored entry vehicles never become additional braking obstacles.
 
-- **Higher:** Less additional relief; the maximum disables it.
-- **Lower:** More relief in confirmed intervals, subject to the same cap for low legacy values.
+Higher values reduce additional relief and the maximum disables it. Lower values increase confirmed post-clearance relief within the existing cap.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Establish baseline behavior at the default, then adjust one step at a time. Missing sensor or target confirmation, or a blind-spot warning, blocks relief even at a lower setting.
+Check behavior at the default. Missing normally selected second-lead or pose information prevents additional relief.
 <!-- CARROT:SECTION:END USAGE -->
 
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### Reference
-
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
-<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END DynamicTFollowLC -->
 
 <!-- CARROT:SETTING:END DynamicTFollowLC -->
