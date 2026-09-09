@@ -27,7 +27,12 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" reviewed-at="2026-09-09T10:04:07.682570+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 运行方式
+
+安全模式的4–5级保留原有起步响应和加速增强启动方式。仅当本车加速强于前车、即将追上目标车距时，逐步降低未来的正加速度上限。前车再次加速或车距充分拉开时取消额外限制。不增加新的车距余量，保留安全模式原有的加速上限、TF处理和制动限制。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END MyDrivingMode -->
 
 <!-- CARROT:SETTING:END MyDrivingMode -->

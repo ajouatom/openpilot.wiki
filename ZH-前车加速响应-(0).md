@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="b6a511d3a55691f9e1686da1d212cb1e37d6ab63869e52650c81898c6d646abd" reviewed-at="2026-09-09T09:41:43.256080+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="800b4964644a18c0032ca308130abdc798af7db0e1674cff682d4e708e7d45e1" reviewed-at="2026-09-09T10:04:07.315771+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 工作方式
 
@@ -38,6 +38,7 @@
 接近较慢前车时，级别越低，MPC距离偏好的临时余量越大。1–4级在同速后取消此余量，0和5级不增加接近修正。
 
 识别新前车时逐步应用余量；接近静止车辆等已需要较强制动的情况下，额外余量会减小。原有TF、实际前车位置和危险距离约束保持有效，不会将制动限制为固定的轻微减速。
+安全模式的4–5级保留原有起步响应和加速增强启动方式。仅当本车加速强于前车、即将追上目标车距时，逐步降低未来的正加速度上限。前车再次加速或车距充分拉开时取消额外限制。不增加新的车距余量，保留安全模式原有的加速上限、TF处理和制动限制。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

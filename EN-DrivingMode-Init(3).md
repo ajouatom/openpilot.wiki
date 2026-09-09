@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="52022cc8bb552396cb1723740f050b9cf9350d614be77951e505f4617c4d7c28" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" reviewed-at="2026-09-09T10:04:06.360212+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,7 @@ The selected value changes behavior as follows.
 - `2` — Safety (ComfortBrake, 20% accel. reduction)
 - `3` — Normal
 - `4` — High Speed (Ignores signals, 20% accel. increase)
+In Safe mode, levels 4–5 retain existing launch response and boost entry. Only when ego out-accelerates the lead while catching the target gap does the future positive-acceleration ceiling taper. Renewed lead acceleration or sufficient opening gap removes the extra restriction. No new gap allowance is added; existing Safe acceleration limits, TF processing and braking limits remain active.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

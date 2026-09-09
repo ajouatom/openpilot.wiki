@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="b6a511d3a55691f9e1686da1d212cb1e37d6ab63869e52650c81898c6d646abd" reviewed-at="2026-09-09T09:41:42.401918+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="800b4964644a18c0032ca308130abdc798af7db0e1674cff682d4e708e7d45e1" reviewed-at="2026-09-09T10:04:07.009060+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,6 +38,7 @@
 접근 중에는 낮은 단계일수록 더 큰 한시적 거리 여유를 MPC 목표에 반영합니다. 1~4단계는 같은 속도가 되면 이 여유를 해제하고, 0과 5는 접근 보정을 적용하지 않습니다.
 
 새 앞차에는 여유를 점진적으로 적용하며, 가까운 정지차처럼 필요한 감속이 큰 상황에서는 추가 여유를 줄입니다. 기존 TF와 실제 앞차 위치·위험거리 제약을 유지하며, 정해진 약한 감속만 사용하도록 제한하지 않습니다.
+Safe 모드의 4~5단계는 기존 출발 반응과 가속 강화 시작을 유지합니다. 자차가 앞차보다 강하게 가속하면서 목표 간격을 따라잡을 때만 미래의 양의 가속 상한을 점진적으로 낮춥니다. 앞차가 다시 가속하거나 간격이 충분히 벌어지면 추가 제한을 해제합니다. 새 차간 여유는 추가하지 않으며, 기존 Safe 가속 상한·TF 처리와 제동 제한은 유지합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

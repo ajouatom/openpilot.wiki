@@ -28,7 +28,7 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="b6a511d3a55691f9e1686da1d212cb1e37d6ab63869e52650c81898c6d646abd" reviewed-at="2026-09-09T09:41:41.009399+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="800b4964644a18c0032ca308130abdc798af7db0e1674cff682d4e708e7d45e1" reviewed-at="2026-09-09T10:04:06.508362+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,6 +38,7 @@ Lead braking, insufficient gap, excessive closing speed or target loss immediate
 While closing on a slower lead, lower levels add more temporary clearance to the MPC distance preference. Levels 1–4 remove this allowance at matched speed; levels 0 and 5 add no approach preference.
 
 Allowance ramps in for a new lead and fades when substantial braking is already needed, such as a nearby stationary vehicle. Existing TF, physical lead positions and danger constraints remain active; this does not limit braking to a fixed gentle value.
+In Safe mode, levels 4–5 retain existing launch response and boost entry. Only when ego out-accelerates the lead while catching the target gap does the future positive-acceleration ceiling taper. Renewed lead acceleration or sufficient opening gap removes the extra restriction. No new gap allowance is added; existing Safe acceleration limits, TF processing and braking limits remain active.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

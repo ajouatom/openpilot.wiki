@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="52022cc8bb552396cb1723740f050b9cf9350d614be77951e505f4617c4d7c28" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" reviewed-at="2026-09-09T10:04:06.936660+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,7 @@
 - `2` — 안전(ComfortBrake, 가속도 20% 감소)
 - `3` — 일반
 - `4` — 고속(신호무시, 가속도 20%상승)
+Safe 모드의 4~5단계는 기존 출발 반응과 가속 강화 시작을 유지합니다. 자차가 앞차보다 강하게 가속하면서 목표 간격을 따라잡을 때만 미래의 양의 가속 상한을 점진적으로 낮춥니다. 앞차가 다시 가속하거나 간격이 충분히 벌어지면 추가 제한을 해제합니다. 새 차간 여유는 추가하지 않으며, 기존 Safe 가속 상한·TF 처리와 제동 제한은 유지합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
