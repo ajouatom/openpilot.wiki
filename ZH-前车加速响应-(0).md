@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="ae94042d2373d17dd36c8eec0f9845c8b3afccb08441d3dbfcb258cd6ca4fc43" reviewed-at="2026-09-10T02:09:27.657126+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="413d55b6aeb7dc097d3e9311f4aa7f36cf7275b3a462f0e0c16c743bb50650bc" reviewed-at="2026-09-10T22:30:43.454515+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -39,6 +39,8 @@
 起步后前车加速度短暂下降，只要车距继续增大仍可接受余量。前车静止时保持附加TF，低速时缓慢回收。
 
 1–4级逐渐增强加速。4–5级在前车加速且间距增大时优先采用所选车距，并保留安全模式原有的正加速度限制。
+
+减速预览独立于响应级别运行。与前车的加速度差减小时，补偿会随剩余预览时间逐步解除。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用

@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="ae94042d2373d17dd36c8eec0f9845c8b3afccb08441d3dbfcb258cd6ca4fc43" reviewed-at="2026-09-10T02:09:27.444710+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="413d55b6aeb7dc097d3e9311f4aa7f36cf7275b3a462f0e0c16c743bb50650bc" reviewed-at="2026-09-10T22:30:42.662052+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -39,6 +39,8 @@
 출발 뒤 앞차 가속이 잠깐 낮아져도 간격 증가가 이어지면 수용할 수 있습니다. 정지차에는 추가 TF를 유지하고 저속차에는 천천히 회수합니다.
 
 1~4의 가속 강화는 점진적으로 시작하며, 4~5는 앞차가 가속하고 간격이 벌어질 때 선택한 차간 설정을 우선합니다. Safe 모드 4~5의 기존 양의 가속 상한 보정도 유지합니다.
+
+감속 미리보기는 반응 단계와 별도로 동작합니다. 앞차와의 가속도 차이가 줄어들면 남은 미리보기 시간에 따라 보정을 점진적으로 해제합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용

@@ -28,7 +28,7 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="ae94042d2373d17dd36c8eec0f9845c8b3afccb08441d3dbfcb258cd6ca4fc43" reviewed-at="2026-09-10T02:09:27.068600+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="413d55b6aeb7dc097d3e9311f4aa7f36cf7275b3a462f0e0c16c743bb50650bc" reviewed-at="2026-09-10T22:30:41.328382+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -39,6 +39,8 @@ Levels 0–4 capture half the excess over the base target when acquiring a radar
 A brief lead-acceleration lull after departure does not stop capture while the gap keeps opening. Extra TF holds for a stopped lead and recovers slowly for a slow lead.
 
 Levels 1–4 enter acceleration boost gradually. Levels 4–5 prioritize the selected gap while the lead accelerates and the gap opens, retaining the existing Safe-mode positive-acceleration limiter.
+
+Deceleration preview operates independently of the response level. As the acceleration difference to the lead eases, its correction releases progressively with the remaining preview time.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
