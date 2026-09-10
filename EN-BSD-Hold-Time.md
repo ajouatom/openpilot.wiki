@@ -1,0 +1,34 @@
+<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_ONNX" param="OnnxBsdSmoothingMs" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# BSD Hold Time
+
+**Menu:** Driving \> Steering \> ONNX Lane & BSD
+
+---
+
+<!-- CARROT:SETTING:BEGIN OnnxBsdSmoothingMs -->
+<a id="OnnxBsdSmoothingMs"></a>
+
+## BSD Hold Time
+
+`OnnxBsdSmoothingMs`
+
+Time used to hold the BSD decision and reduce short detection fluctuations.
+
+<!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
+<!-- CARROT:AUTO:SOURCE facts="c7de48acc354185e654e2f964f3027e7e6a5a6d3ae658a67141c62f26189d717" semantic="a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102" review="needs_review" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **Type:** Number
+- **Default:** `200ms`
+- **Range:** `100ms` ~ `500ms`
+- **Step:** `100`
+- **Display unit:** `ms`
+- **Menu:** Driving \> Steering \> ONNX Lane & BSD
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END OnnxBsdSmoothingMs -->
+
+<!-- CARROT:MANUAL:BEGIN OnnxBsdSmoothingMs -->
+<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:MANUAL:END OnnxBsdSmoothingMs -->
+
+<!-- CARROT:SETTING:END OnnxBsdSmoothingMs -->

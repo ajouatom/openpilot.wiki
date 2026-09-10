@@ -1,0 +1,34 @@
+<!-- CARROT:GENERATED schema="1" locale="ko" group="STEER_ONNX" param="OnnxBsdSmoothingMs" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# BSD 유지 시간
+
+**메뉴:** 주행 제어 \> 차량 조향 \> ONNX 차선·BSD
+
+---
+
+<!-- CARROT:SETTING:BEGIN OnnxBsdSmoothingMs -->
+<a id="OnnxBsdSmoothingMs"></a>
+
+## BSD 유지 시간
+
+`OnnxBsdSmoothingMs`
+
+짧은 검출 흔들림을 줄이기 위해 BSD 판단을 유지하는 시간입니다.
+
+<!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
+<!-- CARROT:AUTO:SOURCE facts="c3db9f2f3273cdb1ea9cd1843f84fef9854aa87351a4dee70a91ce4e42906439" semantic="a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102" review="needs_review" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **종류:** 숫자
+- **기본값:** `200ms`
+- **범위:** `100ms` ~ `500ms`
+- **변경 단위:** `100`
+- **표시 단위:** `ms`
+- **메뉴:** 주행 제어 \> 차량 조향 \> ONNX 차선·BSD
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END OnnxBsdSmoothingMs -->
+
+<!-- CARROT:MANUAL:BEGIN OnnxBsdSmoothingMs -->
+<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:MANUAL:END OnnxBsdSmoothingMs -->
+
+<!-- CARROT:SETTING:END OnnxBsdSmoothingMs -->

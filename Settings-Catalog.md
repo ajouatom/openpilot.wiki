@@ -57,6 +57,15 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 #### 차량 조향
 
+##### ONNX 차선·BSD
+
+- [ONNX 차선·BSD 인식](https://github.com/ajouatom/openpilot/wiki/KO-ONNX-%EC%B0%A8%EC%84%A0%C2%B7BSD-%EC%9D%B8%EC%8B%9D) — `ShareData`
+- [차선 신뢰도 기준](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0-%EC%8B%A0%EB%A2%B0%EB%8F%84-%EA%B8%B0%EC%A4%80) — `OnnxLaneThreshold`
+- [차선 계산 간격](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0-%EA%B3%84%EC%82%B0-%EA%B0%84%EA%B2%A9) — `OnnxLaneIntervalMs`
+- [BSD 신뢰도 기준](https://github.com/ajouatom/openpilot/wiki/KO-BSD-%EC%8B%A0%EB%A2%B0%EB%8F%84-%EA%B8%B0%EC%A4%80) — `OnnxBsdThreshold`
+- [BSD 유지 시간](https://github.com/ajouatom/openpilot/wiki/KO-BSD-%EC%9C%A0%EC%A7%80-%EC%8B%9C%EA%B0%84) — `OnnxBsdSmoothingMs`
+- [BSD 계산 간격](https://github.com/ajouatom/openpilot/wiki/KO-BSD-%EA%B3%84%EC%82%B0-%EA%B0%84%EA%B2%A9) — `OnnxBsdIntervalMs`
+
 ##### 중앙 보정
 
 - [차선치우침 좌우보정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EC%B9%98%EC%9A%B0%EC%B9%A8-%EC%A2%8C%EC%9A%B0%EB%B3%B4%EC%A0%95%280%29) — `PathOffset`
@@ -79,7 +88,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [차선변경 조향토크 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A1%B0%ED%96%A5%ED%86%A0%ED%81%AC-%EC%82%AC%EC%9A%A9) — `LaneChangeNeedTorque`
 - [차선변경 지연시간x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A7%80%EC%97%B0%EC%8B%9C%EA%B0%84x0.1s%280%29) — `LaneChangeDelay`
 - [차선변경 BSD](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-BSD) — `LaneChangeBsd`
-- [ONNX 차선·BSD 인식](https://github.com/ajouatom/openpilot/wiki/KO-ONNX-%EC%B0%A8%EC%84%A0%C2%B7BSD-%EC%9D%B8%EC%8B%9D) — `ShareData`
 - [차선변경 차선판단](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%B0%A8%EC%84%A0%ED%8C%90%EB%8B%A8) — `LaneLineCheck`
 
 ##### 레인모드
@@ -388,6 +396,15 @@ Per-setting pages generated from the current settings catalog.
 
 #### Steering
 
+##### ONNX Lane & BSD
+
+- [ONNX Lane and BSD Detection](https://github.com/ajouatom/openpilot/wiki/EN-ONNX-Lane-and-BSD-Detection) — `ShareData`
+- [Lane Confidence Threshold](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Confidence-Threshold) — `OnnxLaneThreshold`
+- [Lane Inference Interval](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Inference-Interval) — `OnnxLaneIntervalMs`
+- [BSD Confidence Threshold](https://github.com/ajouatom/openpilot/wiki/EN-BSD-Confidence-Threshold) — `OnnxBsdThreshold`
+- [BSD Hold Time](https://github.com/ajouatom/openpilot/wiki/EN-BSD-Hold-Time) — `OnnxBsdSmoothingMs`
+- [BSD Inference Interval](https://github.com/ajouatom/openpilot/wiki/EN-BSD-Inference-Interval) — `OnnxBsdIntervalMs`
+
 ##### Centering
 
 - [Lane Deviation Left/Right Correction(0)](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Deviation-Left-Right-Correction%280%29) — `PathOffset`
@@ -410,7 +427,6 @@ Per-setting pages generated from the current settings catalog.
 - [LaneChange use steering torque](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-use-steering-torque) — `LaneChangeNeedTorque`
 - [LaneChange delayx0.1s(0)](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-delayx0.1s%280%29) — `LaneChangeDelay`
 - [LaneChange BSD](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-BSD) — `LaneChangeBsd`
-- [ONNX Lane and BSD Detection](https://github.com/ajouatom/openpilot/wiki/EN-ONNX-Lane-and-BSD-Detection) — `ShareData`
 - [LaneChange LineCheck](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-LineCheck) — `LaneLineCheck`
 
 ##### Lane Mode
@@ -719,6 +735,15 @@ Per-setting pages generated from the current settings catalog.
 
 #### 转向
 
+##### ONNX 车道与盲点
+
+- [ONNX 车道与盲点识别](https://github.com/ajouatom/openpilot/wiki/ZH-ONNX-%E8%BD%A6%E9%81%93%E4%B8%8E%E7%9B%B2%E7%82%B9%E8%AF%86%E5%88%AB) — `ShareData`
+- [车道置信度阈值](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E7%BD%AE%E4%BF%A1%E5%BA%A6%E9%98%88%E5%80%BC) — `OnnxLaneThreshold`
+- [车道计算间隔](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E8%AE%A1%E7%AE%97%E9%97%B4%E9%9A%94) — `OnnxLaneIntervalMs`
+- [盲区置信度阈值](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%9B%B2%E5%8C%BA%E7%BD%AE%E4%BF%A1%E5%BA%A6%E9%98%88%E5%80%BC) — `OnnxBsdThreshold`
+- [盲区保持时间](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%9B%B2%E5%8C%BA%E4%BF%9D%E6%8C%81%E6%97%B6%E9%97%B4) — `OnnxBsdSmoothingMs`
+- [盲区计算间隔](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%9B%B2%E5%8C%BA%E8%AE%A1%E7%AE%97%E9%97%B4%E9%9A%94) — `OnnxBsdIntervalMs`
+
 ##### 居中校正
 
 - [车道偏移左右修正(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E5%81%8F%E7%A7%BB%E5%B7%A6%E5%8F%B3%E4%BF%AE%E6%AD%A3%280%29) — `PathOffset`
@@ -741,7 +766,6 @@ Per-setting pages generated from the current settings catalog.
 - [变道使用转向力矩](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E4%BD%BF%E7%94%A8%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9) — `LaneChangeNeedTorque`
 - [变道延迟 x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%BB%B6%E8%BF%9F-x0.1s%280%29) — `LaneChangeDelay`
 - [变道盲点监测 (BSD)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E7%9B%B2%E7%82%B9%E7%9B%91%E6%B5%8B-%28BSD%29) — `LaneChangeBsd`
-- [ONNX 车道与盲点识别](https://github.com/ajouatom/openpilot/wiki/ZH-ONNX-%E8%BD%A6%E9%81%93%E4%B8%8E%E7%9B%B2%E7%82%B9%E8%AF%86%E5%88%AB) — `ShareData`
 - [变道车道判断](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%BD%A6%E9%81%93%E5%88%A4%E6%96%AD) — `LaneLineCheck`
 
 ##### 车道模式

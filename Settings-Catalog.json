@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2c311d321309655b5fae0c64407b2f2de609025d",
-  "contentHash": "c53ab00618d0575a004d7e73d03c47cf63a0fa3ceeb1e41b6436de60bf6f3e6e",
-  "generatedAt": "2026-09-10T07:08:51Z",
+  "catalogCommit": "ae9d5f28dd54cb7622ecadd75a76f9f6191f93aa",
+  "contentHash": "fa029b0fdd0e294f2b556499140f2abb17d3770d372ceed47ce7448248e556d1",
+  "generatedAt": "2026-09-10T08:30:01Z",
   "locales": [
     "ko",
     "en",
@@ -99,6 +99,18 @@
     "EN-AutoSteering-Suspend-Angle(300).md": {
       "bytes": 2203,
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
+    },
+    "EN-BSD-Confidence-Threshold.md": {
+      "bytes": 1262,
+      "hash": "7dbe8f56902d8e0f37239d08cb1050a42d4f9170d8cd1736a5f9ea7ef5aa6447"
+    },
+    "EN-BSD-Hold-Time.md": {
+      "bytes": 1242,
+      "hash": "6bde85ac7b113ce0ec8e20a3d57638dd669feec1525dbca872cd7b94c3aae4c2"
+    },
+    "EN-BSD-Inference-Interval.md": {
+      "bytes": 1238,
+      "hash": "2163d278297ea2ae570ec27aabbf6cbc22275285c2def159181f0042af522e64"
     },
     "EN-C3X-Lite-Hardware.md": {
       "bytes": 2162,
@@ -356,9 +368,17 @@
       "bytes": 2636,
       "hash": "b8c70ec5f8d9a29777208fd877f0f9287a9f55aba05d23ce1ba785a0543839f0"
     },
+    "EN-Lane-Confidence-Threshold.md": {
+      "bytes": 1244,
+      "hash": "92d2c4769635564a755826f92ff8980dbece08f8bafb5c6d17836d5ebe44c29a"
+    },
     "EN-Lane-Deviation-Left-Right-Correction(0).md": {
       "bytes": 1700,
       "hash": "9cf6bca1b6fdcadea633303a6cf774b3389bb19dee6a331d1f2ca24a5e3f100a"
+    },
+    "EN-Lane-Inference-Interval.md": {
+      "bytes": 1253,
+      "hash": "8687bc2f557cc402729fe791c4dc399d8e7021615b9108b422eab03e4e306138"
     },
     "EN-LaneChange-BSD.md": {
       "bytes": 2022,
@@ -461,8 +481,8 @@
       "hash": "a1ced93ba9e8b21c757c42bf9f573d2aff0eb24bcd06eee6e6177d5197c99254"
     },
     "EN-ONNX-Lane-and-BSD-Detection.md": {
-      "bytes": 2715,
-      "hash": "6a84b5129f991a57ecffb5056aad1c26abdd6d52b6531ac3938cff1657980b16"
+      "bytes": 2693,
+      "hash": "af5668f947426a57c978fb71262ca37059150cb7c8047c4f5798ac01ccea5d1b"
     },
     "EN-On-device-Camera-with-External-HUD(0).md": {
       "bytes": 1213,
@@ -728,6 +748,18 @@
       "bytes": 2163,
       "hash": "934e339fb5a4866b52a764b0fc06300f43ccb2625dc2edb211fcfa5f8c55e6c5"
     },
+    "KO-BSD-계산-간격.md": {
+      "bytes": 1296,
+      "hash": "d68f8162a3648de459468e121f9239a6feabc17aa9b5dc842b1b00722810988f"
+    },
+    "KO-BSD-신뢰도-기준.md": {
+      "bytes": 1296,
+      "hash": "30883c1a292888409600920bdf457b44d715e319d28e586e40f4748a9ad880f1"
+    },
+    "KO-BSD-유지-시간.md": {
+      "bytes": 1305,
+      "hash": "709539a019ca3bd5eaf82c412e5efb97efe454d60ac6364c161856634ed2527d"
+    },
     "KO-C3X-Lite-하드웨어.md": {
       "bytes": 2300,
       "hash": "4aaedccb663b7a0a40a0fd329ff3357b9b42852dd1c050a2e1ed71b23fb42b59"
@@ -817,8 +849,8 @@
       "hash": "2e3c0893ba5e17d50e6010a8378f22e8076d37edab2a7c158cdd5fe8ac5e0140"
     },
     "KO-ONNX-차선·BSD-인식.md": {
-      "bytes": 2934,
-      "hash": "0eaa33b6756d216acd81856084ce61749e819b7de7b2490f739d6f33addf54ea"
+      "bytes": 2908,
+      "hash": "577cdf7d46ee7d50bbc0f95c073aadeefbc0ea184a77b6b043805c79211743de"
     },
     "KO-PCM차량속도제어.md": {
       "bytes": 2124,
@@ -1248,6 +1280,14 @@
       "bytes": 2103,
       "hash": "dabfb466a61bb349791e081de594cf4cbe7251abf999eafae9dc0ad6a1313190"
     },
+    "KO-차선-계산-간격.md": {
+      "bytes": 1311,
+      "hash": "fd6dbaaeadd88c9e91d626b8f25c9fec91056528fe2c771379f749ece2ac8393"
+    },
+    "KO-차선-신뢰도-기준.md": {
+      "bytes": 1299,
+      "hash": "9ef92139601e8bc62374626b22c479d91db2b2b8b2ba9f35d11c767e22c60da3"
+    },
     "KO-차선변경-BSD.md": {
       "bytes": 2071,
       "hash": "b43fe0c4f355d8f176bc318d4601c9fa8195cafff0eac0207a934eee058fcacf"
@@ -1409,8 +1449,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 85158,
-      "hash": "a145931d3f76af2fcc6eb5d29a43ddfb324a207c45fea599099ecb4e289a3acc"
+      "bytes": 87342,
+      "hash": "47138aa5d396949ab6d49010d74d45b8313bf0344d5ea2f212f9aade7b0d6a46"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1473,8 +1513,8 @@
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
     },
     "ZH-ONNX-车道与盲点识别.md": {
-      "bytes": 2580,
-      "hash": "4f56053c054e08fe8ee0ca66491b18e6dcfc4c46dd68266ba5f14792cd86188b"
+      "bytes": 2572,
+      "hash": "d2eb6fbd1c5f9df9ec849b0a4ebb4dc519a31fd128d01995a2a262efc310eea9"
     },
     "ZH-YouTube-Live.md": {
       "bytes": 1182,
@@ -1896,6 +1936,18 @@
       "bytes": 1240,
       "hash": "de6958e117735994e037ffc9053347caea3a47c5d2413c5fd4eb4eabb88132f7"
     },
+    "ZH-盲区保持时间.md": {
+      "bytes": 1264,
+      "hash": "2ce03eb9bc76049b5100f899e65892d1c3db1f261c9b4ba82bb506187bd02569"
+    },
+    "ZH-盲区置信度阈值.md": {
+      "bytes": 1271,
+      "hash": "c2d1a1687dae086f637b4cbe791d5ccde188967fef6cf694f69faad2fb6a73f5"
+    },
+    "ZH-盲区计算间隔.md": {
+      "bytes": 1258,
+      "hash": "8f2956ba6f1958da6e094f5d8eb053fd72905118d247aaa379b3ca3c127830d7"
+    },
     "ZH-禁用驾驶员监控.md": {
       "bytes": 1114,
       "hash": "8eca309ec54286f6c5b3b71d1c81069e0639e11cbfe36fd00068eb7e1cebe621"
@@ -2040,6 +2092,14 @@
       "bytes": 1233,
       "hash": "cf6d92d724fdc665f8e6b05e14da841c3292e574f2a18ec85842136430489e05"
     },
+    "ZH-车道置信度阈值.md": {
+      "bytes": 1264,
+      "hash": "ad1079ff302a79dd82e656e86f17d09cf9b4490bfbea708beb0f40f740aac0ce"
+    },
+    "ZH-车道计算间隔.md": {
+      "bytes": 1269,
+      "hash": "e063243d5eb2e0a34d6e11871a8ec618e01a9cb47069d7fea269e6671385459b"
+    },
     "ZH-转向力矩-Kd-0.01(0).md": {
       "bytes": 1208,
       "hash": "1c3d25ba2086e1d27197cf06f7155b3de702606250b15ce27f383337756d09b7"
@@ -2115,7 +2175,7 @@
   },
   "review": {
     "current": 7,
-    "needs_review": 168
+    "needs_review": 173
   },
   "schemaVersion": 1,
   "settings": {
@@ -5319,6 +5379,131 @@
       "reviewStatus": "needs_review",
       "semanticHash": "05efc7b23ee5345abc72fbb884e5743e4e07aa0494b30a00a011fcae32642113"
     },
+    "OnnxBsdIntervalMs": {
+      "group": "STEER_ONNX",
+      "locales": {
+        "en": {
+          "anchor": "OnnxBsdIntervalMs",
+          "factsHash": "d08467656b8683495b55781c4ef06ec5a6c361942e26e7e1de9ad82add15dd1f",
+          "page": "EN-BSD-Inference-Interval.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "OnnxBsdIntervalMs",
+          "factsHash": "46d1e0d6366154bd9a216d0475d9f2eb7cce4a9229a3cd7408cc30571ee65347",
+          "page": "KO-BSD-계산-간격.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "OnnxBsdIntervalMs",
+          "factsHash": "57939932d961be3e8843bd1da5f88d293c267f06935b4ca95cff8fd4df103e56",
+          "page": "ZH-盲区计算间隔.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "8156f300015b69311234a92f46c5392b9dad5625ed97a7a4df3397baa69dbb41"
+    },
+    "OnnxBsdSmoothingMs": {
+      "group": "STEER_ONNX",
+      "locales": {
+        "en": {
+          "anchor": "OnnxBsdSmoothingMs",
+          "factsHash": "c7de48acc354185e654e2f964f3027e7e6a5a6d3ae658a67141c62f26189d717",
+          "page": "EN-BSD-Hold-Time.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "OnnxBsdSmoothingMs",
+          "factsHash": "c3db9f2f3273cdb1ea9cd1843f84fef9854aa87351a4dee70a91ce4e42906439",
+          "page": "KO-BSD-유지-시간.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "OnnxBsdSmoothingMs",
+          "factsHash": "9b70b8f417bf58302e356c8833e3659825281341dd6568d1794bb4d0c912ae31",
+          "page": "ZH-盲区保持时间.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102"
+    },
+    "OnnxBsdThreshold": {
+      "group": "STEER_ONNX",
+      "locales": {
+        "en": {
+          "anchor": "OnnxBsdThreshold",
+          "factsHash": "424d7e9f10997ab8b303dfecc6d3275e9ea6b8b51fddafbb6a437fa1ff7ce922",
+          "page": "EN-BSD-Confidence-Threshold.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "OnnxBsdThreshold",
+          "factsHash": "761f1c8afcdff5fa13425380868f308c1e94e527e1887e1ecf7e9bbb292621b5",
+          "page": "KO-BSD-신뢰도-기준.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "OnnxBsdThreshold",
+          "factsHash": "206bd88e9982844ebbd3d4f0bcb48549cb5662a92a81b892f2e4ac673b451911",
+          "page": "ZH-盲区置信度阈值.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "d67aa870bbbb0323ff0a133f40c19d68de87591f01453d9c1ed0e3435a82c1d6"
+    },
+    "OnnxLaneIntervalMs": {
+      "group": "STEER_ONNX",
+      "locales": {
+        "en": {
+          "anchor": "OnnxLaneIntervalMs",
+          "factsHash": "e740ee28d213f99f5e21ae203fdd86f9e63bbf7e96dacb4787f6dbb9470f6c24",
+          "page": "EN-Lane-Inference-Interval.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "OnnxLaneIntervalMs",
+          "factsHash": "36ddd87a23a3e14494a6daf884421fd802260d855206a21aef20cd1b9813ec60",
+          "page": "KO-차선-계산-간격.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "OnnxLaneIntervalMs",
+          "factsHash": "927ec146eb3a0675d8f1d06e88d137025029d36367f79b9442f19dc592bbbd7e",
+          "page": "ZH-车道计算间隔.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "a6072f5036c55f60ab02c7512948ef310595ab36ffe4ce34cabca4fa94f95de1"
+    },
+    "OnnxLaneThreshold": {
+      "group": "STEER_ONNX",
+      "locales": {
+        "en": {
+          "anchor": "OnnxLaneThreshold",
+          "factsHash": "4fbfba49cba5d3dcfee7ef5fadc14c4a07d9ba73f7599e64641d14eeed3dcd82",
+          "page": "EN-Lane-Confidence-Threshold.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "OnnxLaneThreshold",
+          "factsHash": "bc94f76d2c8e718417f7f0c8a525d9941332cf6e3ef8edffd859ae7a128ce601",
+          "page": "KO-차선-신뢰도-기준.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "OnnxLaneThreshold",
+          "factsHash": "7727dd24fa3b47d591a841526e9b07ac65b67aba08528d252adf85383b3c4b31",
+          "page": "ZH-车道置信度阈值.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "56ac4baafd8ff307fc910d96a311fc80980a1c0fea1856d23de63c9ed008be35"
+    },
     "PaddleMode": {
       "group": "BUTTON_MODE",
       "locales": {
@@ -5395,23 +5580,23 @@
       "semanticHash": "ae86d8c67fad0c96a2cfaad63d1ccea6d5408fea17c62cd5a549ab67faf97d69"
     },
     "ShareData": {
-      "group": "STEER_LANECHANGE",
+      "group": "STEER_ONNX",
       "locales": {
         "en": {
           "anchor": "ShareData",
-          "factsHash": "bb55821b81647ad3228ae9d07a577fccd16efce25900c2d9ccdf488ace31932f",
+          "factsHash": "3ba2e48150aae9333b790eaba9bc7e0694c94a030b48f8f48ee1b99e9c9c9474",
           "page": "EN-ONNX-Lane-and-BSD-Detection.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ShareData",
-          "factsHash": "03e5cf8872f6dcaad5d24384ac27b2233569c09f65fdc3afa6f0f26813ff1ba7",
+          "factsHash": "d1a87eb5e7105491613fc21db3178859def6e94f5e28bc974a88610ded37a7a0",
           "page": "KO-ONNX-차선·BSD-인식.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ShareData",
-          "factsHash": "2c701f26dd1544d0d5ca4123c435aca4bf368259fddc15212e99a93543f6eac3",
+          "factsHash": "0597eb5b80e32927956b504f6ca6c335f716acbed00392e654c95e43742ec177",
           "page": "ZH-ONNX-车道与盲点识别.md",
           "reviewStatus": "current"
         }

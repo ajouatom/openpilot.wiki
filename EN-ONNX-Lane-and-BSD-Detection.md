@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="ShareData" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_ONNX" param="ShareData" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ONNX Lane and BSD Detection
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** Driving \> Steering \> ONNX Lane & BSD
 
 ---
 
@@ -16,12 +16,12 @@
 Enable on-device solid/dashed lane and camera blindspot detection. BSD checks only the requested lane-change side at 30–120 km/h with a target lane at least 3 m wide. Turning this off stops the vision service and preserves vehicle BSD. mici shows lane types, processing time, and BSD status.
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="bb55821b81647ad3228ae9d07a577fccd16efce25900c2d9ccdf488ace31932f" semantic="a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3ba2e48150aae9333b790eaba9bc7e0694c94a030b48f8f48ee1b99e9c9c9474" semantic="a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** Driving \> Steering \> ONNX Lane & BSD
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END ShareData -->
 
