@@ -28,13 +28,15 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="c4bf2f626b19fb5a98cb617edf4fdd07bfe9f9ef2f9332945277ddcab888c666" reviewed-at="2026-09-10T01:40:30.097935+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ae94042d2373d17dd36c8eec0f9845c8b3afccb08441d3dbfcb258cd6ca4fc43" reviewed-at="2026-09-10T02:09:27.657126+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 较低级别缓慢回收车距余量，较高级别更积极地响应前车加速。0级不增强加速，余量回收最慢；5级保持最大跟随，不增加附加TF。
 
-0–4级在识别新雷达前车或停车后起步时，接受超出基础目标距离余量的一半。前车静止时保持附加TF，低速时缓慢回收，不反复累积同一车距。
+0–4级在识别新雷达前车或实际车距增大时，接受超出基础目标距离余量的一半。车距增大时也继续回收已有附加TF，不因车距保持不变而反复补充。
+
+起步后前车加速度短暂下降，只要车距继续增大仍可接受余量。前车静止时保持附加TF，低速时缓慢回收。
 
 1–4级逐渐增强加速。4–5级在前车加速且间距增大时优先采用所选车距，并保留安全模式原有的正加速度限制。
 <!-- CARROT:SECTION:END BEHAVIOR -->

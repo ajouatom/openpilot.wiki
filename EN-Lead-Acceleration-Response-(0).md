@@ -28,13 +28,15 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="c4bf2f626b19fb5a98cb617edf4fdd07bfe9f9ef2f9332945277ddcab888c666" reviewed-at="2026-09-10T01:40:29.480441+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ae94042d2373d17dd36c8eec0f9845c8b3afccb08441d3dbfcb258cd6ca4fc43" reviewed-at="2026-09-10T02:09:27.068600+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Lower levels recover gap headroom more slowly; higher levels respond more actively to lead acceleration. Level 0 disables acceleration boost and gives the most gradual recovery; level 5 retains maximum follow without extra TF.
 
-Levels 0–4 capture half the excess over the base target when acquiring a radar lead or departing from a stop. Extra TF holds for a stopped lead and recovers slowly for a slow lead; the same gap is not repeatedly accumulated.
+Levels 0–4 capture half the excess over the base target when acquiring a radar lead or while the measured gap opens. Stored extra TF keeps recovering during opening; a constant gap does not refill it.
+
+A brief lead-acceleration lull after departure does not stop capture while the gap keeps opening. Extra TF holds for a stopped lead and recovers slowly for a slow lead.
 
 Levels 1–4 enter acceleration boost gradually. Levels 4–5 prioritize the selected gap while the lead accelerates and the gap opens, retaining the existing Safe-mode positive-acceleration limiter.
 <!-- CARROT:SECTION:END BEHAVIOR -->
