@@ -1,0 +1,34 @@
+<!-- CARROT:GENERATED schema="1" locale="zh" group="SPEED_CAMERA" param="VehicleNaviCanControl" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# 车辆导航 CAN 减速应用模式
+
+**菜单:** 驾驶控制 \> 速度与减速 \> 测速摄像头
+
+---
+
+<!-- CARROT:SETTING:BEGIN VehicleNaviCanControl -->
+<a id="VehicleNaviCanControl"></a>
+
+## 车辆导航 CAN 减速应用模式
+
+`VehicleNaviCanControl`
+
+选择何时使用原车导航 CAN 的摄像头和减速带实际距离进行减速。路径匹配是指 vNAVI 的未来事件与当前计算路线及路径一致。 0：禁用 1：摄像头和减速带始终应用 2：摄像头始终应用，减速带仅在路径匹配时应用 3：摄像头和减速带仅在路径匹配时应用 路径数据超过两秒未更新时按无路径处理。车辆直接确认的当前摄像头状态由 VehicleSpeedCameraControlMode 单独控制。PV5 直接确认的区间测速状态在模式 1～3 中保持有效。此为实验功能，请仅在已验证车辆上使用。
+
+<!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
+<!-- CARROT:AUTO:SOURCE facts="8f9ee111366f45e82503e4222b5d196ce4110fb4018792e7ab9c7bf01b3ea437" semantic="addc9ace68200a7f60bdeff990fecb73763f340bfa3d30e17062a53898bad2b9" review="needs_review" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **类型:** 选择
+- **默认值:** 禁用 (`0`)
+- **范围:** 禁用 (`0`) ~ 摄像头和减速带按路径 (`3`)
+- **步长:** `1`
+- **选项:** `0` 禁用, `1` 摄像头和减速带始终应用, `2` 摄像头始终、减速带按路径, `3` 摄像头和减速带按路径
+- **菜单:** 驾驶控制 \> 速度与减速 \> 测速摄像头
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END VehicleNaviCanControl -->
+
+<!-- CARROT:MANUAL:BEGIN VehicleNaviCanControl -->
+<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:MANUAL:END VehicleNaviCanControl -->
+
+<!-- CARROT:SETTING:END VehicleNaviCanControl -->

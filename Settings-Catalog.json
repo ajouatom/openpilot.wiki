@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "114f08532bcc46272be93ed1041d0664d41650cb",
-  "contentHash": "4d42a3be5b68f86a8b5768df55544c9bde7d2cdec9d8fcaa61a2c6dbf3f1a96d",
-  "generatedAt": "2026-09-10T02:11:36Z",
+  "catalogCommit": "2c311d321309655b5fae0c64407b2f2de609025d",
+  "contentHash": "c53ab00618d0575a004d7e73d03c47cf63a0fa3ceeb1e41b6436de60bf6f3e6e",
+  "generatedAt": "2026-09-10T07:08:51Z",
   "locales": [
     "ko",
     "en",
@@ -560,6 +560,10 @@
       "bytes": 1769,
       "hash": "09544d60c7e79b016234bd653b21ead4aace192b8c266012749fd73593ddefa3"
     },
+    "EN-Speed-Bump-Early-Release-Distance-(200-cm).md": {
+      "bytes": 1702,
+      "hash": "8247a356795abc73e397983d17443f299eff52a02707eb0ddbb479ba45fb63d9"
+    },
     "EN-Speed-from-PCM(StockSCC).md": {
       "bytes": 2055,
       "hash": "00a5d3e6d7a68a4d916a5921321fd5595b448a89899946fd7b1e9534c0a5c4be"
@@ -632,9 +636,9 @@
       "bytes": 2170,
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
-    "EN-Vehicle-Navigation-CAN-Camera-&-Bump-Control.md": {
-      "bytes": 1616,
-      "hash": "c3b3452e97abac1cb38110fb8aad72abe088f08879f420e2531d2237e7058694"
+    "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md": {
+      "bytes": 2004,
+      "hash": "34607bb6741e725d25eddab9bf8f1a5d11cda4b18707a5d768022ee870dec3f3"
     },
     "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
       "bytes": 1776,
@@ -1056,6 +1060,10 @@
       "bytes": 2118,
       "hash": "c367f38cfe2aa5ca75f8aa08f45037109bdfaa13482ce2196802d8e0b231aa3d"
     },
+    "KO-방지턱-감속-조기-종료-거리(200cm).md": {
+      "bytes": 1800,
+      "hash": "341379d7a20819ed98c5ef7cbfab9a877344a57f201d885d6659fd52f2af0522"
+    },
     "KO-부팅시-핫스팟켜기.md": {
       "bytes": 2020,
       "hash": "8bfcabf764c2db44403bbfb74b20f1522a9070bdb668795404e815a708c2ecfa"
@@ -1228,9 +1236,9 @@
       "bytes": 1829,
       "hash": "900b57b159a68b8805195ecf1444fb61cbeeda1abbf589c09c2beffecb9ca925"
     },
-    "KO-차량-내비-CAN-카메라·방지턱-제어.md": {
-      "bytes": 1699,
-      "hash": "23783e52cb3f9dff1469007c61a24c11e8b28210d3f0a9ccf0252302b4bc911c"
+    "KO-차량-내비-CAN-감속-적용-모드.md": {
+      "bytes": 2205,
+      "hash": "d59e37b8d5d9fe88297851a798cd1553e6fb672e00282f887afecaed0ddb5a96"
     },
     "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
       "bytes": 1604,
@@ -1401,8 +1409,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 84550,
-      "hash": "da90d08d703ed59ef6807e07d093960c0a3c64fca1f7ed3487ffc4a826b9bac2"
+      "bytes": 85158,
+      "hash": "a145931d3f76af2fcc6eb5d29a43ddfb324a207c45fea599099ecb4e289a3acc"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1515,6 +1523,10 @@
     "ZH-关机时间-(分钟).md": {
       "bytes": 1270,
       "hash": "281c5ab3c2285a01489fe261ccc3806ecb5c18ea5b2a1af99ed6f1b0ac750f41"
+    },
+    "ZH-减速带减速提前解除距离(200厘米).md": {
+      "bytes": 1711,
+      "hash": "ec0587bd7c0a9b9192497546d73f0166a1b3186bb133095ebcb0d050a3610e05"
     },
     "ZH-减速带结束点-(1秒).md": {
       "bytes": 1255,
@@ -2000,9 +2012,9 @@
       "bytes": 1157,
       "hash": "071d52b54983c885b30b295ee903292e6c6c9fd7371189a2001b2e969326540a"
     },
-    "ZH-车辆导航-CAN-摄像头和减速带控制.md": {
-      "bytes": 1584,
-      "hash": "4184455b66ad2d4310b6169cb97385588f595479aead1ff695527af7795e5acd"
+    "ZH-车辆导航-CAN-减速应用模式.md": {
+      "bytes": 2038,
+      "hash": "ec211e3df8981341c131f03d8ac5a060728903e504802fe509485a0572649986"
     },
     "ZH-车辆接收测速摄像头减速(始终应用).md": {
       "bytes": 1916,
@@ -2103,7 +2115,7 @@
   },
   "review": {
     "current": 7,
-    "needs_review": 167
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -2406,6 +2418,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "94df22ce7fbf3f6e22aa9bbba2c9263c8865e407ae5d4378ef69ce88733ba9f9"
+    },
+    "AutoNaviSpeedBumpEndDistance": {
+      "group": "SPEED_BUMP",
+      "locales": {
+        "en": {
+          "anchor": "AutoNaviSpeedBumpEndDistance",
+          "factsHash": "35ecfa7ee26aca6929c19f069a53340ce4ad3f8172704f9389d8791499b3c6ca",
+          "page": "EN-Speed-Bump-Early-Release-Distance-(200-cm).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "AutoNaviSpeedBumpEndDistance",
+          "factsHash": "5a8e982c4e550b505277f66a378904f9236312bea90bb70cf36559e1903e1d1e",
+          "page": "KO-방지턱-감속-조기-종료-거리(200cm).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "AutoNaviSpeedBumpEndDistance",
+          "factsHash": "2b9af7b2472b1ca410f33438e3c3b4cb1a895476cadcf547ae6b1bfaa7991c9b",
+          "page": "ZH-减速带减速提前解除距离(200厘米).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "6f19ea865948f3c3439908f41e40ef9d89efa9193114f71ca6de403d9ed4e4f6"
     },
     "AutoNaviSpeedBumpSpeed": {
       "group": "SPEED_BUMP",
@@ -6362,25 +6399,25 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "59296e5a964aa23ddfe496e39cf4be0979373f399a4a7405c8e2076a45064b27",
-          "page": "EN-Vehicle-Navigation-CAN-Camera-&-Bump-Control.md",
+          "factsHash": "b3b53e82dbeb7f0478b468fb49e252e13e081d7e17eb12b06bc665b36fd9bfbc",
+          "page": "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "f9dab9d7fb7f5833a6848c087b781c295888a980412d5351d613f0dbce169250",
-          "page": "KO-차량-내비-CAN-카메라·방지턱-제어.md",
+          "factsHash": "587e904aa8d27827697fbfdf3417310a9f100198b4f782f19ceb8509da5bf6ba",
+          "page": "KO-차량-내비-CAN-감속-적용-모드.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "c751580679359c4f7850d6099f11aa42f7c2c6293bf5eaaef9eda8424f4d26ac",
-          "page": "ZH-车辆导航-CAN-摄像头和减速带控制.md",
+          "factsHash": "8f9ee111366f45e82503e4222b5d196ce4110fb4018792e7ab9c7bf01b3ea437",
+          "page": "ZH-车辆导航-CAN-减速应用模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "db6c3238d27ed493c4b75c79fbe96076d641e8844cdfa5fee55d4c327996b244"
+      "semanticHash": "addc9ace68200a7f60bdeff990fecb73763f340bfa3d30e17062a53898bad2b9"
     },
     "VehicleNaviSchoolZoneControl": {
       "group": "SPEED_CAMERA",

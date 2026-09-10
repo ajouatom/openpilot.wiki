@@ -120,7 +120,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [과속카메라감속 완료 시간(6초)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%8B%9C%EA%B0%84%286%EC%B4%88%29) — `AutoNaviSpeedCtrlEnd`
 - [네비게이션감속모드(2)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%EA%B0%90%EC%86%8D%EB%AA%A8%EB%93%9C%282%29) — `AutoNaviSpeedCtrlMode`
-- [차량 내비 CAN 카메라·방지턱 제어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-CAN-%EC%B9%B4%EB%A9%94%EB%9D%BC%C2%B7%EB%B0%A9%EC%A7%80%ED%84%B1-%EC%A0%9C%EC%96%B4) — `VehicleNaviCanControl`
+- [차량 내비 CAN 감속 적용 모드](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-CAN-%EA%B0%90%EC%86%8D-%EC%A0%81%EC%9A%A9-%EB%AA%A8%EB%93%9C) — `VehicleNaviCanControl`
 - [차량 내비 어린이보호구역 30km/h 제한](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD-30km-h-%EC%A0%9C%ED%95%9C) — `VehicleNaviSchoolZoneControl`
 - [차량 수신 과속카메라 감속(항상 적용)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EC%88%98%EC%8B%A0-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%28%ED%95%AD%EC%83%81-%EC%A0%81%EC%9A%A9%29) — `VehicleSpeedCameraControlMode`
 - [차량 과속카메라 가상거리 시간(6.0초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%80%EC%83%81%EA%B1%B0%EB%A6%AC-%EC%8B%9C%EA%B0%84%286.0%EC%B4%88%29) — `VehicleSpeedCameraDistanceTime`
@@ -138,6 +138,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [사고방지턱 감속완료시간시점(1s)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%82%AC%EA%B3%A0%EB%B0%A9%EC%A7%80%ED%84%B1-%EA%B0%90%EC%86%8D%EC%99%84%EB%A3%8C%EC%8B%9C%EA%B0%84%EC%8B%9C%EC%A0%90%281s%29) — `AutoNaviSpeedBumpTime`
 - [과속방지턱 속도(35Km/h)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EB%B0%A9%EC%A7%80%ED%84%B1-%EC%86%8D%EB%8F%84%2835Km-h%29) — `AutoNaviSpeedBumpSpeed`
+- [방지턱 감속 조기 종료 거리(200cm)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%B0%A9%EC%A7%80%ED%84%B1-%EA%B0%90%EC%86%8D-%EC%A1%B0%EA%B8%B0-%EC%A2%85%EB%A3%8C-%EA%B1%B0%EB%A6%AC%28200cm%29) — `AutoNaviSpeedBumpEndDistance`
 
 ##### 커브·턴
 
@@ -450,7 +451,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [NaviSpeedEndingPoint(6s)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedEndingPoint%286s%29) — `AutoNaviSpeedCtrlEnd`
 - [NaviSpeedControlMode(2)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedControlMode%282%29) — `AutoNaviSpeedCtrlMode`
-- [Vehicle Navigation CAN Camera & Bump Control](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Navigation-CAN-Camera-%26-Bump-Control) — `VehicleNaviCanControl`
+- [Vehicle Navigation CAN Deceleration Mode](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Navigation-CAN-Deceleration-Mode) — `VehicleNaviCanControl`
 - [Stock Navigation 30 km/h Zone Limit](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-30-km-h-Zone-Limit) — `VehicleNaviSchoolZoneControl`
 - [Vehicle-received Speed Camera Deceleration(Always apply)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-received-Speed-Camera-Deceleration%28Always-apply%29) — `VehicleSpeedCameraControlMode`
 - [Vehicle Speed Camera Virtual Distance Time (6.0 s)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Speed-Camera-Virtual-Distance-Time-%286.0-s%29) — `VehicleSpeedCameraDistanceTime`
@@ -468,6 +469,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [SpeedBumpEndingPoint(1s)](https://github.com/ajouatom/openpilot/wiki/EN-SpeedBumpEndingPoint%281s%29) — `AutoNaviSpeedBumpTime`
 - [SpeedBumpSpeed(35km/h)](https://github.com/ajouatom/openpilot/wiki/EN-SpeedBumpSpeed%2835km-h%29) — `AutoNaviSpeedBumpSpeed`
+- [Speed Bump Early Release Distance (200 cm)](https://github.com/ajouatom/openpilot/wiki/EN-Speed-Bump-Early-Release-Distance-%28200-cm%29) — `AutoNaviSpeedBumpEndDistance`
 
 ##### Curve & Turn
 
@@ -780,7 +782,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [导航减速结束点 (6秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E7%BB%93%E6%9D%9F%E7%82%B9-%286%E7%A7%92%29) — `AutoNaviSpeedCtrlEnd`
 - [导航减速模式 (2)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%A8%A1%E5%BC%8F-%282%29) — `AutoNaviSpeedCtrlMode`
-- [车辆导航 CAN 摄像头和减速带控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E5%AF%BC%E8%88%AA-CAN-%E6%91%84%E5%83%8F%E5%A4%B4%E5%92%8C%E5%87%8F%E9%80%9F%E5%B8%A6%E6%8E%A7%E5%88%B6) — `VehicleNaviCanControl`
+- [车辆导航 CAN 减速应用模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E5%AF%BC%E8%88%AA-CAN-%E5%87%8F%E9%80%9F%E5%BA%94%E7%94%A8%E6%A8%A1%E5%BC%8F) — `VehicleNaviCanControl`
 - [原车导航 30 km/h 区域限速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA-30-km-h-%E5%8C%BA%E5%9F%9F%E9%99%90%E9%80%9F) — `VehicleNaviSchoolZoneControl`
 - [车辆接收测速摄像头减速（始终应用）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%8E%A5%E6%94%B6%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E5%87%8F%E9%80%9F%28%E5%A7%8B%E7%BB%88%E5%BA%94%E7%94%A8%29) — `VehicleSpeedCameraControlMode`
 - [车辆测速摄像头虚拟距离时间（6.0秒）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E8%99%9A%E6%8B%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4%286.0%E7%A7%92%29) — `VehicleSpeedCameraDistanceTime`
@@ -798,6 +800,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [减速带结束点 (1秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E5%B8%A6%E7%BB%93%E6%9D%9F%E7%82%B9-%281%E7%A7%92%29) — `AutoNaviSpeedBumpTime`
 - [减速带速度 (35km/h)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E5%B8%A6%E9%80%9F%E5%BA%A6-%2835km-h%29) — `AutoNaviSpeedBumpSpeed`
+- [减速带减速提前解除距离（200厘米）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E5%B8%A6%E5%87%8F%E9%80%9F%E6%8F%90%E5%89%8D%E8%A7%A3%E9%99%A4%E8%B7%9D%E7%A6%BB%28200%E5%8E%98%E7%B1%B3%29) — `AutoNaviSpeedBumpEndDistance`
 
 ##### 弯道与转弯
 
