@@ -28,25 +28,28 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="800b4964644a18c0032ca308130abdc798af7db0e1674cff682d4e708e7d45e1" reviewed-at="2026-09-09T10:04:06.508362+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="c4bf2f626b19fb5a98cb617edf4fdd07bfe9f9ef2f9332945277ddcab888c666" reviewed-at="2026-09-10T01:40:29.480441+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Adjusts response to a lead starting or accelerating. Lower levels soften small acceleration changes and response near the target gap, with gradual boost entry. Higher levels follow more quickly; the maximum level retains the existing immediate maximum response.
+Lower levels recover gap headroom more slowly; higher levels respond more actively to lead acceleration. Level 0 disables acceleration boost and gives the most gradual recovery; level 5 retains maximum follow without extra TF.
 
-Lead braking, insufficient gap, excessive closing speed or target loss immediately remove the boost. Lane-change starting and finishing also disable it. The upper two levels retain selected-TF priority conditions, and existing distance and acceleration limits remain active.
-While closing on a slower lead, lower levels add more temporary clearance to the MPC distance preference. Levels 1–4 remove this allowance at matched speed; levels 0 and 5 add no approach preference.
+Levels 0–4 capture half the excess over the base target when acquiring a radar lead or departing from a stop. Extra TF holds for a stopped lead and recovers slowly for a slow lead; the same gap is not repeatedly accumulated.
 
-Allowance ramps in for a new lead and fades when substantial braking is already needed, such as a nearby stationary vehicle. Existing TF, physical lead positions and danger constraints remain active; this does not limit braking to a fixed gentle value.
-In Safe mode, levels 4–5 retain existing launch response and boost entry. Only when ego out-accelerates the lead while catching the target gap does the future positive-acceleration ceiling taper. Renewed lead acceleration or sufficient opening gap removes the extra restriction. No new gap allowance is added; existing Safe acceleration limits, TF processing and braking limits remain active.
+Levels 1–4 enter acceleration boost gradually. Levels 4–5 prioritize the selected gap while the lead accelerates and the gap opens, retaining the existing Safe-mode positive-acceleration limiter.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Start at a lower level when evaluating comfortable following, then adjust one level at a time. The maximum level adds no acceleration-boost entry delay.
+Keep driving mode and base following gap fixed and compare one level at a time. Check launch delay, approach deceleration and gap recovery after matching speed together.
 <!-- CARROT:SECTION:END USAGE -->
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
 
+Extra TF changes only the MPC comfort reference. It replaces the old approach allowance while retaining physical lead positions, existing braking constraints and acceleration limits.
+
+[Detailed lead-response guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#lead-response)
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END LeadAccelResponse -->
 
 <!-- CARROT:SETTING:END LeadAccelResponse -->
