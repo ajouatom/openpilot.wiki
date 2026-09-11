@@ -155,7 +155,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [커브속도 최저속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%B5%9C%EC%A0%80%EC%86%8D%EB%8F%84%2830%29) — `AutoCurveSpeedLowerLimit`
 - [턴속도제어방법](https://github.com/ajouatom/openpilot/wiki/KO-%ED%84%B4%EC%86%8D%EB%8F%84%EC%A0%9C%EC%96%B4%EB%B0%A9%EB%B2%95) — `TurnSpeedControlMode`
 - [경로턴속도반영비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9C%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EB%B9%84%EC%9C%A8%28100-%29) — `MapTurnSpeedFactor`
-- [모델턴속도반영시간(0)x0.1sec](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EC%8B%9C%EA%B0%84%280%29x0.1sec) — `ModelTurnSpeedFactor`
 
 ##### 신호감지
 
@@ -494,7 +493,6 @@ Per-setting pages generated from the current settings catalog.
 - [AutoCurveSpeed LowerLimit(30)](https://github.com/ajouatom/openpilot/wiki/EN-AutoCurveSpeed-LowerLimit%2830%29) — `AutoCurveSpeedLowerLimit`
 - [TurnSpeedControlMode](https://github.com/ajouatom/openpilot/wiki/EN-TurnSpeedControlMode) — `TurnSpeedControlMode`
 - [MapTurnSpeedFactor](https://github.com/ajouatom/openpilot/wiki/EN-MapTurnSpeedFactor) — `MapTurnSpeedFactor`
-- [ModelTurnSpeed time(0)x0.1sec](https://github.com/ajouatom/openpilot/wiki/EN-ModelTurnSpeed-time%280%29x0.1sec) — `ModelTurnSpeedFactor`
 
 ##### Traffic Light
 
@@ -833,7 +831,6 @@ Per-setting pages generated from the current settings catalog.
 - [弯道自动减速下限 (30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E8%87%AA%E5%8A%A8%E5%87%8F%E9%80%9F%E4%B8%8B%E9%99%90-%2830%29) — `AutoCurveSpeedLowerLimit`
 - [转向速度控制模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%BC%8F) — `TurnSpeedControlMode`
 - [地图转向速度因子](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%9C%B0%E5%9B%BE%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E5%9B%A0%E5%AD%90) — `MapTurnSpeedFactor`
-- [模型转向速度时间 (0)x0.1s](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%97%B6%E9%97%B4-%280%29x0.1s) — `ModelTurnSpeedFactor`
 
 ##### 信号灯
 

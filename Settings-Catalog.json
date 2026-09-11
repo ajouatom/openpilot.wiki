@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "84a4e537cf29cb70f328d40a6ade9dec18bbd0d3",
-  "contentHash": "da1951517673b52ff950f6ee5b81607f92e01a61d15c1b6561bb3450017f78c8",
-  "generatedAt": "2026-09-11T03:30:03Z",
+  "catalogCommit": "b1b1fb622629234ae4b229b076eb18e12dd86747",
+  "contentHash": "17b31c86e021547ad3a9a584e772e2c0b53c78e42e8dcd0e8ca8beb843e3ee06",
+  "generatedAt": "2026-09-11T04:40:57Z",
   "locales": [
     "ko",
     "en",
@@ -209,8 +209,8 @@
       "hash": "aec2e2862458d7a6315faa2c34d8ccfb64793592115901cda19ee430fb521dc0"
     },
     "EN-CurveSpeedFactor(100-).md": {
-      "bytes": 1984,
-      "hash": "91fe79a15eb7b3507f9c7957792dc3574cb612ef8673940e3aec0207868957ae"
+      "bytes": 2089,
+      "hash": "ffbd1d2f08f70a9fda7b550409c2ed537ec744c800c929cc53a4fa0b51f905ce"
     },
     "EN-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2069,
@@ -447,10 +447,6 @@
     "EN-Model-Speed-Apply-Ratio.md": {
       "bytes": 2355,
       "hash": "b8346c7e558646ba168a822f585161db71a1e6bc53e46251cdfeedc392b783e2"
-    },
-    "EN-ModelTurnSpeed-time(0)x0.1sec.md": {
-      "bytes": 1959,
-      "hash": "783f1f2bdf336fe2bccbacc4c594b7c468159cec7742e825fdfedd90e8cb13da"
     },
     "EN-MuteDoor.md": {
       "bytes": 1817,
@@ -1088,10 +1084,6 @@
       "bytes": 2556,
       "hash": "d6d3e32250804d8ce7348b58e352909f5a1c29e9b8683e307a05e19bcc01ae83"
     },
-    "KO-모델턴속도반영시간(0)x0.1sec.md": {
-      "bytes": 2118,
-      "hash": "c367f38cfe2aa5ca75f8aa08f45037109bdfaa13482ce2196802d8e0b231aa3d"
-    },
     "KO-방지턱-감속-조기-종료-거리(200cm).md": {
       "bytes": 1800,
       "hash": "341379d7a20819ed98c5ef7cbfab9a877344a57f201d885d6659fd52f2af0522"
@@ -1329,8 +1321,8 @@
       "hash": "f8fe1fedd68ff4edc742903555d6c56e260b2d3cde46867ac6b50b2674258ac5"
     },
     "KO-커브속도-조절비율(100-).md": {
-      "bytes": 2097,
-      "hash": "0e523b959c015bcd9c503f7d9b2d8289322c0a504ca3d86467dca20bb3114003"
+      "bytes": 2203,
+      "hash": "be1ea95d0a4a56c87b490290831768cacbfa3b7c7749fab1a0b17e960d922bb7"
     },
     "KO-커브속도-최저속도(30).md": {
       "bytes": 2148,
@@ -1449,8 +1441,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "Settings-Catalog.md": {
-      "bytes": 87342,
-      "hash": "47138aa5d396949ab6d49010d74d45b8313bf0344d5ea2f212f9aade7b0d6a46"
+      "bytes": 86790,
+      "hash": "97d7a52a1a312405fef182d0c416d17c61276a1fd9e568145d655a1fab8ca899"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1821,8 +1813,8 @@
       "hash": "e0030471a38f24dbcd1ee5cd885f8e6f1fc571722f0aeeb85b0dcbf42d19eb80"
     },
     "ZH-弯道速度调节比例(100-).md": {
-      "bytes": 1278,
-      "hash": "40f166da1e6a0b094bc17471a7e2e5c7fb1d9f13b34249f72d4a820757387a4c"
+      "bytes": 1356,
+      "hash": "42419a85f1edd1d91db813c94d57f97f12a4f75d0081c26c5ed9e55db18ded34"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
@@ -1899,10 +1891,6 @@
     "ZH-模型车速应用比例.md": {
       "bytes": 1242,
       "hash": "3649ae78480ba1afd03c4796b5edfebdcce9dfaa5f301d53366dfbe6040ca1b3"
-    },
-    "ZH-模型转向速度时间-(0)x0.1s.md": {
-      "bytes": 1242,
-      "hash": "cdcd91cb24206e3f21304c2279565f2648c7610b96bd50a0bbeedba353f74230"
     },
     "ZH-横向MPC冲击代价(4).md": {
       "bytes": 1199,
@@ -2175,7 +2163,7 @@
   },
   "review": {
     "current": 7,
-    "needs_review": 173
+    "needs_review": 172
   },
   "schemaVersion": 1,
   "settings": {
@@ -2309,25 +2297,25 @@
       "locales": {
         "en": {
           "anchor": "AutoCurveSpeedFactor",
-          "factsHash": "4afc8186c245abdeab4626968786573684a70b1a6edde0aefc8c4e09273a740d",
+          "factsHash": "6a40e20d0d3b6186bff96606a8e0d429467a99c243be5724a78643dcd3b65016",
           "page": "EN-CurveSpeedFactor(100-).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoCurveSpeedFactor",
-          "factsHash": "e6c99931495e3dc70d236e5e30bcf43ad89bdf33bb1cce8bcab4fc7f0eebf637",
+          "factsHash": "4f25ef70b3a8300aa21c9a4bfefbf1fa702ad93904ca4a7e8fec6c71e49d6987",
           "page": "KO-커브속도-조절비율(100-).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoCurveSpeedFactor",
-          "factsHash": "9cf97901d5d8c7d8cdbbea3d4ce5712df5c146bf416f61b65ab6e6bae4999ea0",
+          "factsHash": "11d931d197a7f851e84c46aa7b19e743ccf46b2ab763cdda0b6ab32770264055",
           "page": "ZH-弯道速度调节比例(100-).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "30f801b3dfeef255b922534ecdb158ea57b0924623b145540608834b1f519cfd"
+      "semanticHash": "93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930"
     },
     "AutoCurveSpeedLowerLimit": {
       "group": "SPEED_CURVE",
@@ -5253,31 +5241,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "3c6bd1ba89c52b9eb29c02d193878767c4a527a2cd122355fc4d67ca6d8eeaa8"
-    },
-    "ModelTurnSpeedFactor": {
-      "group": "SPEED_CURVE",
-      "locales": {
-        "en": {
-          "anchor": "ModelTurnSpeedFactor",
-          "factsHash": "7fb86a4cf05c14b4477e8110816433e0cfec39b5148447d77f9847bf9e3f243c",
-          "page": "EN-ModelTurnSpeed-time(0)x0.1sec.md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "ModelTurnSpeedFactor",
-          "factsHash": "44b4394d653605819d48e62f5f27f35c2dfe912dd451b2062ce3ac4e527f7b8c",
-          "page": "KO-모델턴속도반영시간(0)x0.1sec.md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "ModelTurnSpeedFactor",
-          "factsHash": "d03f800b5384993e9d5e28b1aa06aa191ad7e8c5b68d7f1af92c3add4af25fa7",
-          "page": "ZH-模型转向速度时间-(0)x0.1s.md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "d71659e0483181560c8151ee3511ef6e7ec3022976683300e9537705f4caafeb"
     },
     "MuteDoor": {
       "group": "VEH_DM",
