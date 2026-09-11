@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "87e645985e025939c0b7f2df1d6dee920088ace5",
-  "contentHash": "bd0b5aae770c4fd3a74a634f3b6d4dd3d44425da9b34193ec033785c945881cb",
-  "generatedAt": "2026-09-11T22:59:54Z",
+  "catalogCommit": "fdf36241780391fd96dd25cb28ec80c96959499a",
+  "contentHash": "a6fc89cc5c0bf00a20a1f18086c0367df03a48b457645a40ab1b07656abe0659",
+  "generatedAt": "2026-09-11T23:23:46Z",
   "locales": [
     "ko",
     "en",
@@ -413,8 +413,8 @@
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
     },
     "EN-Lead-Acceleration-Response-(0).md": {
-      "bytes": 3775,
-      "hash": "93507c36c2d6bde0bfae21ba05255a9b927772a45aa79dbddaba0736b047bd77"
+      "bytes": 3802,
+      "hash": "5b4a6d31f531d83404bdc46905f5903481917108e70e5c642d4301788499c4db"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2347,
@@ -1133,8 +1133,8 @@
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
     },
     "KO-앞차-가속반응(0).md": {
-      "bytes": 4027,
-      "hash": "6cf202e7d84a65ef0b953cddeaf9f47a0e94ce212778faf40be2ce8a320fd5bb"
+      "bytes": 4021,
+      "hash": "37e598cb686c67723ac80ea9eacf13e040fbc0898842cc25081b311a8e9ae62c"
     },
     "KO-오토인게이지.md": {
       "bytes": 2667,
@@ -1573,8 +1573,8 @@
       "hash": "74697d8c8c3b34134f282f4b03f4ea3ee59dc71438114c8f5db5b5e4443f2328"
     },
     "ZH-前车加速响应-(0).md": {
-      "bytes": 3257,
-      "hash": "e5aa2142c9f9854fc0274519876604bbac4e49cced293a5239b3a64509077d92"
+      "bytes": 3289,
+      "hash": "97cfe8de7c39dd977bdbb7b6588026dabccfef0e2c1e519d09a5327e8d56ed11"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
