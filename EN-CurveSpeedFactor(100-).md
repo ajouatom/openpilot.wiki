@@ -16,7 +16,7 @@
 Higher values lower the lateral-acceleration budget and curve target speed. Slowing starts according to the distance to the curve.
 
 <!-- CARROT:AUTO:BEGIN AutoCurveSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="6a40e20d0d3b6186bff96606a8e0d429467a99c243be5724a78643dcd3b65016" semantic="93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6a40e20d0d3b6186bff96606a8e0d429467a99c243be5724a78643dcd3b65016" semantic="93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`

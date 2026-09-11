@@ -1,7 +1,7 @@
 {
   "catalogCommit": "b1b1fb622629234ae4b229b076eb18e12dd86747",
-  "contentHash": "17b31c86e021547ad3a9a584e772e2c0b53c78e42e8dcd0e8ca8beb843e3ee06",
-  "generatedAt": "2026-09-11T04:40:57Z",
+  "contentHash": "dcd4ba96dccdadc75f3bfa6c9050b202814c775b2d0bf07d22551a9610a34d17",
+  "generatedAt": "2026-09-11T04:42:00Z",
   "locales": [
     "ko",
     "en",
@@ -85,8 +85,8 @@
       "hash": "81bf6ccf325bfdd2a122b05ba9ba07d5e2ea2b6e485331b887e2d09159e029eb"
     },
     "EN-AutoCurveSpeed-LowerLimit(30).md": {
-      "bytes": 2070,
-      "hash": "de805130a4ec2c1cbcd9e0b494b4ffbc3a60cc6cc98eb1256ebbfd0bc36317a2"
+      "bytes": 2168,
+      "hash": "e4c0c140008e9362366331626bc82a4953dff782f479c8e0b710ab520f1168d9"
     },
     "EN-AutoRoadLimitSpeedAdjust-(50).md": {
       "bytes": 2184,
@@ -209,8 +209,8 @@
       "hash": "aec2e2862458d7a6315faa2c34d8ccfb64793592115901cda19ee430fb521dc0"
     },
     "EN-CurveSpeedFactor(100-).md": {
-      "bytes": 2089,
-      "hash": "ffbd1d2f08f70a9fda7b550409c2ed537ec744c800c929cc53a4fa0b51f905ce"
+      "bytes": 2339,
+      "hash": "a3d1f86efe2f9c973ca890936dac24f3fbe5dfc7578cc4827963166218fe3478"
     },
     "EN-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2069,
@@ -1321,12 +1321,12 @@
       "hash": "f8fe1fedd68ff4edc742903555d6c56e260b2d3cde46867ac6b50b2674258ac5"
     },
     "KO-커브속도-조절비율(100-).md": {
-      "bytes": 2203,
-      "hash": "be1ea95d0a4a56c87b490290831768cacbfa3b7c7749fab1a0b17e960d922bb7"
+      "bytes": 2492,
+      "hash": "98366daff70e4d77d8afe2f3d45f9bc244c8f2a9ed2182515862f829ecb7d28e"
     },
     "KO-커브속도-최저속도(30).md": {
-      "bytes": 2148,
-      "hash": "581533e7fdb021da208cae3d5e06359594359f27e63a1666c295e253d306775a"
+      "bytes": 2292,
+      "hash": "ed3a4b55343cbca05e6e878a9cafa90d08aa80ce70e7b9fcea6925bf646a0aeb"
     },
     "KO-코너레이더-사용(0).md": {
       "bytes": 2283,
@@ -1809,12 +1809,12 @@
       "hash": "1b29f9054155f4ed6202ba2f097af35894fb47a73a7f91204c86339672d8e83e"
     },
     "ZH-弯道自动减速下限-(30).md": {
-      "bytes": 1318,
-      "hash": "e0030471a38f24dbcd1ee5cd885f8e6f1fc571722f0aeeb85b0dcbf42d19eb80"
+      "bytes": 2115,
+      "hash": "040021422beaf3269fe9c75c39bf03af87cc9bfc00e79b7d6d9e60a1219f090c"
     },
     "ZH-弯道速度调节比例(100-).md": {
-      "bytes": 1356,
-      "hash": "42419a85f1edd1d91db813c94d57f97f12a4f75d0081c26c5ed9e55db18ded34"
+      "bytes": 2252,
+      "hash": "c15ebc400e2e0a50e1887ede01fe41202dc781e216103474e57ded570be420e5"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
@@ -2162,8 +2162,8 @@
     }
   },
   "review": {
-    "current": 7,
-    "needs_review": 172
+    "current": 9,
+    "needs_review": 170
   },
   "schemaVersion": 1,
   "settings": {
@@ -2299,22 +2299,22 @@
           "anchor": "AutoCurveSpeedFactor",
           "factsHash": "6a40e20d0d3b6186bff96606a8e0d429467a99c243be5724a78643dcd3b65016",
           "page": "EN-CurveSpeedFactor(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoCurveSpeedFactor",
           "factsHash": "4f25ef70b3a8300aa21c9a4bfefbf1fa702ad93904ca4a7e8fec6c71e49d6987",
           "page": "KO-커브속도-조절비율(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoCurveSpeedFactor",
           "factsHash": "11d931d197a7f851e84c46aa7b19e743ccf46b2ab763cdda0b6ab32770264055",
           "page": "ZH-弯道速度调节比例(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930"
     },
     "AutoCurveSpeedLowerLimit": {
@@ -2336,10 +2336,10 @@
           "anchor": "AutoCurveSpeedLowerLimit",
           "factsHash": "af8ac86f80abdb5e5a54e14729d6c0b9b2b63172ee67f685051bec31adc6c4db",
           "page": "ZH-弯道自动减速下限-(30).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "185888d940778f15492f4238006adf9ccc06f2ab8e488209936b2cf8bd099102"
     },
     "AutoEngage": {
