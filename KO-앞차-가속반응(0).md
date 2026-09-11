@@ -16,7 +16,7 @@
 앞차가 출발하거나 속도를 높일 때 따라가는 반응을 조절합니다. 낮을수록 차간을 천천히 좁히고, 높을수록 빠르게 따라갑니다. 0은 가속 반응 강화를 끄고, 5는 가장 적극적으로 따라가는 시험 단계입니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="cac3cb0cade6e1b053fead00065f7a2d16c0beb896f400b4111ec8ed06a55947" semantic="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="cac3cb0cade6e1b053fead00065f7a2d16c0beb896f400b4111ec8ed06a55947" semantic="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 0 여유로운 추종 (`0`)

@@ -16,7 +16,7 @@
 Adjusts how the car follows a lead vehicle as it starts or speeds up. Lower levels close the gap more gradually; higher levels follow more quickly. Level 0 turns off the acceleration boost, and level 5 is the most responsive test setting.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="86bb5f7b995a16c5972d59dac7ae6085e992e6cb0cda009cff9d95ada9be8939" semantic="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="86bb5f7b995a16c5972d59dac7ae6085e992e6cb0cda009cff9d95ada9be8939" semantic="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Relaxed recovery (`0`)

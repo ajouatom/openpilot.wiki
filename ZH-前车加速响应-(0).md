@@ -16,7 +16,7 @@
 调整前车起步或加速时的跟随响应。级别越低，缩短车距越缓慢；级别越高，跟随越迅速。0关闭加速响应增强，5是响应最积极的试验级别。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="011a8dab055dd5df599e5ea794ee315f16a45e8dc00dc771968cbbb71418772c" semantic="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="011a8dab055dd5df599e5ea794ee315f16a45e8dc00dc771968cbbb71418772c" semantic="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 从容跟随 (`0`)
