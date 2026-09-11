@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="413d55b6aeb7dc097d3e9311f4aa7f36cf7275b3a462f0e0c16c743bb50650bc" reviewed-at="2026-09-10T22:30:43.454515+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="134b769546a024d0810693440bbcaa588127efc191ccfeb90341bf1cdf4b5018" reviewed-at="2026-09-11T03:27:21.081569+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -40,7 +40,7 @@
 
 1–4级逐渐增强加速。4–5级在前车加速且间距增大时优先采用所选车距，并保留安全模式原有的正加速度限制。
 
-减速预览独立于响应级别运行。与前车的加速度差减小时，补偿会随剩余预览时间逐步解除。
+减速预览独立于响应级别运行。控制启用期间，相对加速度减小、前车在雷达与视觉之间切换或消失时，剩余补偿会逐步解除。驾驶员踩下加速或制动踏板，或纵向控制退出时，补偿立即清零。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用

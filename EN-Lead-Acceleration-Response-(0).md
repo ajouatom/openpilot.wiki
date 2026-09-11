@@ -28,7 +28,7 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="413d55b6aeb7dc097d3e9311f4aa7f36cf7275b3a462f0e0c16c743bb50650bc" reviewed-at="2026-09-10T22:30:41.328382+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="134b769546a024d0810693440bbcaa588127efc191ccfeb90341bf1cdf4b5018" reviewed-at="2026-09-11T03:27:18.872590+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -40,7 +40,7 @@ A brief lead-acceleration lull after departure does not stop capture while the g
 
 Levels 1–4 enter acceleration boost gradually. Levels 4–5 prioritize the selected gap while the lead accelerates and the gap opens, retaining the existing Safe-mode positive-acceleration limiter.
 
-Deceleration preview operates independently of the response level. As the acceleration difference to the lead eases, its correction releases progressively with the remaining preview time.
+Deceleration preview operates independently of the response level. During active control, remaining correction releases progressively when relative acceleration eases or the lead switches between radar and vision or disappears. Accelerator or brake intervention and longitudinal control exit clear it immediately.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage

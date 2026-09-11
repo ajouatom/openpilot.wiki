@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="413d55b6aeb7dc097d3e9311f4aa7f36cf7275b3a462f0e0c16c743bb50650bc" reviewed-at="2026-09-10T22:30:42.662052+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="134b769546a024d0810693440bbcaa588127efc191ccfeb90341bf1cdf4b5018" reviewed-at="2026-09-11T03:27:20.277876+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -40,7 +40,7 @@
 
 1~4의 가속 강화는 점진적으로 시작하며, 4~5는 앞차가 가속하고 간격이 벌어질 때 선택한 차간 설정을 우선합니다. Safe 모드 4~5의 기존 양의 가속 상한 보정도 유지합니다.
 
-감속 미리보기는 반응 단계와 별도로 동작합니다. 앞차와의 가속도 차이가 줄어들면 남은 미리보기 시간에 따라 보정을 점진적으로 해제합니다.
+감속 미리보기는 반응 단계와 별도로 동작합니다. 상대 가속도가 줄거나 앞차가 레이더·비전 사이에서 전환되거나 사라져도, 제어 중에는 남은 보정을 점진적으로 해제합니다. 가속·브레이크 페달 개입이나 종방향 제어 종료 시에는 초기화합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
