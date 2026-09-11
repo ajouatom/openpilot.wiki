@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="75849d33c5333e24a642f0c93e4e8bd1939705898a0fd01d344079a2c9782755" reviewed-at="2026-09-11T22:54:05.204387+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" reviewed-at="2026-09-11T22:59:13.241801+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
