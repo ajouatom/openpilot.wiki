@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2ac0bc670af374532e77ce22c4d14304a2de5f87",
-  "contentHash": "260eab7bf5b0b955d12ae2aabb7013ee8bc4cb8391660e27fe247378dc5bb1e5",
-  "generatedAt": "2026-09-10T22:34:35Z",
+  "catalogCommit": "129386f6d5fb1a44b566e859746572474a997a78",
+  "contentHash": "4ca275ac702e71915576889d7eb69e190742197770f28dfd6c60b2cf1b300944",
+  "generatedAt": "2026-09-11T01:25:33Z",
   "locales": [
     "ko",
     "en",
@@ -517,8 +517,8 @@
       "hash": "bfc9940a41ac1327a5bb933eb27559d782d017b97c93ef8445f6e7fb4e97ad48"
     },
     "EN-Show-Debug-Plot(0).md": {
-      "bytes": 1715,
-      "hash": "c9ded576237d5a62ce8204139645ec7f49b00380ba341cc4ed9df4e7aebef2d0"
+      "bytes": 1751,
+      "hash": "3c4ce65d4ea5051007651db56a01bc8f37dc6676219adf5de43ad867e80a8dfd"
     },
     "EN-Show-Device-Info.md": {
       "bytes": 1610,
@@ -1057,8 +1057,8 @@
       "hash": "5072cc5410c0c8174e6c9819916e29b9a37481f0def4b1456e48e86fe4a44113"
     },
     "KO-디버그플롯(0).md": {
-      "bytes": 1806,
-      "hash": "b3fbaed244edff544f8e742d413156c8985b0f3d72efc82b5fe1f6d14349b849"
+      "bytes": 1856,
+      "hash": "a15e7b3291c8951b1346cae0336a1b51adbcb8eec84e8ea7c3cd38bc189ce8f2"
     },
     "KO-레이더감지정보(0).md": {
       "bytes": 1697,
@@ -1849,8 +1849,8 @@
       "hash": "e08ea1a367f40e555c7a1e61e4605a81f0b0a9285d1f8be5a6a9be487fe28e25"
     },
     "ZH-显示调试图表-(0).md": {
-      "bytes": 1171,
-      "hash": "8ef1279251b308506496c176766d91facd4b305e264f4fa641ae02e7edc4275e"
+      "bytes": 1214,
+      "hash": "9aff9bfa8d766b3adafa3716859bf1ea0c4858fe3b6fa6c7b0a79d678e1e0396"
     },
     "ZH-显示路径模式-无车道-(9).md": {
       "bytes": 1210,
@@ -5934,25 +5934,25 @@
       "locales": {
         "en": {
           "anchor": "ShowPlotMode",
-          "factsHash": "12cce5ee6085947287902d38b4153f8ba2987585ebde858a8cb72612a651ef0a",
+          "factsHash": "4c12b809446b758db43a94e215c6cf746edfaed304a3ae51f1a08b2d84dc7895",
           "page": "EN-Show-Debug-Plot(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ShowPlotMode",
-          "factsHash": "a72665cbd12f0b4d3c6b688d25e1abe786849d59dbefb270944eea52384a3055",
+          "factsHash": "0912c897bad4a854f631e764a130775c6706b25d9d7374687d375bb241e0b227",
           "page": "KO-디버그플롯(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ShowPlotMode",
-          "factsHash": "6e3e2131bf83db2a99bd33d803546ec7a174a5b88ba683d036d2694e4f442409",
+          "factsHash": "874915921c61d82a1ec1b5f905d18069a379d8f53a4cdf7ae2e2bc2505ef725f",
           "page": "ZH-显示调试图表-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "fed9a1ccaab19da852200d90359bf75c4ff2d2c99e35ed39b63cfd57c001b853"
+      "semanticHash": "7f2319fa7171e1573948b028f5354f0764f43be979f51b1511cabb15ab889343"
     },
     "ShowRadarInfo": {
       "group": "DISP_SCREEN",

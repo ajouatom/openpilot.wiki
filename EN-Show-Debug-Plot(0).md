@@ -13,10 +13,10 @@
 
 `ShowPlotMode`
 
-0:Off, 1:Accel, 2:Speed+Accel, 3:Model, 4:Lead, 5:Lead2, 6:Steer, 7:SteerA, 8:Curvature
+0:Off, 1:Accel, 2:Speed+Accel, 3:Model, 4:Lead accel/relative speed, 5:Lead accel/jerk, 6:Steer, 7:SteerA, 8:Curvature
 
 <!-- CARROT:AUTO:BEGIN ShowPlotMode -->
-<!-- CARROT:AUTO:SOURCE facts="12cce5ee6085947287902d38b4153f8ba2987585ebde858a8cb72612a651ef0a" semantic="fed9a1ccaab19da852200d90359bf75c4ff2d2c99e35ed39b63cfd57c001b853" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4c12b809446b758db43a94e215c6cf746edfaed304a3ae51f1a08b2d84dc7895" semantic="7f2319fa7171e1573948b028f5354f0764f43be979f51b1511cabb15ab889343" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`
