@@ -28,13 +28,13 @@ Adjusts how the car follows a lead vehicle as it starts or speeds up. Lower leve
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" reviewed-at="2026-09-11T22:59:13.205708+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" reviewed-at="2026-09-11T23:22:11.803516+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Lower levels recover gap headroom more slowly; higher levels respond more actively to lead acceleration. Level 0 disables acceleration boost and gives the most gradual recovery; level 5 retains maximum follow without extra TF.
 
-Levels 0–4 initially capture half the excess over the base target, then accept only candidate increases supported by new measured gap growth. The same headroom cannot refill the allowance repeatedly, and two filter stages smooth its recovery rate.
+Levels 0–4 initially capture half the excess over the base target and hold or replenish headroom while the lead pulls away. When relative speed settles, two filter stages recover it gradually, preserving the applied TF rate of change across hold, replenishment and recovery.
 
 MPC predicts future headroom with the same capture and recovery rules. Acquiring a new lead also uses an entry curve with a smooth beginning and end.
 

@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" reviewed-at="2026-09-11T22:59:13.241801+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c" reviewed-at="2026-09-11T23:22:11.831129+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 较低级别缓慢回收车距余量，较高级别更积极地响应前车加速。0级不增强加速，余量回收最慢；5级保持最大跟随，不增加附加TF。
 
-0–4级在新识别雷达前车时接收基础目标之外余量的一半，随后只补充由实际车距新增长支持的候选增量。同一余量不会反复补充，两级滤波使回收速度平缓变化。
+0–4级在新识别雷达前车时接收基础目标之外余量的一半，前车拉开距离期间保持或补充余量。相对速度稳定后，两级滤波逐渐回收余量，保持、补充和回收之间的实际TF变化率连续衔接。
 
 MPC使用相同的接收和回收规则预测未来余量。新前车余量的应用曲线在开始和结束时也平滑衔接。
 
