@@ -28,26 +28,26 @@ Curve Minimum Speed Setting
 <!-- CARROT:AUTO:END AutoCurveSpeedLowerLimit -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCurveSpeedLowerLimit -->
-<!-- CARROT:REVIEW reviewed-for="185888d940778f15492f4238006adf9ccc06f2ab8e488209936b2cf8bd099102" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="185888d940778f15492f4238006adf9ccc06f2ab8e488209936b2cf8bd099102" reviewed-at="2026-09-11T13:36:03+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Curve Minimum Speed Setting.
+Sets the target-speed floor for vision curves and route turns. Vision control applies this floor to the curve target before using remaining distance to calculate the current approach ceiling.
 
-- **Higher:** Raises the minimum target allowed during automatic curve deceleration.
+- **Higher:** Prevents even sharp curves from selecting a target below the higher floor.
 - **Lower:** Allows a lower curve target speed.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Adjust one item at a time on the same curve and route-guidance condition, comparing the target before entry and the speed through the curve.
+Adjust this separately from the curve factor when a target-speed floor is needed.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/speed-deceleration.md)
+This value does not guarantee a safe speed for the road. A high floor can prevent necessary slowing.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoCurveSpeedLowerLimit -->
 

@@ -28,26 +28,26 @@ Higher values lower the lateral-acceleration budget and curve target speed. Slow
 <!-- CARROT:AUTO:END AutoCurveSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCurveSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="30f801b3dfeef255b922534ecdb158ea57b0924623b145540608834b1f519cfd" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930" reviewed-at="2026-09-11T13:36:03+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Higher value: slow curve speed.
+Curvature comes from yaw rate and velocity at the same predicted point. The setting divides the lateral-acceleration budget to set a curve target; remaining distance, control response and gradual braking determine the current approach ceiling.
 
-- **Higher:** Produces a lower calculated curve target speed.
-- **Lower:** Reduces curve deceleration.
+- **Higher:** Lowers the target speed for the same curve.
+- **Lower:** Raises the target speed for the same curve.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Adjust one item at a time on the same curve and route-guidance condition, comparing the target before entry and the speed through the curve.
+Adjust one item at a time while comparing the target before entry and speed through the same curve.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/speed-deceleration.md)
+Distant predicted velocity is not used directly as a driving-speed target. Late predictions can still delay slowing; release briefly holds the limit and then raises it progressively.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoCurveSpeedFactor -->
 
