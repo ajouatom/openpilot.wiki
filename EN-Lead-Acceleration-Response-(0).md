@@ -28,13 +28,15 @@ Sets lead-start and acceleration response at every following-distance level. Lev
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="134b769546a024d0810693440bbcaa588127efc191ccfeb90341bf1cdf4b5018" reviewed-at="2026-09-11T03:27:18.872590+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="75849d33c5333e24a642f0c93e4e8bd1939705898a0fd01d344079a2c9782755" reviewed-at="2026-09-11T22:54:04.665302+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Lower levels recover gap headroom more slowly; higher levels respond more actively to lead acceleration. Level 0 disables acceleration boost and gives the most gradual recovery; level 5 retains maximum follow without extra TF.
 
-Levels 0–4 capture half the excess over the base target when acquiring a radar lead or while the measured gap opens. Stored extra TF keeps recovering during opening; a constant gap does not refill it.
+Levels 0–4 initially capture half the excess over the base target, then accept only candidate increases supported by new measured gap growth. The same headroom cannot refill the allowance repeatedly, and two filter stages smooth its recovery rate.
+
+MPC predicts future headroom with the same capture and recovery rules. Acquiring a new lead also uses an entry curve with a smooth beginning and end.
 
 A brief lead-acceleration lull after departure does not stop capture while the gap keeps opening. Extra TF holds for a stopped lead and recovers slowly for a slow lead.
 
