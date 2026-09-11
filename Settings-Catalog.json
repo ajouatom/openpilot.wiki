@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a2307bd0df73b0c405061e9049a110938e4ca483",
-  "contentHash": "8809377a110527f38bd723df4d115be7d557a16b972c36e1c62fe825e58c28fb",
-  "generatedAt": "2026-09-11T22:55:21Z",
+  "catalogCommit": "ddaa3dc73545299474bbbd04e1991d057729ee0f",
+  "contentHash": "bb1b8e03ed0b1d76ec81449d5f50fe44db2732c01ece4df364ede87d2b56d496",
+  "generatedAt": "2026-09-11T22:57:36Z",
   "locales": [
     "ko",
     "en",
@@ -413,8 +413,8 @@
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
     },
     "EN-Lead-Acceleration-Response-(0).md": {
-      "bytes": 5834,
-      "hash": "4e8a9372de3b3a826ccec5ac4230c1ee55464c6185b307245761d116c6dccd07"
+      "bytes": 3780,
+      "hash": "d8b80b617a05653f330bfc53a188779bef77aa46459d22345ab0e6fbfb1e66a8"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2347,
@@ -1133,8 +1133,8 @@
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
     },
     "KO-앞차-가속반응(0).md": {
-      "bytes": 6352,
-      "hash": "94f13c33320a61cfd64571194aada1f4c058f2e5305af539cc30fa40bc874f11"
+      "bytes": 4032,
+      "hash": "fe14478806df4bc968d5b1bb97e91eff176aa58d032b6f445e6ea939062da189"
     },
     "KO-오토인게이지.md": {
       "bytes": 2667,
@@ -1573,8 +1573,8 @@
       "hash": "74697d8c8c3b34134f282f4b03f4ea3ee59dc71438114c8f5db5b5e4443f2328"
     },
     "ZH-前车加速响应-(0).md": {
-      "bytes": 4966,
-      "hash": "b7d5303611dc9493d95cc883b384e20868a5c5782d44d1b5d8929ea102bd2c17"
+      "bytes": 3262,
+      "hash": "f45aac569a8342dd9d0d2ec8027c758e536cb82f1ebe24c2b7185c31d11dacc4"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -2162,8 +2162,8 @@
     }
   },
   "review": {
-    "current": 9,
-    "needs_review": 170
+    "current": 8,
+    "needs_review": 171
   },
   "schemaVersion": 1,
   "settings": {
@@ -4997,25 +4997,25 @@
       "locales": {
         "en": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "3b43734a17ac6139a8482e23e58b0f7d5bf7a5199b2051a945c6207d94b52c07",
+          "factsHash": "86bb5f7b995a16c5972d59dac7ae6085e992e6cb0cda009cff9d95ada9be8939",
           "page": "EN-Lead-Acceleration-Response-(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "e4f4ec56ca05b3b0c015ddd72171469bc53efd2e8d61b91be3af2976beb252ea",
+          "factsHash": "cac3cb0cade6e1b053fead00065f7a2d16c0beb896f400b4111ec8ed06a55947",
           "page": "KO-앞차-가속반응(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "e582b5d8085255b57af497a2988877d8b63804162c5ba9a51089aa13e5ec2ec2",
+          "factsHash": "011a8dab055dd5df599e5ea794ee315f16a45e8dc00dc771968cbbb71418772c",
           "page": "ZH-前车加速响应-(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "75849d33c5333e24a642f0c93e4e8bd1939705898a0fd01d344079a2c9782755"
+      "reviewStatus": "needs_review",
+      "semanticHash": "ae7638a59cdf67eee0265c07ae987a6ec24dae95e958244c65af99eaf913b79c"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",
