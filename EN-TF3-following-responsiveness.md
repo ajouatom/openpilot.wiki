@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="en" group="CRUISE_GAP" param="LeadAccelResponseTF3" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# TF3 lead acceleration response
+# TF3 following responsiveness
 
 **Menu:** Driving \> Cruise & Gap \> Follow Gap
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponseTF3 -->
 <a id="LeadAccelResponseTF3"></a>
 
-## TF3 lead acceleration response
+## TF3 following responsiveness
 
 `LeadAccelResponseTF3`
 
-Lead acceleration response at cruise gap 3. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
+Following responsiveness at cruise gap 3. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="383bd869a4f27b665f9e4cb60426669087b131fb5af8898cc090c300a39e5fe8" semantic="58fda779938e4db4750b51dce04c18468bc451f2f6456b4519c007405dbf5848" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="29ec10f8266232f32376b530ec035746964153a9b913d0817de83b797bff2a9b" semantic="687ab3a0919feb729b8ff37017deb95ce1af5bd88d2d1ff6c5f47ed4b9537618" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Use common (`-1`)

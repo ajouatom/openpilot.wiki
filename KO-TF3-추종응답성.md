@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="ko" group="CRUISE_GAP" param="LeadAccelResponseTF3" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# TF3 앞차 가속 반응
+# TF3 추종응답성
 
 **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponseTF3 -->
 <a id="LeadAccelResponseTF3"></a>
 
-## TF3 앞차 가속 반응
+## TF3 추종응답성
 
 `LeadAccelResponseTF3`
 
-크루즈갭 3단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다.
+크루즈갭 3단계의 추종응답성입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="0ec9c9eea7dba1af79dc081c91ac2fd3e6e314209b2d81ca5dc385f70b341afe" semantic="58fda779938e4db4750b51dce04c18468bc451f2f6456b4519c007405dbf5848" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d4ddc9f28290876651cbdb1d85a6dad03b4e9189518a79671cdd80bcbc463861" semantic="687ab3a0919feb729b8ff37017deb95ce1af5bd88d2d1ff6c5f47ed4b9537618" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

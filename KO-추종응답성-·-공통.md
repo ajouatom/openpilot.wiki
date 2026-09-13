@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="ko" group="CRUISE_GAP" param="LeadAccelResponse" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 앞차 가속 반응 · 공통
+# 추종응답성 · 공통
 
 **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponse -->
 <a id="LeadAccelResponse"></a>
 
-## 앞차 가속 반응 · 공통
+## 추종응답성 · 공통
 
 `LeadAccelResponse`
 
 단계별 반응이 공통값 사용일 때 적용합니다. 낮을수록 여유 있게, 높을수록 빠르게 따라갑니다. 0은 가속 강화 없음, 5는 최대 반응입니다. 속도별 TF는 모든 반응 단계에 적용됩니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="b40d70f46f7394a0abcd1f3220a1f4838d6579592a1cf8dcb827f9be18f1e08e" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="193b2a2aaf14bd6abb94b452b3ec69816f1513e8fb9a178c37f92656a4d38482" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 0 여유로운 추종 (`0`)

@@ -13,10 +13,10 @@
 
 `SpeedTFFactor`
 
-TF multiplier at 100 km/h: 10=1.0x (unchanged), 20=2.0x. Starts at 1.0x when stopped and increases linearly with speed. Does not change lead acceleration response.
+TF multiplier at 100 km/h: 10=1.0x (unchanged), 20=2.0x. Starts at 1.0x when stopped and increases linearly with speed. Does not change following responsiveness.
 
 <!-- CARROT:AUTO:BEGIN SpeedTFFactor -->
-<!-- CARROT:AUTO:SOURCE facts="c2f34b48113b6560ef5dc001a1599c6eb00feb5dbe6bd909831524cd2bd1a217" semantic="84e34b1b5a1f71494a36b091cec0a6993009fc835fe70f30e264bd5cbe6db98b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="21d23deff11dadde71ee3461bf353d305e703f3d8327ca098be7895aa05d11b6" semantic="30e6f810d7c848cee9d2cd1418a796be2fceb37cc490d986d4fc0ca93177a33d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** 1.0× (`10`)

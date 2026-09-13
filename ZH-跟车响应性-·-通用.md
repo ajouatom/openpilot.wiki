@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="zh" group="CRUISE_GAP" param="LeadAccelResponse" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 前车加速响应 · 通用
+# 跟车响应性 · 通用
 
 **菜单:** 驾驶控制 \> 巡航与车距 \> 车距
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponse -->
 <a id="LeadAccelResponse"></a>
 
-## 前车加速响应 · 通用
+## 跟车响应性 · 通用
 
 `LeadAccelResponse`
 
 车距级别选择使用通用值时应用。级别越低越从容，越高响应越快。0关闭加速增强，5为最大响应。所有响应级别均应用速度TF。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="e3d22afc6be54fb1fabc13f3fa203c55af56da4a4d77461dbb623cae23fdd025" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d9b0205dd16685689a10bf490a853df1eb72c5ace171b99afa8888606cd084d7" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 从容跟随 (`0`)

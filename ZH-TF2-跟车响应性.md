@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="zh" group="CRUISE_GAP" param="LeadAccelResponseTF2" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# TF2 前车加速响应
+# TF2 跟车响应性
 
 **菜单:** 驾驶控制 \> 巡航与车距 \> 车距
 
@@ -9,14 +9,14 @@
 <!-- CARROT:SETTING:BEGIN LeadAccelResponseTF2 -->
 <a id="LeadAccelResponseTF2"></a>
 
-## TF2 前车加速响应
+## TF2 跟车响应性
 
 `LeadAccelResponseTF2`
 
-巡航车距2级的前车加速响应。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。
+巡航车距2级的跟车响应性。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF2 -->
-<!-- CARROT:AUTO:SOURCE facts="d183242907e4dd2610d05c745dac74421f385ce7471967c033ece1e644382986" semantic="b39b005769d9bd52aae807e5789dd50016575a6f8778adbe4551a2eb564c4ae5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ff003f4e34d8c9ab9610544b0202ff32b8d207fc1b11a4a6f5152c25470cb4a1" semantic="6c52a6ff5396848fdd6754ca0d55c19af3cdecb66b6e99ff303fddc761f3010d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 使用通用值 (`-1`)

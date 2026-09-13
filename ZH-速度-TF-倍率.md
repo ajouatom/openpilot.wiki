@@ -13,10 +13,10 @@
 
 `SpeedTFFactor`
 
-100km/h 时的 TF 倍率：10=1.0倍（不变），20=2.0倍。停车时为1.0倍，随车速线性增加。不改变前车加速响应。
+100km/h 时的 TF 倍率：10=1.0倍（不变），20=2.0倍。停车时为1.0倍，随车速线性增加。不改变跟车响应性。
 
 <!-- CARROT:AUTO:BEGIN SpeedTFFactor -->
-<!-- CARROT:AUTO:SOURCE facts="fc3cb692c9c1f8800f1e5643c27f76a1fb7330b31f7f364ee08978ee91e9ad12" semantic="84e34b1b5a1f71494a36b091cec0a6993009fc835fe70f30e264bd5cbe6db98b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="dd84d839e3b840088453389e58804d2a24a18b88adeab0a940148b6f28cb26be" semantic="30e6f810d7c848cee9d2cd1418a796be2fceb37cc490d986d4fc0ca93177a33d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** 1.0× (`10`)
