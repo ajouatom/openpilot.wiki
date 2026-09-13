@@ -13,10 +13,10 @@
 
 `VehicleNaviCanControl`
 
-Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Select when exact stock-navigation CAN camera and bump distances are used for deceleration. Route match means the vNAVI future event matches the currently calculated route and path. 0: Disabled 1: Always use cameras and bumps 2: Always use cameras; use bumps only on the calculated route 3: Use cameras and bumps only on the calculated route Route data older than two seconds is treated as no route. Current camera states confirmed directly by the vehicle are controlled separately by VehicleSpeedCameraControlMode. A directly confirmed PV5 section remains active in modes 1–3. Experimental; use only on a validated vehicle.
+Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Select when exact stock-navigation CAN camera and bump distances are used for deceleration. Route match means the vNAVI future event matches the currently calculated route and path. 0: Disabled 1: Always use cameras and bumps 2: Always use cameras; use bumps only on the calculated route 3: Use cameras and bumps only on the calculated route Route data older than two seconds is treated as no route. Current camera states confirmed directly by the vehicle are controlled separately by VehicleSpeedCameraControlMode. A directly confirmed PV5 section remains active in modes 1–3. Experimental; use only on a validated vehicle. A current camera warning uses only a nearby distance candidate with the same limit; if only a distant same-speed camera exists, it uses the current warning's own virtual distance.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="34d55b10bc62799b2408b3a891bd59695da625794ccb0c77c7dd490ddc6d0609" semantic="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9bba50fe3df7d0ef395d47c025858c425aa52c01ee980edb7997b1da30ca31a7" semantic="9598e2a6ce6b00dcd5e8a0f1feae8f420e87990f1a27edc0aa0a46bbff15d34b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)

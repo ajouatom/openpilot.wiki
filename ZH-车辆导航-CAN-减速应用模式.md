@@ -13,10 +13,10 @@
 
 `VehicleNaviCanControl`
 
-仅在外部导航未连接时应用。外部导航连接期间，即使没有当前引导项目也不使用原车导航。 选择何时使用原车导航 CAN 的摄像头和减速带实际距离进行减速。路径匹配是指 vNAVI 的未来事件与当前计算路线及路径一致。 0：禁用 1：摄像头和减速带始终应用 2：摄像头始终应用，减速带仅在路径匹配时应用 3：摄像头和减速带仅在路径匹配时应用 路径数据超过两秒未更新时按无路径处理。车辆直接确认的当前摄像头状态由 VehicleSpeedCameraControlMode 单独控制。PV5 直接确认的区间测速状态在模式 1～3 中保持有效。此为实验功能，请仅在已验证车辆上使用。
+仅在外部导航未连接时应用。外部导航连接期间，即使没有当前引导项目也不使用原车导航。 选择何时使用原车导航 CAN 的摄像头和减速带实际距离进行减速。路径匹配是指 vNAVI 的未来事件与当前计算路线及路径一致。 0：禁用 1：摄像头和减速带始终应用 2：摄像头始终应用，减速带仅在路径匹配时应用 3：摄像头和减速带仅在路径匹配时应用 路径数据超过两秒未更新时按无路径处理。车辆直接确认的当前摄像头状态由 VehicleSpeedCameraControlMode 单独控制。PV5 直接确认的区间测速状态在模式 1～3 中保持有效。此为实验功能，请仅在已验证车辆上使用。 当前摄像头警告仅关联限速相同且距离较近的候选；若只有同限速的远处摄像头，则使用当前警告自身的虚拟距离。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="46e583aebf59781cf94a226fc84295880cf3ec158ea248e44fde6e2e1af54db0" semantic="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2032c97051e2cd979f72037be8f9796dd2234f9e833e3cb4a71e3ca336f27c70" semantic="9598e2a6ce6b00dcd5e8a0f1feae8f420e87990f1a27edc0aa0a46bbff15d34b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 禁用 (`0`)

@@ -126,6 +126,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 ##### 과속카메라
 
+- [후면단속 통과 후 유지 거리(m)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%9B%84%EB%A9%B4%EB%8B%A8%EC%86%8D-%ED%86%B5%EA%B3%BC-%ED%9B%84-%EC%9C%A0%EC%A7%80-%EA%B1%B0%EB%A6%AC%28m%29) — `AutoNaviRearCameraHoldDistance`
 - [과속카메라감속 완료 시간(6초)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%8B%9C%EA%B0%84%286%EC%B4%88%29) — `AutoNaviSpeedCtrlEnd`
 - [네비게이션감속모드(2)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%EA%B0%90%EC%86%8D%EB%AA%A8%EB%93%9C%282%29) — `AutoNaviSpeedCtrlMode`
 - [차량 내비 CAN 감속 적용 모드](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-CAN-%EA%B0%90%EC%86%8D-%EC%A0%81%EC%9A%A9-%EB%AA%A8%EB%93%9C) — `VehicleNaviCanControl`
@@ -468,6 +469,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### Speed Camera
 
+- [Rear Camera Post-pass Hold Distance (m)](https://github.com/ajouatom/openpilot/wiki/EN-Rear-Camera-Post-pass-Hold-Distance-%28m%29) — `AutoNaviRearCameraHoldDistance`
 - [NaviSpeedEndingPoint(6s)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedEndingPoint%286s%29) — `AutoNaviSpeedCtrlEnd`
 - [NaviSpeedControlMode(2)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedControlMode%282%29) — `AutoNaviSpeedCtrlMode`
 - [Vehicle Navigation CAN Deceleration Mode](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Navigation-CAN-Deceleration-Mode) — `VehicleNaviCanControl`
@@ -810,6 +812,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### 测速摄像头
 
+- [后向摄像头通过后保持距离(m)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%90%8E%E5%90%91%E6%91%84%E5%83%8F%E5%A4%B4%E9%80%9A%E8%BF%87%E5%90%8E%E4%BF%9D%E6%8C%81%E8%B7%9D%E7%A6%BB%28m%29) — `AutoNaviRearCameraHoldDistance`
 - [导航减速结束点 (6秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E7%BB%93%E6%9D%9F%E7%82%B9-%286%E7%A7%92%29) — `AutoNaviSpeedCtrlEnd`
 - [导航减速模式 (2)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%A8%A1%E5%BC%8F-%282%29) — `AutoNaviSpeedCtrlMode`
 - [车辆导航 CAN 减速应用模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E5%AF%BC%E8%88%AA-CAN-%E5%87%8F%E9%80%9F%E5%BA%94%E7%94%A8%E6%A8%A1%E5%BC%8F) — `VehicleNaviCanControl`
