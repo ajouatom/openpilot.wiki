@@ -27,28 +27,21 @@ Uses only external-navigation distances while connected, and stock-navigation di
 <!-- CARROT:AUTO:END AutoNaviCountDownMode -->
 
 <!-- CARROT:MANUAL:BEGIN AutoNaviCountDownMode -->
-<!-- CARROT:REVIEW reviewed-for="94df22ce7fbf3f6e22aa9bbba2c9263c8865e407ae5d4378ef69ce88733ba9f9" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063" reviewed-at="2026-09-13T07:52:39.752117+00:00" -->
+
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-The selected value changes behavior as follows.
+While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
 
-- `0` — not use
-- `1` — turn point + speed
-- `2` — turn point + speed + bump
+0 disables alerts; 1 includes turn points and speed events; 2 also includes bumps. Only external distances are used while connected and stock distances otherwise. Changing the connection state resets the previous countdown. This does not change deceleration timing or strength.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Change one item at a time on the same speed limit and camera type, comparing deceleration start, completion point, and passing speed.
+Check the external-navigation connection together with the displayed event type and remaining distance.
 <!-- CARROT:SECTION:END USAGE -->
-
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### Reference
-
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/speed-deceleration.md)
-<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoNaviCountDownMode -->
 
 <!-- CARROT:SETTING:END AutoNaviCountDownMode -->

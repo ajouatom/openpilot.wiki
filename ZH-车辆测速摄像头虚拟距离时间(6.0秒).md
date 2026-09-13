@@ -27,7 +27,21 @@
 <!-- CARROT:AUTO:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="1d51c0c1d500f3dc5cdd944e62e4cedb28b420258382883f5bb31e5e83d93121" reviewed-at="2026-09-13T07:52:41.730603+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+外部导航连接期间仅使用外部导航，即使没有当前引导项目也不使用原车导航。确认断开连接或接收超时后，按各项设置恢复使用原车导航。
+
+当车辆只提供执法速度而不提供距离时计算虚拟距离。增大数值会延长虚拟距离，减小数值会缩短距离，可能更早或更强地减速。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+同时检查外部导航连接状态以及显示的事件类型和剩余距离。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:SETTING:END VehicleSpeedCameraDistanceTime -->

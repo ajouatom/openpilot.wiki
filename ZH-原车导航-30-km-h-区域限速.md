@@ -26,7 +26,21 @@
 <!-- CARROT:AUTO:END VehicleNaviSchoolZoneControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviSchoolZoneControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="15eb22197321d7512c27030134cd141a289a4cd2499931c4f1406a9fe2630761" reviewed-at="2026-09-13T07:52:41.292784+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+外部导航连接期间仅使用外部导航，即使没有当前引导项目也不使用原车导航。确认断开连接或接收超时后，按各项设置恢复使用原车导航。
+
+开启后，支持车辆在原车导航确认的30 km/h区域限制目标速度；关闭后不使用此区域限制。也可能适用于非学校区域，不支持PV5。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+同时检查外部导航连接状态以及显示的事件类型和剩余距离。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleNaviSchoolZoneControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviSchoolZoneControl -->

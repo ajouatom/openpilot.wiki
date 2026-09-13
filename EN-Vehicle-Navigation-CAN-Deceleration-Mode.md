@@ -28,7 +28,21 @@ Applies only when external navigation is disconnected. While external navigation
 <!-- CARROT:AUTO:END VehicleNaviCanControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" reviewed-at="2026-09-13T07:52:39.936002+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
+
+Without external navigation, 0 disables this control; 1 uses cameras and bumps regardless of route guidance; 2 always uses cameras and requires a route match for bumps; 3 requires a route match for both. Directly confirmed current camera states follow the vehicle-received camera control setting.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check the external-navigation connection together with the displayed event type and remaining distance.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleNaviCanControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCanControl -->

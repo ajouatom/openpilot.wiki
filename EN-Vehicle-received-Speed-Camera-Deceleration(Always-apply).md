@@ -28,7 +28,21 @@ Applies only when external navigation is disconnected. While external navigation
 <!-- CARROT:AUTO:END VehicleSpeedCameraControlMode -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" reviewed-at="2026-09-13T07:52:39.940139+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
+
+0 disables control; 1 applies regardless of accelerator input; 2 retains the peak speed reached with a new accelerator press after deceleration starts until the event ends; 3 releases control while the accelerator is pressed. This mode does not control external-navigation deceleration.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check the external-navigation connection together with the displayed event type and remaining distance.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleSpeedCameraControlMode -->
 
 <!-- CARROT:SETTING:END VehicleSpeedCameraControlMode -->

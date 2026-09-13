@@ -27,7 +27,21 @@ Applies only when external navigation is disconnected. While external navigation
 <!-- CARROT:AUTO:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="1d51c0c1d500f3dc5cdd944e62e4cedb28b420258382883f5bb31e5e83d93121" reviewed-at="2026-09-13T07:52:39.944647+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
+
+Computes a virtual distance when the vehicle supplies an enforcement speed without distance. Increasing the value lengthens that distance; decreasing it shortens the distance and can start deceleration earlier or more strongly.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check the external-navigation connection together with the displayed event type and remaining distance.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:SETTING:END VehicleSpeedCameraDistanceTime -->

@@ -26,7 +26,21 @@ Applies only when external navigation is disconnected. While external navigation
 <!-- CARROT:AUTO:END VehicleNaviSchoolZoneControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviSchoolZoneControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="15eb22197321d7512c27030134cd141a289a4cd2499931c4f1406a9fe2630761" reviewed-at="2026-09-13T07:52:39.874680+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
+
+When enabled, confirmed stock-navigation 30 km/h zones cap the target speed on supported vehicles. Disabling this setting removes this zone cap. It can also apply to non-school zones; PV5 is unsupported.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check the external-navigation connection together with the displayed event type and remaining distance.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleNaviSchoolZoneControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviSchoolZoneControl -->

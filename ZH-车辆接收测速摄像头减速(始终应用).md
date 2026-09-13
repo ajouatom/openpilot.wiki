@@ -28,7 +28,21 @@
 <!-- CARROT:AUTO:END VehicleSpeedCameraControlMode -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" reviewed-at="2026-09-13T07:52:41.725083+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+外部导航连接期间仅使用外部导航，即使没有当前引导项目也不使用原车导航。确认断开连接或接收超时后，按各项设置恢复使用原车导航。
+
+0禁用；1不受加速踏板影响；2在减速开始后重新踩下加速踏板时，将达到的最高速度作为下限保持至事件结束；3踩下加速踏板期间解除。此模式不控制外部导航减速。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+同时检查外部导航连接状态以及显示的事件类型和剩余距离。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleSpeedCameraControlMode -->
 
 <!-- CARROT:SETTING:END VehicleSpeedCameraControlMode -->

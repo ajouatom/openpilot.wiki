@@ -27,7 +27,21 @@
 <!-- CARROT:AUTO:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="1d51c0c1d500f3dc5cdd944e62e4cedb28b420258382883f5bb31e5e83d93121" reviewed-at="2026-09-13T07:52:40.915521+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+외부 내비가 연결되어 있으면 외부 내비만 사용하며, 현재 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 연결 종료 또는 수신 시간 초과가 확인되면 순정 내비를 각 설정에 따라 다시 사용합니다.
+
+차량이 단속속도만 보내고 거리를 보내지 않을 때 가상거리를 계산합니다. 값을 높이면 가상거리가 길어지고, 낮추면 짧아져 더 일찍 또는 강하게 감속할 수 있습니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+외부 내비 연결 상태와 화면의 이벤트 종류·남은 거리를 함께 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:SETTING:END VehicleSpeedCameraDistanceTime -->

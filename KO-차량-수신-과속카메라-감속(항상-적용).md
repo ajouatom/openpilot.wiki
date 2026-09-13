@@ -28,7 +28,21 @@
 <!-- CARROT:AUTO:END VehicleSpeedCameraControlMode -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" reviewed-at="2026-09-13T07:52:40.930069+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+외부 내비가 연결되어 있으면 외부 내비만 사용하며, 현재 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 연결 종료 또는 수신 시간 초과가 확인되면 순정 내비를 각 설정에 따라 다시 사용합니다.
+
+0은 사용 안 함, 1은 가속페달과 관계없이 적용, 2는 감속 시작 후 새 가속페달 입력으로 도달한 최고속도를 이벤트 종료까지 하한으로 유지, 3은 가속페달을 밟는 동안 해제합니다. 외부 내비 감속에는 이 모드를 적용하지 않습니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+외부 내비 연결 상태와 화면의 이벤트 종류·남은 거리를 함께 확인합니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleSpeedCameraControlMode -->
 
 <!-- CARROT:SETTING:END VehicleSpeedCameraControlMode -->

@@ -28,7 +28,21 @@ While external navigation is connected, release uses only its remaining distance
 <!-- CARROT:AUTO:END AutoNaviSpeedBumpEndDistance -->
 
 <!-- CARROT:MANUAL:BEGIN AutoNaviSpeedBumpEndDistance -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="1d2c29dce19e2a3851161d46ce76db89eb7be23e3f9b3b3c1be663a3e2b402c9" reviewed-at="2026-09-13T07:52:39.852612+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
+
+Increasing a positive value releases the bump cap with more distance remaining; decreasing it releases closer to the bump. Zero keeps the cap until no distance remains. While external navigation is connected, only its distance determines release. Release does not mean the original cruise speed is reached immediately.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Check the external-navigation connection together with the displayed event type and remaining distance.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END AutoNaviSpeedBumpEndDistance -->
 
 <!-- CARROT:SETTING:END AutoNaviSpeedBumpEndDistance -->

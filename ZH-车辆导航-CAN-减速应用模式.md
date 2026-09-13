@@ -28,7 +28,21 @@
 <!-- CARROT:AUTO:END VehicleNaviCanControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" reviewed-at="2026-09-13T07:52:41.721568+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+外部导航连接期间仅使用外部导航，即使没有当前引导项目也不使用原车导航。确认断开连接或接收超时后，按各项设置恢复使用原车导航。
+
+未连接外部导航时，0禁用；1不论路线引导状态均使用摄像头和减速带；2始终使用摄像头，仅在路线匹配时使用减速带；3两者均要求路线匹配。车辆直接确认的当前摄像头状态遵循车辆接收摄像头减速设置。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+同时检查外部导航连接状态以及显示的事件类型和剩余距离。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END VehicleNaviCanControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCanControl -->
