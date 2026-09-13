@@ -1,0 +1,46 @@
+<!-- CARROT:GENERATED schema="1" locale="ko" group="CRUISE_GAP" param="LeadAccelResponse" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# 앞차 가속 반응 · 공통
+
+**메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
+
+---
+
+<!-- CARROT:SETTING:BEGIN LeadAccelResponse -->
+<a id="LeadAccelResponse"></a>
+
+## 앞차 가속 반응 · 공통
+
+`LeadAccelResponse`
+
+단계별 반응이 공통값 사용일 때 적용합니다. 낮을수록 여유 있게, 높을수록 빠르게 따라갑니다. 0은 가속 강화 없음, 5는 최대 반응입니다. 속도별 TF는 모든 반응 단계에 적용됩니다.
+
+<!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
+<!-- CARROT:AUTO:SOURCE facts="96b054589545f6ce8200fa5109191777170a0d18eff498f13d8b7025fa0b28da" semantic="711d17dafef9920d8818a4365b6e57933deed2ac1e3f3635143e536ee4e8787e" review="current" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **종류:** 선택
+- **기본값:** 0 여유로운 추종 (`0`)
+- **범위:** 0 여유로운 추종 (`0`) ~ 5 최대 추종(시험) (`5`)
+- **변경 단위:** `1`
+- **선택지:** `0` 0 여유로운 추종, `1` 1 가장 완만함, `2` 2 완만한 추종, `3` 3 균형 추종, `4` 4 급한 추종, `5` 5 최대 추종(시험)
+- **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END LeadAccelResponse -->
+
+<!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
+<!-- CARROT:REVIEW reviewed-for="711d17dafef9920d8818a4365b6e57933deed2ac1e3f3635143e536ee4e8787e" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+공통값 사용으로 설정한 크루즈갭 단계에 적용합니다. 낮추면 더 여유 있게 간격을 회복하고 높이면 더 빠르게 따라갑니다. 가속 강화와 추가 간격 회복을 함께 조절합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+모든 반응 단계는 속도 배율과 주행 모드 보정이 적용된 TF를 기준으로 합니다. 4~5가 속도별 TF를 건너뛰던 특례는 제거됐습니다. 필요한 제동과 기존 가속 제한은 유지됩니다.
+<!-- CARROT:SECTION:END REFERENCE -->
+
+<!-- CARROT:MANUAL:END LeadAccelResponse -->
+
+<!-- CARROT:SETTING:END LeadAccelResponse -->

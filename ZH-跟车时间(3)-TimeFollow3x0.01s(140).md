@@ -13,10 +13,10 @@
 
 `TFollowGap3`
 
-跟车距离 3 级
+巡航车距3级的基本跟车时间。50=0.50秒。应用速度TF倍率及驾驶、减速修正。
 
 <!-- CARROT:AUTO:BEGIN TFollowGap3 -->
-<!-- CARROT:AUTO:SOURCE facts="356713c8e75d662ee7b9ec206647a23d9bae0b52afc069095a88435eae53140c" semantic="f8a5f3136912194cd756bb25c90a4e5601749c02b679a47f002f20402de8601c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1c07e3d0a58071a198296f0d1e5db5885acc83a13a12bb4324e592c9871afbe1" semantic="9716f07b3b27c698d4848f5f0616674737d977a27f883067bb593444a3008774" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `140`
@@ -27,7 +27,19 @@
 <!-- CARROT:AUTO:END TFollowGap3 -->
 
 <!-- CARROT:MANUAL:BEGIN TFollowGap3 -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9716f07b3b27c698d4848f5f0616674737d977a27f883067bb593444a3008774" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+巡航车距3级的基本跟车时间。增大则基本车距变长，减小则变短。应用速度TF倍率及驾驶、减速修正。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+保存值50表示0.50秒。不同车距级别可设置相同基本TF和不同前车响应。路径上的横条及米数表示动态修正后的跟车目标距离。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END TFollowGap3 -->
 
 <!-- CARROT:SETTING:END TFollowGap3 -->

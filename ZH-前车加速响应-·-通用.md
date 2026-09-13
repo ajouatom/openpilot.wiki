@@ -1,0 +1,46 @@
+<!-- CARROT:GENERATED schema="1" locale="zh" group="CRUISE_GAP" param="LeadAccelResponse" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# 前车加速响应 · 通用
+
+**菜单:** 驾驶控制 \> 巡航与车距 \> 车距
+
+---
+
+<!-- CARROT:SETTING:BEGIN LeadAccelResponse -->
+<a id="LeadAccelResponse"></a>
+
+## 前车加速响应 · 通用
+
+`LeadAccelResponse`
+
+车距级别选择使用通用值时应用。级别越低越从容，越高响应越快。0关闭加速增强，5为最大响应。所有响应级别均应用速度TF。
+
+<!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
+<!-- CARROT:AUTO:SOURCE facts="cd1f530862426cd3adcba1c40923b800e61ee9a19e09fa8a9977c5f1872cf46d" semantic="711d17dafef9920d8818a4365b6e57933deed2ac1e3f3635143e536ee4e8787e" review="current" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **类型:** 选择
+- **默认值:** 0 从容跟随 (`0`)
+- **范围:** 0 从容跟随 (`0`) ~ 5 最大跟随（测试） (`5`)
+- **步长:** `1`
+- **选项:** `0` 0 从容跟随, `1` 1 最柔和, `2` 2 平缓跟随, `3` 3 均衡跟随, `4` 4 快速跟随, `5` 5 最大跟随（测试）
+- **菜单:** 驾驶控制 \> 巡航与车距 \> 车距
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END LeadAccelResponse -->
+
+<!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
+<!-- CARROT:REVIEW reviewed-for="711d17dafef9920d8818a4365b6e57933deed2ac1e3f3635143e536ee4e8787e" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+应用于选择使用通用值的巡航车距级别。级别越低恢复越从容，越高跟随越快，同时调整加速增强和额外车距恢复。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+所有响应级别均基于速度倍率和驾驶模式修正后的TF。已移除4～5级跳过速度TF的特例。保留必要制动及现有加速限制。
+<!-- CARROT:SECTION:END REFERENCE -->
+
+<!-- CARROT:MANUAL:END LeadAccelResponse -->
+
+<!-- CARROT:SETTING:END LeadAccelResponse -->

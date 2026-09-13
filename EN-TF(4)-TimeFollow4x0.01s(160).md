@@ -13,10 +13,10 @@
 
 `TFollowGap4`
 
-Following Distance Level 4
+Base following time at cruise gap 4. 50=0.50 seconds. Speed TF and driving/deceleration adjustments apply.
 
 <!-- CARROT:AUTO:BEGIN TFollowGap4 -->
-<!-- CARROT:AUTO:SOURCE facts="aec2c2bd2ab5e4023e5e3569246ea69e707658e3ce9ee5888d36955e86a8d7b6" semantic="35519398ab8b6b0b3fa9ec06180c74873aa6ab9444cec4a9cba11b05e3251e2c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7a37a8d8c9d7f38b8948f2c98b6c13271f6ff8ddb877b5c52fcb2313494eda9e" semantic="a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `160`
@@ -27,27 +27,19 @@ Following Distance Level 4
 <!-- CARROT:AUTO:END TFollowGap4 -->
 
 <!-- CARROT:MANUAL:BEGIN TFollowGap4 -->
-<!-- CARROT:REVIEW reviewed-for="35519398ab8b6b0b3fa9ec06180c74873aa6ab9444cec4a9cba11b05e3251e2c" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Following Distance Level 4.
-
-- **Higher:** Increases the time gap for this following level.
-- **Lower:** Decreases the time gap.
+Base following time for cruise gap 4. Higher values increase the base gap; lower values reduce it. Speed TF and driving/deceleration adjustments apply.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
-<!-- CARROT:SECTION:BEGIN USAGE -->
-### Usage
-
-At the same speed and lead-vehicle condition, compare the displayed gap level with the maintained following interval.
-<!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
+Stored value 50 means 0.50 s. Gaps may share the same base TF with different lead responses. The path marker and metre label show the dynamically adjusted following target.
 <!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END TFollowGap4 -->
 
 <!-- CARROT:SETTING:END TFollowGap4 -->

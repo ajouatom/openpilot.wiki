@@ -13,10 +13,10 @@
 
 `TFollowGap4`
 
-차간거리 4단계 차간 시간거리
+크루즈갭 4단계의 기본 차간시간입니다. 50=0.50초. 속도별 TF 배율과 주행·감속 보정이 적용됩니다.
 
 <!-- CARROT:AUTO:BEGIN TFollowGap4 -->
-<!-- CARROT:AUTO:SOURCE facts="2761bb583c3cee0b67f20321fd02ba39178452d3d7e71f07d150f447d04da12d" semantic="35519398ab8b6b0b3fa9ec06180c74873aa6ab9444cec4a9cba11b05e3251e2c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="af2cc59094403b55f0399183066f91e938787d2eeee5ca6d3902e21c4cf3a7a3" semantic="a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `160`
@@ -27,27 +27,19 @@
 <!-- CARROT:AUTO:END TFollowGap4 -->
 
 <!-- CARROT:MANUAL:BEGIN TFollowGap4 -->
-<!-- CARROT:REVIEW reviewed-for="35519398ab8b6b0b3fa9ec06180c74873aa6ab9444cec4a9cba11b05e3251e2c" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-차간거리 4단계 차간 시간거리.
-
-- **값을 높이면:** 해당 차간 단계의 시간 간격이 길어집니다.
-- **값을 낮추면:** 시간 간격이 짧아집니다.
+크루즈갭 4단계에서 사용하는 기본 차간시간입니다. 높이면 기본 간격이 길어지고 낮추면 짧아집니다. 속도별 TF 배율과 주행·감속 보정이 적용됩니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
-<!-- CARROT:SECTION:BEGIN USAGE -->
-### 사용
-
-같은 속도와 선행차 조건에서 표시된 차간 단계와 실제 유지 간격을 비교합니다.
-<!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-[관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
+저장값 50은 0.50초입니다. 기본 TF가 같아도 단계별 앞차 가속 반응을 다르게 설정할 수 있습니다. 주행 경로의 바와 m 숫자는 동적 보정이 반영된 추종 목표거리입니다.
 <!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END TFollowGap4 -->
 
 <!-- CARROT:SETTING:END TFollowGap4 -->

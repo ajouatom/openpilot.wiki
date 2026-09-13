@@ -200,8 +200,12 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [TF(2): 차량간격시간2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/KO-TF%282%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%842x0.01s%28120%29) — `TFollowGap2`
 - [TF(3): 차량간격시간3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/KO-TF%283%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%843x0.01s%28140%29) — `TFollowGap3`
 - [TF(4): 차량간격시간4x0.01s(160)](https://github.com/ajouatom/openpilot/wiki/KO-TF%284%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%844x0.01s%28160%29) — `TFollowGap4`
-- [앞차 가속반응(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D%EB%B0%98%EC%9D%91%280%29) — `LeadAccelResponse`
-- [속도별 차간거리 설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%86%8D%EB%8F%84%EB%B3%84-%EC%B0%A8%EA%B0%84%EA%B1%B0%EB%A6%AC-%EC%84%A4%EC%A0%95%280%29) — `EnableSpeedTF`
+- [앞차 가속 반응 · 공통](https://github.com/ajouatom/openpilot/wiki/KO-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D-%EB%B0%98%EC%9D%91-%C2%B7-%EA%B3%B5%ED%86%B5) — `LeadAccelResponse`
+- [TF1 앞차 가속 반응](https://github.com/ajouatom/openpilot/wiki/KO-TF1-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D-%EB%B0%98%EC%9D%91) — `LeadAccelResponseTF1`
+- [TF2 앞차 가속 반응](https://github.com/ajouatom/openpilot/wiki/KO-TF2-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D-%EB%B0%98%EC%9D%91) — `LeadAccelResponseTF2`
+- [TF3 앞차 가속 반응](https://github.com/ajouatom/openpilot/wiki/KO-TF3-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D-%EB%B0%98%EC%9D%91) — `LeadAccelResponseTF3`
+- [TF4 앞차 가속 반응](https://github.com/ajouatom/openpilot/wiki/KO-TF4-%EC%95%9E%EC%B0%A8-%EA%B0%80%EC%86%8D-%EB%B0%98%EC%9D%91) — `LeadAccelResponseTF4`
+- [속도별 TF 배율](https://github.com/ajouatom/openpilot/wiki/KO-%EC%86%8D%EB%8F%84%EB%B3%84-TF-%EB%B0%B0%EC%9C%A8) — `SpeedTFFactor`
 - [차선변경 반응(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EB%B0%98%EC%9D%91%28100-%29) — `DynamicTFollowLC`
 - [감속 시 차간 여유(0%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%8B%9C-%EC%B0%A8%EA%B0%84-%EC%97%AC%EC%9C%A0%280-%29) — `TFollowDecelBoost`
 
@@ -538,8 +542,12 @@ Per-setting pages generated from the current settings catalog.
 - [TF(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/EN-TF%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
 - [TF(3): TimeFollow3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/EN-TF%283%29-TimeFollow3x0.01s%28140%29) — `TFollowGap3`
 - [TF(4): TimeFollow4x0.01s(160)](https://github.com/ajouatom/openpilot/wiki/EN-TF%284%29-TimeFollow4x0.01s%28160%29) — `TFollowGap4`
-- [Lead Acceleration Response (0)](https://github.com/ajouatom/openpilot/wiki/EN-Lead-Acceleration-Response-%280%29) — `LeadAccelResponse`
-- [EnableSpeedTF(0)](https://github.com/ajouatom/openpilot/wiki/EN-EnableSpeedTF%280%29) — `EnableSpeedTF`
+- [Lead acceleration response · common](https://github.com/ajouatom/openpilot/wiki/EN-Lead-acceleration-response-%C2%B7-common) — `LeadAccelResponse`
+- [TF1 lead acceleration response](https://github.com/ajouatom/openpilot/wiki/EN-TF1-lead-acceleration-response) — `LeadAccelResponseTF1`
+- [TF2 lead acceleration response](https://github.com/ajouatom/openpilot/wiki/EN-TF2-lead-acceleration-response) — `LeadAccelResponseTF2`
+- [TF3 lead acceleration response](https://github.com/ajouatom/openpilot/wiki/EN-TF3-lead-acceleration-response) — `LeadAccelResponseTF3`
+- [TF4 lead acceleration response](https://github.com/ajouatom/openpilot/wiki/EN-TF4-lead-acceleration-response) — `LeadAccelResponseTF4`
+- [Speed TF multiplier](https://github.com/ajouatom/openpilot/wiki/EN-Speed-TF-multiplier) — `SpeedTFFactor`
 - [Lane Change Response (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Change-Response-%28100-%29) — `DynamicTFollowLC`
 - [Deceleration Gap Margin (0%)](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Gap-Margin-%280-%29) — `TFollowDecelBoost`
 
@@ -876,8 +884,12 @@ Per-setting pages generated from the current settings catalog.
 - [跟车时间(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
 - [跟车时间(3): TimeFollow3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%283%29-TimeFollow3x0.01s%28140%29) — `TFollowGap3`
 - [跟车时间(4): TimeFollow4x0.01s(160)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%284%29-TimeFollow4x0.01s%28160%29) — `TFollowGap4`
-- [前车加速响应 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94-%280%29) — `LeadAccelResponse`
-- [开启基于速度的跟车时间 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E5%9F%BA%E4%BA%8E%E9%80%9F%E5%BA%A6%E7%9A%84%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4-%280%29) — `EnableSpeedTF`
+- [前车加速响应 · 通用](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94-%C2%B7-%E9%80%9A%E7%94%A8) — `LeadAccelResponse`
+- [TF1 前车加速响应](https://github.com/ajouatom/openpilot/wiki/ZH-TF1-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94) — `LeadAccelResponseTF1`
+- [TF2 前车加速响应](https://github.com/ajouatom/openpilot/wiki/ZH-TF2-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94) — `LeadAccelResponseTF2`
+- [TF3 前车加速响应](https://github.com/ajouatom/openpilot/wiki/ZH-TF3-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94) — `LeadAccelResponseTF3`
+- [TF4 前车加速响应](https://github.com/ajouatom/openpilot/wiki/ZH-TF4-%E5%89%8D%E8%BD%A6%E5%8A%A0%E9%80%9F%E5%93%8D%E5%BA%94) — `LeadAccelResponseTF4`
+- [速度 TF 倍率](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%80%9F%E5%BA%A6-TF-%E5%80%8D%E7%8E%87) — `SpeedTFFactor`
 - [变道响应 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%93%8D%E5%BA%94-%28100-%29) — `DynamicTFollowLC`
 - [减速时车距余量 (0%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E6%97%B6%E8%BD%A6%E8%B7%9D%E4%BD%99%E9%87%8F-%280-%29) — `TFollowDecelBoost`
 

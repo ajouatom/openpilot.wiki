@@ -1,0 +1,46 @@
+<!-- CARROT:GENERATED schema="1" locale="en" group="CRUISE_GAP" param="LeadAccelResponseTF3" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# TF3 lead acceleration response
+
+**Menu:** Driving \> Cruise & Gap \> Follow Gap
+
+---
+
+<!-- CARROT:SETTING:BEGIN LeadAccelResponseTF3 -->
+<a id="LeadAccelResponseTF3"></a>
+
+## TF3 lead acceleration response
+
+`LeadAccelResponseTF3`
+
+Lead acceleration response at cruise gap 3. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses.
+
+<!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
+<!-- CARROT:AUTO:SOURCE facts="5a79505cb8d601d9c9de5e04f1b90f6b3e0f648e3bd3d1b2253e3748b4b10f2b" semantic="3097881019dcb7461c0d22bb2353a809484c5989c72b73cfd604291c953abb3f" review="current" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **Type:** Select
+- **Default:** Use common (`-1`)
+- **Range:** Use common (`-1`) ~ 5 Maximum follow (test) (`5`)
+- **Step:** `1`
+- **Options:** `-1` Use common, `0` 0 Relaxed recovery, `1` 1 Most gradual, `2` 2 Gentle follow, `3` 3 Balanced follow, `4` 4 Urgent follow, `5` 5 Maximum follow (test)
+- **Menu:** Driving \> Cruise & Gap \> Follow Gap
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END LeadAccelResponseTF3 -->
+
+<!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF3 -->
+<!-- CARROT:REVIEW reviewed-for="3097881019dcb7461c0d22bb2353a809484c5989c72b73cfd604291c953abb3f" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Cruise gap 3 uses either the common response or its selected override. Higher levels follow faster; lower levels recover the gap more gradually.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+Two gaps may use the same base TF with different responses. The selected response controls acceleration boost and extra-headroom recovery while retaining speed TF.
+<!-- CARROT:SECTION:END REFERENCE -->
+
+<!-- CARROT:MANUAL:END LeadAccelResponseTF3 -->
+
+<!-- CARROT:SETTING:END LeadAccelResponseTF3 -->
