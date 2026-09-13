@@ -197,6 +197,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 ##### 차간거리
 
+- [갭 단계 수](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%AD-%EB%8B%A8%EA%B3%84-%EC%88%98) — `CruiseGapLevels`
 - [TF(1): 차량간격시간1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/KO-TF%281%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%841x0.01s%28110%29) — `TFollowGap1`
 - [TF(2): 차량간격시간2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/KO-TF%282%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%842x0.01s%28120%29) — `TFollowGap2`
 - [TF(3): 차량간격시간3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/KO-TF%283%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%843x0.01s%28140%29) — `TFollowGap3`
@@ -540,6 +541,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### Follow Gap
 
+- [Gap cycle levels](https://github.com/ajouatom/openpilot/wiki/EN-Gap-cycle-levels) — `CruiseGapLevels`
 - [TF(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/EN-TF%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
 - [TF(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/EN-TF%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
 - [TF(3): TimeFollow3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/EN-TF%283%29-TimeFollow3x0.01s%28140%29) — `TFollowGap3`
@@ -883,6 +885,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### 车距
 
+- [车距循环级数](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%B7%9D%E5%BE%AA%E7%8E%AF%E7%BA%A7%E6%95%B0) — `CruiseGapLevels`
 - [跟车时间(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
 - [跟车时间(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
 - [跟车时间(3): TimeFollow3x0.01s(140)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%283%29-TimeFollow3x0.01s%28140%29) — `TFollowGap3`

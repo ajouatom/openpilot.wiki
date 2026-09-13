@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b8efb69e1cf4882fd9c789868b36736a5b4941b5",
-  "contentHash": "a4f5c90dc7f4ea653b927d4303f149510c349e86f2ca13baaa353ce15783a8cb",
-  "generatedAt": "2026-09-13T11:37:15Z",
+  "catalogCommit": "8a679162c9440d09a6098cb6897c56f87a7a2594",
+  "contentHash": "99cacebaac74a9b7bdd99492011fe08b38225d17fcab6c2429b336d6baa8a507",
+  "generatedAt": "2026-09-13T11:47:52Z",
   "locales": [
     "ko",
     "en",
@@ -323,6 +323,10 @@
     "EN-Following-responsiveness-·-common.md": {
       "bytes": 2639,
       "hash": "110112870617ec5df51c4874653c7211094e1133b9796d5f54cced3eee0e8bc0"
+    },
+    "EN-Gap-cycle-levels.md": {
+      "bytes": 1510,
+      "hash": "8a331e704f3233bbe8f3903a0ad12543ba8009ac0065ebbc300f789e254df6db"
     },
     "EN-HYUNDAI-CAMERA-SCC(0).md": {
       "bytes": 2327,
@@ -1020,6 +1024,10 @@
       "bytes": 2519,
       "hash": "ab6b7d3b70e4f707c5a904af586c8adefd4705a1303f30d74e120323b5932833"
     },
+    "KO-갭-단계-수.md": {
+      "bytes": 1646,
+      "hash": "d2a6590effae0b74a0db3185395c77077106607817a92a83043a82d98fa2b3c9"
+    },
     "KO-경로AR표시(0).md": {
       "bytes": 1660,
       "hash": "9d12e8bd4bca668865ac0f9aaba6472314ab06a141c99b1f77d61d58b4f9b00a"
@@ -1481,8 +1489,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 89066,
-      "hash": "378ef5a02160b41915b78eac08e56cc51cbdeb9016222ae2b5224cea7918cf95"
+      "bytes": 89447,
+      "hash": "6d96fb463da861809a7a56a98d7c93ec08f08cbde7b743e991e60a799cc7a18d"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -2108,6 +2116,10 @@
       "bytes": 1826,
       "hash": "382bc8a91975a721cac9e787468c1c00e2d829247d762fa65e3dc0ef369f8e98"
     },
+    "ZH-车距循环级数.md": {
+      "bytes": 1488,
+      "hash": "a425135eed9f904a6ea17a2e97c4819cba6dbd2061fe20e3ee3f3f34325dcb26"
+    },
     "ZH-车辆导航-CAN-减速应用模式.md": {
       "bytes": 3341,
       "hash": "1a7e6dd82b1232a3909d22172da3219133505f4294c8f72aadc128ad8147c629"
@@ -2223,7 +2235,7 @@
   },
   "review": {
     "current": 21,
-    "needs_review": 163
+    "needs_review": 164
   },
   "schemaVersion": 1,
   "settings": {
@@ -3776,6 +3788,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "246d47bc61ed89bbb5fb72086ee161e3d96147de49d94b9b9459f285b9fc06e3"
+    },
+    "CruiseGapLevels": {
+      "group": "CRUISE_GAP",
+      "locales": {
+        "en": {
+          "anchor": "CruiseGapLevels",
+          "factsHash": "8daf555000a4d7b91210a5b9d68d49e566284425268a6781abb67cee207191e1",
+          "page": "EN-Gap-cycle-levels.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CruiseGapLevels",
+          "factsHash": "ec95a06a2876249ef9f6006289e394301c62327be6fd5281f9a0d33f6730a19c",
+          "page": "KO-갭-단계-수.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CruiseGapLevels",
+          "factsHash": "a8c16dc035fad0be10a440ce42a8816c9891912c5ba3e21e3846c11759a6b91a",
+          "page": "ZH-车距循环级数.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "b2352234554b23274725679682321503fb6a7f50b5ffcb7350199583f4fbdd71"
     },
     "CruiseMaxVals0": {
       "group": "CRUISE_ACCEL_TABLE",
