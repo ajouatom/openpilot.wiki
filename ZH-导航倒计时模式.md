@@ -16,7 +16,7 @@
 外部导航连接期间仅使用外部导航距离，否则使用原车导航距离。连接状态变化时重置之前的倒计时。 0: 不使用, 1: 转向点 + 速度, 2: 转向点 + 速度 + 减速带
 
 <!-- CARROT:AUTO:BEGIN AutoNaviCountDownMode -->
-<!-- CARROT:AUTO:SOURCE facts="f247027461b6ac07dc493f1eb4076a6b10da9611f5b9193ea7430e0ed3e2e099" semantic="164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f247027461b6ac07dc493f1eb4076a6b10da9611f5b9193ea7430e0ed3e2e099" semantic="164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `2`

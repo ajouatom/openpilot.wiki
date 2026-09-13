@@ -16,7 +16,7 @@
 Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Select how speed-camera enforcement speeds received over vehicle CAN are used for automatic deceleration. This does not affect speed-camera information received from Carrot Navi. 0: Disabled 1: Always apply regardless of accelerator input 2: Once vehicle-received camera deceleration has begun, a new accelerator press overrides the current event and keeps the highest speed reached during the override as its lower bound 3: Suspend vehicle-received speed-camera deceleration while the accelerator is pressed
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="6bcef37803b40449cc851dd17b00cf6cd33e0fc3c45cdc306c5a429c9d49e98c" semantic="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6bcef37803b40449cc851dd17b00cf6cd33e0fc3c45cdc306c5a429c9d49e98c" semantic="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Always apply (`1`)

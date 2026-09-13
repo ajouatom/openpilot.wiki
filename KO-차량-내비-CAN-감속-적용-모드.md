@@ -16,7 +16,7 @@
 외부 내비가 연결되지 않았을 때만 적용합니다. 외부 내비 연결 중에는 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 차량 순정 내비 CAN의 카메라·방지턱 실제 거리를 자동 감속에 사용하는 범위를 선택합니다. 경로 일치는 vNAVI의 현재 계산 경로와 미래 이벤트 경로가 같다는 뜻입니다. 0: 사용 안 함 1: 카메라·방지턱 항상 적용 2: 카메라는 항상, 방지턱은 경로 일치 시 적용 3: 카메라·방지턱 모두 경로 일치 시 적용 경로 정보가 2초 넘게 갱신되지 않으면 경로 없음으로 처리합니다. 차량이 현재 카메라 상태를 직접 확인한 감속은 VehicleSpeedCameraControlMode가 별도로 제어합니다. PV5의 직접 확인된 구간단속 상태는 1~3에서 유지됩니다. 실험 기능이므로 검증된 차량에서만 사용하세요.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="dd4ce36025addacb0a0a7c60abbd7e62d4d10f1ca85455a9545ed1f37b1a2c04" semantic="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="dd4ce36025addacb0a0a7c60abbd7e62d4d10f1ca85455a9545ed1f37b1a2c04" semantic="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 사용 안 함 (`0`)
