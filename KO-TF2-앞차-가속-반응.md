@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF2`
 
-크루즈갭 2단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다.
+크루즈갭 2단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF2 -->
-<!-- CARROT:AUTO:SOURCE facts="cf020020e2ddf13794ea4b01f1c311f9f2c4df0e13936386c159dbe86bd8c6b4" semantic="c3e0b0c318474b3ec42a829a8cfd64eb57a9db210cce59aaf29ccc03447b6300" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ca759c7ebd2700df0526a59f333e9c63fc5d5cf7e3668f455cb607b3f3f81b76" semantic="b39b005769d9bd52aae807e5789dd50016575a6f8778adbe4551a2eb564c4ae5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-Used when a gap response is set to Use common. Lower levels follow more gradually; higher levels respond faster. 0 disables acceleration boost; 5 is maximum response. Speed TF applies at every response level.
+Used when a gap response is set to Use common. Lower levels follow more gradually; higher levels respond faster. 0 disables acceleration boost; 5 is maximum response. Speed TF applies at every response level. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="e2b69cdf8f20ee5439281fcb4ae808a83906548429caf6a7d424114447b36d6f" semantic="711d17dafef9920d8818a4365b6e57933deed2ac1e3f3635143e536ee4e8787e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ab244096d11d504db55e4f0147fb25f3d3c21e5a4e11f9e59d1b023397d1d527" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Relaxed recovery (`0`)

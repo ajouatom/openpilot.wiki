@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF4`
 
-크루즈갭 4단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다.
+크루즈갭 4단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF4 -->
-<!-- CARROT:AUTO:SOURCE facts="13702dfb6ddbbeb136f56a932318bd0b3393f328f53b6a970abdfcc98e7f45ec" semantic="7cbbe815886a5af759f0b6bf9fb8e964e333b4a3bdfd99e6d428c95bfb842917" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9070e06a3e4ad320abc9db7622b9ee0511351cf3f3d9a78a9249c1d2ce247123" semantic="0aea64c2038dff978c4d6ebe4f74c010869ca86c2de3a3b804c468e65419813e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF3`
 
-크루즈갭 3단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다.
+크루즈갭 3단계의 앞차 가속 반응입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="7f423c7b02d4213c6c55012ba9894d7c471463383f10b969ee7443b90acdf485" semantic="3097881019dcb7461c0d22bb2353a809484c5989c72b73cfd604291c953abb3f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0ec9c9eea7dba1af79dc081c91ac2fd3e6e314209b2d81ca5dc385f70b341afe" semantic="58fda779938e4db4750b51dce04c18468bc451f2f6456b4519c007405dbf5848" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

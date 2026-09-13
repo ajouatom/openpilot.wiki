@@ -13,10 +13,10 @@
 
 `MyDrivingMode`
 
-1: Eco - Smooths acceleration and keeps a little more space from the lead vehicle. 2: Safe - Reduces the baseline acceleration ceiling and applies a following-gap allowance. 3: Normal - Balanced response for everyday driving. 4: High - Prioritizes faster response and stronger acceleration. Automatic stopping for traffic lights is disabled. In Safe mode, levels 4–5 retain existing launch response and boost entry. Only when ego out-accelerates the lead while catching the target gap does the future positive-acceleration ceiling taper. Renewed lead acceleration or sufficient opening gap removes the extra restriction. No new gap allowance is added; existing Safe acceleration limits, TF processing and braking limits remain active.
+1: Eco - Maximum acceleration ×0.9, time gap ×1.1, lead response capped at 2. 2: Safe - Maximum acceleration ×0.8, time gap ×1.2, lead response capped at 3, with more allowance for earlier gentle braking. 3: Normal - Baseline acceleration and gap with the selected lead response. 4: High - Maximum acceleration ×1.2 with the selected response; traffic-light stopping is disabled. There is no separate mode-specific jerk adjustment. Mode gap allowance releases gradually. Lower response choices and 0 are never raised.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="139f4b672f1c56f186edd122937e1278e8d3fbc04bc41c37d04f862df787cf62" semantic="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fd438837b148dae2dca5e1e15e920b3fdce5cec978263ec66aa47357cea83bb3" semantic="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `3`

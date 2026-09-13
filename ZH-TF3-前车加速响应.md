@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF3`
 
-巡航车距3级的前车加速响应。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。
+巡航车距3级的前车加速响应。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="661fbcbc8dd826b3b25ce42c5cf824856e06316a1e3ea2f008f2350c4e6a831f" semantic="3097881019dcb7461c0d22bb2353a809484c5989c72b73cfd604291c953abb3f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="00c227efaa5486146823044b6c10c713560947c03a8dd737299d188b25d1a185" semantic="58fda779938e4db4750b51dce04c18468bc451f2f6456b4519c007405dbf5848" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 使用通用值 (`-1`)

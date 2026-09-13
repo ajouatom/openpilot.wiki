@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF4`
 
-Lead acceleration response at cruise gap 4. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses.
+Lead acceleration response at cruise gap 4. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF4 -->
-<!-- CARROT:AUTO:SOURCE facts="7b41eedd85bfa79b42052821e31ab0f6bad7fca74b76512ee5fd98b3c8715511" semantic="7cbbe815886a5af759f0b6bf9fb8e964e333b4a3bdfd99e6d428c95bfb842917" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="06687cc4162069bee155bba9917e992d8867ebec8bcc8d9bdfb50c3ced20943c" semantic="0aea64c2038dff978c4d6ebe4f74c010869ca86c2de3a3b804c468e65419813e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Use common (`-1`)
