@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "fdf36241780391fd96dd25cb28ec80c96959499a",
-  "contentHash": "a6fc89cc5c0bf00a20a1f18086c0367df03a48b457645a40ab1b07656abe0659",
-  "generatedAt": "2026-09-11T23:23:46Z",
+  "catalogCommit": "f488970e65370cb74ba4501020a4e4b6734c5784",
+  "contentHash": "f1a6ec4379166e4e17d9f8a01e85f8b16ea88d8fabc48e2dfc70223eab2214c3",
+  "generatedAt": "2026-09-13T07:54:07Z",
   "locales": [
     "ko",
     "en",
@@ -457,8 +457,8 @@
       "hash": "1f9f83fea8d0fc864d4c67a853643f9ea8e6e9c79b11f8977dcc4eb6656c5b55"
     },
     "EN-NaviCountDownMode.md": {
-      "bytes": 1983,
-      "hash": "31c052cf7af445ccbf5e93d37fd570f880781616b7f056f72567eba1a6529e12"
+      "bytes": 2148,
+      "hash": "33a99f213f7e46ed1e7f99ec238d74dabfdf8a73b532be7797d49b49a088232b"
     },
     "EN-NaviSpeedControlMode(2).md": {
       "bytes": 2244,
@@ -577,8 +577,8 @@
       "hash": "09544d60c7e79b016234bd653b21ead4aace192b8c266012749fd73593ddefa3"
     },
     "EN-Speed-Bump-Early-Release-Distance-(200-cm).md": {
-      "bytes": 1702,
-      "hash": "8247a356795abc73e397983d17443f299eff52a02707eb0ddbb479ba45fb63d9"
+      "bytes": 1829,
+      "hash": "6592c26ea0aecb78cf7bf56bb1c584df1d6b71c1934e2844e2361542224a322f"
     },
     "EN-Speed-from-PCM(StockSCC).md": {
       "bytes": 2055,
@@ -597,8 +597,8 @@
       "hash": "a90bab5bf8094cd9f2f79735187fd4c06bb306fbacde914938c8f042cdfd867b"
     },
     "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
-      "bytes": 1479,
-      "hash": "82eca7051497bfe79863d6a3e34ab787d1ab286ad5b379695f7f860921a1069d"
+      "bytes": 1641,
+      "hash": "a66def2b7e19cc188248365251f7417dfd60d649f60d40ec902f304c04b29f49"
     },
     "EN-StopDistance(600)cm.md": {
       "bytes": 2237,
@@ -653,16 +653,16 @@
       "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
     },
     "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md": {
-      "bytes": 2004,
-      "hash": "34607bb6741e725d25eddab9bf8f1a5d11cda4b18707a5d768022ee870dec3f3"
+      "bytes": 2166,
+      "hash": "a9d3d59137b27a7c6958708621ee3c1788dad93f1c3c49c90f9a100274f57496"
     },
     "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
-      "bytes": 1776,
-      "hash": "5dd76a46be28afb8d4f05d01a43ee3c21ea254d9a1120b001492763e47793db2"
+      "bytes": 1938,
+      "hash": "6deac67c5818ede65ba0bb95ec15d7065aca086c47ad737912bf7cc6b0ed946c"
     },
     "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md": {
-      "bytes": 1992,
-      "hash": "9516cc611da172f0a5040346af69cf424769779cc2063383b60084c2eac9f7fb"
+      "bytes": 2154,
+      "hash": "25d4d35b9eeb2801c532364387d8cd09cec834b480d1968d047e873caa3ed340"
     },
     "EN-YouTube-Live.md": {
       "bytes": 1919,
@@ -1017,8 +1017,8 @@
       "hash": "75b2c4c51a9cae13d78da71aa0ed50221260351be2c6bdffa5921f5f8fe914ee"
     },
     "KO-네비알림-카운트다운-방법.md": {
-      "bytes": 2090,
-      "hash": "b0265a34a657e445d1455c5308a9d9aaf5e1add5cda0e77a7b3ad29d9f103bfa"
+      "bytes": 2285,
+      "hash": "bffda127cc6a67d09f595ff113549e87c52bf6d187efab26e813d149ea4fcdd8"
     },
     "KO-당근크루즈감속도ATCx0.01(-1).md": {
       "bytes": 2365,
@@ -1085,8 +1085,8 @@
       "hash": "d6d3e32250804d8ce7348b58e352909f5a1c29e9b8683e307a05e19bcc01ae83"
     },
     "KO-방지턱-감속-조기-종료-거리(200cm).md": {
-      "bytes": 1800,
-      "hash": "341379d7a20819ed98c5ef7cbfab9a877344a57f201d885d6659fd52f2af0522"
+      "bytes": 1953,
+      "hash": "4c3aa22a32b23287aacccd103548124dd54302ddfe77764528a80c74745b9f3f"
     },
     "KO-부팅시-핫스팟켜기.md": {
       "bytes": 2020,
@@ -1257,20 +1257,20 @@
       "hash": "7b69474406726da42b8790aacf9da19609f0db81d536784f90df7b6e6f0ba0a6"
     },
     "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
-      "bytes": 1829,
-      "hash": "900b57b159a68b8805195ecf1444fb61cbeeda1abbf589c09c2beffecb9ca925"
+      "bytes": 1995,
+      "hash": "ec17d2c5e5504d580942794779e43b090d4ec091c1db1d29984f2a909862ac6b"
     },
     "KO-차량-내비-CAN-감속-적용-모드.md": {
-      "bytes": 2205,
-      "hash": "d59e37b8d5d9fe88297851a798cd1553e6fb672e00282f887afecaed0ddb5a96"
+      "bytes": 2371,
+      "hash": "5bd7a8a1cbddffa46127da5056b76bf68e2d879238e78c1d4ecfa7fdf59bbfe0"
     },
     "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
-      "bytes": 1604,
-      "hash": "c8fb36e0993f28aa9abfa9227902dcbef1d3945362e8eb4cc09ae7e28a57b378"
+      "bytes": 1770,
+      "hash": "2495253f8ed598cd5c708c7bdf5e91881e18da6632ad643f59a1b5a9425a8e27"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
-      "bytes": 2103,
-      "hash": "dabfb466a61bb349791e081de594cf4cbe7251abf999eafae9dc0ad6a1313190"
+      "bytes": 2269,
+      "hash": "68c624d613385d211b4b94ed5342feebce2d4dc4a56f9adb05374c116315407c"
     },
     "KO-차선-계산-간격.md": {
       "bytes": 1311,
@@ -1557,8 +1557,8 @@
       "hash": "281c5ab3c2285a01489fe261ccc3806ecb5c18ea5b2a1af99ed6f1b0ac750f41"
     },
     "ZH-减速带减速提前解除距离(200厘米).md": {
-      "bytes": 1711,
-      "hash": "ec0587bd7c0a9b9192497546d73f0166a1b3186bb133095ebcb0d050a3610e05"
+      "bytes": 1805,
+      "hash": "89986a2395a797b3379c1a2e44b13339308cc09de2c2b1d844a275f889cf307b"
     },
     "ZH-减速带结束点-(1秒).md": {
       "bytes": 1255,
@@ -1605,8 +1605,8 @@
       "hash": "c732dc376cefc0ae1c37d32d081083b2c1281c90e3cd61b8361a06c6afb10d33"
     },
     "ZH-原车导航-30-km-h-区域限速.md": {
-      "bytes": 1508,
-      "hash": "b59ce309941dd1241ef500217af76137f263948f148472aee7ef165994b7460b"
+      "bytes": 1632,
+      "hash": "71a66c98e44948f8993e3d1d75eccdc7c603b9e51a774d4d81128ce1290997c9"
     },
     "ZH-取消后允许软驻车(0).md": {
       "bytes": 1239,
@@ -1705,8 +1705,8 @@
       "hash": "9f2b722b2b15dfdca92297922c6b4ab90f91396a03db299819c743d12e70cb10"
     },
     "ZH-导航倒计时模式.md": {
-      "bytes": 1284,
-      "hash": "f3c21d550dd9e274c49e1d74385d91c8d05e77a175c423eb0ae6e8d0f631401a"
+      "bytes": 1420,
+      "hash": "5d7576f29013914e9db61ba019a62a88fbe84519a1c1b5d83d0acb370494bdb3"
     },
     "ZH-导航减速效率-0.01m-s^2x(200).md": {
       "bytes": 1294,
@@ -2053,16 +2053,16 @@
       "hash": "071d52b54983c885b30b295ee903292e6c6c9fd7371189a2001b2e969326540a"
     },
     "ZH-车辆导航-CAN-减速应用模式.md": {
-      "bytes": 2038,
-      "hash": "ec211e3df8981341c131f03d8ac5a060728903e504802fe509485a0572649986"
+      "bytes": 2162,
+      "hash": "cb4dcbaa64092c88208b07f029891fc77cdc3d8e8795190147eb360d7f69846a"
     },
     "ZH-车辆接收测速摄像头减速(始终应用).md": {
-      "bytes": 1916,
-      "hash": "ae7e68d472d3f3b6798f81fbac279a89e55dd410fa6ff145f5ab0ad83b54039d"
+      "bytes": 2040,
+      "hash": "b54cfc93678bcf1c215ee99fef2c15fc169ab035229ff8baf96ed4ef0d02e0bc"
     },
     "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md": {
-      "bytes": 1760,
-      "hash": "f53d8d9e96fdf46b40740eb976cf2d06fbc6a9707e15d7eda93a37a538b82700"
+      "bytes": 1884,
+      "hash": "bf92c3f4a0cc1565128ad48e2c4371d001bfa1f093d38d4764ad6cd85807a572"
     },
     "ZH-车道偏移左右修正(0).md": {
       "bytes": 1177,
@@ -2447,50 +2447,50 @@
       "locales": {
         "en": {
           "anchor": "AutoNaviCountDownMode",
-          "factsHash": "7a065fa38d2b8abfd58ef5334ad8839269cef6cec34e246e71101f5d18ac9b20",
+          "factsHash": "0226a6962074019817aa7aabdca880556f39740be5ccd79cf8fbc29dd70ac54d",
           "page": "EN-NaviCountDownMode.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoNaviCountDownMode",
-          "factsHash": "39b76186bcbb2169aae7de5b24d6bb124b3639307930641d05a3a9cf3842ab38",
+          "factsHash": "d9e73548d8bb5459854a22192745dca370540f833eb7a8d8fc8e274865b257d7",
           "page": "KO-네비알림-카운트다운-방법.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoNaviCountDownMode",
-          "factsHash": "f9c973c33c25bfbbd5fda40435756744ea005d48baf874b5276b6b60a851b775",
+          "factsHash": "f247027461b6ac07dc493f1eb4076a6b10da9611f5b9193ea7430e0ed3e2e099",
           "page": "ZH-导航倒计时模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "94df22ce7fbf3f6e22aa9bbba2c9263c8865e407ae5d4378ef69ce88733ba9f9"
+      "semanticHash": "164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063"
     },
     "AutoNaviSpeedBumpEndDistance": {
       "group": "SPEED_BUMP",
       "locales": {
         "en": {
           "anchor": "AutoNaviSpeedBumpEndDistance",
-          "factsHash": "35ecfa7ee26aca6929c19f069a53340ce4ad3f8172704f9389d8791499b3c6ca",
+          "factsHash": "f99635c40ccfffe7b0bbeeccfc73214a4b17c4e42c22225668dce7bf039ee76f",
           "page": "EN-Speed-Bump-Early-Release-Distance-(200-cm).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoNaviSpeedBumpEndDistance",
-          "factsHash": "5a8e982c4e550b505277f66a378904f9236312bea90bb70cf36559e1903e1d1e",
+          "factsHash": "2c45b9ce1af7914380e7bba802dce08bb208de460867f2da7bb0e69b93f7e7b8",
           "page": "KO-방지턱-감속-조기-종료-거리(200cm).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoNaviSpeedBumpEndDistance",
-          "factsHash": "2b9af7b2472b1ca410f33438e3c3b4cb1a895476cadcf547ae6b1bfaa7991c9b",
+          "factsHash": "de8cbc3d45819a1d19f8f924654a76516959395b16d4ff0576736058a6153182",
           "page": "ZH-减速带减速提前解除距离(200厘米).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "6f19ea865948f3c3439908f41e40ef9d89efa9193114f71ca6de403d9ed4e4f6"
+      "semanticHash": "1d2c29dce19e2a3851161d46ce76db89eb7be23e3f9b3b3c1be663a3e2b402c9"
     },
     "AutoNaviSpeedBumpSpeed": {
       "group": "SPEED_BUMP",
@@ -6547,100 +6547,100 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "b3b53e82dbeb7f0478b468fb49e252e13e081d7e17eb12b06bc665b36fd9bfbc",
+          "factsHash": "34d55b10bc62799b2408b3a891bd59695da625794ccb0c77c7dd490ddc6d0609",
           "page": "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "587e904aa8d27827697fbfdf3417310a9f100198b4f782f19ceb8509da5bf6ba",
+          "factsHash": "dd4ce36025addacb0a0a7c60abbd7e62d4d10f1ca85455a9545ed1f37b1a2c04",
           "page": "KO-차량-내비-CAN-감속-적용-모드.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "8f9ee111366f45e82503e4222b5d196ce4110fb4018792e7ab9c7bf01b3ea437",
+          "factsHash": "46e583aebf59781cf94a226fc84295880cf3ec158ea248e44fde6e2e1af54db0",
           "page": "ZH-车辆导航-CAN-减速应用模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "addc9ace68200a7f60bdeff990fecb73763f340bfa3d30e17062a53898bad2b9"
+      "semanticHash": "c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1"
     },
     "VehicleNaviSchoolZoneControl": {
       "group": "SPEED_CAMERA",
       "locales": {
         "en": {
           "anchor": "VehicleNaviSchoolZoneControl",
-          "factsHash": "b4b630725e16c00127655f48e4ee9a7beb157b51769d42f5188445b12d4653e5",
+          "factsHash": "f591b80f080c70a48041c51e8d5d54a82827a3c452df5adbe1d9fe4ad6492a06",
           "page": "EN-Stock-Navigation-30-km-h-Zone-Limit.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleNaviSchoolZoneControl",
-          "factsHash": "70a106f20f4e61728490dfc0023b83d5e47783df8a7d01e5111a88d73eb6969e",
+          "factsHash": "8cbfeafc4711b1bb6be09e75ab45cab9ecb755d734d81aa64932e392d377c9bb",
           "page": "KO-차량-내비-어린이보호구역-30km-h-제한.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleNaviSchoolZoneControl",
-          "factsHash": "bb76a46b473f3d354c6668fe836885ba0d15c7393ced66bbeb815c7a7bd21d0c",
+          "factsHash": "b169ebc79b89e43850a19206419ec6467311c63af3d7d202ba735992feafe4d1",
           "page": "ZH-原车导航-30-km-h-区域限速.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "4678ac3c62ca1568a1fe250959257b72c685363b3e39dc25d19ed01902272dec"
+      "semanticHash": "15eb22197321d7512c27030134cd141a289a4cd2499931c4f1406a9fe2630761"
     },
     "VehicleSpeedCameraControlMode": {
       "group": "SPEED_CAMERA",
       "locales": {
         "en": {
           "anchor": "VehicleSpeedCameraControlMode",
-          "factsHash": "f3846280246d9f2cfda1ef44ce443092f66471fe6015dc834ecf6c13485d45a2",
+          "factsHash": "6bcef37803b40449cc851dd17b00cf6cd33e0fc3c45cdc306c5a429c9d49e98c",
           "page": "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleSpeedCameraControlMode",
-          "factsHash": "e7deb8783bed6eb3bcd40763fb18850b138c9d91ced1a7c055cdac74c37a68af",
+          "factsHash": "085305462a28dbf211cb83d5635eb0373f514ce70455a5e959e639f1ddf4694b",
           "page": "KO-차량-수신-과속카메라-감속(항상-적용).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleSpeedCameraControlMode",
-          "factsHash": "3fb4a4aa30b11221f10afe616a8e0b07d61930ef27a63c0f893037abde1e0ccf",
+          "factsHash": "1e1d7d898763e7d3369502ad8cf08b79c608b1086aa644b6b3c21caae68df236",
           "page": "ZH-车辆接收测速摄像头减速(始终应用).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "5b82748ada45dc4b63170508f29f593dcfb871273e16864af77fc60bff51491c"
+      "semanticHash": "9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd"
     },
     "VehicleSpeedCameraDistanceTime": {
       "group": "SPEED_CAMERA",
       "locales": {
         "en": {
           "anchor": "VehicleSpeedCameraDistanceTime",
-          "factsHash": "4d13117a7a7ee79120d37733a43423096339a3dbdeb494e240913225c215c725",
+          "factsHash": "1d539711832d2706cea0c53d932efdcdbf9e7d8466d0dfe49477972754e0df95",
           "page": "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleSpeedCameraDistanceTime",
-          "factsHash": "0b73cb68411ef22d41142152375473845f16594807fe4dd5ae2b80cbe4cd1e67",
+          "factsHash": "319214b994d3418f37bb57d847fa71220994f97011420d8f780c6f7ef347e1a7",
           "page": "KO-차량-과속카메라-가상거리-시간(6.0초).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleSpeedCameraDistanceTime",
-          "factsHash": "3fee6f8aae93d673c74f09847c91e3a2bf31a00a82f508f08f10e606cb98c7c5",
+          "factsHash": "33f1106f5faf5b986abaae62e027f0a39da2b14c746ea08320891addd017867c",
           "page": "ZH-车辆测速摄像头虚拟距离时间(6.0秒).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "b37b9b22e557b8f095cf5fee3875831c94a0b723ea57c692a246699b9497ab1d"
+      "semanticHash": "1d51c0c1d500f3dc5cdd944e62e4cedb28b420258382883f5bb31e5e83d93121"
     }
   }
 }
