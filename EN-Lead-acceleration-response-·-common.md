@@ -16,7 +16,7 @@
 Used when a gap response is set to Use common. Lower levels follow more gradually; higher levels respond faster. 0 disables acceleration boost; 5 is maximum response. Speed TF applies at every response level. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="ab244096d11d504db55e4f0147fb25f3d3c21e5a4e11f9e59d1b023397d1d527" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ab244096d11d504db55e4f0147fb25f3d3c21e5a4e11f9e59d1b023397d1d527" semantic="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Relaxed recovery (`0`)
@@ -28,11 +28,13 @@ Used when a gap response is set to Use common. Lower levels follow more graduall
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="711d17dafef9920d8818a4365b6e57933deed2ac1e3f3635143e536ee4e8787e" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Applies to cruise gaps set to Use common. Lower levels recover spacing more gradually; higher levels follow faster. Controls acceleration boost and recovery of extra headroom.
+
+After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

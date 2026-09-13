@@ -16,7 +16,7 @@
 Lead acceleration response at cruise gap 1. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF1 -->
-<!-- CARROT:AUTO:SOURCE facts="885d665e2173b0aaba510ed50b35311e5c25cee152e929304a4a129896ead559" semantic="4363991e6315a1ff6cf7519ad04a19fec9011a01e6d689b53584a82352b9bda1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="885d665e2173b0aaba510ed50b35311e5c25cee152e929304a4a129896ead559" semantic="4363991e6315a1ff6cf7519ad04a19fec9011a01e6d689b53584a82352b9bda1" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Use common (`-1`)
@@ -28,11 +28,13 @@ Lead acceleration response at cruise gap 1. -1 uses the common setting; 0–5 ov
 <!-- CARROT:AUTO:END LeadAccelResponseTF1 -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF1 -->
-<!-- CARROT:REVIEW reviewed-for="ba5826ded793c0546a99fd9a8d25baad761e5bbbc8f6289951615a0dd69939be" reviewed-at="2026-09-13T08:45:37.358542+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="4363991e6315a1ff6cf7519ad04a19fec9011a01e6d689b53584a82352b9bda1" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Cruise gap 1 uses either the common response or its selected override. Higher levels follow faster; lower levels recover the gap more gradually.
+
+After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

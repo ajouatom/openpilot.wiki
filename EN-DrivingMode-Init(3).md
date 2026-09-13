@@ -16,7 +16,7 @@
 1: Eco - Maximum acceleration ×0.9, time gap ×1.1, lead response capped at 2. 2: Safe - Maximum acceleration ×0.8, time gap ×1.2, lead response capped at 3, with more allowance for earlier gentle braking. 3: Normal - Baseline acceleration and gap with the selected lead response. 4: High - Maximum acceleration ×1.2 with the selected response; traffic-light stopping is disabled. There is no separate mode-specific jerk adjustment. Mode gap allowance releases gradually. Lower response choices and 0 are never raised.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="fd438837b148dae2dca5e1e15e920b3fdce5cec978263ec66aa47357cea83bb3" semantic="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fd438837b148dae2dca5e1e15e920b3fdce5cec978263ec66aa47357cea83bb3" semantic="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `3`
@@ -27,17 +27,13 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="6b811987830600e4279bfe1de3fd4cf67a607b151aad6be7949238a6f30ffd78" reviewed-at="2026-09-09T10:04:06.360212+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-The selected value changes behavior as follows.
+Eco uses maximum acceleration ×0.9 and time gap ×1.1. Safe uses maximum acceleration ×0.8, time gap ×1.2 and more allowance for gentle stopping. Normal uses the baseline; High applies maximum acceleration ×1.2 and disables traffic stop/go detection.
 
-- `1` — Fuel Economy (ComfortBrake, 10% accel. reduction)
-- `2` — Safety (ComfortBrake, 20% accel. reduction)
-- `3` — Normal
-- `4` — High Speed (Ignores signals, 20% accel. increase)
-In Safe mode, levels 4–5 retain existing launch response and boost entry. Only when ego out-accelerates the lead while catching the target gap does the future positive-acceleration ceiling taper. Renewed lead acceleration or sufficient opening gap removes the extra restriction. No new gap allowance is added; existing Safe acceleration limits, TF processing and braking limits remain active.
+After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -48,6 +44,8 @@ Compare acceleration and deceleration response between modes at the same speed a
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
+
+There is no separate mode-specific jerk adjustment; the effective lead response controls boost and temporary gap recovery. Decreasing mode gap multipliers release at 0.05 per second, without separately delaying an explicit driver selection of a smaller gap.
 
 [Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
 <!-- CARROT:SECTION:END REFERENCE -->

@@ -16,7 +16,7 @@
 0:수동, 1:일반↔안전, 2:에코↔안전. 정지차 접근은 빠르게 안전으로 전환하고 지속 서행도 안전으로 판단합니다. 짧은 출발·앞차 소실은 안전을 해제하지 않으며 지속적인 흐름 회복이나 주행 중 앞차 없는 상태를 확인한 뒤 복귀합니다. 고속은 자동 선택하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="6aa5bd3056676b34bedf07b3391aeb025a9b735307926171213a391feb268b9a" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6aa5bd3056676b34bedf07b3391aeb025a9b735307926171213a391feb268b9a" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
@@ -27,12 +27,11 @@
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:REVIEW reviewed-for="ae52b80773856cf55a5fb17ec28e407ac05508f02b88f3d4fbdd7dc3f86a7693" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-- **켜짐:** 정체 조건에서는 안전 모드로, 선행차 가속이 빠르거나 속도가 20 km/h를 넘으면 일반 모드로 자동 전환합니다.
-- **꺼짐:** 사용자가 선택한 주행 모드를 유지합니다.
+`0`은 수동, `1`은 일반↔안전, `2`는 연비↔안전입니다. 정지차 접근은 약 0.3초, 지속 서행 추종은 8초 확인 후 안전을 선택합니다. 짧은 출발·강한 가속 한 번·일시적인 앞차 소실은 해제 근거가 아니며, 흐름 회복을 6초 또는 주행 중 앞차 없는 상태를 4초 확인한 뒤 복귀합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -46,7 +45,7 @@
 
 <!-- CARROT:NOTICE level="NOTE" -->
 > [!NOTE]
-> 자동 전환은 현재 주행 상태에 따라 안전 모드와 일반 모드 사이에서 동작하며, 수동으로 선택한 고정 모드와 다를 수 있습니다.
+> 주행 중 저장된 드라이브모드를 직접 바꾸면 플래너 재시작까지 자동전환을 중지합니다. 고속은 자동 선택하지 않으며 정지 중 앞차 소실만으로 기본 모드에 복귀하지 않습니다.
 <!-- CARROT:NOTICE:END -->
 
 [관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)

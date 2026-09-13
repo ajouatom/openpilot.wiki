@@ -16,7 +16,7 @@
 0:手动，1:普通↔安全，2:节能↔安全。接近停止前车时迅速进入安全模式，持续低速跟车也会进入。短暂起步或前车丢失不会解除，确认交通持续恢复或行驶中前方持续无车后才返回。不会自动选择高速模式。
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="4778191340249b5ffd966c05be16bcc820f87a624320c26206a5a53a0b452027" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4778191340249b5ffd966c05be16bcc820f87a624320c26206a5a53a0b452027" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
@@ -27,7 +27,19 @@
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+`0`为手动，`1`为普通↔安全，`2`为节能↔安全。接近停止前车约0.3秒或持续低速跟车8秒后进入安全。短暂起步、一次强加速或暂时丢失前车不会解除；持续恢复6秒或行驶中持续无前车4秒后返回。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+行驶中手动更改保存的驾驶模式后，自动切换暂停至规划器重启。不会自动选择高速，也不会仅因停车时前车丢失而返回基本模式。
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END MyDrivingModeAuto -->
 
 <!-- CARROT:SETTING:END MyDrivingModeAuto -->

@@ -16,7 +16,7 @@
 0: Manual, 1: Normal↔Safe, 2: Eco↔Safe. Stopping-lead approaches enter Safe promptly; sustained slow following also selects Safe. Brief launches or lead loss do not release Safe. Sustained flow recovery or a clear road while moving restores the base mode. High is never selected automatically.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="c90a1c054ff7bf952d50656c06fc11643339846c35f1940f869e5526bfb29d27" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c90a1c054ff7bf952d50656c06fc11643339846c35f1940f869e5526bfb29d27" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
@@ -27,12 +27,11 @@
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:REVIEW reviewed-for="ae52b80773856cf55a5fb17ec28e407ac05508f02b88f3d4fbdd7dc3f86a7693" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-- **On:** Automatically selects Safety mode in congestion and Normal mode when lead acceleration is high or speed exceeds 20 km/h.
-- **Off:** Keeps the drive mode selected by the user.
+`0` is manual, `1` selects Normal↔Safe, and `2` selects Eco↔Safe. Safe follows about 0.3 seconds of a stopping-lead approach or eight seconds of slow following. A brief launch, one strong acceleration or temporary lead loss does not release it; recovery requires six seconds of restored flow or four seconds of no lead while moving.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -46,7 +45,7 @@ Compare acceleration and deceleration response between modes at the same speed a
 
 <!-- CARROT:NOTICE level="NOTE" -->
 > [!NOTE]
-> Automatic switching moves between Safety and Normal according to current driving conditions and can differ from a manually fixed mode.
+> Manually changing the stored driving mode suspends automatic selection until the planner restarts. High is never selected automatically, and lead loss while stopped does not restore the base mode.
 <!-- CARROT:NOTICE:END -->
 
 [Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
