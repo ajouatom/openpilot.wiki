@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END VehicleNaviCanControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:REVIEW reviewed-for="c03102c94c321422d519362b593e56c9c457c4de0b6d4cc4974d7beec94d42c1" reviewed-at="2026-09-13T07:52:40.920551+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9598e2a6ce6b00dcd5e8a0f1feae8f420e87990f1a27edc0aa0a46bbff15d34b" reviewed-at="2026-09-13T09:14:59.502659+00:00" -->
 
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
@@ -36,6 +36,7 @@
 외부 내비가 연결되어 있으면 외부 내비만 사용하며, 현재 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 연결 종료 또는 수신 시간 초과가 확인되면 순정 내비를 각 설정에 따라 다시 사용합니다.
 
 외부 내비 미연결 시 0은 사용 안 함, 1은 경로 안내와 관계없이 카메라·방지턱 적용, 2는 카메라 항상·방지턱 경로 일치 시 적용, 3은 둘 다 경로 일치 시 적용입니다. 현재 차량이 직접 확인한 카메라 상태는 차량 수신 과속카메라 감속 설정을 따릅니다.
+현재 카메라 경고에는 같은 제한속도의 가까운 거리만 연결합니다. 같은 속도의 먼 카메라만 있으면 현재 경고의 가상거리를 사용하고, 먼 카메라는 이후 접근을 위한 후보로 보존합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

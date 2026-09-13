@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:REVIEW reviewed-for="1d51c0c1d500f3dc5cdd944e62e4cedb28b420258382883f5bb31e5e83d93121" reviewed-at="2026-09-13T07:52:40.915521+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b3ca6436f7051d2fd82ae24a9dc3974abf6b5ee32c633d085c3eb4bee630c364" reviewed-at="2026-09-13T09:14:59.497659+00:00" -->
 
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
@@ -35,6 +35,7 @@
 외부 내비가 연결되어 있으면 외부 내비만 사용하며, 현재 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 연결 종료 또는 수신 시간 초과가 확인되면 순정 내비를 각 설정에 따라 다시 사용합니다.
 
 차량이 단속속도만 보내고 거리를 보내지 않을 때 가상거리를 계산합니다. 값을 높이면 가상거리가 길어지고, 낮추면 짧아져 더 일찍 또는 강하게 감속할 수 있습니다.
+지원 CAN-FD 차량에서 현재 경고와 일치하는 가까운 거리가 없을 때도 사용합니다. 새 경고나 제한속도 변경 시 거리를 새로 시작하고 주행거리만큼 줄입니다. 거리가 소진되어도 경고가 유지되는 동안에는 감속 제한을 유지하며 가상거리를 반복해서 늘리지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

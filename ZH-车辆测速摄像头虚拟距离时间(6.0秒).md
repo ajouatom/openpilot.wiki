@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END VehicleSpeedCameraDistanceTime -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:REVIEW reviewed-for="1d51c0c1d500f3dc5cdd944e62e4cedb28b420258382883f5bb31e5e83d93121" reviewed-at="2026-09-13T07:52:41.730603+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b3ca6436f7051d2fd82ae24a9dc3974abf6b5ee32c633d085c3eb4bee630c364" reviewed-at="2026-09-13T09:14:59.940344+00:00" -->
 
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
@@ -35,6 +35,7 @@
 外部导航连接期间仅使用外部导航，即使没有当前引导项目也不使用原车导航。确认断开连接或接收超时后，按各项设置恢复使用原车导航。
 
 当车辆只提供执法速度而不提供距离时计算虚拟距离。增大数值会延长虚拟距离，减小数值会缩短距离，可能更早或更强地减速。
+支持的CAN-FD车辆在没有与当前警告匹配的近处距离时也使用此设置。新警告或限速变化会重新开始计算，并随行驶距离减少。距离耗尽后，只要警告仍有效就保持限速，不会反复延长虚拟距离。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -27,7 +27,27 @@ When external navigation reports a rear speed or rear signal-and-speed camera (T
 <!-- CARROT:AUTO:END AutoNaviRearCameraHoldDistance -->
 
 <!-- CARROT:MANUAL:BEGIN AutoNaviRearCameraHoldDistance -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="8b904f46c8e8a1e5c6c381366357034716287800c77b9036e8dc99eac2ec8689" reviewed-at="2026-09-13T09:14:58.799908+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+When external navigation reports a rear speed or rear signal-and-speed camera (TMAP 75/76), retain the target-speed cap after passing. Increasing the value holds farther beyond the camera; decreasing it releases sooner. Zero disables the extra hold.
+
+The position is captured within the final 50 m and tracked by traveled distance. The hold survives guidance removal or a switch to the next item, and stopping does not consume distance. A lower speed required by another control still takes precedence.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Displayed and stored values are in meters. The countdown ends at the camera; rear-camera hold distance is displayed separately. External disconnection, off-route status, a new session, a traveled-distance reset, or disabling camera control clears the hold.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+Stock CAN does not identify rear-camera types, so this extra distance does not apply to it. The configured distance does not guarantee that measurement by the actual camera has ended.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoNaviRearCameraHoldDistance -->
 
 <!-- CARROT:SETTING:END AutoNaviRearCameraHoldDistance -->
