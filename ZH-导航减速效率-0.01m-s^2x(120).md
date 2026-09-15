@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="zh" group="SPEED_CAMERA" param="AutoNaviSpeedDecelRate" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 导航减速效率 0.01m/s^2x(200)
+# 导航减速效率 0.01m/s^2x(120)
 
 **菜单:** 驾驶控制 \> 速度与减速 \> 测速摄像头
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN AutoNaviSpeedDecelRate -->
 <a id="AutoNaviSpeedDecelRate"></a>
 
-## 导航减速效率 0.01m/s^2x(200)
+## 导航减速效率 0.01m/s^2x(120)
 
 `AutoNaviSpeedDecelRate`
 
-值越低，减速越早（距离越远）。
+用于计算接近摄像头和减速带时的减速曲线。存储值乘以 0.01 m/s²，120 表示 1.2 m/s²。数值越低，开始减速的距离越远；数值越高，开始减速的距离越近。软件更新不会更改已保存的设置。
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedDecelRate -->
-<!-- CARROT:AUTO:SOURCE facts="d4e30b4a2981076c88778f5eb994a08d607da67d2efa3e52b9578785c6bf3d0f" semantic="f8c301abb791623a5f1ff08eb2caea713c2ab3040a02a6f6035af09687c06afa" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a36c1b1c8832f3bd31f1946f958595c0c61acf3ec1baa869a5d4021e7588a23d" semantic="dd424d47dfc026837af962b9c56209e7643717b0eba2e3136437850b8bdd30c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
-- **默认值:** `200`
+- **默认值:** `120`
 - **范围:** `50` ~ `300`
 - **步长:** `10`
 - **菜单:** 驾驶控制 \> 速度与减速 \> 测速摄像头
