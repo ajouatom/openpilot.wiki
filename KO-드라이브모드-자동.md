@@ -16,7 +16,7 @@
 0:수동, 1:일반↔안전, 2:에코↔안전. 정지차 접근은 빠르게 안전으로 전환하고 지속 서행도 안전으로 판단합니다. 짧은 출발·앞차 소실은 안전을 해제하지 않으며 지속적인 흐름 회복이나 주행 중 앞차 없는 상태를 확인한 뒤 복귀합니다. 고속은 자동 선택하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="6aa5bd3056676b34bedf07b3391aeb025a9b735307926171213a391feb268b9a" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6aa5bd3056676b34bedf07b3391aeb025a9b735307926171213a391feb268b9a" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

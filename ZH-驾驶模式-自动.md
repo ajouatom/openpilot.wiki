@@ -16,7 +16,7 @@
 0:手动，1:普通↔安全，2:节能↔安全。接近停止前车时迅速进入安全模式，持续低速跟车也会进入。短暂起步或前车丢失不会解除，确认交通持续恢复或行驶中前方持续无车后才返回。不会自动选择高速模式。
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="4778191340249b5ffd966c05be16bcc820f87a624320c26206a5a53a0b452027" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4778191340249b5ffd966c05be16bcc820f87a624320c26206a5a53a0b452027" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
