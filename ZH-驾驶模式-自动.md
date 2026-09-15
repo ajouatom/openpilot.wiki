@@ -13,10 +13,10 @@
 
 `MyDrivingModeAuto`
 
-0:手动，1:普通↔安全，2:节能↔安全。接近停止前车时迅速进入安全模式，持续低速跟车也会进入。短暂起步或前车丢失不会解除，确认交通持续恢复或行驶中前方持续无车后才返回。不会自动选择高速模式。
+0:手动，1:普通↔安全，2:节能↔安全。接近停止前车时迅速进入安全模式，持续低速跟车也会进入。不满足停车接近条件时，前车加速度超过1.5m/s²并持续约0.5秒即可返回。否则需确认交通持续恢复或行驶中前方持续无车。不会自动选择高速模式。
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="4778191340249b5ffd966c05be16bcc820f87a624320c26206a5a53a0b452027" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2378a64662e2c3c53d750081c05d11e48983a9133f3dc74b7e54a6e1cbe303c0" semantic="d5dddb6449cece46ea445c487408541687d38c229fead5a6b3898f4878c9f396" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

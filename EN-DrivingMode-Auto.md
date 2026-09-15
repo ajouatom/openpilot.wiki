@@ -13,10 +13,10 @@
 
 `MyDrivingModeAuto`
 
-0: Manual, 1: Normal↔Safe, 2: Eco↔Safe. Stopping-lead approaches enter Safe promptly; sustained slow following also selects Safe. Brief launches or lead loss do not release Safe. Sustained flow recovery or a clear road while moving restores the base mode. High is never selected automatically.
+0: Manual, 1: Normal↔Safe, 2: Eco↔Safe. Stopping-lead approaches enter Safe promptly; sustained slow following also selects Safe. Outside a stopping approach, lead acceleration above 1.5m/s² for about 0.5 seconds restores the base mode. Otherwise, sustained flow recovery or a clear road while moving restores it. High is never selected automatically.
 
 <!-- CARROT:AUTO:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:AUTO:SOURCE facts="c90a1c054ff7bf952d50656c06fc11643339846c35f1940f869e5526bfb29d27" semantic="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="34dfb0719f0091b82991066b10475da0f126b520e40d63c216d2b18b27d3f742" semantic="d5dddb6449cece46ea445c487408541687d38c229fead5a6b3898f4878c9f396" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
