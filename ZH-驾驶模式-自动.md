@@ -27,12 +27,12 @@
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:REVIEW reviewed-for="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="d5dddb6449cece46ea445c487408541687d38c229fead5a6b3898f4878c9f396" reviewed-at="2026-09-15T11:12:13.317714+00:00" -->
 
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-`0`为手动，`1`为普通↔安全，`2`为节能↔安全。接近停止前车约0.3秒或持续低速跟车8秒后进入安全。短暂起步、一次强加速或暂时丢失前车不会解除；持续恢复6秒或行驶中持续无前车4秒后返回。
+`0`为手动，`1`为普通↔安全，`2`为节能↔安全。接近停止前车约0.3秒或持续低速跟车8秒后进入安全。不满足停车接近条件时，前车加速度超过1.5m/s²并持续约0.5秒即可返回普通/节能。否则需确认交通恢复6秒，或以至少15km/h行驶且前方无车持续4秒。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

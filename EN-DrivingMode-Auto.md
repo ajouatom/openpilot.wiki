@@ -27,11 +27,11 @@
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:REVIEW reviewed-for="5996676fa23d0c7d19eef7640ceed88a0fd8780602e22e38bb77a3a326562975" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="d5dddb6449cece46ea445c487408541687d38c229fead5a6b3898f4878c9f396" reviewed-at="2026-09-15T11:12:13.316712+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-`0` is manual, `1` selects Normal↔Safe, and `2` selects Eco↔Safe. Safe follows about 0.3 seconds of a stopping-lead approach or eight seconds of slow following. A brief launch, one strong acceleration or temporary lead loss does not release it; recovery requires six seconds of restored flow or four seconds of no lead while moving.
+`0` is manual, `1` selects Normal↔Safe, and `2` selects Eco↔Safe. Safe follows about 0.3 seconds of a stopping-lead approach or eight seconds of slow following. Outside a stopping approach, lead acceleration above 1.5 m/s² for about 0.5 seconds restores Normal/Eco. Otherwise, recovery requires six seconds of restored flow or four seconds with no lead at 15 km/h or above.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
