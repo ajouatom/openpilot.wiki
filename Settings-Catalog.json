@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "8a679162c9440d09a6098cb6897c56f87a7a2594",
-  "contentHash": "99cacebaac74a9b7bdd99492011fe08b38225d17fcab6c2429b336d6baa8a507",
-  "generatedAt": "2026-09-13T11:47:52Z",
+  "catalogCommit": "2921bb1a11010132dcedcc1811d24c2e2b527e68",
+  "contentHash": "f5f7a0fba51980497d004b4c497cf6c67f706a781785ac12c9b8af52fea83f3f",
+  "generatedAt": "2026-09-15T09:52:20Z",
   "locales": [
     "ko",
     "en",
@@ -589,8 +589,8 @@
       "hash": "13ba04c28dfde3198b92def28e2b90810f3fbd17cf3aaef33f47cdeaecdc6e53"
     },
     "EN-Speed-from-PCM(StockSCC).md": {
-      "bytes": 2055,
-      "hash": "00a5d3e6d7a68a4d916a5921321fd5595b448a89899946fd7b1e9534c0a5c4be"
+      "bytes": 2060,
+      "hash": "3e2a7e957d6963f668de5299a386e021f93fc3122ae9e403997c954253acfdc6"
     },
     "EN-SpeedBumpEndingPoint(1s).md": {
       "bytes": 2024,
@@ -873,8 +873,8 @@
       "hash": "577cdf7d46ee7d50bbc0f95c073aadeefbc0ea184a77b6b043805c79211743de"
     },
     "KO-PCM차량속도제어.md": {
-      "bytes": 2124,
-      "hash": "24e602a7041a6c3ca1133e8376bc21d4be87679c647e52c9749bc3d7e730483c"
+      "bytes": 2129,
+      "hash": "107c248123260ce4b95e3cbc23d9268d9a56f019db546037394d592c59d1076f"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2045,
@@ -1946,7 +1946,7 @@
     },
     "ZH-来自-PCM-的速度-(原厂-SCC).md": {
       "bytes": 1232,
-      "hash": "71d990b0e431c67b4643ad035d93549a3c4e57b24f8c986d4bd05d284644fafb"
+      "hash": "e497cbe7a5e1468119615c414bb4ded21eb6425ed6f5e29704df190f0fdcd9ab"
     },
     "ZH-模型车速应用比例.md": {
       "bytes": 1242,
@@ -6319,25 +6319,25 @@
       "locales": {
         "en": {
           "anchor": "SpeedFromPCM",
-          "factsHash": "44b3164fc3a09a19c5f0ce4197092c6c3426870ca8ec750f3483bf94f3969b8c",
+          "factsHash": "98b2860c75622521a7aadbe2c04349bd3894a4962973957dadbf968800ff05d7",
           "page": "EN-Speed-from-PCM(StockSCC).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "SpeedFromPCM",
-          "factsHash": "28e7886c963d90b2bf0b6ced4d16cff3c704d53c849346229afc6b9a17fafb8d",
+          "factsHash": "d50cbfcd58f04601479828bf4338f6baefbf75d094d8ef55f7827e61d8c5cd4e",
           "page": "KO-PCM차량속도제어.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "SpeedFromPCM",
-          "factsHash": "a50135d437a5b95067eacfc81213b51ca5e26ec76da3d370b4823f6c0b99005e",
+          "factsHash": "8e4adfae6a9a621b46dbb01a3e47d829bfba9783ea7cdb5c68a879c41622a0c6",
           "page": "ZH-来自-PCM-的速度-(原厂-SCC).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "e2578c0bde9fbfe94fe505bf01079a3d079c7e03144d1ee843b59dac6e98ec4a"
+      "semanticHash": "12df39c8561018929165c5ba77886209ce3e244c7e7a9b68cb03c2cb964b8ee7"
     },
     "SpeedTFFactor": {
       "group": "CRUISE_GAP",

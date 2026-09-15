@@ -16,10 +16,10 @@
 0: 弯道/摄像头减速 + 纵向控制, 1: 无按钮连发 (原厂 SCC), 2: 弯道/摄像头减速, 3: 本田/丰田
 
 <!-- CARROT:AUTO:BEGIN SpeedFromPCM -->
-<!-- CARROT:AUTO:SOURCE facts="a50135d437a5b95067eacfc81213b51ca5e26ec76da3d370b4823f6c0b99005e" semantic="e2578c0bde9fbfe94fe505bf01079a3d079c7e03144d1ee843b59dac6e98ec4a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8e4adfae6a9a621b46dbb01a3e47d829bfba9783ea7cdb5c68a879c41622a0c6" semantic="12df39c8561018929165c5ba77886209ce3e244c7e7a9b68cb03c2cb964b8ee7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
-- **默认值:** `0`
+- **默认值:** `2`
 - **范围:** `0` ~ `3`
 - **步长:** `1`
 - **菜单:** 车辆与硬件 \> 车辆辅助

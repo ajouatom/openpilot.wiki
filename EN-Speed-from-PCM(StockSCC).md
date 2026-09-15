@@ -16,10 +16,10 @@
 0: Curve/Camera Deceleration + Long, 1: No Button Spamming (Stock SCC), 2: Curve/Camera Decel, 3: Honda/Toyota
 
 <!-- CARROT:AUTO:BEGIN SpeedFromPCM -->
-<!-- CARROT:AUTO:SOURCE facts="44b3164fc3a09a19c5f0ce4197092c6c3426870ca8ec750f3483bf94f3969b8c" semantic="e2578c0bde9fbfe94fe505bf01079a3d079c7e03144d1ee843b59dac6e98ec4a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="98b2860c75622521a7aadbe2c04349bd3894a4962973957dadbf968800ff05d7" semantic="12df39c8561018929165c5ba77886209ce3e244c7e7a9b68cb03c2cb964b8ee7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
-- **Default:** `0`
+- **Default:** `2`
 - **Range:** `0` ~ `3`
 - **Step:** `1`
 - **Menu:** Vehicle & Hardware \> Vehicle Aux
