@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "af421cb1e6a67b59dd879f66c805bf8c6a265380",
-  "contentHash": "ca35e609756a24d708894dfa6a926b17c37e90a9c00d49b8c1708c231900bafd",
-  "generatedAt": "2026-09-15T11:13:46Z",
+  "catalogCommit": "c04fa4566c3ea492e5c6db57d9599a8f85d544cf",
+  "contentHash": "0d8de135dea6eca845f996bd24ae29b15628bcffdfcf9012af4f25f274e63d6c",
+  "generatedAt": "2026-09-16T06:19:37Z",
   "locales": [
     "ko",
     "en",
@@ -611,10 +611,6 @@
     "EN-StopDistance(600)cm.md": {
       "bytes": 2237,
       "hash": "2dd0ebde055a448586b8d7dc11d06db90efa93517c0c220486d567e97f79c6e7"
-    },
-    "EN-StoppingStartAccelx0.01(-50).md": {
-      "bytes": 2630,
-      "hash": "3dd083270399fbe529ae4cb5af7eb4480eea8b323449de4c3795f74dc81ad0cd"
     },
     "EN-TF(1)-TimeFollow1x0.01s(110).md": {
       "bytes": 1822,
@@ -1280,10 +1276,6 @@
       "bytes": 2188,
       "hash": "4ae63e97001ed2a1fce09b4b6c5fbe434238c97e1140554e03f89315aef5d19a"
     },
-    "KO-정지시작가속도x0.01(-50).md": {
-      "bytes": 2803,
-      "hash": "028eacf946ff2467739e65482e045305078eef34c905ed5fbc93e0ec610b2180"
-    },
     "KO-정지출발민감도(50)x0.01.md": {
       "bytes": 2302,
       "hash": "812766539a5edea33dec74199c036a805956c16aa5a63366d51e95cbd15fc850"
@@ -1489,8 +1481,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 89447,
-      "hash": "90045f9750d22d089c6007c67a31bbaa8fba13aec938748522dd807e9266ec88"
+      "bytes": 88950,
+      "hash": "37b6c52b9305f4286b3097f3b6a129d39c9965f82fa4315c8b481331a5bb3258"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1603,10 +1595,6 @@
     "ZH-停止-启动灵敏度(50)x0.01.md": {
       "bytes": 1231,
       "hash": "940a0bb674f1b2a63a8ccf7bc88aea58e0d9db95662c28d2fa1018ec94f2a3ce"
-    },
-    "ZH-停止起步加速度-x0.01(-50).md": {
-      "bytes": 1326,
-      "hash": "934c660823f347f01a36a063f0d6f4caf3cfcc00840df69cdb1d9d7c05861c15"
     },
     "ZH-停止距离(600)cm.md": {
       "bytes": 1242,
@@ -2235,7 +2223,7 @@
   },
   "review": {
     "current": 21,
-    "needs_review": 164
+    "needs_review": 163
   },
   "schemaVersion": 1,
   "settings": {
@@ -6438,31 +6426,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "828f04295b09ba58b2345b32de89023747b2e835cd5f40e45378caea5d4fc7d8"
-    },
-    "StoppingAccel": {
-      "group": "CRUISE_STOPGO",
-      "locales": {
-        "en": {
-          "anchor": "StoppingAccel",
-          "factsHash": "c1daa22caea292d004fa95f67391033512e7bbbd5716346452356ad3bcadc8a7",
-          "page": "EN-StoppingStartAccelx0.01(-50).md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "StoppingAccel",
-          "factsHash": "920b6d4565ba3bce0a382489be667a84d575d83b6a015676eb40c75fc918af98",
-          "page": "KO-정지시작가속도x0.01(-50).md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "StoppingAccel",
-          "factsHash": "e5953cc5b9b6f0ad2954cf088070e31b5259fd09ff5ab50a6f093ffb51e07a3d",
-          "page": "ZH-停止起步加速度-x0.01(-50).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "cc8decc89cac890e01e467b790c42648ab424f6bf9f6bcb2037bdf3cb6eb835e"
     },
     "TFollowDecelBoost": {
       "group": "CRUISE_GAP",
