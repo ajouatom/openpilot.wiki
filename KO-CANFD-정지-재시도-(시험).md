@@ -16,7 +16,7 @@
 기본 OFF. 현대·기아 CANFD 오픈파일럿 종방향 제어용 시험 기능입니다. OFF는 기존 정지 동작, ON은 순정형 정지 요청 후 움직임이 지속되면 감속·재요청합니다. 차종별 완전 정지는 검증되지 않았습니다. 변경은 주행 중에도 약 0.5초 이내 반영됩니다. 전환 시 정지 요청 방식이 바뀝니다.
 
 <!-- CARROT:AUTO:BEGIN CanfdStopRetry -->
-<!-- CARROT:AUTO:SOURCE facts="1d8c11a3c2a7288d5f84e20038d4e7125b84c4bf2a662d5f4cfea712b9cd9ac6" semantic="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1d8c11a3c2a7288d5f84e20038d4e7125b84c4bf2a662d5f4cfea712b9cd9ac6" semantic="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="5b3d1cb7eec758f522b3c9ed4233f18c8454d9a4ec6f626851268864b55874a9" reviewed-at="2026-09-17T01:25:07.628728+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" reviewed-at="2026-09-17T10:04:52.108633+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,11 +38,11 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-변경 후 기기를 재부팅하세요. 설정은 제어기 시작 때 적용되므로 주행 중 정지 방식이 바뀌지 않습니다.
+재부팅 없이 주행 중에도 약 0.5초 이내 반영됩니다. ON/OFF 전환 때만 재시도 상태를 초기화하며, 같은 값을 유지하면 진행 중인 재시도는 보존합니다.
 
 <!-- CARROT:NOTICE level="CAUTION" -->
 > [!CAUTION]
-> 차종별 완전 정지와 추돌 방지 효과가 입증된 기능은 아닙니다. 직접 제동할 수 있는 통제된 장소에서 확인하고, 기존 방식으로 돌아가려면 끈 뒤 재부팅하세요.
+> 차종별 완전 정지와 추돌 방지 효과가 입증된 기능은 아닙니다. 직접 제동할 수 있는 통제된 장소에서 확인하세요. 정지 중에도 설정 전환 즉시 요청 방식이 바뀝니다. 끄면 다음 설정 갱신 때 기존 방식으로 돌아갑니다.
 <!-- CARROT:NOTICE:END -->
 <!-- CARROT:SECTION:END USAGE -->
 

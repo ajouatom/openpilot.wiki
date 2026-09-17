@@ -16,7 +16,7 @@
 Default OFF. Experimental stopping for Hyundai/Kia CANFD with openpilot longitudinal control. OFF retains existing stopping; ON sends stock-like stop requests and retries with deceleration if motion persists. Complete stopping is not validated across vehicles. Changes apply during driving within about 0.5 seconds, switching the stop-request method.
 
 <!-- CARROT:AUTO:BEGIN CanfdStopRetry -->
-<!-- CARROT:AUTO:SOURCE facts="7394f34b2a9068eda4fbd9efa956baa27c2ab1ac15d325769c69f2bd5ff74f0f" semantic="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7394f34b2a9068eda4fbd9efa956baa27c2ab1ac15d325769c69f2bd5ff74f0f" semantic="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Default OFF. Experimental stopping for Hyundai/Kia CANFD with openpilot longitud
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="5b3d1cb7eec758f522b3c9ed4233f18c8454d9a4ec6f626851268864b55874a9" reviewed-at="2026-09-17T01:25:07.628728+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" reviewed-at="2026-09-17T10:04:52.087822+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,11 +38,11 @@ If motion persists after the retry, negative acceleration requests continue with
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Reboot the device after changing this setting. It is applied at controller startup so editing it during a drive does not switch stopping methods.
+Changes apply during driving within about 0.5 seconds without rebooting. Switching ON/OFF resets retry state; an unchanged setting preserves an ongoing retry.
 
 <!-- CARROT:NOTICE level="CAUTION" -->
 > [!CAUTION]
-> Complete stopping and collision prevention have not been established across vehicles. Validate in a controlled area where you can brake directly; switch OFF and reboot to restore the previous method.
+> Complete stopping and collision prevention have not been established across vehicles. Validate in a controlled area where you can brake directly. Switching while stopped also changes the requests; switch OFF to restore the previous method at the next settings refresh.
 <!-- CARROT:NOTICE:END -->
 <!-- CARROT:SECTION:END USAGE -->
 

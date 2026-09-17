@@ -16,7 +16,7 @@
 默认关闭。用于现代/起亚 CANFD 的 openpilot 纵向控制试验功能。关闭时保留原有停车控制；开启后发送类似原厂的停车请求，若持续移动则减速并重试。尚未验证所有车型均能完全停车。行驶中更改也会在约 0.5 秒内生效，并切换停车请求方式。
 
 <!-- CARROT:AUTO:BEGIN CanfdStopRetry -->
-<!-- CARROT:AUTO:SOURCE facts="830544781bf1b756a993af761d01007d5e1f24e53b5730a00e52c08fe6c6f163" semantic="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="830544781bf1b756a993af761d01007d5e1f24e53b5730a00e52c08fe6c6f163" semantic="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="5b3d1cb7eec758f522b3c9ed4233f18c8454d9a4ec6f626851268864b55874a9" reviewed-at="2026-09-17T01:25:07.628728+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" reviewed-at="2026-09-17T10:04:52.128362+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,11 +38,11 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-更改后请重启设备。该设置在控制器启动时生效，行驶中修改不会切换停车方式。
+无需重启，行驶中更改也会在约 0.5 秒内生效。仅切换开关时重置重试状态；设置不变则保留正在进行的重试。
 
 <!-- CARROT:NOTICE level="CAUTION" -->
 > [!CAUTION]
-> 尚未证实所有车型均能完全停车或防止碰撞。请仅在能够直接制动的受控场地验证；关闭并重启可恢复原有方式。
+> 尚未证实所有车型均能完全停车或防止碰撞。请仅在能够直接制动的受控场地验证。停车时切换也会改变请求方式；关闭后将在下一次设置刷新时恢复原有方式。
 <!-- CARROT:NOTICE:END -->
 <!-- CARROT:SECTION:END USAGE -->
 
