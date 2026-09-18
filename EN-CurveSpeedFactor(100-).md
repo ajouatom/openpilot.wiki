@@ -28,7 +28,7 @@ Higher values lower the lateral-acceleration budget and curve target speed. Slow
 <!-- CARROT:AUTO:END AutoCurveSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCurveSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930" reviewed-at="2026-09-11T13:36:03+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="93b019e883847557a9ef42b96bfac26369726ea7c3b0b3c5155e8e10658ac930" reviewed-at="2026-09-18T11:24:20+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -47,7 +47,11 @@ Adjust one item at a time while comparing the target before entry and speed thro
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-Distant predicted velocity is not used directly as a driving-speed target. Late predictions can still delay slowing; release briefly holds the limit and then raises it progressively.
+Distant predicted velocity is not used directly as a driving-speed target. Late predictions can still delay slowing.
+
+When consecutive fresh model paths confirm that the turn is easing, vTurn recovers promptly to the lowest ceiling from roughly the last 0.25 seconds. A tighter curve limit applies immediately; repeated frames or missing model input do not justify fast release.
+
+Actual acceleration still follows the existing acceleration and jerk limits.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoCurveSpeedFactor -->
 
