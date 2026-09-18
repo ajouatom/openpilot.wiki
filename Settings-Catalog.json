@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "30a3e2a96599842bbd48241214aa7f7794e86697",
-  "contentHash": "8cbc5069c31d745913bfc4ed057ce74606fb13e45c35f08a52a5a91c297fb754",
-  "generatedAt": "2026-09-17T10:04:52Z",
+  "catalogCommit": "670372e90f589d36cb873920cda34bc22fbc0ab5",
+  "contentHash": "f86aa8749cd69a2ca05b6ca560ba01f2a639a69c6741ba0520bcce1305ee04c1",
+  "generatedAt": "2026-09-18T02:29:18Z",
   "locales": [
     "ko",
     "en",
@@ -213,8 +213,8 @@
       "hash": "aec2e2862458d7a6315faa2c34d8ccfb64793592115901cda19ee430fb521dc0"
     },
     "EN-CurveSpeedFactor(100-).md": {
-      "bytes": 2339,
-      "hash": "a3d1f86efe2f9c973ca890936dac24f3fbe5dfc7578cc4827963166218fe3478"
+      "bytes": 2613,
+      "hash": "327b60b8bee16ef8c1e7e14513848f2203b19f7e5f6a8d14979993cb11058f6e"
     },
     "EN-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2069,
@@ -1365,8 +1365,8 @@
       "hash": "f8fe1fedd68ff4edc742903555d6c56e260b2d3cde46867ac6b50b2674258ac5"
     },
     "KO-커브속도-조절비율(100-).md": {
-      "bytes": 2492,
-      "hash": "98366daff70e4d77d8afe2f3d45f9bc244c8f2a9ed2182515862f829ecb7d28e"
+      "bytes": 2796,
+      "hash": "e3abff2a9889a85c5ca2ac8e107f5a19eb89c1e36cc32418b72b82d8a052b45f"
     },
     "KO-커브속도-최저속도(30).md": {
       "bytes": 2292,
@@ -1873,8 +1873,8 @@
       "hash": "040021422beaf3269fe9c75c39bf03af87cc9bfc00e79b7d6d9e60a1219f090c"
     },
     "ZH-弯道速度调节比例(100-).md": {
-      "bytes": 2252,
-      "hash": "c15ebc400e2e0a50e1887ede01fe41202dc781e216103474e57ded570be420e5"
+      "bytes": 2462,
+      "hash": "acc05e52e8ecc658ac0d002a6bfa86b5db4ec2f3aace9cad06fe55ef40d3e288"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
