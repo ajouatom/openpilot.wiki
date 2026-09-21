@@ -28,7 +28,7 @@ SET/DECEL up/down speed unit(Basic unit)
 <!-- CARROT:AUTO:END CruiseSpeedUnitBasic -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:REVIEW reviewed-for="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" reviewed-at="2026-09-21T22:58:44+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,6 +36,8 @@ SET/DECEL up/down speed unit(Basic unit).
 
 - **Higher:** Increases each set-speed step in the basic button mode.
 - **Lower:** Reduces the basic adjustment step.
+
+In normal mode, Volkswagen?s separate SET/RES buttons and -/+ use the same basic increment for a short press.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

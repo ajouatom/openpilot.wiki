@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END CruiseButtonMode -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseButtonMode -->
-<!-- CARROT:REVIEW reviewed-for="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" reviewed-at="2026-09-21T22:58:44+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,8 @@ The selected value changes behavior as follows.
 - `1` — User1
 - `2` — User2
 - `3` — User3(Use Speed Tables)
+
+Volkswagen?s separate SET/RES buttons use the same mode as -/+, respectively. SET does not always reset the active set speed to current vehicle speed; manual engagement with openpilot longitudinal control remains tied to release of the physical SET/RES buttons.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
