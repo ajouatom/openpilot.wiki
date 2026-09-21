@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "8ff0609d4234db25e3615191cf3d44f2a25e089c",
-  "contentHash": "41cb879510a64036cd24a260bbb800f3ee37075a981e31062f3e6f33d1eb3033",
-  "generatedAt": "2026-09-21T04:35:18Z",
+  "catalogCommit": "91bb00d222c9b27e67edf0fd66e60afa735c677b",
+  "contentHash": "51b0fda1542435a99727763671cf12d2468e85e83bb09524b52955bb3515e291",
+  "generatedAt": "2026-09-21T04:36:01Z",
   "locales": [
     "ko",
     "en",
@@ -125,8 +125,8 @@
       "hash": "83e391027c59e592b5a7250f2a83198fdf7ce6a6b984694818e47ef3f00045b6"
     },
     "EN-CANFD-Stop-Retry-(Experimental).md": {
-      "bytes": 3344,
-      "hash": "579a52e6b2229eeaf47ef7a9e528e3237586507f19828067184d413fcc020d1b"
+      "bytes": 3407,
+      "hash": "abaa7967095b3cceb8e49ddca145a944095e27a563e5e4c4a0f4eb179c530305"
     },
     "EN-Camera-YAW-Correction(0).md": {
       "bytes": 1701,
@@ -793,8 +793,8 @@
       "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
     },
     "KO-CANFD-정지-재시도-(시험).md": {
-      "bytes": 3577,
-      "hash": "386efee981335877508ce3139e4365eb1eca93f404d64044f58f587b09829255"
+      "bytes": 3641,
+      "hash": "e07221085821d414a301294732bf0fe9cfe1e20b35db8dd1d76f739d300510cb"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2149,
@@ -1521,8 +1521,8 @@
       "hash": "2cc3cfac10a4996639f9a078deb812eb0d46186004f1ffb75cc003f5fce5de06"
     },
     "ZH-CANFD-停车重试(试验).md": {
-      "bytes": 3124,
-      "hash": "b82e55a83917f1c434e8d817f693eb3396a6289c985e9cc1d032653fe8ee4e0c"
+      "bytes": 3142,
+      "hash": "26d59206183f407e62693aea57f7bb138829b45a860e789b209c04dbc5b90e60"
     },
     "ZH-CANFD-调试-(0).md": {
       "bytes": 1073,
@@ -2234,8 +2234,8 @@
     }
   },
   "review": {
-    "current": 21,
-    "needs_review": 164
+    "current": 22,
+    "needs_review": 163
   },
   "schemaVersion": 1,
   "settings": {
@@ -3019,25 +3019,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdStopRetry",
-          "factsHash": "7394f34b2a9068eda4fbd9efa956baa27c2ab1ac15d325769c69f2bd5ff74f0f",
+          "factsHash": "3abb43b42a3b0dcbe9224cd1cd479ae48286c057e8ed4776c92994039a0c597f",
           "page": "EN-CANFD-Stop-Retry-(Experimental).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CanfdStopRetry",
-          "factsHash": "1d8c11a3c2a7288d5f84e20038d4e7125b84c4bf2a662d5f4cfea712b9cd9ac6",
+          "factsHash": "2e872111276d086d830072ced605ba3e3672a49a792b77d1b7c3e6d10d1ec21d",
           "page": "KO-CANFD-정지-재시도-(시험).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CanfdStopRetry",
-          "factsHash": "830544781bf1b756a993af761d01007d5e1f24e53b5730a00e52c08fe6c6f163",
+          "factsHash": "f8d4e3c267bf75be759714d190be9fcea47aa03be7b0efc004641a0868c04b8b",
           "page": "ZH-CANFD-停车重试(试验).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4"
+      "reviewStatus": "current",
+      "semanticHash": "5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb"
     },
     "CarrotCruiseAtcDecel": {
       "group": "CRUISE_CARROT",
