@@ -13,10 +13,10 @@
 
 `ClusterHudCoreMode`
 
-0: cores 1,2,3,4 1: all cores Changing this restarts the cluster HUD process.
+0: cores 1,2,3,4 1: all cores Changing this restarts the cluster HUD process. The HUD uses normal scheduling so realtime sensor and control work takes precedence.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudCoreMode -->
-<!-- CARROT:AUTO:SOURCE facts="d3cb8818698544f2018a3116b720feef28ecb8b410fb10e9b77ac587540f56ad" semantic="8484af2a71f2d292d50e1fea91dc166bc5b8df67910e79db6097cbc7069ae031" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d5107f398ffa23cec7b353ebd6a373d8a27d91c0e7d7896ce6d26c594013d986" semantic="e2282331c8fec85b2699c2c283020902126c28657bf2f4d09b1279de13b6eec9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

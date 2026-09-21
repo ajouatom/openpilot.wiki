@@ -13,10 +13,10 @@
 
 `ClusterHudCoreMode`
 
-0: 1,2,3,4 1: 모든 코어 변경 시 클러스터 HUD를 재시작합니다.
+0: 1,2,3,4 1: 모든 코어 변경 시 클러스터 HUD를 재시작합니다. HUD는 일반 우선순위로 실행되어 실시간 센서·제어 작업이 먼저 처리됩니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudCoreMode -->
-<!-- CARROT:AUTO:SOURCE facts="3b7038061d698585b28f51e6935fd047de8ebe8481a53d58d98ea551c2a530eb" semantic="8484af2a71f2d292d50e1fea91dc166bc5b8df67910e79db6097cbc7069ae031" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ab987c21b49d678673d85b19b263718913f2f0e7f6527a1126eb6b76f16375f0" semantic="e2282331c8fec85b2699c2c283020902126c28657bf2f4d09b1279de13b6eec9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

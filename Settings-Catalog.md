@@ -311,7 +311,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [외부 HUD 디버깅(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EB%94%94%EB%B2%84%EA%B9%85%280%29) — `ClusterHudDebug`
 - [외부 HUD CPU 코어 지정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-CPU-%EC%BD%94%EC%96%B4-%EC%A7%80%EC%A0%95%280%29) — `ClusterHudCoreMode`
-- [외부 HUD 실시간 우선순위(10)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9A%B0%EC%84%A0%EC%88%9C%EC%9C%84%2810%29) — `ClusterHudPriority`
 
 ### 시스템
 
@@ -655,7 +654,6 @@ Per-setting pages generated from the current settings catalog.
 
 - [External HUD Debug(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Debug%280%29) — `ClusterHudDebug`
 - [External HUD CPU Core Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-CPU-Core-Mode%280%29) — `ClusterHudCoreMode`
-- [External HUD Realtime Priority(10)](https://github.com/ajouatom/openpilot/wiki/EN-External-HUD-Realtime-Priority%2810%29) — `ClusterHudPriority`
 
 ### System
 
@@ -999,7 +997,6 @@ Per-setting pages generated from the current settings catalog.
 
 - [External HUD Debug(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Debug%280%29) — `ClusterHudDebug`
 - [External HUD CPU Core Mode(0)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-CPU-Core-Mode%280%29) — `ClusterHudCoreMode`
-- [External HUD Realtime Priority(10)](https://github.com/ajouatom/openpilot/wiki/ZH-External-HUD-Realtime-Priority%2810%29) — `ClusterHudPriority`
 
 ### 系统
 
