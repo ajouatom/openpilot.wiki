@@ -26,13 +26,15 @@
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" reviewed-at="2026-09-17T10:04:52.128362+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-适用于现代/起亚 CANFD 的 openpilot 纵向控制。关闭时保留原有停车控制；开启后，低速停车请求中的 aReq 为零，若持续移动则解除 StopReq、请求减速并重新请求一次。
+适用于现代/起亚 CANFD 的 openpilot 纵向控制；关闭时保留原有方式。开启后提前判断普通 ACC 的低速停车，并在实际加速度达到 -0.50 m/s² 或以上时进入停车阶段。
 
-重试后仍移动时，持续请求负加速度，不反复切换。开启时 InfoDisplay 和 byte7 为零，停车请求使用固定试验下限，不复制原厂 SCC 值。
+静止软驻车先请求负 aReq，发送两帧 aReqValue 不高于 -0.50 m/s² 的报文后才开启 StopReq。踩住制动踏板时，仅在软驻车已准备好且所有速度输入均不超过 0.10 m/s 时允许准备。
+
+StopReq 期间 aReq、InfoDisplay 和 byte7 为零，Lower 使用固定试验值。若持续移动则减速并重试一次；仍移动时保持负加速度请求，不反复切换。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -49,7 +51,7 @@
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 参考
 
-固定停车加速度仍然有效；此设置更改 CAN 输出阶段的停车请求。参阅[停车控制指南](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)。
+普通 ACC 最多提前一秒判断计划停车，不改变加速度规划或混合模式的停车判断。软驻车准备时间受 jerk 限制影响。参阅[停车控制指南](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)。
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END CanfdStopRetry -->

@@ -26,13 +26,15 @@
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" reviewed-at="2026-09-17T10:04:52.108633+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-현대·기아 CANFD에서 오픈파일럿이 종방향을 제어할 때 적용합니다. 꺼짐은 기존 정지 동작을 유지하고, 켜짐은 저속 정지 요청 중 aReq를 0으로 보내며 움직임이 지속되면 StopReq 해제·감속 후 한 번 재요청합니다.
+현대·기아 CANFD 오픈파일럿 종방향 제어에 적용하며, 꺼짐은 기존 방식을 유지합니다. 켜짐은 일반 ACC의 저속 정지 판단을 앞당기고 실제 가속도가 -0.50m/s² 이상일 때 정지 단계로 전환합니다.
 
-재시도 후에도 움직이면 반복 토글하지 않고 음수 감속 요청을 유지합니다. 켜짐에서는 InfoDisplay·byte7을 0으로 보내고, 정지 요청 중 Lower는 순정값을 복사하지 않고 고정 시험값을 사용합니다.
+정차 소프트홀드는 음수 aReq를 먼저 요청하고, 송신 aReqValue가 -0.50m/s² 이하인 프레임 두 회를 완료한 뒤 StopReq를 켭니다. 브레이크를 밟은 채 준비하는 예외는 소프트홀드가 준비되고 모든 속도 입력이 0.10m/s 이하일 때만 적용합니다.
+
+StopReq 중 aReq·InfoDisplay·byte7은 0, Lower는 고정 시험값을 사용합니다. 움직임이 지속되면 감속 후 한 번 재요청하고, 이후에도 움직이면 반복 토글 없이 음수 감속을 유지합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -49,7 +51,7 @@
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-고정 정지시작가속도는 유지되며, 이 설정은 CAN 송신 단계의 정지 요청 방식을 바꿉니다. [정지 제어 상세 설명](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)을 참고하세요.
+일반 ACC의 계획상 정지 판단은 최대 1초 앞당기며, 가속도 계획과 혼합 모드 정지 판단은 바꾸지 않습니다. 소프트홀드 준비 시간은 jerk 제한에 따라 달라집니다. [정지 제어 상세 설명](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)을 참고하세요.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END CanfdStopRetry -->

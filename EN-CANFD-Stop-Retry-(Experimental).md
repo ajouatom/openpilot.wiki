@@ -26,13 +26,15 @@ Default OFF. Experimental stopping for Hyundai/Kia CANFD with openpilot longitud
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4" reviewed-at="2026-09-17T10:04:52.087822+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Applies to Hyundai/Kia CANFD with openpilot longitudinal control. OFF retains existing stopping; ON sends zero aReq during low-speed stop requests and, if motion persists, releases StopReq, requests deceleration, then reasserts once.
+Applies to Hyundai/Kia CANFD with openpilot longitudinal control; OFF retains the previous method. ON anticipates low-speed stop intent in normal ACC and enters stopping when actual acceleration reaches -0.50 m/s² or above.
 
-If motion persists after the retry, negative acceleration requests continue without repeated toggling. When enabled, InfoDisplay and byte7 are zero, and stop requests use a fixed experimental lower band rather than copying stock SCC.
+Stationary soft hold first requests negative aReq, then asserts StopReq after two transmitted frames with aReqValue at or below -0.50 m/s². Preparation while braking is allowed only for an armed soft hold with every speed input at or below 0.10 m/s.
+
+During StopReq, aReq, InfoDisplay and byte7 are zero and Lower uses a fixed experimental value. Persistent motion triggers deceleration and one retry, then continued negative requests without repeated toggling if it still moves.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -49,7 +51,7 @@ Changes apply during driving within about 0.5 seconds without rebooting. Switchi
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-Fixed stopping acceleration remains in use; this setting changes stop requests at the CAN output stage. See the [stopping control guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md).
+Normal ACC anticipates planned stop intent by up to one second without changing the acceleration plan or blended-mode stop intent. Soft-hold preparation time depends on jerk limiting. See the [stopping control guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md).
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END CanfdStopRetry -->

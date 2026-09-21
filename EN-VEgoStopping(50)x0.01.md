@@ -27,7 +27,7 @@ Lower values result in quicker starts; setting too low may increase collision ri
 <!-- CARROT:AUTO:END VEgoStopping -->
 
 <!-- CARROT:MANUAL:BEGIN VEgoStopping -->
-<!-- CARROT:REVIEW reviewed-for="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -35,6 +35,8 @@ Adjusts the low-speed threshold used to detect stopping and restart.
 
 - **Higher:** Holds the stopped-state threshold longer and restarts later.
 - **Lower:** Makes restart detection earlier.
+
+With `CanfdStopRetry` enabled in normal ACC, a decelerating low-speed plan is checked for a stop up to one second earlier. This additional check uses the smaller of the setting and 0.05 m/s as its planned-speed threshold.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
