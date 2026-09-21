@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "206b9c610c787cf4c31c4bc2044a2a936a0f9a1c",
-  "contentHash": "d22936b371a88316aeda77439376ff26e48e734e5d6d489769d40f399fa4d889",
-  "generatedAt": "2026-09-21T01:52:39Z",
+  "catalogCommit": "8ff0609d4234db25e3615191cf3d44f2a25e089c",
+  "contentHash": "41cb879510a64036cd24a260bbb800f3ee37075a981e31062f3e6f33d1eb3033",
+  "generatedAt": "2026-09-21T04:35:18Z",
   "locales": [
     "ko",
     "en",
@@ -125,8 +125,8 @@
       "hash": "83e391027c59e592b5a7250f2a83198fdf7ce6a6b984694818e47ef3f00045b6"
     },
     "EN-CANFD-Stop-Retry-(Experimental).md": {
-      "bytes": 3021,
-      "hash": "b7a9f6e55d13c39d3c0931d46efa29a2a7f988572430395566ae38a5b417c2b5"
+      "bytes": 3344,
+      "hash": "579a52e6b2229eeaf47ef7a9e528e3237586507f19828067184d413fcc020d1b"
     },
     "EN-Camera-YAW-Correction(0).md": {
       "bytes": 1701,
@@ -673,8 +673,8 @@
       "hash": "c46bd05a181d3716e0cf9f2b9a2c6f8228d3ec62822c87bf88499153bd732735"
     },
     "EN-VEgoStopping(50)x0.01.md": {
-      "bytes": 2170,
-      "hash": "94f5751623dc32e1791e05b4639456678bf7575dcb2a8be455d3da1575fdb955"
+      "bytes": 2400,
+      "hash": "2c0251c25ec20fee3212e1837a3347beca8219f6ec0342737ebbdd329bad47b2"
     },
     "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md": {
       "bytes": 3476,
@@ -793,8 +793,8 @@
       "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
     },
     "KO-CANFD-정지-재시도-(시험).md": {
-      "bytes": 3216,
-      "hash": "9fee83143afcd06b42cc4cd4e8beff0328303f18207bfd4b800d0117e8166f16"
+      "bytes": 3577,
+      "hash": "386efee981335877508ce3139e4365eb1eca93f404d64044f58f587b09829255"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2149,
@@ -1285,8 +1285,8 @@
       "hash": "4ae63e97001ed2a1fce09b4b6c5fbe434238c97e1140554e03f89315aef5d19a"
     },
     "KO-정지출발민감도(50)x0.01.md": {
-      "bytes": 2302,
-      "hash": "812766539a5edea33dec74199c036a805956c16aa5a63366d51e95cbd15fc850"
+      "bytes": 2526,
+      "hash": "086544579de63e1ee4dcabed9754e68f75c08da387e3d25124cbefb6324d7d2d"
     },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
@@ -1521,8 +1521,8 @@
       "hash": "2cc3cfac10a4996639f9a078deb812eb0d46186004f1ffb75cc003f5fce5de06"
     },
     "ZH-CANFD-停车重试(试验).md": {
-      "bytes": 2825,
-      "hash": "2c32809e4ca37d3fc0247039f2c4bba30590ca82f268838789cc83a2abf66756"
+      "bytes": 3124,
+      "hash": "b82e55a83917f1c434e8d817f693eb3396a6289c985e9cc1d032653fe8ee4e0c"
     },
     "ZH-CANFD-调试-(0).md": {
       "bytes": 1073,
@@ -2234,8 +2234,8 @@
     }
   },
   "review": {
-    "current": 22,
-    "needs_review": 163
+    "current": 21,
+    "needs_review": 164
   },
   "schemaVersion": 1,
   "settings": {
@@ -3021,22 +3021,22 @@
           "anchor": "CanfdStopRetry",
           "factsHash": "7394f34b2a9068eda4fbd9efa956baa27c2ab1ac15d325769c69f2bd5ff74f0f",
           "page": "EN-CANFD-Stop-Retry-(Experimental).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CanfdStopRetry",
           "factsHash": "1d8c11a3c2a7288d5f84e20038d4e7125b84c4bf2a662d5f4cfea712b9cd9ac6",
           "page": "KO-CANFD-정지-재시도-(시험).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CanfdStopRetry",
           "factsHash": "830544781bf1b756a993af761d01007d5e1f24e53b5730a00e52c08fe6c6f163",
           "page": "ZH-CANFD-停车重试(试验).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
+      "reviewStatus": "needs_review",
       "semanticHash": "77cf8f06b67cf9a1eafcc5931a60f58b46aa99ea881e20636fc89e2f5a6623e4"
     },
     "CarrotCruiseAtcDecel": {
