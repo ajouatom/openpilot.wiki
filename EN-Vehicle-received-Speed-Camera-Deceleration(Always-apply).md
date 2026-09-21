@@ -36,6 +36,10 @@ Applies only when external navigation is disconnected. While external navigation
 While external navigation is connected, it is used exclusively even without a current guidance item. After disconnection or receive timeout is detected, stock navigation resumes according to its settings.
 
 0 disables control; 1 applies regardless of accelerator input; 2 retains the peak speed reached with a new accelerator press after deceleration starts until the event ends; 3 releases control while the accelerator is pressed. This mode does not control external-navigation deceleration.
+
+On the Kia PV5, a current stock-navigation camera warning is also used when the separate camera-status signal stays at zero. Without a matching nearby camera distance, it uses the virtual distance below and releases when the warning ends.
+
+If the separate camera signal has already identified the camera, its pass indication takes priority; a remaining navigation warning does not reactivate it. Both messages must be fresh within one second.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
