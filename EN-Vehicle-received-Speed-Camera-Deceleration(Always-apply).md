@@ -37,9 +37,9 @@ While external navigation is connected, it is used exclusively even without a cu
 
 0 disables control; 1 applies regardless of accelerator input; 2 retains the peak speed reached with a new accelerator press after deceleration starts until the event ends; 3 releases control while the accelerator is pressed. This mode does not control external-navigation deceleration.
 
-On the Kia PV5, a current stock-navigation camera warning is also used when the separate camera-status signal stays at zero. Without a matching nearby camera distance, it uses the virtual distance below and releases when the warning ends.
+On the Kia PV5, the current camera with a matched distance remains selected until that distance is exhausted; later cameras stay queued. A brief notification ending, or a different limit being announced, does not discard the current camera.
 
-If the separate camera signal has identified the camera or reports that it has passed at startup, its pass indication takes priority; a remaining navigation warning does not reactivate it. Both messages must be fresh within one second.
+After its distance is exhausted, the next queued camera is selected, and the completed camera’s unchanged warning cannot restart it. Without a matching nearby distance, a fresh stock-navigation warning uses the virtual distance below until that warning ends; both navigation messages must be received within one second.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
