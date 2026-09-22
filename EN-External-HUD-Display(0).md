@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: Off 1: TURZX 9.2 inch
+0: Off 1: TURZX 9.2 inch USB output is fixed at 10 FPS, switching to 5 FPS while the eGPU is active. CPU placement and priority are managed automatically.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="da0955595b3e501093e56fce55a79030500fd06492e6513a533680dd00c24d82" semantic="39343ea5ad224b800240392ab849b51d1c3a78add12bc265ca290a027d6f8150" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8f5d2e7ed328d245af0cbaf268cb446acbabb165f90f6c29e46af5d2280a5d17" semantic="dfee0b9d5f62c3b5657fadea6458cee767d675297c12b99b5cb6ca8b2ecac8bc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

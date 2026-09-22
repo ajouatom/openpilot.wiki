@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: 끄기 1: TURZX 9.2인치
+0: 끄기 1: TURZX 9.2인치 USB 출력은 10 FPS로 고정되며 eGPU 활성 시 5 FPS로 전환됩니다. CPU 배치와 우선순위는 자동 관리합니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="043f56438b1e363a823f5e9a5e63e702ceca2996f23a2c3d2e6bae4b63cd9ac9" semantic="39343ea5ad224b800240392ab849b51d1c3a78add12bc265ca290a027d6f8150" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="bce018573ee57af3bcc45c60d4879c52f041ffd183c56a38e81df9c6d065a721" semantic="dfee0b9d5f62c3b5657fadea6458cee767d675297c12b99b5cb6ca8b2ecac8bc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
