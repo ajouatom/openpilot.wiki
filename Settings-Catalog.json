@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "e6fc820dbd56eb2b0d40a984ef7c0c953cc63140",
-  "contentHash": "d8f4a7352b64456d16c90b2f91227dca69ff726d40b7865d2166036a17c14f6d",
-  "generatedAt": "2026-09-21T23:00:08Z",
+  "catalogCommit": "58ee2bea49249e8743b401f4d425fb5075387286",
+  "contentHash": "78b2140182a8c59cd89fa009472ddbf151d1bc95df3643c15c190c5ccbeaf20f",
+  "generatedAt": "2026-09-22T00:18:13Z",
   "locales": [
     "ko",
     "en",
@@ -681,8 +681,8 @@
       "hash": "b57c24dae368c76f573e368bbcba82ad34412f9105e178ee36dd4d5cdef2cc8a"
     },
     "EN-Vehicle-received-Speed-Camera-Deceleration(Always-apply).md": {
-      "bytes": 3507,
-      "hash": "0445dd3b67f38154ba4538e756847f293f1bdafb77acd51ea48799ee2f3d336d"
+      "bytes": 3595,
+      "hash": "c790b4307e391c3d92aae9fad9e053b617c285ea1a7b9a6a3c608d611d2d4b34"
     },
     "EN-YouTube-Live.md": {
       "bytes": 1919,
@@ -1301,8 +1301,8 @@
       "hash": "e023a02eb28786cc34f745a5b0c70afcd6c348584d4b1e297a476101e76deb18"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
-      "bytes": 3775,
-      "hash": "87931fa89c6dc6e5144599f0f086e751847802fd03dcf22e31897b4a181d72ab"
+      "bytes": 3882,
+      "hash": "d7eb9d7f218fd18176c0ddbc05f11df76e3e5c75e829850773248c704eb6cbbd"
     },
     "KO-차선-계산-간격.md": {
       "bytes": 1311,
