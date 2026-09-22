@@ -27,7 +27,7 @@ Delay before the long-press action is triggered.
 <!-- CARROT:AUTO:END CruiseButtonLongDelay -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseButtonLongDelay -->
-<!-- CARROT:REVIEW reviewed-for="7156b031dff48c8b2a99b76175c1620036d0ffbe8df7af1cc39a39690ddb9f59" reviewed-at="2026-09-21T22:58:44+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="7156b031dff48c8b2a99b76175c1620036d0ffbe8df7af1cc39a39690ddb9f59" reviewed-at="2026-09-22T02:17:36+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,7 +36,7 @@ Delay before the long-press action is triggered.
 - **Higher:** Increases the applicable time or delay.
 - **Lower:** Decreases the time or delay.
 
-Volkswagen?s separate SET/RES buttons use the same long-press delay as -/+.
+This delay applies to the separate +/- buttons on Volkswagen. Separate SET/RES act once on release regardless of hold duration, without repeated speed adjustments.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

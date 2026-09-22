@@ -28,7 +28,7 @@ SET/DECEL up/down speed unit(mode1,2,3, GasTok)
 <!-- CARROT:AUTO:END CruiseSpeedUnit -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseSpeedUnit -->
-<!-- CARROT:REVIEW reviewed-for="a5e07bb426bb832d07d78bd6f304a09aae259509b726f72c8de9fb610763a878" reviewed-at="2026-09-21T22:58:44+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="a5e07bb426bb832d07d78bd6f304a09aae259509b726f72c8de9fb610763a878" reviewed-at="2026-09-22T02:17:36+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,7 +37,7 @@ SET/DECEL up/down speed unit(mode1,2,3, GasTok).
 - **Higher:** Increases each set-speed step in user button modes and accelerator-tap operation.
 - **Lower:** Reduces each adjustment step.
 
-Volkswagen?s separate SET/RES buttons use the same speed unit as -/+. This setting does not change the 10 km/h step used by a long press or a stage-two swipe.
+On Volkswagen, this unit applies to separate +/- speed adjustments, not to SET selecting current speed or RES restoring the previous speed. The 10 km/h step for long presses and stage-two swipes is unchanged by this setting.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

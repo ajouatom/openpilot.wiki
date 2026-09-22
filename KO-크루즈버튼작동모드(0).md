@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END CruiseButtonMode -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseButtonMode -->
-<!-- CARROT:REVIEW reviewed-for="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" reviewed-at="2026-09-21T22:58:44+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" reviewed-at="2026-09-22T02:17:37+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,7 +38,7 @@
 - `2` — 사용자2
 - `3` — 사용자3(속도 테이블 사용)
 
-????? ?? SET?RES? ?? -?+? ?? ??? ?????. ?? ??? SET? ?? ?? ???? ????? ?? ???, ????? ??? ??? ?? ????? ???? ?? SET?RES? ?? ? ?????.
+폭스바겐의 별도 SET은 현재 계기판 속도로 설정하고, RES는 브레이크 전 저장속도가 있으면 복원하며 없으면 기존 설정속도를 유지합니다. 초기 설정속도가 없으면 현재 속도를 사용합니다. 버튼 모드는 별도 +·-에 적용되며, 수동 인게이지는 기존처럼 물리 SET·RES를 놓을 때 요청합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

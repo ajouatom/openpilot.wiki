@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CruiseSpeedUnitBasic -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:REVIEW reviewed-for="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" reviewed-at="2026-09-21T22:58:44+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" reviewed-at="2026-09-22T02:17:37+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,7 +37,7 @@
 - **값을 높이면:** 기본 버튼 모드에서 한 번에 바뀌는 설정 속도 폭이 커집니다.
 - **값을 낮추면:** 기본 조정 폭이 작아집니다.
 
-????? ?? ???? ?? SET?RES? -?+? ?? ???? ?? ?? ??? ?????.
+폭스바겐의 일반 모드에서는 별도 +·-의 짧게 누르기에 적용합니다. SET은 현재 속도 설정, RES는 이전 설정속도 복원으로 처리합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
