@@ -37,9 +37,9 @@ While external navigation is connected, it is used exclusively even without a cu
 
 0 disables control; 1 applies regardless of accelerator input; 2 retains the peak speed reached with a new accelerator press after deceleration starts until the event ends; 3 releases control while the accelerator is pressed. This mode does not control external-navigation deceleration.
 
-On the Kia PV5, the current camera with a matched distance remains selected until that distance is exhausted; later cameras stay queued. A brief notification ending, or a different limit being announced, does not discard the current camera.
+On the Kia PV5, a matched camera distance remains active through brief notification pulses only while fresh stock-navigation messages continue to report the same enforcement limit. When enforcement ends, the limit changes, or either message is lost for more than one second, the current and queued camera distances are cleared.
 
-After its distance is exhausted, the next queued camera is selected, and the completed camera’s unchanged warning cannot restart it. Without a matching nearby distance, a fresh stock-navigation warning uses the virtual distance below until that warning ends; both navigation messages must be received within one second.
+A queued distance alone cannot trigger deceleration, including after the current camera's distance is exhausted. A new valid warning without a newly received matching distance uses the virtual distance below; an unchanged warning for a completed camera cannot restart it. PV5 route departure is not detected independently: cancellation relies on stock navigation ending or changing its enforcement state.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
