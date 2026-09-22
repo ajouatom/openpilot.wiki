@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "eda4f745f28e14b6cf246f25d5b2bb03b9f4b249",
-  "contentHash": "0652641b83ca30933902487b395bfed9f0165e301338fc7dfbfe18e25768f386",
-  "generatedAt": "2026-09-22T01:56:24Z",
+  "catalogCommit": "14403a7fd51cfe1bcd8a6d087d0111ca8dd4f1ed",
+  "contentHash": "5a41e6e8a82dfb171e56e64b82e95250875103a0280045143f5e33d5e6c3a2f8",
+  "generatedAt": "2026-09-22T02:22:10Z",
   "locales": [
     "ko",
     "en",
@@ -157,12 +157,12 @@
       "hash": "f896a54ccba5a4138911f9107939d25749871e960cc4142f7eedea3ff146f11e"
     },
     "EN-Cruise-Button-Long-Delay-(40).md": {
-      "bytes": 2035,
-      "hash": "f4b45d57450cba40dbc5850f1e72fcb7cd72b794443668514c2ccb365cd76ac0"
+      "bytes": 2123,
+      "hash": "7b446a51b723c33419b103b175ad61f6470d01c5fe6960a2e3827123fd32368f"
     },
     "EN-Cruise-Button-Mode(0).md": {
-      "bytes": 2171,
-      "hash": "256f50805b1cfdab3daf37735e4f2c5776e91741a22a829932190b15b4da20a2"
+      "bytes": 2187,
+      "hash": "17ed8484bc8fa3e279f1d6340aba1ef752615a0ef257f9e19e6d7aea8f4289e8"
     },
     "EN-Cruise-Button-spam1(8).md": {
       "bytes": 2236,
@@ -177,12 +177,12 @@
       "hash": "f10f4412838a5154257031c2e87adc91106737296e480bf28f7ac5625b313061"
     },
     "EN-Cruise-Speed-Unit-Baic(10).md": {
-      "bytes": 2098,
-      "hash": "3f7f3ee54c9aadcee511fbfd41302113857fd4837a176adefb66c00218fbd89b"
+      "bytes": 2139,
+      "hash": "9387fad0133dad9beaeeb56f848657da0adcb248fc7369834581217acd19ae0f"
     },
     "EN-Cruise-Speed-Unit-Extra(10).md": {
-      "bytes": 2139,
-      "hash": "1a5e3a852920744ebe0b02caeb58e46ecddd3e164a5fb33a3122d2d5b75958ac"
+      "bytes": 2205,
+      "hash": "ffaa9a2580498f4417fa8677ea76ec013db5d6a749bcac7ee0b29aab91b36572"
     },
     "EN-Cruise-Speed1(30).md": {
       "bytes": 1924,
@@ -1373,16 +1373,16 @@
       "hash": "64b6ff96caf847f17d309f7881a26a1e0829155358fbe0bd4aaf4f1731368f7f"
     },
     "KO-크루즈버튼롱딜레이(40).md": {
-      "bytes": 2217,
-      "hash": "8e363624b7a41798bcfaecda50efa08564390ebe749f452d7cbfefb3ccb1bcd7"
+      "bytes": 2346,
+      "hash": "7b2b3231789360cf2692d5698f0ef5fee0ebfb15f482862f01822e31b9687cb2"
     },
     "KO-크루즈버튼속도단위-기본(1).md": {
-      "bytes": 2197,
-      "hash": "02597b7a9269d84b7b507b69d39054739641fb7948ccee8c3c1ec9fdc8b06908"
+      "bytes": 2318,
+      "hash": "ce2d378270f0b18f501feda18eca27bf4e03942e8a14021409afc1b6ad36e71b"
     },
     "KO-크루즈버튼속도단위-확장(10).md": {
-      "bytes": 2239,
-      "hash": "5dd57f45270bcbc3b0774d67d25099209e93e674c1dbec72ace15152be3dbe5a"
+      "bytes": 2423,
+      "hash": "f879240f72c55327e6ea3c6428f6899b95715a6dc35825c139e32482f0f17696"
     },
     "KO-크루즈버튼스팸쉬기(30).md": {
       "bytes": 2342,
@@ -1397,8 +1397,8 @@
       "hash": "4f7ad738a6b3b742b4fee9904e127cadee02724306acc2dea279a38f46ad37c1"
     },
     "KO-크루즈버튼작동모드(0).md": {
-      "bytes": 2156,
-      "hash": "cfca907fcc4d72dded85794b0928d70dbffd7b2d24e323569ea0e6c63d4194e7"
+      "bytes": 2407,
+      "hash": "cd5fa7db62d6afdf60d05487e17303087e1029b3ee2d620edc3e7bf9c7b16cff"
     },
     "KO-크루즈속도1(30).md": {
       "bytes": 2073,
