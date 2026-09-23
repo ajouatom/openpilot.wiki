@@ -16,7 +16,7 @@
 Adjust the stop-entry acceleration threshold and stopping target. Only -100 to -50 is allowed; -50 means -0.50 m/s². More negative values request stronger deceleration. Existing stronger braking is retained, and soft hold uses the vehicle-specific hold acceleration. Changes apply within about one second, including while driving.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="46d8f13736522d280c17dc3c106dd9f893d2c710aee4b2cffab3b3b319691c4c" semantic="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="46d8f13736522d280c17dc3c106dd9f893d2c710aee4b2cffab3b3b319691c4c" semantic="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-50`
