@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b790d5ccd5699a7dd7e5ab8215a520e16c220d973589d37a8c5c898e462227d3" reviewed-at="2026-09-23T01:13:13Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -34,7 +34,9 @@
 
 정차 소프트홀드는 음수 aReq를 먼저 요청하고, 송신 aReqValue가 -0.50m/s² 이하인 프레임 두 회를 완료한 뒤 StopReq를 켭니다. 브레이크를 밟은 채 준비하는 예외는 소프트홀드가 준비되고 모든 속도 입력이 0.10m/s 이하일 때만 적용합니다.
 
-StopReq 중 aReq·InfoDisplay·byte7은 0, Lower는 고정 시험값을 사용합니다. 움직임이 지속되면 감속 후 한 번 재요청하고, 이후에도 움직이면 반복 토글 없이 음수 감속을 유지합니다.
+StopReq가 켜지면 두 aReq는 직전 aReqValue 출력에서 -0.50m/s²로 서서히 수렴합니다. -0.30이면 더 음수로, -1.00이면 덜 음수로 바뀌며 양수로 진입하면 0에서 시작합니다.
+
+InfoDisplay·byte7은 0, Lower는 고정 시험값 0.20을 사용합니다. 움직임이 지속되면 감속 후 한 번 재요청하고 직전 출력에서 다시 수렴합니다. 이후에도 움직이면 반복 토글 없이 음수 감속을 유지합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -51,7 +53,7 @@ StopReq 중 aReq·InfoDisplay·byte7은 0, Lower는 고정 시험값을 사용�
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-일반 ACC의 계획상 정지 판단은 최대 1초 앞당기며, 가속도 계획과 혼합 모드 정지 판단은 바꾸지 않습니다. 소프트홀드 준비 시간은 jerk 제한에 따라 달라집니다. [정지 제어 상세 설명](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)을 참고하세요.
+일반 ACC의 계획상 정지 판단은 최대 1초 앞당기며, 가속도 계획과 혼합 모드 정지 판단은 바꾸지 않습니다. aReq 수렴 속도는 차종의 정지 감속 변화율과 jerk 제한을 따르며 목표를 넘지 않습니다. 소프트홀드 준비 시간도 jerk 제한에 따라 달라집니다. [정지 제어 상세 설명](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)을 참고하세요.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END CanfdStopRetry -->

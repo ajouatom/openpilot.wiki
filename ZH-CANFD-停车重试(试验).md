@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdStopRetry -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdStopRetry -->
-<!-- CARROT:REVIEW reviewed-for="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b790d5ccd5699a7dd7e5ab8215a520e16c220d973589d37a8c5c898e462227d3" reviewed-at="2026-09-23T01:13:13Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -34,7 +34,9 @@
 
 静止软驻车先请求负 aReq，发送两帧 aReqValue 不高于 -0.50 m/s² 的报文后才开启 StopReq。踩住制动踏板时，仅在软驻车已准备好且所有速度输入均不超过 0.10 m/s 时允许准备。
 
-StopReq 期间 aReq、InfoDisplay 和 byte7 为零，Lower 使用固定试验值。若持续移动则减速并重试一次；仍移动时保持负加速度请求，不反复切换。
+StopReq 开启时，两个 aReq 字段从上一 aReqValue 输出开始，逐渐趋近 -0.50 m/s²。-0.30 会变得更负，-1.00 会变得较不负；起始值为正时先限制为零。
+
+InfoDisplay 和 byte7 为零，Lower 使用固定试验值 0.20。若持续移动则减速并重试一次，仍从上一输出继续收敛；之后仍移动时保持负加速度请求，不反复切换。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -51,7 +53,7 @@ StopReq 期间 aReq、InfoDisplay 和 byte7 为零，Lower 使用固定试验值
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 参考
 
-普通 ACC 最多提前一秒判断计划停车，不改变加速度规划或混合模式的停车判断。软驻车准备时间受 jerk 限制影响。参阅[停车控制指南](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)。
+普通 ACC 最多提前一秒判断计划停车，不改变加速度规划或混合模式的停车判断。收敛速度遵循车型的停车加速度变化率和 jerk 限制，不越过目标值。软驻车准备时间也受 jerk 限制影响。参阅[停车控制指南](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)。
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END CanfdStopRetry -->
