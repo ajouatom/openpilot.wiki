@@ -27,7 +27,7 @@ Lower values result in quicker starts; setting too low may increase collision ri
 <!-- CARROT:AUTO:END VEgoStopping -->
 
 <!-- CARROT:MANUAL:BEGIN VEgoStopping -->
-<!-- CARROT:REVIEW reviewed-for="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" reviewed-at="2026-09-21T04:29:18.230250+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" reviewed-at="2026-09-23T01:29:35Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,7 +36,7 @@ Adjusts the low-speed threshold used to detect stopping and restart.
 - **Higher:** Holds the stopped-state threshold longer and restarts later.
 - **Lower:** Makes restart detection earlier.
 
-With `CanfdStopRetry` enabled in normal ACC, a decelerating low-speed plan is checked for a stop up to one second earlier. This additional check uses the smaller of the setting and 0.05 m/s as its planned-speed threshold.
+In normal ACC on Hyundai/Kia CANFD with openpilot longitudinal control, a decelerating low-speed plan is checked for a stop up to one second earlier by default. This additional check uses the smaller of the setting and 0.05 m/s as its planned-speed threshold.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -53,7 +53,7 @@ Adjust one item at a time under the same lead-vehicle stop-and-go condition, che
 > An excessively low value can make the vehicle respond before the lead vehicle has moved sufficiently.
 <!-- CARROT:NOTICE:END -->
 
-[Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
+CANFD stop requests also move the preceding acceleration output toward -0.50 m/s² and permit one retry if motion persists. These operate without a separate toggle; see [CANFD stopping control](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#canfd-stopping).
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END VEgoStopping -->
 
