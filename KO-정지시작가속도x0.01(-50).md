@@ -27,7 +27,26 @@
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-23T12:54:15+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+**높이면(덜 음수):** 감속 목표가 약해지고 일반적인 가속도 기준의 정지 진입이 늦어집니다.
+
+**낮추면(더 음수):** 감속 목표가 강해지고 정지 진입이 빨라지며 정지 충격이 커질 수 있습니다. 이미 더 강한 감속 요청은 유지하고, 소프트홀드는 차종별 정지 유지 가속도를 사용합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+변경은 주행 중에도 약 1초 안에 반영됩니다. 진행 중인 정지에서 목표를 약하게 바꿔도 이미 더 강해진 출력은 즉시 줄이지 않습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+저장값에 0.01을 곱한 m/s²를 사용합니다. 제어에서도 설정 범위를 제한합니다. 순정 ACC 종방향 제어에는 직접 적용되지 않으며, CANFD 정지 재시도는 별도 설정 없이 유지됩니다. [정차·재출발 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md#stop-resume)를 참고하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StoppingAccel -->
 
 <!-- CARROT:SETTING:END StoppingAccel -->
