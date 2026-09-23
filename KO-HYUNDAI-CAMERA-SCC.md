@@ -27,14 +27,16 @@
 <!-- CARROT:AUTO:END HyundaiCameraSCC -->
 
 <!-- CARROT:MANUAL:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:REVIEW reviewed-for="dbce8e2b032c02b71eca9b0f07212b4e4031eef4b95406c86f5bc0cdad5fc354" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="0c794f3ced01ec31be91d72669611ae79de254702067540aa4f0dfed647d99f9" reviewed-at="2026-09-22T23:58:42.237634+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-- `0` — CAMERA_SCC 플래그를 사용하지 않고 순정 SCC 종방향 제어를 유지합니다.
+- `0` — 이 설정으로 카메라 SCC를 강제하지 않습니다. 차종 기본 플래그와 다른 종방향 설정은 별도로 적용됩니다.
 - `1` — 카메라 SCC 구성을 사용하고 오픈파일럿 종방향 제어를 활성화합니다.
 - `2` — 크루즈 상태 동기화용으로 표시되며, 현재 차량 인터페이스에서는 `1`과 같이 카메라 SCC·롱컨을 활성화합니다.
 - `3` — 카메라 SCC 배선을 사용하되 종방향 제어는 순정 크루즈에 맡깁니다.
+
+설정이 꺼져 있고 카메라 SCC가 적용되지 않은 차량에서, 이번 onroad의 카메라 버스(bus2 또는 다중 Panda의 해당 버스)에 `SCC_CONTROL`(CAN-FD)이나 `SCC12`(일반 CAN) 수신 이력이 있으면 CAN 오류 시 **CameraSCC 설정을 켜 주세요** 안내가 표시됩니다. 설정을 자동 변경하지 않으며 기존 제어 해제와 진입 차단은 유지됩니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

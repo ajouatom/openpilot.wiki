@@ -27,14 +27,16 @@
 <!-- CARROT:AUTO:END HyundaiCameraSCC -->
 
 <!-- CARROT:MANUAL:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:REVIEW reviewed-for="dbce8e2b032c02b71eca9b0f07212b4e4031eef4b95406c86f5bc0cdad5fc354" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="0c794f3ced01ec31be91d72669611ae79de254702067540aa4f0dfed647d99f9" reviewed-at="2026-09-22T23:58:42.246894+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-- `0` — Does not set CAMERA_SCC and keeps stock-SCC longitudinal control.
+- `0` — Does not force camera SCC through this setting. Platform defaults and other longitudinal settings still apply.
 - `1` — Uses the camera-SCC configuration and enables openpilot longitudinal control.
 - `2` — Labeled for cruise-state sync; the current vehicle interface enables camera SCC and longitudinal control as it does for `1`.
 - `3` — Uses the camera-SCC harness while leaving longitudinal control to stock cruise.
+
+When this setting is off and camera SCC is not already applied, receiving `SCC_CONTROL` (CAN-FD) or `SCC12` (classic CAN) on the camera bus (bus2, or its multi-Panda equivalent) during the current onroad session adds **Enable CameraSCC** to CAN error alerts. The setting is never changed automatically, and existing disengagement and engagement blocking remain active.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
