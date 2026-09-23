@@ -1,7 +1,7 @@
 {
   "catalogCommit": "cd77677aef69cd490cc723477851dc5ecbaa68f7",
-  "contentHash": "75c7ea943823392ddab95b0c4de80722b5e3ea5d243f3b1f071ce751006f9bdb",
-  "generatedAt": "2026-09-23T00:17:34Z",
+  "contentHash": "5931cbb008fa5a065a67ba73c830b3f2a3b3e95ffd788b2f8749eb0e2a75e83b",
+  "generatedAt": "2026-09-23T00:19:36Z",
   "locales": [
     "ko",
     "en",
@@ -493,8 +493,8 @@
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
     },
     "EN-Radar-Left-Right-Inversion.md": {
-      "bytes": 1551,
-      "hash": "d55823653b5bd66325548ebe41c7e412082eb07e591e79035fc13212794002fa"
+      "bytes": 2277,
+      "hash": "7dee8aaae466e47e56099a89d05c61e754e1ebab1eccb35a0b1d2e2af716a481"
     },
     "EN-Rear-Camera-Post-pass-Hold-Distance-(m).md": {
       "bytes": 3281,
@@ -1097,8 +1097,8 @@
       "hash": "a15e7b3291c8951b1346cae0336a1b51adbcb8eec84e8ea7c3cd38bc189ce8f2"
     },
     "KO-레이더-좌우-반전.md": {
-      "bytes": 1622,
-      "hash": "51f024fffbf2c601cd8f06f42a34f368b99a3773bc2ab889fd445a11a7ccf9d3"
+      "bytes": 2401,
+      "hash": "29197820c98774a2205888c69f9cd4494c0fef4e397a2d32700526192106ef6f"
     },
     "KO-레이더감지정보(0).md": {
       "bytes": 1697,
@@ -2189,8 +2189,8 @@
       "hash": "49dc0956f6dd70d47c2d2ec6bb7317e822e537bed7a1435760ebcc94b61a9568"
     },
     "ZH-雷达左右反转.md": {
-      "bytes": 1453,
-      "hash": "e6c50ebd352963b65e4a125496e0d5a1f7907fc27e98442c54d8cf41269dcfab"
+      "bytes": 2098,
+      "hash": "9e27085637761113ddf740cc1858fcd6227072ed71a4a483911745c8b8e1488a"
     },
     "ZH-音量调节,激活音量-(10-).md": {
       "bytes": 1241,
@@ -2210,8 +2210,8 @@
     }
   },
   "review": {
-    "current": 22,
-    "needs_review": 161
+    "current": 23,
+    "needs_review": 160
   },
   "schemaVersion": 1,
   "settings": {
@@ -5647,22 +5647,22 @@
           "anchor": "RadarTrackFlip",
           "factsHash": "d442e9fe61d1499a37e6b43c98b3354784d0f49e4dcf3a9dcfd009af0b5c39e7",
           "page": "EN-Radar-Left-Right-Inversion.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "RadarTrackFlip",
           "factsHash": "8f1a53f55bcba52a71f767c4e1acddf8ea3477edb014234f4bf3e5e243322e83",
           "page": "KO-레이더-좌우-반전.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "RadarTrackFlip",
           "factsHash": "df58b1e5dadc3b0d9b9882e28a69ddd7a9a4d3a3482fa48dbc22ef37dc8a61fe",
           "page": "ZH-雷达左右反转.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "bd236f17fd9177f84d830907b23c61d75e1e8216aac4ca4dfb3cc9e3d4460cb8"
     },
     "RecordRoadCam": {
