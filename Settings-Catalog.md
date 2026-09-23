@@ -234,6 +234,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 #### 레이더
 
 - [레이더트랙,SCC레이더설정(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94%ED%8A%B8%EB%9E%99%2CSCC%EB%A0%88%EC%9D%B4%EB%8D%94%EC%84%A4%EC%A0%95%280%29) — `EnableRadarTracks`
+- [레이더 좌우 반전](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%A2%8C%EC%9A%B0-%EB%B0%98%EC%A0%84) — `RadarTrackFlip`
 - [코너레이더 사용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BD%94%EB%84%88%EB%A0%88%EC%9D%B4%EB%8D%94-%EC%82%AC%EC%9A%A9%280%29) — `EnableCornerRadar`
 
 #### 운전자 모니터링
@@ -575,6 +576,7 @@ Per-setting pages generated from the current settings catalog.
 #### Radar
 
 - [Enable radar tracks(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-radar-tracks%280%29) — `EnableRadarTracks`
+- [Radar Left/Right Inversion](https://github.com/ajouatom/openpilot/wiki/EN-Radar-Left-Right-Inversion) — `RadarTrackFlip`
 - [Enable Corner radar(0)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Corner-radar%280%29) — `EnableCornerRadar`
 
 #### Driver Monitor
@@ -916,6 +918,7 @@ Per-setting pages generated from the current settings catalog.
 #### 雷达
 
 - [开启雷达轨迹 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E9%9B%B7%E8%BE%BE%E8%BD%A8%E8%BF%B9-%280%29) — `EnableRadarTracks`
+- [雷达左右反转](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%9B%B7%E8%BE%BE%E5%B7%A6%E5%8F%B3%E5%8F%8D%E8%BD%AC) — `RadarTrackFlip`
 - [开启角雷达 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%80%E5%90%AF%E8%A7%92%E9%9B%B7%E8%BE%BE-%280%29) — `EnableCornerRadar`
 
 #### 驾驶员监控

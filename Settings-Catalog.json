@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2c5d680197ef6a26433bea6bbcb252262de40d76",
-  "contentHash": "b8c7a06224006c5d161c1fcf67ba3ed5b2170c7d36500f40a4ece93978ff13b1",
-  "generatedAt": "2026-09-23T00:01:45Z",
+  "catalogCommit": "cd77677aef69cd490cc723477851dc5ecbaa68f7",
+  "contentHash": "75c7ea943823392ddab95b0c4de80722b5e3ea5d243f3b1f071ce751006f9bdb",
+  "generatedAt": "2026-09-23T00:17:34Z",
   "locales": [
     "ko",
     "en",
@@ -491,6 +491,10 @@
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
+    },
+    "EN-Radar-Left-Right-Inversion.md": {
+      "bytes": 1551,
+      "hash": "d55823653b5bd66325548ebe41c7e412082eb07e591e79035fc13212794002fa"
     },
     "EN-Rear-Camera-Post-pass-Hold-Distance-(m).md": {
       "bytes": 3281,
@@ -1092,6 +1096,10 @@
       "bytes": 1856,
       "hash": "a15e7b3291c8951b1346cae0336a1b51adbcb8eec84e8ea7c3cd38bc189ce8f2"
     },
+    "KO-레이더-좌우-반전.md": {
+      "bytes": 1622,
+      "hash": "51f024fffbf2c601cd8f06f42a34f368b99a3773bc2ab889fd445a11a7ccf9d3"
+    },
     "KO-레이더감지정보(0).md": {
       "bytes": 1697,
       "hash": "4cac71c2a4b8ca4e12c7865b937df6757d25a9dcf7ac178e4058ffbb58b5bb76"
@@ -1465,8 +1473,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 87961,
-      "hash": "a4e5cd01962fbc1414b10bf6a3f13d164631012994cbc2f74d2b2aa6ecdbc58f"
+      "bytes": 88395,
+      "hash": "5012b0c9345c3e09ab12a1efac0b5c986c8d380003244ec9ce414e621a831316"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -2180,6 +2188,10 @@
       "bytes": 1325,
       "hash": "49dc0956f6dd70d47c2d2ec6bb7317e822e537bed7a1435760ebcc94b61a9568"
     },
+    "ZH-雷达左右反转.md": {
+      "bytes": 1453,
+      "hash": "e6c50ebd352963b65e4a125496e0d5a1f7907fc27e98442c54d8cf41269dcfab"
+    },
     "ZH-音量调节,激活音量-(10-).md": {
       "bytes": 1241,
       "hash": "2af03d80ee98c47b97302e0c35a5ce30ccaad45f761674971aeddc740fb31c72"
@@ -2199,7 +2211,7 @@
   },
   "review": {
     "current": 22,
-    "needs_review": 160
+    "needs_review": 161
   },
   "schemaVersion": 1,
   "settings": {
@@ -5627,6 +5639,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7"
+    },
+    "RadarTrackFlip": {
+      "group": "VEH_RADAR",
+      "locales": {
+        "en": {
+          "anchor": "RadarTrackFlip",
+          "factsHash": "d442e9fe61d1499a37e6b43c98b3354784d0f49e4dcf3a9dcfd009af0b5c39e7",
+          "page": "EN-Radar-Left-Right-Inversion.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "RadarTrackFlip",
+          "factsHash": "8f1a53f55bcba52a71f767c4e1acddf8ea3477edb014234f4bf3e5e243322e83",
+          "page": "KO-레이더-좌우-반전.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "RadarTrackFlip",
+          "factsHash": "df58b1e5dadc3b0d9b9882e28a69ddd7a9a4d3a3482fa48dbc22ef37dc8a61fe",
+          "page": "ZH-雷达左右反转.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "bd236f17fd9177f84d830907b23c61d75e1e8216aac4ca4dfb3cc9e3d4460cb8"
     },
     "RecordRoadCam": {
       "group": "SYS_RECORD_BASIC",
