@@ -169,7 +169,6 @@
         - CANFD·HDA
           - [[HDP 사용(CCNC)|KO-HDP-사용(CCNC)]]
           - [[CANFD HDA2지원(0)|KO-CANFD-HDA2지원(0)]]
-          - [[CANFD 정지 재시도 (시험)|KO-CANFD-정지-재시도-(시험)]]
           - [[CANFD Debug(0)|KO-CANFD-Debug(0)]]
         - 레이더
           - [[레이더트랙,SCC레이더설정(0)|KO-레이더트랙,SCC레이더설정(0)]]
