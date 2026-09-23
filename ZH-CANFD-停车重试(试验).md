@@ -13,10 +13,10 @@
 
 `CanfdStopRetry`
 
-默认关闭。用于现代/起亚 CANFD 的 openpilot 纵向控制试验功能。开启后提前判断普通 ACC 的低速停车，软驻车先发送负加速度请求，再请求停车。若持续移动则减速并重试一次。尚未验证所有车型均能完全停车。行驶中更改约 0.5 秒内生效；关闭后恢复原有方式。
+默认关闭。用于现代/起亚 CANFD 的 openpilot 纵向控制试验功能。开启后提前判断普通 ACC 的低速停车，发出停车请求时从上一加速度输出逐渐趋近 -0.50m/s²。软驻车先发送负加速度请求；若持续移动则减速并重试一次。尚未验证所有车型均能完全停车。行驶中更改约 0.5 秒内生效；关闭后恢复原有方式。
 
 <!-- CARROT:AUTO:BEGIN CanfdStopRetry -->
-<!-- CARROT:AUTO:SOURCE facts="f8d4e3c267bf75be759714d190be9fcea47aa03be7b0efc004641a0868c04b8b" semantic="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="30f937f87f0168abaefdbafc852f7b1614ed7bc76a5156bf3d967d5cb6978a2d" semantic="b790d5ccd5699a7dd7e5ab8215a520e16c220d973589d37a8c5c898e462227d3" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

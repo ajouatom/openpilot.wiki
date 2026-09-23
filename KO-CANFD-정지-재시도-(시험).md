@@ -13,10 +13,10 @@
 
 `CanfdStopRetry`
 
-기본 OFF. 현대·기아 CANFD 오픈파일럿 종방향 제어용 시험 기능입니다. ON은 일반 ACC의 저속 정지 판단을 앞당기고, 소프트홀드는 음수 가속도 요청을 먼저 보낸 뒤 정지를 요청합니다. 움직임이 지속되면 감속 후 한 번 재요청합니다. 차종별 완전 정지는 검증되지 않았습니다. 주행 중 변경은 약 0.5초 이내 반영되며 OFF는 기존 방식입니다.
+기본 OFF. 현대·기아 CANFD 오픈파일럿 종방향 제어용 시험 기능입니다. ON은 일반 ACC의 저속 정지 판단을 앞당기며, 정지 요청 시 직전 가속도 출력에서 -0.50m/s²로 서서히 수렴합니다. 소프트홀드는 음수 요청을 먼저 보내며, 움직임이 지속되면 감속 후 한 번 재요청합니다. 차종별 완전 정지는 검증되지 않았습니다. 주행 중 변경은 약 0.5초 이내 반영되며 OFF는 기존 방식입니다.
 
 <!-- CARROT:AUTO:BEGIN CanfdStopRetry -->
-<!-- CARROT:AUTO:SOURCE facts="2e872111276d086d830072ced605ba3e3672a49a792b77d1b7c3e6d10d1ec21d" semantic="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5dc835a19e7bdfada252617bf8bc8f3787c98159c6ba3a0dafb3551cc56fcebd" semantic="b790d5ccd5699a7dd7e5ab8215a520e16c220d973589d37a8c5c898e462227d3" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

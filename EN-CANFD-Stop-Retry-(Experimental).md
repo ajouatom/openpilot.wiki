@@ -13,10 +13,10 @@
 
 `CanfdStopRetry`
 
-Default OFF. Experimental stopping for Hyundai/Kia CANFD with openpilot longitudinal control. ON anticipates low-speed stops in normal ACC and prepares soft hold with negative acceleration requests before requesting a stop. Persistent motion triggers deceleration and one retry. Complete stopping is not validated across vehicles. Changes apply during driving within about 0.5 seconds; OFF retains the previous method.
+Default OFF. Experimental stopping for Hyundai/Kia CANFD with openpilot longitudinal control. ON anticipates low-speed stops in normal ACC and gradually moves the preceding acceleration output toward -0.50 m/s² when requesting a stop. Soft hold sends negative requests first; persistent motion triggers deceleration and one retry. Complete stopping is not validated across vehicles. Changes apply during driving within about 0.5 seconds; OFF retains the previous method.
 
 <!-- CARROT:AUTO:BEGIN CanfdStopRetry -->
-<!-- CARROT:AUTO:SOURCE facts="3abb43b42a3b0dcbe9224cd1cd479ae48286c057e8ed4776c92994039a0c597f" semantic="5c094d90044998716d4e545358b1825420e38af2f9eee27e9701ad9d24d0d7eb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d460e81af16735c9d319ab1858e5942a3e59e8dc5610a9d0b21a5502f83bc2a6" semantic="b790d5ccd5699a7dd7e5ab8215a520e16c220d973589d37a8c5c898e462227d3" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
