@@ -13,10 +13,10 @@
 
 `HyundaiCameraSCC`
 
-1: Long-con Vehicle, 2: Cruise State Sync (CAN-FD Vehicle), 3: Stock Cruise (CANFD Long harness)
+1: Long-con Vehicle, 2: Cruise State Sync (CAN-FD Vehicle), 3: Stock Cruise (CANFD Long harness) When off, SCC detected on the camera bus prompts you to enable this setting during a CAN error. Vehicles already configured for camera SCC are excluded.
 
 <!-- CARROT:AUTO:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:AUTO:SOURCE facts="835ae69f4ca0842e52b5097af90c0140bd8a7c51ff99ca8b2b20da40cc35a09f" semantic="dbce8e2b032c02b71eca9b0f07212b4e4031eef4b95406c86f5bc0cdad5fc354" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="643857a0e323142a5285b89bac8be535572b0a5264581f8976ee71d4731a055a" semantic="0c794f3ced01ec31be91d72669611ae79de254702067540aa4f0dfed647d99f9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

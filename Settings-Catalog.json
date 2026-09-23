@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a60f554a7dfb3a229be6fa7ae6715be5c3ae14da",
-  "contentHash": "d596366907cef79368711312a4e14beff70713f708223c5f345c6144d522196a",
-  "generatedAt": "2026-09-22T23:09:58Z",
+  "catalogCommit": "2c5d680197ef6a26433bea6bbcb252262de40d76",
+  "contentHash": "b8c7a06224006c5d161c1fcf67ba3ed5b2170c7d36500f40a4ece93978ff13b1",
+  "generatedAt": "2026-09-23T00:01:45Z",
   "locales": [
     "ko",
     "en",
@@ -321,8 +321,8 @@
       "hash": "8a331e704f3233bbe8f3903a0ad12543ba8009ac0065ebbc300f789e254df6db"
     },
     "EN-HYUNDAI-CAMERA-SCC(0).md": {
-      "bytes": 2327,
-      "hash": "fd30158b8da34d3768881aba8b99ba5d3c2c8288e5320b054f61050f9994fde6"
+      "bytes": 2902,
+      "hash": "c7b13727bb670bc2c354cdceee8f511f0b0f1da7f143b6d806604d0b3a3e53c5"
     },
     "EN-HYUNDAI-LDWS-ONLY-CAR(0).md": {
       "bytes": 1928,
@@ -801,8 +801,8 @@
       "hash": "7684d7e561765a8e0e23f7302b5773b3bb317779ce1aab5343fd64efd85be489"
     },
     "KO-HYUNDAI-CAMERA-SCC.md": {
-      "bytes": 2419,
-      "hash": "9033f8cbe5d8afcf8e778e9e473dc98927d270a5e1db13f305d68de8a3d11860"
+      "bytes": 3055,
+      "hash": "c09b5890e4e743349db203d47009fa64ee1f2176232300d369f4ffd2dbf7a5a6"
     },
     "KO-HYUNDAI-LDWS-ONLY-CAR(0).md": {
       "bytes": 2007,
@@ -1945,8 +1945,8 @@
       "hash": "2f0a7f2e632f59532d5fcaaa197176365fcbfcfdd0129a963d6172e61c8c8647"
     },
     "ZH-现代-摄像头-SCC-(0).md": {
-      "bytes": 1240,
-      "hash": "de6958e117735994e037ffc9053347caea3a47c5d2413c5fd4eb4eabb88132f7"
+      "bytes": 1381,
+      "hash": "10b28e1461fba449bc60326d09ad446138a2835168137baa2446901c89c27d31"
     },
     "ZH-盲区保持时间.md": {
       "bytes": 1264,
@@ -4483,25 +4483,25 @@
       "locales": {
         "en": {
           "anchor": "HyundaiCameraSCC",
-          "factsHash": "835ae69f4ca0842e52b5097af90c0140bd8a7c51ff99ca8b2b20da40cc35a09f",
+          "factsHash": "643857a0e323142a5285b89bac8be535572b0a5264581f8976ee71d4731a055a",
           "page": "EN-HYUNDAI-CAMERA-SCC(0).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "HyundaiCameraSCC",
-          "factsHash": "170e55d49d737dbc457ede82f6a9fd03508eb3146c32deabe158558f01748900",
+          "factsHash": "384040b4c06028011b013509cc7128dc010650c1e8d8ee7985a99e8eed4d4930",
           "page": "KO-HYUNDAI-CAMERA-SCC.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "HyundaiCameraSCC",
-          "factsHash": "fda9eb6941d825518c5512217ac59f8cfd9af2b35e37caf01c866e1534d91afa",
+          "factsHash": "c277594e2cb0a42a43684850ebb4dd22313f5ab9473939b7cb7d8b5cbbd97a3d",
           "page": "ZH-现代-摄像头-SCC-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "dbce8e2b032c02b71eca9b0f07212b4e4031eef4b95406c86f5bc0cdad5fc354"
+      "semanticHash": "0c794f3ced01ec31be91d72669611ae79de254702067540aa4f0dfed647d99f9"
     },
     "IsLdwsCar": {
       "group": "VEH_HYUNDAI",

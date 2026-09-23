@@ -13,10 +13,10 @@
 
 `HyundaiCameraSCC`
 
-1:롱컨차량 2:크루즈 상태 동기화 3:순정크루즈(CANFD롱컨배선)
+1:롱컨차량 2:크루즈 상태 동기화 3:순정크루즈(CANFD롱컨배선) 꺼짐 상태에서 카메라 버스 SCC가 감지되면 CAN 오류 시 설정 활성화를 안내합니다. 이미 카메라 SCC가 적용된 차종은 제외합니다.
 
 <!-- CARROT:AUTO:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:AUTO:SOURCE facts="170e55d49d737dbc457ede82f6a9fd03508eb3146c32deabe158558f01748900" semantic="dbce8e2b032c02b71eca9b0f07212b4e4031eef4b95406c86f5bc0cdad5fc354" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="384040b4c06028011b013509cc7128dc010650c1e8d8ee7985a99e8eed4d4930" semantic="0c794f3ced01ec31be91d72669611ae79de254702067540aa4f0dfed647d99f9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

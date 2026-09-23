@@ -13,10 +13,10 @@
 
 `HyundaiCameraSCC`
 
-1: 纵向控制车辆, 2: 巡航状态同步 (CAN-FD 车辆), 3: 原厂巡航 (CANFD 纵向线束)
+1: 纵向控制车辆, 2: 巡航状态同步 (CAN-FD 车辆), 3: 原厂巡航 (CANFD 纵向线束) 关闭时，若在摄像头总线上检测到 SCC，发生 CAN 错误时会提示启用此设置。已配置摄像头 SCC 的车型除外。
 
 <!-- CARROT:AUTO:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:AUTO:SOURCE facts="fda9eb6941d825518c5512217ac59f8cfd9af2b35e37caf01c866e1534d91afa" semantic="dbce8e2b032c02b71eca9b0f07212b4e4031eef4b95406c86f5bc0cdad5fc354" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c277594e2cb0a42a43684850ebb4dd22313f5ab9473939b7cb7d8b5cbbd97a3d" semantic="0c794f3ced01ec31be91d72669611ae79de254702067540aa4f0dfed647d99f9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
