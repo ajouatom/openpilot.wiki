@@ -138,6 +138,7 @@
             - [[StopDistance(600)cm|KO-StopDistance(600)cm]]
             - [[AChangeCostStarting|KO-AChangeCostStarting]]
             - [[정지출발민감도(50)x0.01|KO-정지출발민감도(50)x0.01]]
+            - [[정지시작가속도x0.01(-50)|KO-정지시작가속도x0.01(-50)]]
           - 가감속 튜닝
             - [[Long KpV(100)x0.01|KO-Long-KpV(100)x0.01]]
             - [[Long Kf(100)x0.01|KO-Long-Kf(100)x0.01]]
