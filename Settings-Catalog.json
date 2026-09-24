@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "209b3c0cfe0fb4b551d2fe2cb49c41ecaab865db",
-  "contentHash": "8c78b147c3b0d068465d8c9d7ee2a61d6cc4335ef5db1e15f01f873a027ea504",
-  "generatedAt": "2026-09-23T13:07:54Z",
+  "catalogCommit": "43203371004e035bdb70a00a8dad29a4b657c6c3",
+  "contentHash": "be5e218ae2ca386e988369c3734196ada2128bc65b38a929dfcedf0da07fc40e",
+  "generatedAt": "2026-09-24T09:11:24Z",
   "locales": [
     "ko",
     "en",
@@ -171,6 +171,10 @@
     "EN-Cruise-Button-spam3(1).md": {
       "bytes": 2245,
       "hash": "f10f4412838a5154257031c2e87adc91106737296e480bf28f7ac5625b313061"
+    },
+    "EN-Cruise-Coasting-Margin.md": {
+      "bytes": 1450,
+      "hash": "916829174f9046fb9c386e2a12d6889ff4ee3a29abdd2084c1abcc569c1dc150"
     },
     "EN-Cruise-Speed-Unit-Baic(10).md": {
       "bytes": 2139,
@@ -1360,6 +1364,10 @@
       "bytes": 2283,
       "hash": "e57894e8fbd08f45af962729d0f67b60ffacbffadc3e1bbc761d96bea653bd01"
     },
+    "KO-크루즈-코스팅-여유.md": {
+      "bytes": 1575,
+      "hash": "6081851c17e45a544cad642178e9877ba905f2001f1a3120ca89ee16b8a6a2a0"
+    },
     "KO-크루즈ON거리(0cm).md": {
       "bytes": 1846,
       "hash": "64b6ff96caf847f17d309f7881a26a1e0829155358fbe0bd4aaf4f1731368f7f"
@@ -1473,8 +1481,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 88400,
-      "hash": "7fb2047ac25cd51c68303cf5bcdb65aafad462b766cbf2036195ab56e76bd19b"
+      "bytes": 88859,
+      "hash": "c0cd5e8e9485a0432b354bd78a6b4cdec250c05a6a034f22c97087b9a4780a89"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1791,6 +1799,10 @@
     "ZH-巡航按键长按延迟(40).md": {
       "bytes": 1269,
       "hash": "cd399236bbe93cac15daac1ad39175de115de4846562ccdc950f759f71272507"
+    },
+    "ZH-巡航滑行余量.md": {
+      "bytes": 1449,
+      "hash": "ba69d4580b2cbec8f4796082d9b1c341fa73e7fa7fa20f39ee4c5981894ef483"
     },
     "ZH-巡航节能控制(2km-h).md": {
       "bytes": 1251,
@@ -2211,7 +2223,7 @@
   },
   "review": {
     "current": 24,
-    "needs_review": 159
+    "needs_review": 160
   },
   "schemaVersion": 1,
   "settings": {
@@ -3664,6 +3676,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "af261696361d69a11ca78c75dec91ea37bd659d2db7fd9b1cb1ba1a8c17aa391"
+    },
+    "CruiseCoastingPercent": {
+      "group": "CRUISE_CARROT",
+      "locales": {
+        "en": {
+          "anchor": "CruiseCoastingPercent",
+          "factsHash": "fff1bc9589632162b69ea7e5f987cfce217be4db14eb9026e021b97e18923fca",
+          "page": "EN-Cruise-Coasting-Margin.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CruiseCoastingPercent",
+          "factsHash": "94ad6fda8bf2b23bb8b124e52df359b017b3f03c16215bbee4a47d319f43f6dd",
+          "page": "KO-크루즈-코스팅-여유.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CruiseCoastingPercent",
+          "factsHash": "aacd2e5d376a1f801269d875a1fec89f64c0c5abb8fef7f6ccb78bd179d0238f",
+          "page": "ZH-巡航滑行余量.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "9e7ec0cc19d4be87699aad493790df42abd5125510f4ee68a4722b620c403b7a"
     },
     "CruiseEcoControl": {
       "group": "CRUISE_CARROT",
