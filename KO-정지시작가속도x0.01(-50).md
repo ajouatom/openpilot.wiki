@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-23T12:54:15+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-24T23:56:47+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -45,7 +45,7 @@
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-저장값에 0.01을 곱한 m/s²를 사용합니다. 제어에서도 설정 범위를 제한합니다. 순정 ACC 종방향 제어에는 직접 적용되지 않으며, CANFD 정지 재시도는 별도 설정 없이 유지됩니다. [정차·재출발 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md#stop-resume)를 참고하세요.
+저장값에 0.01을 곱한 m/s²를 사용합니다. 제어에서도 설정 범위를 제한합니다. 순정 ACC 종방향 제어에는 직접 적용되지 않으며, CANFD 정지 재시도는 별도 설정 없이 유지됩니다. 저속 감속 중에는 거리·시간만으로 토글하지 않으며, 실제 속도 재상승 또는 감속 소실이 지속되는지 확인합니다. [정차·재출발 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md#stop-resume)를 참고하세요.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StoppingAccel -->
 

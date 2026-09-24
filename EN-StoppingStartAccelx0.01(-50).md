@@ -27,7 +27,7 @@ Adjust the stop-entry acceleration threshold and stopping target. Only -100 to -
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-23T12:54:14+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-24T23:56:47+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -45,7 +45,7 @@ Changes apply within about one second, including while driving. Selecting a weak
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-The stored value is multiplied by 0.01 to obtain m/s². Control also enforces the setting bounds. It does not directly apply to stock ACC longitudinal control; CANFD stop retry remains active without a separate setting. See the [stop and resume guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#stop-resume).
+The stored value is multiplied by 0.01 to obtain m/s². Control also enforces the setting bounds. It does not directly apply to stock ACC longitudinal control; CANFD stop retry remains active without a separate setting. At low speed, time or distance alone does not trigger retry during deceleration; a sustained speed rebound or loss of deceleration is required. See the [stop and resume guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#stop-resume).
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StoppingAccel -->
 
