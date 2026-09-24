@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "43203371004e035bdb70a00a8dad29a4b657c6c3",
-  "contentHash": "6c02d91425f109020b16b81c8407ce2a38f7c8d6e6740cafa1e00b980ff20766",
-  "generatedAt": "2026-09-24T09:14:10Z",
+  "catalogCommit": "bea12c4abc7cb1efb771558b5b9e17606f81ce4f",
+  "contentHash": "88a0cd56f2635b45f9b6404aa02c9eebfb0e4b30058b32f5cab5e6ced2152368",
+  "generatedAt": "2026-09-24T23:35:40Z",
   "locales": [
     "ko",
     "en",
@@ -173,8 +173,8 @@
       "hash": "f10f4412838a5154257031c2e87adc91106737296e480bf28f7ac5625b313061"
     },
     "EN-Cruise-Coasting-Margin.md": {
-      "bytes": 2989,
-      "hash": "330f6e5a8f815c3f6a60e3fcfc449caf26f3150086be2ef070e9c0da663fda1f"
+      "bytes": 3253,
+      "hash": "dec1747532118d9e655a94ba2f2e510603c2072e3206c28636dff769f15af237"
     },
     "EN-Cruise-Speed-Unit-Baic(10).md": {
       "bytes": 2139,
@@ -1365,8 +1365,8 @@
       "hash": "e57894e8fbd08f45af962729d0f67b60ffacbffadc3e1bbc761d96bea653bd01"
     },
     "KO-크루즈-코스팅-여유.md": {
-      "bytes": 3264,
-      "hash": "93106b4a77e648aa4d09e865a9af966f5b9ea41a713e2631b68b180683af2c22"
+      "bytes": 3560,
+      "hash": "f183f8c27d74c651fb3b4def45e17d85a120bde33113eb78778962359fdd49bd"
     },
     "KO-크루즈ON거리(0cm).md": {
       "bytes": 1846,
@@ -1801,8 +1801,8 @@
       "hash": "cd399236bbe93cac15daac1ad39175de115de4846562ccdc950f759f71272507"
     },
     "ZH-巡航滑行余量.md": {
-      "bytes": 2782,
-      "hash": "0c80b14edaee5066bd11d0c39e5fe76aa52f266e0da39416646f2b07314fcecd"
+      "bytes": 3040,
+      "hash": "9a0951ea4510d0b4845b97c03ecdcf79bbe5ad4ab2c640742b2b9542b0f005b7"
     },
     "ZH-巡航节能控制(2km-h).md": {
       "bytes": 1251,
