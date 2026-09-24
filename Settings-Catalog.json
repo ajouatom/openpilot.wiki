@@ -1,7 +1,7 @@
 {
   "catalogCommit": "43203371004e035bdb70a00a8dad29a4b657c6c3",
-  "contentHash": "be5e218ae2ca386e988369c3734196ada2128bc65b38a929dfcedf0da07fc40e",
-  "generatedAt": "2026-09-24T09:11:24Z",
+  "contentHash": "6c02d91425f109020b16b81c8407ce2a38f7c8d6e6740cafa1e00b980ff20766",
+  "generatedAt": "2026-09-24T09:14:10Z",
   "locales": [
     "ko",
     "en",
@@ -173,8 +173,8 @@
       "hash": "f10f4412838a5154257031c2e87adc91106737296e480bf28f7ac5625b313061"
     },
     "EN-Cruise-Coasting-Margin.md": {
-      "bytes": 1450,
-      "hash": "916829174f9046fb9c386e2a12d6889ff4ee3a29abdd2084c1abcc569c1dc150"
+      "bytes": 2989,
+      "hash": "330f6e5a8f815c3f6a60e3fcfc449caf26f3150086be2ef070e9c0da663fda1f"
     },
     "EN-Cruise-Speed-Unit-Baic(10).md": {
       "bytes": 2139,
@@ -1365,8 +1365,8 @@
       "hash": "e57894e8fbd08f45af962729d0f67b60ffacbffadc3e1bbc761d96bea653bd01"
     },
     "KO-크루즈-코스팅-여유.md": {
-      "bytes": 1575,
-      "hash": "6081851c17e45a544cad642178e9877ba905f2001f1a3120ca89ee16b8a6a2a0"
+      "bytes": 3264,
+      "hash": "93106b4a77e648aa4d09e865a9af966f5b9ea41a713e2631b68b180683af2c22"
     },
     "KO-크루즈ON거리(0cm).md": {
       "bytes": 1846,
@@ -1801,8 +1801,8 @@
       "hash": "cd399236bbe93cac15daac1ad39175de115de4846562ccdc950f759f71272507"
     },
     "ZH-巡航滑行余量.md": {
-      "bytes": 1449,
-      "hash": "ba69d4580b2cbec8f4796082d9b1c341fa73e7fa7fa20f39ee4c5981894ef483"
+      "bytes": 2782,
+      "hash": "0c80b14edaee5066bd11d0c39e5fe76aa52f266e0da39416646f2b07314fcecd"
     },
     "ZH-巡航节能控制(2km-h).md": {
       "bytes": 1251,
@@ -2222,8 +2222,8 @@
     }
   },
   "review": {
-    "current": 24,
-    "needs_review": 160
+    "current": 25,
+    "needs_review": 159
   },
   "schemaVersion": 1,
   "settings": {
@@ -3684,22 +3684,22 @@
           "anchor": "CruiseCoastingPercent",
           "factsHash": "fff1bc9589632162b69ea7e5f987cfce217be4db14eb9026e021b97e18923fca",
           "page": "EN-Cruise-Coasting-Margin.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CruiseCoastingPercent",
           "factsHash": "94ad6fda8bf2b23bb8b124e52df359b017b3f03c16215bbee4a47d319f43f6dd",
           "page": "KO-크루즈-코스팅-여유.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CruiseCoastingPercent",
           "factsHash": "aacd2e5d376a1f801269d875a1fec89f64c0c5abb8fef7f6ccb78bd179d0238f",
           "page": "ZH-巡航滑行余量.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "9e7ec0cc19d4be87699aad493790df42abd5125510f4ee68a4722b620c403b7a"
     },
     "CruiseEcoControl": {
