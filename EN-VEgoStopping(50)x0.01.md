@@ -16,7 +16,7 @@
 Lower values result in quicker starts; setting too low may increase collision risk. (5 recommended)
 
 <!-- CARROT:AUTO:BEGIN VEgoStopping -->
-<!-- CARROT:AUTO:SOURCE facts="5a94b508dad3de2560b0963209fd9c106e46df4cb826d9fbc200dae5f6eebde1" semantic="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5a94b508dad3de2560b0963209fd9c106e46df4cb826d9fbc200dae5f6eebde1" semantic="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `50`

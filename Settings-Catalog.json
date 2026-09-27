@@ -1,7 +1,7 @@
 {
   "catalogCommit": "7e1a8031958be4fd9f784fd5b23f3edb45d392a6",
-  "contentHash": "b4a57eb922652c48c2ea63f2cef1fbe1f7927126147527b6eb14c510ed82db52",
-  "generatedAt": "2026-09-27T05:16:49Z",
+  "contentHash": "f576d2b0cd56cf376b51d7328c970b563f56c0b67c094a32cce33015015f12b0",
+  "generatedAt": "2026-09-27T06:37:58Z",
   "locales": [
     "ko",
     "en",
@@ -669,8 +669,8 @@
       "hash": "c46bd05a181d3716e0cf9f2b9a2c6f8228d3ec62822c87bf88499153bd732735"
     },
     "EN-VEgoStopping(50)x0.01.md": {
-      "bytes": 2285,
-      "hash": "5ce3ee42d6794681fb2bc6bc7b1569fb276643be784e3abc4171ba20fb801b80"
+      "bytes": 2546,
+      "hash": "dc48f677756ad048dc50bba1e819d4cb1ce801cbad671e516c37c385aca50b88"
     },
     "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md": {
       "bytes": 3476,
@@ -1273,8 +1273,8 @@
       "hash": "92f90d870f013faa809bbf2a2c4379c928a963c87ba1801f3bfae1515c1a9a45"
     },
     "KO-정지출발민감도(50)x0.01.md": {
-      "bytes": 2486,
-      "hash": "56acfd68e3f57cecf0fc2b264922c80c8f6998e51255b856e794186658dc00af"
+      "bytes": 2799,
+      "hash": "0d02cd439ffcb9f05d83a73cb4f8658348c05f590aeab50c9d804f5cb85dae41"
     },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
@@ -1585,8 +1585,8 @@
       "hash": "da9cc8ccf7c727def791b29996204426d72e140ffccb38377f68ffa0c47d816e"
     },
     "ZH-停止-启动灵敏度(50)x0.01.md": {
-      "bytes": 2220,
-      "hash": "a8a5db2d17ffb7b7690f1f18a69c57474415bed1256b10ee7f9d47ce6cc2605b"
+      "bytes": 2450,
+      "hash": "16d1525e904a0540fc9716f3b3af7d98662549f9e83e7636a344b92357d42180"
     },
     "ZH-停止起步加速度-x0.01(-50).md": {
       "bytes": 2558,
@@ -2222,8 +2222,8 @@
     }
   },
   "review": {
-    "current": 25,
-    "needs_review": 159
+    "current": 24,
+    "needs_review": 160
   },
   "schemaVersion": 1,
   "settings": {
@@ -6709,22 +6709,22 @@
           "anchor": "VEgoStopping",
           "factsHash": "5a94b508dad3de2560b0963209fd9c106e46df4cb826d9fbc200dae5f6eebde1",
           "page": "EN-VEgoStopping(50)x0.01.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VEgoStopping",
           "factsHash": "9d616d8375e2f466744cafa3d1f37e92e50e61f8c44e172ec75984c57e3c5ce3",
           "page": "KO-정지출발민감도(50)x0.01.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VEgoStopping",
           "factsHash": "2623dd71077ef39f50d81b287f8e3b95c173ffe4ecc3926cf5d27e740cb87514",
           "page": "ZH-停止-启动灵敏度(50)x0.01.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
+      "reviewStatus": "needs_review",
       "semanticHash": "4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90"
     },
     "VehicleNaviCanControl": {
