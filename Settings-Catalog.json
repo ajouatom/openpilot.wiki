@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "f3c7a5edb2bb60e06dbdd6ae6f23be058e765262",
-  "contentHash": "f459e01a3d8e67d8b0c590503b25ac454d826ef8878867df793b0ea668471e22",
-  "generatedAt": "2026-09-25T00:00:27Z",
+  "catalogCommit": "7e1a8031958be4fd9f784fd5b23f3edb45d392a6",
+  "contentHash": "b4a57eb922652c48c2ea63f2cef1fbe1f7927126147527b6eb14c510ed82db52",
+  "generatedAt": "2026-09-27T05:16:49Z",
   "locales": [
     "ko",
     "en",
@@ -237,8 +237,8 @@
       "hash": "244efe9ba56aa1d525e2582403b61c1c77cf42c03cde0b27688895d91a0b36dc"
     },
     "EN-DrivingMode-Auto.md": {
-      "bytes": 2766,
-      "hash": "7fbce8bb2771e638689abe7f0332d460394a5794fea89efcf1cb7b1606bb1be2"
+      "bytes": 2768,
+      "hash": "11fa160cbd1d5b29b21971206c47ebb239844914ef4c72fa2e5ce9e56de86f45"
     },
     "EN-DrivingMode-Init(3).md": {
       "bytes": 2962,
@@ -1081,8 +1081,8 @@
       "hash": "caf66e8e275612e3efedb0d6461628ff32d112f6c59e6b36fbe544015cf14ba2"
     },
     "KO-드라이브모드-자동.md": {
-      "bytes": 2959,
-      "hash": "85e3f50d9a22f11ddae953509a3db16efbe808a7ba83fcfdcf31aa4180f6ea8b"
+      "bytes": 2947,
+      "hash": "c5f6d52409b15560ab30b4c4d2664e746891dc1578c4d599f67e6c349ec53a4b"
     },
     "KO-디바이스정보-표시.md": {
       "bytes": 1701,
@@ -2217,8 +2217,8 @@
       "hash": "8d2e9eddfc9bab38062e588341ea61415a7471d597a37f164775df348a6db3b6"
     },
     "ZH-驾驶模式-自动.md": {
-      "bytes": 2322,
-      "hash": "797159c258b3c4d27aa11c756b0848de8450d4a6af966b0d0daa2b416e5603c3"
+      "bytes": 2319,
+      "hash": "7ce71ff11424f8ae17f1596159da398c8672f98892b8cee1421d24b954802314"
     }
   },
   "review": {
@@ -5457,25 +5457,25 @@
       "locales": {
         "en": {
           "anchor": "MyDrivingModeAuto",
-          "factsHash": "34dfb0719f0091b82991066b10475da0f126b520e40d63c216d2b18b27d3f742",
+          "factsHash": "c155b8b1b8abacd1f737b5c14f80505ec0cd41600262cdf2864d14e78397be18",
           "page": "EN-DrivingMode-Auto.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "MyDrivingModeAuto",
-          "factsHash": "d702a3b33d892a5de8667c6a393bc475b0515b93bb93313463e2e272a599bb78",
+          "factsHash": "e6ce6ced8552ad27a25a01c23aa27dca37e4bb5a942a1b9ce1d4a28ff9d34f43",
           "page": "KO-드라이브모드-자동.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "MyDrivingModeAuto",
-          "factsHash": "2378a64662e2c3c53d750081c05d11e48983a9133f3dc74b7e54a6e1cbe303c0",
+          "factsHash": "6a3f9adfcb13cfd4f5efeea1bf94840acd4e661dd2a1f5c701c10bc6eac028e3",
           "page": "ZH-驾驶模式-自动.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "d5dddb6449cece46ea445c487408541687d38c229fead5a6b3898f4878c9f396"
+      "semanticHash": "0704a17d228794f4dfa2ce01cffbcaf023b513a0993d4106e62db6057ef8b025"
     },
     "OnnxBsdIntervalMs": {
       "group": "STEER_ONNX",
