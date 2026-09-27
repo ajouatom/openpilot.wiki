@@ -27,11 +27,11 @@
 <!-- CARROT:AUTO:END MyDrivingModeAuto -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingModeAuto -->
-<!-- CARROT:REVIEW reviewed-for="d5dddb6449cece46ea445c487408541687d38c229fead5a6b3898f4878c9f396" reviewed-at="2026-09-15T11:12:13.316712+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="0704a17d228794f4dfa2ce01cffbcaf023b513a0993d4106e62db6057ef8b025" reviewed-at="2026-09-27T14:30:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-`0`은 수동, `1`은 일반↔안전, `2`는 연비↔안전입니다. 정지차 접근은 약 0.3초, 지속 서행 추종은 8초 확인 후 안전을 선택합니다. 정지 접근이 아니며 앞차 가속도가 1.5m/s² 초과로 약 0.5초 유지되면 일반/연비로 복귀합니다. 그 외에는 흐름 회복 6초 또는 앞차 없이 15km/h 이상 주행 4초를 확인합니다.
+`0`은 수동, `1`은 일반↔안전, `2`는 연비↔안전입니다. 정지차 접근은 약 0.3초, 지속 서행 추종은 8초 확인 후 안전을 선택합니다. 정지 접근이 아니며 앞차 가속도가 1.0m/s² 초과로 약 0.5초 유지되면 일반/연비로 복귀합니다. 그 외에는 흐름 회복 3초 또는 앞차 없이 15km/h 이상 주행 4초를 확인합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
