@@ -27,7 +27,7 @@ Lower values result in quicker starts; setting too low may increase collision ri
 <!-- CARROT:AUTO:END VEgoStopping -->
 
 <!-- CARROT:MANUAL:BEGIN VEgoStopping -->
-<!-- CARROT:REVIEW reviewed-for="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" reviewed-at="2026-09-23T12:54:14+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="887184b01d8bb7422533a0039715941602b954e65f56f045b2a9a34d9b135001" reviewed-at="2026-09-27T06:35:25+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -41,13 +41,13 @@ The planner requests stopping when target speeds at the control-delay horizon an
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Change one item at a time under comparable lead-vehicle stop and departure conditions; check the final stopping position and departure response.
+Change one item at a time under comparable lead-vehicle stop and departure conditions; check the final stopping position and departure response. Previously stored values below the current minimum are raised at startup. If a lower value is written during driving, control applies the minimum immediately and repairs storage.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-This is a speed threshold; stopping acceleration follows StoppingAccel. CANFD retries once when motion persists, without a separate toggle. See the [stop and resume guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#stop-resume).
+This is a speed threshold; stopping acceleration follows StoppingAccel. CANFD retry checks sustained speed rebound or loss of deceleration after stop control begins. It does not start while shouldStop is still false. See the [stop and resume guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#stop-resume).
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END VEgoStopping -->
 
