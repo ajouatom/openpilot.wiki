@@ -13,14 +13,14 @@
 
 `VEgoStopping`
 
-Lower values result in quicker starts; setting too low may increase collision risk. (5 recommended)
+Uses planned speeds to determine stop entry and departure. Lower values delay stop recognition and may release stop state sooner on departure. The minimum is 10 (0.10 m/s); previously stored values below 10 are automatically raised to 10.
 
 <!-- CARROT:AUTO:BEGIN VEgoStopping -->
-<!-- CARROT:AUTO:SOURCE facts="5a94b508dad3de2560b0963209fd9c106e46df4cb826d9fbc200dae5f6eebde1" semantic="4be9bde0742c6f813fdabe8d1e3601ec5c6f4261702e7bc66dcb204106b33b90" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="84d49c554660c2bbb1f43b0318ce727f754becb2d68aa27630eeeccaea4e2af4" semantic="887184b01d8bb7422533a0039715941602b954e65f56f045b2a9a34d9b135001" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `50`
-- **Range:** `1` ~ `100`
+- **Range:** `10` ~ `100`
 - **Step:** `5`
 - **Menu:** Driving \> Cruise & Gap \> Stop & Resume
 <!-- CARROT:SECTION:END OVERVIEW -->
