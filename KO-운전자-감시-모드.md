@@ -28,23 +28,23 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039" reviewed-at="2026-09-28T07:45:03.007385+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" reviewed-at="2026-09-28T08:26:37.788408+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-기본 모드는 콤마 카메라 감시 기준을 유지하며, 카메라를 사용할 수 없으면 조작 기반 감시로 자동 전환합니다. 실험 모드는 고개 방향·조작·전방주시 근거에 따라 제한적으로 완화하며 새 이동 차량 감지 후 10초 동안 기본 기준을 적용합니다.
+기본 모드는 정상 카메라에서 콤마 순정을 유지하고 카메라 사용 불가 시 별도 조작 감시를 사용합니다. 실험 모드는 빈 도로에서 시간을 늘리며, 운전자·BT 조작 후 카메라 경고를 유예하고 전방주시로 감시시간을 초기화합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-실험 모드는 법규에 위배될 수 있으므로 통제된 시험 환경의 실험 목적으로만 사용하세요. 모드 변경 후 기기를 재부팅하세요.
+실험 모드는 통제된 시험 환경에서만 사용하며 변경 후 재부팅하세요. 이동 차량이 새로 확인되면 추가 배율을 20초간 해제합니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-페달·핸들·차량 버튼·BT 버튼은 반응 근거이며 각성의 보증이 아닙니다. 기본 모드도 모든 국가의 인증을 의미하지 않으며 [감시 시간·회복 조건·제한](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/driver-monitoring.md)을 확인하세요.
+조작 유예는 졸음·눈 감김·휴대전화 경고도 지연하며, 각성이나 법적 적합성을 보장하지 않습니다. [네 가지 모드의 시간·유예·초기화·최고 경고 제한](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/driver-monitoring.md)을 확인하세요.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END DriverMonitoringMode -->

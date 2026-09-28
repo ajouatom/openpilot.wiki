@@ -28,23 +28,23 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039" reviewed-at="2026-09-28T07:45:03.038295+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" reviewed-at="2026-09-28T08:26:37.815179+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-标准模式保留 comma 摄像头监控标准，摄像头监控不可用时自动改为操作监控。实验模式根据头部姿态、操作与前方注意力证据有限放宽，新移动目标出现后十秒恢复标准。
+标准模式在摄像头正常时保留comma行为，不可用时采用独立的操作监控时间。实验模式在观测到的空旷道路上延长时间，在驾驶员或蓝牙操作后推迟摄像头警告，并在明确注视前方时重置计时。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-实验模式可能违反适用法规，仅限受控测试环境中的实验用途。更改模式后请重启设备。
+实验模式仅限受控测试，更改后请重启。确认新的移动目标后，额外倍数暂停二十秒。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 参考
 
-踏板、方向盘、车辆按键和蓝牙按键操作只能证明有响应，不能保证清醒。标准模式不代表全球认证；请阅读[时间、恢复条件与限制](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/driver-monitoring.md)。
+操作宽限也会延迟困倦、闭眼及手机警告，不能保证清醒或合法合规。请阅读[四种模式的时间、宽限、重置和最高警告限制](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/driver-monitoring.md)。
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END DriverMonitoringMode -->
