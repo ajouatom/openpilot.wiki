@@ -13,10 +13,10 @@
 
 `DriverMonitoringMode`
 
-0: Standard; 1: Experimental. Experimental mode may violate applicable law. Use only for experiments in a controlled test environment; public-road legality and safety are not assured. With a camera, head-pose tolerance increases by 20%; sleep, eye closure and phone criteria remain unchanged. With a camera, new control or BT-button interactions restore up to two seconds of ordinary distraction allowance, and two seconds of confident forward attention gives 1.5x recovery. Strong alerts and sleep-related or phone distraction do not receive extra recovery. A missing, failed or stale camera automatically selects interaction monitoring with doubled response budgets, conditionally up to 2.4x. New moving vehicles trigger standard criteria for 10 seconds. Mode 0 is not worldwide certification. Reboot after changing.
+0: Standard; 1: Experimental. Experimental mode may violate law; use only in controlled tests. Without a camera, base alerts are 15/30/45 seconds; experimental mode uses 30/60/90 on a verified empty straight road. Confirmed new moving traffic removes the extra multiplier for 20 seconds. Camera mode 0 retains comma behavior. Camera mode 1 uses 10/16/26 seconds, or 20/32/52 on an empty road, with 20% wider head-pose tolerance. Driver/BT input resets monitoring and defers camera warnings for 45 or 90 seconds before camera monitoring starts. This also delays sleep, eye-closure and phone warnings. Two seconds of confident forward attention resets camera monitoring. Input cannot clear terminal alerts or lockout. Camera faults automatically select interaction monitoring. Mode 0 is not legal certification. Reboot after changing.
 
 <!-- CARROT:AUTO:BEGIN DriverMonitoringMode -->
-<!-- CARROT:AUTO:SOURCE facts="138fe9968ba689824df0c517742aba47c73c5af0b7a3f405aa1c69d7bd0ae3a9" semantic="dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6d9d4912cc61821a51194f71c0bff303d02d7d36295d20034df175906a10875d" semantic="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Standard (`0`)
