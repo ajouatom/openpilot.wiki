@@ -28,11 +28,13 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" reviewed-at="2026-09-28T08:26:37.788408+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9c1b14a2a2975c8dba26a875c024faedf816b6a6a0612a20d92171feade7220b" reviewed-at="2026-09-28T09:05:50.502039+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 기본 모드는 정상 카메라에서 콤마 순정을 유지하고 카메라 사용 불가 시 별도 조작 감시를 사용합니다. 실험 모드는 빈 도로에서 시간을 늘리며, 운전자·BT 조작 후 카메라 경고를 유예하고 전방주시로 감시시간을 초기화합니다.
+
+아이오닉 5 PE의 원본 핸들 터치는 카메라 사용 불가 시 접촉 중 조작 감시시간을 초기화합니다. 카메라 정상·실험 모드는 유효한 손 뗌 뒤 새 접촉만 조작으로 인정하며, 계속 잡거나 신호가 복구된 것만으로 유예를 반복하지 않습니다. 카메라 정상·기본 모드는 그대로이고 최고 경고는 터치로 해제하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

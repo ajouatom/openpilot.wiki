@@ -28,11 +28,13 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" reviewed-at="2026-09-28T08:26:37.757821+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9c1b14a2a2975c8dba26a875c024faedf816b6a6a0612a20d92171feade7220b" reviewed-at="2026-09-28T09:05:50.477970+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Standard mode retains comma behavior with a healthy camera and uses separate interaction timing when camera monitoring is unavailable. Experimental mode extends timing on an observed empty road, defers camera warnings after driver/BT input, and resets monitoring with confident forward attention.
+
+Original Ioniq 5 PE wheel touch maintains the interaction timer while held when camera monitoring is unavailable. With a healthy camera, experimental mode counts only new contact after a valid release; holding or reconnecting does not repeatedly renew grace. Healthy-camera standard mode stays stock, and touch cannot clear terminal warnings.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

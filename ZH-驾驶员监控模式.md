@@ -28,11 +28,13 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" reviewed-at="2026-09-28T08:26:37.815179+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9c1b14a2a2975c8dba26a875c024faedf816b6a6a0612a20d92171feade7220b" reviewed-at="2026-09-28T09:05:50.526289+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 标准模式在摄像头正常时保留comma行为，不可用时采用独立的操作监控时间。实验模式在观测到的空旷道路上延长时间，在驾驶员或蓝牙操作后推迟摄像头警告，并在明确注视前方时重置计时。
+
+Ioniq 5 PE的原始方向盘触摸在摄像头不可用时持续重置操作计时。摄像头正常时，实验模式仅将有效松手后的新接触视为操作；持续握持或信号恢复不会重复延长宽限。摄像头正常的标准模式保持原样，触摸不能解除最高警告。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
