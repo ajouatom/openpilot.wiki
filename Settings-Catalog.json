@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "3e2ea2ec92f0235e6a9599779c44ad3f9a651eb9",
-  "contentHash": "3a287cde9c93b68a17e3d6d606ecb5f2389c4462df17c1eaa99a0e9bd55b2850",
-  "generatedAt": "2026-09-28T09:07:09Z",
+  "catalogCommit": "cb1f8ffa20b2dc10768abcbac94e0ea155e81020",
+  "contentHash": "74d687fc145c105abd67bd76f25bf54fde54071d92e0a9d9b2aba9e9987491d1",
+  "generatedAt": "2026-09-28T11:14:16Z",
   "locales": [
     "ko",
     "en",
@@ -233,8 +233,8 @@
       "hash": "244efe9ba56aa1d525e2582403b61c1c77cf42c03cde0b27688895d91a0b36dc"
     },
     "EN-Driver-Monitoring-Mode.md": {
-      "bytes": 3734,
-      "hash": "993e2b0a3fbc6218cb7d39e94c47734779fbccac7738c912e4a5283fafe44009"
+      "bytes": 3990,
+      "hash": "ab512075a24074666b7de83ce932468a0f521e261c361261a728f045fe9805ab"
     },
     "EN-DrivingMode-Auto.md": {
       "bytes": 2768,
@@ -1249,8 +1249,8 @@
       "hash": "817ff78d07d58fff529f820a37f14d28a968972194c21cac196ea5ca7097b0a8"
     },
     "KO-운전자-감시-모드.md": {
-      "bytes": 4158,
-      "hash": "7abd8a69f578af6d546e7d63909b1502e60da5166c2c45df57db9d20b7e57d99"
+      "bytes": 4448,
+      "hash": "dba5967f74b5bde62eb35da4faaf6f2af5fa414aa52736938970e7becdff0b4b"
     },
     "KO-자동도로제한속도감속-(50).md": {
       "bytes": 2315,
@@ -2221,8 +2221,8 @@
       "hash": "ee7fdc24c8e6b716fd1cf6dc22a861e51cbb4e425d9be2f70609229323787766"
     },
     "ZH-驾驶员监控模式.md": {
-      "bytes": 3425,
-      "hash": "77535ada36ec97083fc501f16fc11f6ac2f16f5047fc398b7e9d206fdeb2eaf4"
+      "bytes": 3664,
+      "hash": "5ec3e6bf631f241801da42af5df64d5f476218fa931f4254c460fb2707e94090"
     },
     "ZH-驾驶模式-初始-(3).md": {
       "bytes": 2210,
@@ -2234,8 +2234,8 @@
     }
   },
   "review": {
-    "current": 27,
-    "needs_review": 158
+    "current": 26,
+    "needs_review": 159
   },
   "schemaVersion": 1,
   "settings": {
@@ -4344,25 +4344,25 @@
       "locales": {
         "en": {
           "anchor": "DriverMonitoringMode",
-          "factsHash": "a0de2ff8e83cc1246d72b94bb3b46efe06a11121fc1f623c2b15ca49d2cdab72",
+          "factsHash": "a25589c464699456228de2f5bf2d17c8ba57ab9aebee1e42555a48c3e372923e",
           "page": "EN-Driver-Monitoring-Mode.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "DriverMonitoringMode",
-          "factsHash": "99e36115f61bfe596865d9e1b479f975452ede9bc87c7b4daf4376730caea12e",
+          "factsHash": "76cf77d7ad435ddfba5c6b7b3f57bcc0696d3395cea93e91226496615e396432",
           "page": "KO-운전자-감시-모드.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "DriverMonitoringMode",
-          "factsHash": "1f49add58ba22068a5fd0111bb62da5ff3d8bf745bdcac0c408547c0492a72e3",
+          "factsHash": "7f80a99d191a4fdf916a7e8d2f0dd6364f3f914ff2f2219caba48f49b4fdb473",
           "page": "ZH-驾驶员监控模式.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "9c1b14a2a2975c8dba26a875c024faedf816b6a6a0612a20d92171feade7220b"
+      "reviewStatus": "needs_review",
+      "semanticHash": "5f2a0753fce43537d237a60801e504ad5e1b586f5b929908227eaa034d85c55b"
     },
     "DynamicTFollowLC": {
       "group": "CRUISE_GAP",
