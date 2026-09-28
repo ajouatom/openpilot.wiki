@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="f3a8d91242834ce65af78bdb96d47ac332456276057a935044f366425420da14" reviewed-at="2026-09-28T13:24:44.892202+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="71597058dbc3a5673ec5c3fa80f182b7386309654371ebfdfcbf577dd83a765d" reviewed-at="2026-09-28T23:46:27.802775+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -40,7 +40,7 @@ Original STEER_TOUCH_2AF wheel touch on Hyundai/Kia/Genesis CAN-FD, validated fo
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Use experimental mode only in controlled tests. Mode changes apply live at roughly half-second intervals without rebooting, preserving accumulated monitoring time, warning counts and lockout. Previous interaction grace and the forward-attention streak end. Newly confirmed moving traffic removes the extra multiplier for twenty seconds.
+Use experimental mode only in controlled tests. Mode changes apply live at roughly half-second intervals without rebooting, preserving accumulated monitoring time, warning counts and lockout. Previous interaction grace and the forward-attention streak end. Only moving traffic appearing after an absence starts 20 seconds of standard monitoring. Additional or continuously observed vehicles do not extend it; experimental monitoring then resumes, without the empty-road bonus while traffic remains. A healthy camera uses stock detection and input handling during the hold, suspending experimental grace and special forward-attention resets. Previous grace ends; all observations must clear beyond their two-second retention before another appearance can trigger a hold.
 
 In both modes with or without a camera, one continuous second of valid Park, standstill and disengaged status resets accumulated warnings and lockout. This exception also applies to standard mode; zero speed or engagement OFF/ON alone cannot release it, and re-engagement is manual.
 <!-- CARROT:SECTION:END USAGE -->
