@@ -16,7 +16,7 @@
 0：标准；1：实验。实验模式可能违反法规，仅限受控测试。无摄像头时基础警告为15/30/45秒；实验模式在确认的空旷直道上为30/60/90秒。确认新的移动目标后20秒取消额外倍数。有摄像头的0模式保留comma行为；1模式为10/16/26秒，空旷道路为20/32/52秒，头部姿态容差增加20%。驾驶员或蓝牙按键操作重置计时，推迟摄像头警告45或90秒后开始摄像头监控；这也会延迟困倦、闭眼和手机警告。连续2秒明确注视前方可重置摄像头计时。操作不能解除最高警告或锁定。摄像头故障自动切换为操作监控。标准模式不保证合法认证。更改后重启。
 
 <!-- CARROT:AUTO:BEGIN DriverMonitoringMode -->
-<!-- CARROT:AUTO:SOURCE facts="5c666299365a10a37667cd5a2194608046185eefc5804b8a39b0a79a24e4ef15" semantic="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5c666299365a10a37667cd5a2194608046185eefc5804b8a39b0a79a24e4ef15" semantic="a9f54c80c1cb9bc04727cf9baf77493017991d73e48c7565060d5b525db579fe" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 标准 (`0`)
