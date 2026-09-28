@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="5ad3f4ad2de16ee79b2b70de08df4775a6efdcb52c01ef345f3794fdbfc0ca89" reviewed-at="2026-09-28T11:21:45.834531+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f3a8d91242834ce65af78bdb96d47ac332456276057a935044f366425420da14" reviewed-at="2026-09-28T13:24:44.963374+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -40,7 +40,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-实验模式仅限受控测试，更改后请重启。确认新的移动目标后，额外倍数暂停二十秒。
+实验模式仅限受控测试。模式更改无需重启，约每0.5秒实时应用，保留累计监控时间、警告次数和锁定。此前的操作宽限及连续前方注视判定结束。确认新的移动目标后，额外倍数暂停二十秒。
 
 无论摄像头是否可用，两种模式均在有效信号持续确认P挡、完全静止及辅助驾驶解除1秒后重置累计警告和锁定。该例外也适用于标准模式；仅零速或关闭再开启不能解除，必须手动重新启用。
 <!-- CARROT:SECTION:END USAGE -->

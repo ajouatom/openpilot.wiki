@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="5ad3f4ad2de16ee79b2b70de08df4775a6efdcb52c01ef345f3794fdbfc0ca89" reviewed-at="2026-09-28T11:21:45.769384+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f3a8d91242834ce65af78bdb96d47ac332456276057a935044f366425420da14" reviewed-at="2026-09-28T13:24:44.892202+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -40,7 +40,7 @@ Original STEER_TOUCH_2AF wheel touch on Hyundai/Kia/Genesis CAN-FD, validated fo
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Use experimental mode only in controlled tests, and reboot after changing it. Newly confirmed moving traffic removes the extra multiplier for twenty seconds.
+Use experimental mode only in controlled tests. Mode changes apply live at roughly half-second intervals without rebooting, preserving accumulated monitoring time, warning counts and lockout. Previous interaction grace and the forward-attention streak end. Newly confirmed moving traffic removes the extra multiplier for twenty seconds.
 
 In both modes with or without a camera, one continuous second of valid Park, standstill and disengaged status resets accumulated warnings and lockout. This exception also applies to standard mode; zero speed or engagement OFF/ON alone cannot release it, and re-engagement is manual.
 <!-- CARROT:SECTION:END USAGE -->

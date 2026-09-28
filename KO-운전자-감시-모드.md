@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="5ad3f4ad2de16ee79b2b70de08df4775a6efdcb52c01ef345f3794fdbfc0ca89" reviewed-at="2026-09-28T11:21:45.804028+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f3a8d91242834ce65af78bdb96d47ac332456276057a935044f366425420da14" reviewed-at="2026-09-28T13:24:44.923641+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -40,7 +40,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-실험 모드는 통제된 시험 환경에서만 사용하며 변경 후 재부팅하세요. 이동 차량이 새로 확인되면 추가 배율을 20초간 해제합니다.
+실험 모드는 통제된 시험 환경에서만 사용하세요. 모드 변경은 재부팅 없이 약 0.5초 주기로 적용되며 누적 감시시간·경고 횟수·재사용 제한은 유지합니다. 이전 조작 유예와 전방주시 연속 판정은 종료됩니다. 이동 차량이 새로 확인되면 추가 배율을 20초간 해제합니다.
 
 카메라 유무와 모드에 관계없이, P단·완전 정차·인게이지 해제가 유효한 차량 신호로 1초간 확인되면 누적 경고와 재사용 제한을 초기화합니다. 이는 기본 모드에도 적용되는 순정 대비 예외이며, 속도 0이나 OFF/ON만으로는 해제되지 않고 재인게이지는 수동입니다.
 <!-- CARROT:SECTION:END USAGE -->
