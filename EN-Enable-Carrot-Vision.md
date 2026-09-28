@@ -28,7 +28,25 @@ Enables web road-camera streaming independently of driver monitoring. Carrot Vis
 <!-- CARROT:AUTO:END CarrotVisionEnabled -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" reviewed-at="2026-09-28T07:45:02.976276+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Enabling permits web road-camera streaming; disabling stops it. This setting is independent of driver monitoring.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Enable when using web road video. Carrot Vision is unavailable while the USB cluster is enabled.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+The old DisableDM streaming choice is migrated to this setting once. Migration does not disable monitoring or enable experimental mode.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END CarrotVisionEnabled -->
 
 <!-- CARROT:SETTING:END CarrotVisionEnabled -->

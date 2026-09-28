@@ -28,7 +28,25 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039" reviewed-at="2026-09-28T07:45:02.969728+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Standard mode retains comma camera criteria and automatically uses interaction monitoring when camera monitoring is unavailable. Experimental mode conditionally relaxes head-pose and response criteria using control interactions and forward-attention evidence; a new moving vehicle selects standard criteria for ten seconds.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Experimental mode may violate applicable law; use only for experiments in a controlled test environment. Reboot the device after changing modes.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+Pedal, steering, vehicle-button and Bluetooth-button activity is evidence of a response, not guaranteed wakefulness. Standard mode is not worldwide certification; see [timing, recovery conditions and limits](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/driver-monitoring.md).
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END DriverMonitoringMode -->
 
 <!-- CARROT:SETTING:END DriverMonitoringMode -->

@@ -28,7 +28,25 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039" reviewed-at="2026-09-28T07:45:03.038295+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+标准模式保留 comma 摄像头监控标准，摄像头监控不可用时自动改为操作监控。实验模式根据头部姿态、操作与前方注意力证据有限放宽，新移动目标出现后十秒恢复标准。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+实验模式可能违反适用法规，仅限受控测试环境中的实验用途。更改模式后请重启设备。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+踏板、方向盘、车辆按键和蓝牙按键操作只能证明有响应，不能保证清醒。标准模式不代表全球认证；请阅读[时间、恢复条件与限制](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/driver-monitoring.md)。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END DriverMonitoringMode -->
 
 <!-- CARROT:SETTING:END DriverMonitoringMode -->

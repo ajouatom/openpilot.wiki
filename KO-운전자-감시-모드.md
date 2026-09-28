@@ -28,7 +28,25 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039" reviewed-at="2026-09-28T07:45:03.007385+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+기본 모드는 콤마 카메라 감시 기준을 유지하며, 카메라를 사용할 수 없으면 조작 기반 감시로 자동 전환합니다. 실험 모드는 고개 방향·조작·전방주시 근거에 따라 제한적으로 완화하며 새 이동 차량 감지 후 10초 동안 기본 기준을 적용합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+실험 모드는 법규에 위배될 수 있으므로 통제된 시험 환경의 실험 목적으로만 사용하세요. 모드 변경 후 기기를 재부팅하세요.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+페달·핸들·차량 버튼·BT 버튼은 반응 근거이며 각성의 보증이 아닙니다. 기본 모드도 모든 국가의 인증을 의미하지 않으며 [감시 시간·회복 조건·제한](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/driver-monitoring.md)을 확인하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END DriverMonitoringMode -->
 
 <!-- CARROT:SETTING:END DriverMonitoringMode -->

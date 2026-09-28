@@ -28,7 +28,25 @@
 <!-- CARROT:AUTO:END CarrotVisionEnabled -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" reviewed-at="2026-09-28T07:45:03.024967+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+启用后可使用网页道路视频，关闭后停止。此设置独立于驾驶员监控。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+需要网页道路视频时启用。启用USB仪表盘时无法使用Carrot Vision。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+旧DisableDM的视频选择仅迁移一次到此设置。迁移不会关闭驾驶员监控或开启实验模式。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END CarrotVisionEnabled -->
 
 <!-- CARROT:SETTING:END CarrotVisionEnabled -->

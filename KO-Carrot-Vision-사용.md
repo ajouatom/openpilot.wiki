@@ -28,7 +28,25 @@
 <!-- CARROT:AUTO:END CarrotVisionEnabled -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" reviewed-at="2026-09-28T07:45:02.991356+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 웹 도로 영상 스트리밍을 사용할 수 있고 끄면 중지합니다. 운전자 감시 모드와 독립적입니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+웹 도로 영상을 사용할 때 켜세요. USB 계기판 사용 중에는 Carrot Vision을 사용할 수 없습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+기존 DisableDM의 영상 활성화 값은 최초 전환 시 이 설정으로 옮깁니다. 이 승계로 운전자 감시가 꺼지거나 실험 모드가 켜지지 않습니다.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END CarrotVisionEnabled -->
 
 <!-- CARROT:SETTING:END CarrotVisionEnabled -->
