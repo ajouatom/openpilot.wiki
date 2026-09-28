@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="9c1b14a2a2975c8dba26a875c024faedf816b6a6a0612a20d92171feade7220b" reviewed-at="2026-09-28T09:05:50.526289+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5f2a0753fce43537d237a60801e504ad5e1b586f5b929908227eaa034d85c55b" reviewed-at="2026-09-28T11:14:54.391187+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -41,6 +41,8 @@ Ioniq 5 PE的原始方向盘触摸在摄像头不可用时持续重置操作计�
 ### 使用
 
 实验模式仅限受控测试，更改后请重启。确认新的移动目标后，额外倍数暂停二十秒。
+
+无论摄像头是否可用，两种模式均在有效信号持续确认P挡、完全静止及辅助驾驶解除1秒后重置累计警告和锁定。该例外也适用于标准模式；仅零速或关闭再开启不能解除，必须手动重新启用。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

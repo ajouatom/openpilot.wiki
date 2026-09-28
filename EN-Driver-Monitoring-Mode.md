@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="9c1b14a2a2975c8dba26a875c024faedf816b6a6a0612a20d92171feade7220b" reviewed-at="2026-09-28T09:05:50.477970+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5f2a0753fce43537d237a60801e504ad5e1b586f5b929908227eaa034d85c55b" reviewed-at="2026-09-28T11:14:54.353606+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -41,6 +41,8 @@ Original Ioniq 5 PE wheel touch maintains the interaction timer while held when 
 ### Usage
 
 Use experimental mode only in controlled tests, and reboot after changing it. Newly confirmed moving traffic removes the extra multiplier for twenty seconds.
+
+In both modes with or without a camera, one continuous second of valid Park, standstill and disengaged status resets accumulated warnings and lockout. This exception also applies to standard mode; zero speed or engagement OFF/ON alone cannot release it, and re-engagement is manual.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
