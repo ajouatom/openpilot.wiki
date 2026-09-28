@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="5f2a0753fce43537d237a60801e504ad5e1b586f5b929908227eaa034d85c55b" reviewed-at="2026-09-28T11:14:54.372274+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5ad3f4ad2de16ee79b2b70de08df4775a6efdcb52c01ef345f3794fdbfc0ca89" reviewed-at="2026-09-28T11:21:45.804028+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 기본 모드는 정상 카메라에서 콤마 순정을 유지하고 카메라 사용 불가 시 별도 조작 감시를 사용합니다. 실험 모드는 빈 도로에서 시간을 늘리며, 운전자·BT 조작 후 카메라 경고를 유예하고 전방주시로 감시시간을 초기화합니다.
 
-아이오닉 5 PE의 원본 핸들 터치는 카메라 사용 불가 시 접촉 중 조작 감시시간을 초기화합니다. 카메라 정상·실험 모드는 유효한 손 뗌 뒤 새 접촉만 조작으로 인정하며, 계속 잡거나 신호가 복구된 것만으로 유예를 반복하지 않습니다. 카메라 정상·기본 모드는 그대로이고 최고 경고는 터치로 해제하지 않습니다.
+현대·기아·제네시스 CAN-FD에서 차종명 제한 없이 원본 STEER_TOUCH_2AF의 형식·체크섬·카운터·최신성을 검증한 핸들 터치는 카메라 사용 불가 시 접촉 중 조작 감시시간을 초기화합니다. 카메라 정상·실험 모드는 유효한 손 뗌 뒤 새 접촉만 조작으로 인정하며, 계속 잡거나 신호가 복구된 것만으로 유예를 반복하지 않습니다. 카메라 정상·기본 모드는 그대로이고 최고 경고는 터치로 해제하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

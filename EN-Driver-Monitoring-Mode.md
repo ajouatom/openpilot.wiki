@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="5f2a0753fce43537d237a60801e504ad5e1b586f5b929908227eaa034d85c55b" reviewed-at="2026-09-28T11:14:54.353606+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5ad3f4ad2de16ee79b2b70de08df4775a6efdcb52c01ef345f3794fdbfc0ca89" reviewed-at="2026-09-28T11:21:45.769384+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Standard mode retains comma behavior with a healthy camera and uses separate interaction timing when camera monitoring is unavailable. Experimental mode extends timing on an observed empty road, defers camera warnings after driver/BT input, and resets monitoring with confident forward attention.
 
-Original Ioniq 5 PE wheel touch maintains the interaction timer while held when camera monitoring is unavailable. With a healthy camera, experimental mode counts only new contact after a valid release; holding or reconnecting does not repeatedly renew grace. Healthy-camera standard mode stays stock, and touch cannot clear terminal warnings.
+Original STEER_TOUCH_2AF wheel touch on Hyundai/Kia/Genesis CAN-FD, validated for layout, checksum, counter and freshness without a vehicle-name whitelist, maintains the interaction timer while held when camera monitoring is unavailable. With a healthy camera, experimental mode counts only new contact after a valid release; holding or reconnecting does not repeatedly renew grace. Healthy-camera standard mode stays stock, and touch cannot clear terminal warnings.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END DriverMonitoringMode -->
 
 <!-- CARROT:MANUAL:BEGIN DriverMonitoringMode -->
-<!-- CARROT:REVIEW reviewed-for="5f2a0753fce43537d237a60801e504ad5e1b586f5b929908227eaa034d85c55b" reviewed-at="2026-09-28T11:14:54.391187+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5ad3f4ad2de16ee79b2b70de08df4775a6efdcb52c01ef345f3794fdbfc0ca89" reviewed-at="2026-09-28T11:21:45.834531+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 标准模式在摄像头正常时保留comma行为，不可用时采用独立的操作监控时间。实验模式在观测到的空旷道路上延长时间，在驾驶员或蓝牙操作后推迟摄像头警告，并在明确注视前方时重置计时。
 
-Ioniq 5 PE的原始方向盘触摸在摄像头不可用时持续重置操作计时。摄像头正常时，实验模式仅将有效松手后的新接触视为操作；持续握持或信号恢复不会重复延长宽限。摄像头正常的标准模式保持原样，触摸不能解除最高警告。
+现代/起亚/捷尼赛思CAN-FD中不按车型名称限制、通过格式、校验和、计数器及新鲜度验证的原始STEER_TOUCH_2AF触摸在摄像头不可用时持续重置操作计时。摄像头正常时，实验模式仅将有效松手后的新接触视为操作；持续握持或信号恢复不会重复延长宽限。摄像头正常的标准模式保持原样，触摸不能解除最高警告。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
