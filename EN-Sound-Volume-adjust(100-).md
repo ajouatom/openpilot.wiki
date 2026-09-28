@@ -13,10 +13,10 @@
 
 `SoundVolumeAdjust`
 
-Sound Volume adjust(100%)
+Adjusts general sound volume. The first audible DM warning uses at least 70% gain and the final warning always uses 100%, regardless of volume settings or ambient-noise attenuation.
 
 <!-- CARROT:AUTO:BEGIN SoundVolumeAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="960769ad61a49278ad88ff4b1ef48e9a5a46218fa6d9c0b5cb64d5d981a96e66" semantic="eaf3b9e397a593bf1d2c6c8dbff7482cf303e2a39305b63b4e1dcbea85a2da74" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="85b0aa41fc20c8b5ffabca96ad85fc1be87cc6a959c3a16116543fc8c04c5c45" semantic="dd82113cc6e9e733b3f10f9f9d9e6a61149a0ef90764fad9174d6f5fa06129d6" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

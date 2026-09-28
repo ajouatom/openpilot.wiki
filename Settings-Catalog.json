@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "976d08210af405db8ecc368898ce781d36d6e8c8",
-  "contentHash": "c7f9fdbd25b70ab6d774f947711ed69ae8ec4b883ca8a2d2fce6e12434f7d775",
-  "generatedAt": "2026-09-28T13:26:19Z",
+  "catalogCommit": "53afe581f912b5d21c6b7b23ef3c0c9774aad791",
+  "contentHash": "f560940d80dc9e0e19708f8dc720968b0a81ca2101e03fcc7a4f6093e86a0eb4",
+  "generatedAt": "2026-09-28T23:47:40Z",
   "locales": [
     "ko",
     "en",
@@ -233,8 +233,8 @@
       "hash": "244efe9ba56aa1d525e2582403b61c1c77cf42c03cde0b27688895d91a0b36dc"
     },
     "EN-Driver-Monitoring-Mode.md": {
-      "bytes": 4895,
-      "hash": "b8e095a8ca1422ed9fb3272af94a788ad4e2ffc3b95f35dcb45e39980961f609"
+      "bytes": 5615,
+      "hash": "c3dccb540630fdfa0017bcae21323dd927ae73088002412a9d94f517e3a2eb84"
     },
     "EN-DrivingMode-Auto.md": {
       "bytes": 2768,
@@ -573,8 +573,8 @@
       "hash": "442bdd2a49294e44c6d008b3b108bb83d0ed7b5453506e3235993fc6d7967e4e"
     },
     "EN-Sound-Volume-adjust(100-).md": {
-      "bytes": 1677,
-      "hash": "ae726edbfb5c2d30c4e955a0f78f570af60c9cde9caea0e71f170535dd4ffc48"
+      "bytes": 2346,
+      "hash": "59a415cf76797ebe0948708862b5e557eb937d9276ca023406be37564cbe5b92"
     },
     "EN-Sound-Volume-adjust,Engage(10-).md": {
       "bytes": 1769,
@@ -1149,8 +1149,8 @@
       "hash": "913cb91000e71aa769f3fc16733d17f3a72959e0d2972a6703d78ce441094c42"
     },
     "KO-사운드볼륨조절(100-).md": {
-      "bytes": 1754,
-      "hash": "707973b3b59eed559156dd84e95fd23c04a2dad93973366aa95aabda5e81c3c7"
+      "bytes": 2460,
+      "hash": "2363bd827bc870727581cd4f086b9708f0cc376a46e95076f7a9796cec5788e7"
     },
     "KO-사운드볼륨조절,-인게이지-볼륨(10-).md": {
       "bytes": 1908,
@@ -1249,8 +1249,8 @@
       "hash": "817ff78d07d58fff529f820a37f14d28a968972194c21cac196ea5ca7097b0a8"
     },
     "KO-운전자-감시-모드.md": {
-      "bytes": 5418,
-      "hash": "198b1f202c7a7972f7779ffb891d4c6e288c765a9cd88b46bbe5f682be288621"
+      "bytes": 6208,
+      "hash": "1ee4fc1a1a08650a64c6fec67414ea28a7d391413f593b328e52ff80f1958f54"
     },
     "KO-자동도로제한속도감속-(50).md": {
       "bytes": 2315,
@@ -2217,12 +2217,12 @@
       "hash": "2af03d80ee98c47b97302e0c35a5ce30ccaad45f761674971aeddc740fb31c72"
     },
     "ZH-音量调节-(100-).md": {
-      "bytes": 1145,
-      "hash": "ee7fdc24c8e6b716fd1cf6dc22a861e51cbb4e425d9be2f70609229323787766"
+      "bytes": 2246,
+      "hash": "aaa0eb8694ed0a267009747a9169b087083a882d2fc675e2e5f567712429f101"
     },
     "ZH-驾驶员监控模式.md": {
-      "bytes": 4435,
-      "hash": "f9be1ae05b1eebc312c4805142995af727480085a4b80cb60fa7964183a2240a"
+      "bytes": 5038,
+      "hash": "ee947336fd5dbf82975c548a96ec4a26347ded91656896a50d05869c8f74770d"
     },
     "ZH-驾驶模式-初始-(3).md": {
       "bytes": 2210,
@@ -2234,8 +2234,8 @@
     }
   },
   "review": {
-    "current": 27,
-    "needs_review": 158
+    "current": 28,
+    "needs_review": 157
   },
   "schemaVersion": 1,
   "settings": {
@@ -4344,25 +4344,25 @@
       "locales": {
         "en": {
           "anchor": "DriverMonitoringMode",
-          "factsHash": "ab3fea1f6a5ba451999ebabf87c80fd6c6c85eec4683866c1d55d865a7e758af",
+          "factsHash": "f648453cc790a2b6c7965205e68225c393085d09f84f0c86c18ffe55206668e7",
           "page": "EN-Driver-Monitoring-Mode.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "DriverMonitoringMode",
-          "factsHash": "159c22ddf611511af386eec2966c9622847b57dd5745215fc235401024414305",
+          "factsHash": "96b5261d9b395d35087c8bcac7be419c804e4754c7acdd27c7f0f9d21e1a802b",
           "page": "KO-운전자-감시-모드.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "DriverMonitoringMode",
-          "factsHash": "c89e1efb181650a90e6fa8d040c5abec0a9ca8e1071e5344794e062d2d98eb19",
+          "factsHash": "29ca7bc40cc63c8c9db470ed2b272d9efa709e95cdc2b2ae1ab5eabf0a8d42c8",
           "page": "ZH-驾驶员监控模式.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "f3a8d91242834ce65af78bdb96d47ac332456276057a935044f366425420da14"
+      "semanticHash": "71597058dbc3a5673ec5c3fa80f182b7386309654371ebfdfcbf577dd83a765d"
     },
     "DynamicTFollowLC": {
       "group": "CRUISE_GAP",
@@ -6269,25 +6269,25 @@
       "locales": {
         "en": {
           "anchor": "SoundVolumeAdjust",
-          "factsHash": "960769ad61a49278ad88ff4b1ef48e9a5a46218fa6d9c0b5cb64d5d981a96e66",
+          "factsHash": "85b0aa41fc20c8b5ffabca96ad85fc1be87cc6a959c3a16116543fc8c04c5c45",
           "page": "EN-Sound-Volume-adjust(100-).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "SoundVolumeAdjust",
-          "factsHash": "257767506720f111249e09fd6534b197a5bee62ac2c73faf1c688719bf18263b",
+          "factsHash": "1ca1633adec02f4fc8d291aa9964d5dd9101ec17ea9ad90ed8a2dd65827265d8",
           "page": "KO-사운드볼륨조절(100-).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "SoundVolumeAdjust",
-          "factsHash": "6a693bdfa160eaf2f2b54638cdddc2bfa1afddf5070fe4b9a77327868eceb3e9",
+          "factsHash": "09eb3ce3ea73c3d018de92bea9b4537d9cb040836d1051abf1daab240c69ab96",
           "page": "ZH-音量调节-(100-).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "eaf3b9e397a593bf1d2c6c8dbff7482cf303e2a39305b63b4e1dcbea85a2da74"
+      "reviewStatus": "current",
+      "semanticHash": "dd82113cc6e9e733b3f10f9f9d9e6a61149a0ef90764fad9174d6f5fa06129d6"
     },
     "SoundVolumeAdjustEngage": {
       "group": "SYS_SOUND",
