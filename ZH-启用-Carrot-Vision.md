@@ -16,7 +16,7 @@
 独立于驾驶员监控启用网页道路视频。启用USB仪表盘时无法使用Carrot Vision。
 
 <!-- CARROT:AUTO:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="5dab737fe021c4cfee48372cee64af204805f3531e610b494a4853fa7d07a2ef" semantic="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5dab737fe021c4cfee48372cee64af204805f3531e610b494a4853fa7d07a2ef" semantic="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 关闭 (`0`)

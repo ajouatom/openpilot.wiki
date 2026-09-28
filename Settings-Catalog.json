@@ -1,7 +1,7 @@
 {
   "catalogCommit": "492e05ff6d05a2b9116a02bb682c9bc1e6c98020",
-  "contentHash": "88a0dccdf69afc1b2420a6f5229bc901e9ec6edf117a1ed362cc9a0ffeaaccaa",
-  "generatedAt": "2026-09-28T07:44:28Z",
+  "contentHash": "c6e01f9773f97944adf39f163da31c742826ea7bd7b846c1ec239ad9b4309e95",
+  "generatedAt": "2026-09-28T07:46:07Z",
   "locales": [
     "ko",
     "en",
@@ -233,8 +233,8 @@
       "hash": "244efe9ba56aa1d525e2582403b61c1c77cf42c03cde0b27688895d91a0b36dc"
     },
     "EN-Driver-Monitoring-Mode.md": {
-      "bytes": 2087,
-      "hash": "58f97f4cfc8c829ac3fe0490c2285179575a927143c404e75218d78c4ab5e5e1"
+      "bytes": 3227,
+      "hash": "a30822c70f2fdad29529c58849bdc7d2ccf798f9e403e257c0705ed3de96a496"
     },
     "EN-DrivingMode-Auto.md": {
       "bytes": 2768,
@@ -245,8 +245,8 @@
       "hash": "99dcd49ac03b1be8f589dbbfc5961709dc9ba48179a04c79ed070841d73518f3"
     },
     "EN-Enable-Carrot-Vision.md": {
-      "bytes": 1323,
-      "hash": "1958301263a8a2f6646d641a1b0ba492e83a26bfb0ab6d88c1e3cd4a1f90076f"
+      "bytes": 2043,
+      "hash": "ee26e932ad9ca871495d0c81802284a04b18c4d446f76dbf83c2802aa5a4b20d"
     },
     "EN-Enable-Corner-radar(0).md": {
       "bytes": 2129,
@@ -793,8 +793,8 @@
       "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
     },
     "KO-Carrot-Vision-사용.md": {
-      "bytes": 1430,
-      "hash": "e301860abf278589a68b25cbcbbea59cbacbc807aabee061d09f8aafe62abda3"
+      "bytes": 2235,
+      "hash": "96628620e987b83ed47de087455b0deb2e87048070d636cb02bb5a3abbbeb68a"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2149,
@@ -1249,8 +1249,8 @@
       "hash": "817ff78d07d58fff529f820a37f14d28a968972194c21cac196ea5ca7097b0a8"
     },
     "KO-운전자-감시-모드.md": {
-      "bytes": 2236,
-      "hash": "31e21355b0c2fb989d617cd20cfc5034606abb19bdd741dbf1bb625cb3d3cdf4"
+      "bytes": 3412,
+      "hash": "d23fd2adac67e354141224047712d9b3ffbd74de87316ec64ccf18e62e3aa576"
     },
     "KO-자동도로제한속도감속-(50).md": {
       "bytes": 2315,
@@ -1705,8 +1705,8 @@
       "hash": "8d510238bae7fda0737096a5a645205fb709db2a36594fffbc6ced5ea322f26b"
     },
     "ZH-启用-Carrot-Vision.md": {
-      "bytes": 1314,
-      "hash": "c8c35cc98ed9cf25fc74ec6b6676899bc09606efc80a4dab46ffbea1dbc01333"
+      "bytes": 1978,
+      "hash": "bbf6ec1d78450aad8dbcfde8c51358c99d525640d02cd04dbb97e39501957282"
     },
     "ZH-地图转向速度因子.md": {
       "bytes": 1255,
@@ -2221,8 +2221,8 @@
       "hash": "ee7fdc24c8e6b716fd1cf6dc22a861e51cbb4e425d9be2f70609229323787766"
     },
     "ZH-驾驶员监控模式.md": {
-      "bytes": 1922,
-      "hash": "e0fbd3410f661dadd9de077d5ecbe1112567d34698b8e4cd76fc20c2049befaa"
+      "bytes": 2905,
+      "hash": "6226a584b4b2164cdd2f83a54972ceed27cd61b1b58f17f387834fa8d17f778d"
     },
     "ZH-驾驶模式-初始-(3).md": {
       "bytes": 2210,
@@ -2234,8 +2234,8 @@
     }
   },
   "review": {
-    "current": 25,
-    "needs_review": 160
+    "current": 27,
+    "needs_review": 158
   },
   "schemaVersion": 1,
   "settings": {
@@ -3096,22 +3096,22 @@
           "anchor": "CarrotVisionEnabled",
           "factsHash": "4439413f862dbf32efff0cb8d5582ad21e66abe5cbf128a52a77373cd045297d",
           "page": "EN-Enable-Carrot-Vision.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CarrotVisionEnabled",
           "factsHash": "9201626c11d3480a11ee2d836c3f2fcbf4dd70b1f8436a236ab2b64baa438775",
           "page": "KO-Carrot-Vision-사용.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CarrotVisionEnabled",
           "factsHash": "5dab737fe021c4cfee48372cee64af204805f3531e610b494a4853fa7d07a2ef",
           "page": "ZH-启用-Carrot-Vision.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07"
     },
     "CarrotYouTubeLive": {
@@ -4346,22 +4346,22 @@
           "anchor": "DriverMonitoringMode",
           "factsHash": "138fe9968ba689824df0c517742aba47c73c5af0b7a3f405aa1c69d7bd0ae3a9",
           "page": "EN-Driver-Monitoring-Mode.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "DriverMonitoringMode",
           "factsHash": "ff2dbd4fbc600a805cbfb02037572e5987562460a16aac4a687e0b72604f13dd",
           "page": "KO-운전자-감시-모드.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "DriverMonitoringMode",
           "factsHash": "7e7b9548bfc72bac8ea5a79e3333d116e743b8e3db1593eef6eecb42c7103840",
           "page": "ZH-驾驶员监控模式.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "dfcb5445fe3d3930a388df77024be45b50e453155576e072ecac6d2dd06b7039"
     },
     "DynamicTFollowLC": {

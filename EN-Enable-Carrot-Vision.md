@@ -16,7 +16,7 @@
 Enables web road-camera streaming independently of driver monitoring. Carrot Vision is unavailable while the USB cluster is enabled.
 
 <!-- CARROT:AUTO:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="4439413f862dbf32efff0cb8d5582ad21e66abe5cbf128a52a77373cd045297d" semantic="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4439413f862dbf32efff0cb8d5582ad21e66abe5cbf128a52a77373cd045297d" semantic="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Off (`0`)
