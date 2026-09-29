@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "53afe581f912b5d21c6b7b23ef3c0c9774aad791",
-  "contentHash": "f560940d80dc9e0e19708f8dc720968b0a81ca2101e03fcc7a4f6093e86a0eb4",
-  "generatedAt": "2026-09-28T23:47:40Z",
+  "catalogCommit": "20e0775eeb73377b503c25603ebbbc6b11cdbbab",
+  "contentHash": "5c7e8b25c9e9f546c4545efad09d06fc86030d53181474549dc9d3f4bdd94986",
+  "generatedAt": "2026-09-29T04:17:39Z",
   "locales": [
     "ko",
     "en",
@@ -251,6 +251,10 @@
     "EN-Enable-Corner-radar(0).md": {
       "bytes": 2129,
       "hash": "a387f83849bc2e1e0ebf823f2d02c3f6f4c9169c619f288f35ce85f52c2a9683"
+    },
+    "EN-Enable-Driver-Monitoring-(Exception).md": {
+      "bytes": 1700,
+      "hash": "8be8233ade2cd43ccc32d0d060716a5ece1c7c0ea5585ea7a44e31c46128da61"
     },
     "EN-Enable-HotSpot(0).md": {
       "bytes": 1906,
@@ -1252,6 +1256,10 @@
       "bytes": 6208,
       "hash": "1ee4fc1a1a08650a64c6fec67414ea28a7d391413f593b328e52ff80f1958f54"
     },
+    "KO-운전자-감시-사용-(예외-설정).md": {
+      "bytes": 1744,
+      "hash": "9d2e2df48483606adaceeb1be6fc57221030da872348b6ebecb94520da900134"
+    },
     "KO-자동도로제한속도감속-(50).md": {
       "bytes": 2315,
       "hash": "57d6dca7b2b20a32f057243290cf090f5a631f5470b8a78c3c6127dca47eb90e"
@@ -1489,8 +1497,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 89369,
-      "hash": "1aa67da3eb1897f01d59af845ccaca5b1ba5afa2e81fe87b90c8a686f7fc8f31"
+      "bytes": 89986,
+      "hash": "e4661b9a2a22efa29ebf95300fc5d769d680b8198c42a5c6f43f2ece204d2d64"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1707,6 +1715,10 @@
     "ZH-启用-Carrot-Vision.md": {
       "bytes": 1978,
       "hash": "bbf6ec1d78450aad8dbcfde8c51358c99d525640d02cd04dbb97e39501957282"
+    },
+    "ZH-启用驾驶员监控(例外设置).md": {
+      "bytes": 1623,
+      "hash": "00f0684c4b68e78a9c657552894fcbced80f158eddcfe50cf84adeb6841d1ea4"
     },
     "ZH-地图转向速度因子.md": {
       "bytes": 1255,
@@ -2235,7 +2247,7 @@
   },
   "review": {
     "current": 28,
-    "needs_review": 157
+    "needs_review": 158
   },
   "schemaVersion": 1,
   "settings": {
@@ -4338,6 +4350,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "1e8fdd77dce60e211fb436b62a63f37b43a57d55ab7b465a438ac1459fdc1ca3"
+    },
+    "DriverMonitoringEnabled": {
+      "group": "VEH_DM",
+      "locales": {
+        "en": {
+          "anchor": "DriverMonitoringEnabled",
+          "factsHash": "dca37ae66efdce4405c05a0b0663c94878ef7aef8c61720bc7061a4086e068fd",
+          "page": "EN-Enable-Driver-Monitoring-(Exception).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "DriverMonitoringEnabled",
+          "factsHash": "c37114f4ed11a229bdcffda403b464489a364743f7d815d73d22ad3f7f83ccc5",
+          "page": "KO-운전자-감시-사용-(예외-설정).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "DriverMonitoringEnabled",
+          "factsHash": "440a07ede7117a4b7c7f4f611aea1e17fa202eb493f853debe32700a3c05693d",
+          "page": "ZH-启用驾驶员监控(例外设置).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "75de16e159e826f4dfe20f040bbaada4fc65960b24b5d45781569bb9bb118027"
     },
     "DriverMonitoringMode": {
       "group": "VEH_DM",

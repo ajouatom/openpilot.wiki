@@ -240,6 +240,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 #### 운전자 모니터링
 
+- [운전자 감시 사용 (예외 설정)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B4%EC%A0%84%EC%9E%90-%EA%B0%90%EC%8B%9C-%EC%82%AC%EC%9A%A9-%28%EC%98%88%EC%99%B8-%EC%84%A4%EC%A0%95%29) — `DriverMonitoringEnabled`
 - [운전자 감시 모드](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B4%EC%A0%84%EC%9E%90-%EA%B0%90%EC%8B%9C-%EB%AA%A8%EB%93%9C) — `DriverMonitoringMode`
 - [Carrot Vision 사용](https://github.com/ajouatom/openpilot/wiki/KO-Carrot-Vision-%EC%82%AC%EC%9A%A9) — `CarrotVisionEnabled`
 - [도어감지안함](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8F%84%EC%96%B4%EA%B0%90%EC%A7%80%EC%95%88%ED%95%A8) — `MuteDoor`
@@ -584,6 +585,7 @@ Per-setting pages generated from the current settings catalog.
 
 #### Driver Monitor
 
+- [Enable Driver Monitoring (Exception)](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Driver-Monitoring-%28Exception%29) — `DriverMonitoringEnabled`
 - [Driver Monitoring Mode](https://github.com/ajouatom/openpilot/wiki/EN-Driver-Monitoring-Mode) — `DriverMonitoringMode`
 - [Enable Carrot Vision](https://github.com/ajouatom/openpilot/wiki/EN-Enable-Carrot-Vision) — `CarrotVisionEnabled`
 - [MuteDoor](https://github.com/ajouatom/openpilot/wiki/EN-MuteDoor) — `MuteDoor`
@@ -928,6 +930,7 @@ Per-setting pages generated from the current settings catalog.
 
 #### 驾驶员监控
 
+- [启用驾驶员监控（例外设置）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%90%AF%E7%94%A8%E9%A9%BE%E9%A9%B6%E5%91%98%E7%9B%91%E6%8E%A7%28%E4%BE%8B%E5%A4%96%E8%AE%BE%E7%BD%AE%29) — `DriverMonitoringEnabled`
 - [驾驶员监控模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%A9%BE%E9%A9%B6%E5%91%98%E7%9B%91%E6%8E%A7%E6%A8%A1%E5%BC%8F) — `DriverMonitoringMode`
 - [启用 Carrot Vision](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%90%AF%E7%94%A8-Carrot-Vision) — `CarrotVisionEnabled`
 - [屏蔽车门感应](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B1%8F%E8%94%BD%E8%BD%A6%E9%97%A8%E6%84%9F%E5%BA%94) — `MuteDoor`
