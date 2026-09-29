@@ -35,6 +35,8 @@
 
 - **값을 높이면:** 해당 종방향 제어 항의 영향이 커집니다.
 - **값을 낮추면:** 해당 항의 영향이 줄어듭니다.
+
+Volkswagen MEB(ID.4 포함)는 Kp와 Ki가 각각 단일 지점이므로 저장된 Kp/Ki/Kf 설정이 적용됩니다. 업데이트는 기존 저장값을 초기화하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

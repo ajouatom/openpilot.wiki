@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "20e0775eeb73377b503c25603ebbbc6b11cdbbab",
-  "contentHash": "5c7e8b25c9e9f546c4545efad09d06fc86030d53181474549dc9d3f4bdd94986",
-  "generatedAt": "2026-09-29T04:17:39Z",
+  "catalogCommit": "a315e806b03b86c2f97f720c137f6595fa046244",
+  "contentHash": "e162d86c142afb47447997df1e3654ff9aeedb41436b7d6f822c753b6bc6b947",
+  "generatedAt": "2026-09-29T23:48:57Z",
   "locales": [
     "ko",
     "en",
@@ -417,16 +417,16 @@
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
     },
     "EN-Long-Kf(100)x0.01.md": {
-      "bytes": 2347,
-      "hash": "0ca5fdc425935add0a29c5b4f6cffe0d17f1c1555e40c9860cdc04f5ab49e1b8"
+      "bytes": 2507,
+      "hash": "6c1caa7297aa1ad94afa79266b8936ab40fab88a8571553559ba9eea16ca3587"
     },
     "EN-Long-KiV(0)x0.01.md": {
-      "bytes": 2318,
-      "hash": "668e53f72d2b6d36e2da6701b40ef45e99f53bae225842f2997b4c56c62e7e08"
+      "bytes": 2478,
+      "hash": "563d9564475859aed1d6f5fd1b89507b3b4664d4d97ba4be9fae97f8f2876ecd"
     },
     "EN-Long-KpV(100)x0.01.md": {
-      "bytes": 2332,
-      "hash": "915213fd97b58888935265f92aa841ae22e29775294a7ecb86973f87771957a4"
+      "bytes": 2492,
+      "hash": "d4abbd140bb93ec20ec4b59a2a179ff36abeb69deae9e1ef55762d23951f610c"
     },
     "EN-LongActuatorDelay(20)x0.01.md": {
       "bytes": 2331,
@@ -853,16 +853,16 @@
       "hash": "31121611ce9f6649e9cfd16bc24448f24945b052496782a5d03d6883b36b0577"
     },
     "KO-Long-Kf(100)x0.01.md": {
-      "bytes": 2478,
-      "hash": "52ecc345431411dacd39a79cefe7be60f363153e73c74735da49d8d89573871e"
+      "bytes": 2664,
+      "hash": "88922aa5b6a1d9401ee2e8333cbdc9e57bf37fb1add2fc1b3d0f3064e43d0035"
     },
     "KO-Long-KiV(0)x0.01.md": {
-      "bytes": 2431,
-      "hash": "a03b18280ea229a3371c7b16037992e374edb56d453ee9c9f9948ead9b6af0f9"
+      "bytes": 2617,
+      "hash": "d97ff216187d4ec208185accb15fe31b9bf7084529d58876328202f2adc6ad75"
     },
     "KO-Long-KpV(100)x0.01.md": {
-      "bytes": 2434,
-      "hash": "c871bbeff18c0b45342fb73aaad2dc02765323002866e8dbf106a38d6d6d5160"
+      "bytes": 2620,
+      "hash": "dae520176867f49b584b8571915dbb843bde4e87096a07888f8ab4e1f8431d76"
     },
     "KO-LongActuatorDelay(20)x0.01.md": {
       "bytes": 2420,

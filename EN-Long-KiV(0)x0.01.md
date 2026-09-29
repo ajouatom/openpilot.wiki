@@ -35,6 +35,8 @@ Sets the longitudinal integral term that corrects accumulated speed error.
 
 - **Higher:** Increases the contribution of this longitudinal-control term.
 - **Lower:** Reduces that contribution.
+
+Volkswagen MEB vehicles, including ID.4, have single-point Kp and Ki tunes, so saved Kp/Ki/Kf settings apply. Updating does not reset previously saved values.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
