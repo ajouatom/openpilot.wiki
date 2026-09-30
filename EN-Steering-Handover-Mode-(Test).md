@@ -13,10 +13,10 @@
 
 `SteerHandoverMode`
 
-Hyundai/Kia/Genesis angle-control vehicles only. 0: Existing behavior (default); 1: Limited recovery using steering-error and driver-force levels and convergence; 2: Begin limited recovery on a rapid force decline, then restore the torque ceiling faster for smaller steering error after low force is confirmed; 3: Combine 1 and 2. Mode 1 tolerates small error fluctuations and pauses or gently reduces recovery when convergence is unclear. Mode 2 does not block recovery solely for large error or change the target angle. Strong renewed intervention yields quickly. Mode 3 prioritizes abrupt release without adding increases. Force trends cannot establish hand-contact release or handover intent. Changes apply at roughly half-second intervals and reset experimental history. Vehicle steering feel is unvalidated. Change settings while parked and compare only in controlled tests.
+Choose how steering authority recovers after driver intervention. 0 · Existing behavior (default) 1 · Limited recovery as steering error and driver effort converge 2 · After abrupt release, recover faster with small error and slower with large error 3 · Combine modes 1 and 2 Strong renewed intervention yields quickly. Target steering angles stay unchanged. Hyundai/Kia/Genesis angle-control vehicles only. Changes apply within about 0.5 seconds. Vehicle steering feel is unvalidated. Change settings while parked and test in a controlled environment.
 
 <!-- CARROT:AUTO:BEGIN SteerHandoverMode -->
-<!-- CARROT:AUTO:SOURCE facts="411e5cceb4ba852ab033989e6fe0c8b00441a971ab9181f311aa0f917b475c02" semantic="4ac7a32dc104bbeb915ecbb955f39b3fe889188852918bdb82a025bf53ea9cd9" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7a7dc8729d455365f9126e977233396909aa4610fec0c121a34a31a86c6d0d29" semantic="0d1c575b6bc61834a13dfde8989c6c13b44c21d04c794d23fb38cb5dce700f2c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** 0: Existing (`0`)
