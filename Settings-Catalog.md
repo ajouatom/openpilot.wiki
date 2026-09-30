@@ -75,6 +75,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [SteerActuatorDelay(30)](https://github.com/ajouatom/openpilot/wiki/KO-SteerActuatorDelay%2830%29) — `SteerActuatorDelay`
 - [LatSmoothSec(13)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-LatSmoothSec%2813%29x0.01) — `LatSmoothSec`
+- [조향 복구 모드 (시험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A1%B0%ED%96%A5-%EB%B3%B5%EA%B5%AC-%EB%AA%A8%EB%93%9C-%28%EC%8B%9C%ED%97%98%29) — `SteerHandoverMode`
 - [자동조향일시중지각도(300)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%EC%A1%B0%ED%96%A5%EC%9D%BC%EC%8B%9C%EC%A4%91%EC%A7%80%EA%B0%81%EB%8F%84%28300%29) — `LatSuspendAngleDeg`
 - [CustomSteerRatiox0.1(0)](https://github.com/ajouatom/openpilot/wiki/KO-CustomSteerRatiox0.1%280%29) — `CustomSR`
 - [CustomSteerRatioRatex0.01(100)](https://github.com/ajouatom/openpilot/wiki/KO-CustomSteerRatioRatex0.01%28100%29) — `SteerRatioRate`
@@ -420,6 +421,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [SteerActuatorDelay(30)](https://github.com/ajouatom/openpilot/wiki/EN-SteerActuatorDelay%2830%29) — `SteerActuatorDelay`
 - [LatSmoothSec(13)](https://github.com/ajouatom/openpilot/wiki/EN-LatSmoothSec%2813%29) — `LatSmoothSec`
+- [Steering Handover Mode (Test)](https://github.com/ajouatom/openpilot/wiki/EN-Steering-Handover-Mode-%28Test%29) — `SteerHandoverMode`
 - [AutoSteering Suspend Angle(300)](https://github.com/ajouatom/openpilot/wiki/EN-AutoSteering-Suspend-Angle%28300%29) — `LatSuspendAngleDeg`
 - [CustomSteerRatiox0.1(0)](https://github.com/ajouatom/openpilot/wiki/EN-CustomSteerRatiox0.1%280%29) — `CustomSR`
 - [CustomSteerRatioRatex0.01(100)](https://github.com/ajouatom/openpilot/wiki/EN-CustomSteerRatioRatex0.01%28100%29) — `SteerRatioRate`
@@ -765,6 +767,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [转向执行器延迟(30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E6%89%A7%E8%A1%8C%E5%99%A8%E5%BB%B6%E8%BF%9F%2830%29) — `SteerActuatorDelay`
 - [转向平滑时间(30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%B9%B3%E6%BB%91%E6%97%B6%E9%97%B4%2830%29) — `LatSmoothSec`
+- [转向恢复模式（测试）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E6%81%A2%E5%A4%8D%E6%A8%A1%E5%BC%8F%28%E6%B5%8B%E8%AF%95%29) — `SteerHandoverMode`
 - [AutoSteering Suspend Angle(300)](https://github.com/ajouatom/openpilot/wiki/ZH-AutoSteering-Suspend-Angle%28300%29) — `LatSuspendAngleDeg`
 - [自定义转向比x0.1(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E6%AF%94x0.1%280%29) — `CustomSR`
 - [自定义转向比率x0.01(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E6%AF%94%E7%8E%87x0.01%28100%29) — `SteerRatioRate`
