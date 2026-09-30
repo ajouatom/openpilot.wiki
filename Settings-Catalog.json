@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "c13a74cdc1c6274771adf840d74fbc72640ca61a",
-  "contentHash": "f544222fc3ab21289ec60f35a239164c8501fe319b19e6f309f3f6af82be0c39",
-  "generatedAt": "2026-09-30T02:08:26Z",
+  "catalogCommit": "b4b382ca9340ef1454ed7f77ab84c29828e0b6ec",
+  "contentHash": "90b7d873e6e4bf2112dcaf0fd13d35b1add5aa8324cca0fd3e203fa3869680e6",
+  "generatedAt": "2026-09-30T03:53:54Z",
   "locales": [
     "ko",
     "en",
@@ -609,8 +609,8 @@
       "hash": "a90bab5bf8094cd9f2f79735187fd4c06bb306fbacde914938c8f042cdfd867b"
     },
     "EN-Steering-Handover-Mode-(Test).md": {
-      "bytes": 2097,
-      "hash": "d32c0b6232d6b156fd823e8e4fece17424dc092f6be7d6bd6c1d96b3118e488a"
+      "bytes": 2196,
+      "hash": "37a6df6738fbbcf711c4df3fdd9e6f78e9c3a6ee35474e98c180df8ca2b62735"
     },
     "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
       "bytes": 2434,
@@ -1297,8 +1297,8 @@
       "hash": "ed1f393e93ae0cbc46bc858cc18b40422056587714a5ad42580525309745fa7d"
     },
     "KO-조향-복구-모드-(시험).md": {
-      "bytes": 2239,
-      "hash": "4a6a37870ef563179d27b83cd39da2e9b58479e8dade60ef242530c37d711a49"
+      "bytes": 2334,
+      "hash": "0dd9767095f99a99317ac7ef44a69b03358a7eb13720e747576dde0bf90890f6"
     },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
@@ -2197,8 +2197,8 @@
       "hash": "345d32eb03fe5e2094ea008e90e310c73ab3befdc1eb36145100af9daab127f3"
     },
     "ZH-转向恢复模式(测试).md": {
-      "bytes": 1980,
-      "hash": "e4db2f6bd65af79df2cff0aec27d4c68d4acfe144ed9bf1e8b7400a8b4dd7a6a"
+      "bytes": 2084,
+      "hash": "03e2dba7c9397fe8f2f616b7b4e1439896121c4166bef77ba649c15ddcf6c846"
     },
     "ZH-转向执行器延迟(30).md": {
       "bytes": 1230,
@@ -6443,25 +6443,25 @@
       "locales": {
         "en": {
           "anchor": "SteerHandoverMode",
-          "factsHash": "ae57e122a07a963b7c5eda1202d633be043469d705ed63458637f33318399379",
+          "factsHash": "411e5cceb4ba852ab033989e6fe0c8b00441a971ab9181f311aa0f917b475c02",
           "page": "EN-Steering-Handover-Mode-(Test).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "SteerHandoverMode",
-          "factsHash": "d4e6b5dce8d812e8a5e3bc80f196726cb81ca5ba3a6f44e82279ab8ab1d0443f",
+          "factsHash": "10b63eafcd15c4353a1ef76462703e4df5a1ceadea9eb432d80cfd6bb72d9bed",
           "page": "KO-조향-복구-모드-(시험).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "SteerHandoverMode",
-          "factsHash": "378802032e11be38193cf031ada1dc912a4c00dcf4b202ae5f250bba9128cd0e",
+          "factsHash": "b35151caddc0e85e5e2b7d75ca09288a8e6732bca1b1a67cd7cca2cb5016887e",
           "page": "ZH-转向恢复模式(测试).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "e240177f3742048a45b0e9010cb5bdb3532a98bd022bbc06ebe629a724632b63"
+      "semanticHash": "4ac7a32dc104bbeb915ecbb955f39b3fe889188852918bdb82a025bf53ea9cd9"
     },
     "SteerRatioRate": {
       "group": "STEER_FEEL",

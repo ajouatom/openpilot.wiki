@@ -13,10 +13,10 @@
 
 `SteerHandoverMode`
 
-Hyundai/Kia/Genesis angle-control vehicles only. 0: Existing behavior (default); 1: Limited recovery using steering error and driver-force trends; 2: Faster recovery after confirmed abrupt force release; 3: Combine 1 and 2. Mode 3 prioritizes confirmed release without adding both increases. Mode 1 reduces its ceiling with stronger force and withdraws extra recovery on opposing/increasing force, growing error or no response. Mode 2 requires sustained low force and small steering error; it does not jump to full authority. This does not detect hand contact release or establish handover intent. Changes apply at roughly half-second intervals and reset experimental history. Vehicle steering feel is unvalidated. Change settings while parked and compare only in controlled tests.
+Hyundai/Kia/Genesis angle-control vehicles only. 0: Existing behavior (default); 1: Limited recovery using steering-error and driver-force levels and convergence; 2: Begin limited recovery on a rapid force decline, then restore the torque ceiling faster for smaller steering error after low force is confirmed; 3: Combine 1 and 2. Mode 1 tolerates small error fluctuations and pauses or gently reduces recovery when convergence is unclear. Mode 2 does not block recovery solely for large error or change the target angle. Strong renewed intervention yields quickly. Mode 3 prioritizes abrupt release without adding increases. Force trends cannot establish hand-contact release or handover intent. Changes apply at roughly half-second intervals and reset experimental history. Vehicle steering feel is unvalidated. Change settings while parked and compare only in controlled tests.
 
 <!-- CARROT:AUTO:BEGIN SteerHandoverMode -->
-<!-- CARROT:AUTO:SOURCE facts="ae57e122a07a963b7c5eda1202d633be043469d705ed63458637f33318399379" semantic="e240177f3742048a45b0e9010cb5bdb3532a98bd022bbc06ebe629a724632b63" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="411e5cceb4ba852ab033989e6fe0c8b00441a971ab9181f311aa0f917b475c02" semantic="4ac7a32dc104bbeb915ecbb955f39b3fe889188852918bdb82a025bf53ea9cd9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** 0: Existing (`0`)
