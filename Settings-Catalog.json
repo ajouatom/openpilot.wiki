@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "1dfe513b1606f3bb3fc3243e5504f4e14ecf93b0",
-  "contentHash": "4d6ee40dc8301da0c732b922d5e7a3e2bc02479575fbd7c8eaca58bc10c45c87",
-  "generatedAt": "2026-09-30T07:26:10Z",
+  "catalogCommit": "eb58e6d7b04ef3dbfc31a3b442bb17616dd51edd",
+  "contentHash": "dc80392ac16cfdaeac645bd9cde21134b8bc5148a38ea0335dba3a265b955eb7",
+  "generatedAt": "2026-09-30T12:28:24Z",
   "locales": [
     "ko",
     "en",
@@ -217,12 +217,12 @@
       "hash": "327b60b8bee16ef8c1e7e14513848f2203b19f7e5f6a8d14979993cb11058f6e"
     },
     "EN-CustomSteerRatioRatex0.01(100).md": {
-      "bytes": 2069,
-      "hash": "8a19ab0a93068e83194c1c7037eb25c5e4ed94a0c68a3807e89fff266231e697"
+      "bytes": 2400,
+      "hash": "e03fb3e3462d0aa19dedb3529f61c2dc3cf34f8824b20e78803df3344565b71e"
     },
     "EN-CustomSteerRatiox0.1(0).md": {
-      "bytes": 2022,
-      "hash": "cc41f8d7e849b4b06add5f3f3651b8997f7e7501d1237c57cb64fffb233fa8d4"
+      "bytes": 2424,
+      "hash": "05ffcd61a9aa22c679daecc181eb02ee8667bb4b2a7f0690c161f418cf708a04"
     },
     "EN-Deceleration-Gap-Margin-(0-).md": {
       "bytes": 2326,
@@ -805,12 +805,12 @@
       "hash": "96628620e987b83ed47de087455b0deb2e87048070d636cb02bb5a3abbbeb68a"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
-      "bytes": 2149,
-      "hash": "9139d91f36248b6cb10608b79648772c63e7f624662d497d2995b662c2415631"
+      "bytes": 2557,
+      "hash": "a3036ade2c61c3ffb0d147fd70582e83bad92f0be502f140ea53875d1325f46e"
     },
     "KO-CustomSteerRatiox0.1(0).md": {
-      "bytes": 2082,
-      "hash": "d2d5523f16220f5caeb3deffb719c42493964f86cb34440279291ab9f9a3fc51"
+      "bytes": 2575,
+      "hash": "e9064a3f5fd18127f2b2376b913ebd5e5eb75af1c16280fe8009392150119a21"
     },
     "KO-HDP-사용(CCNC).md": {
       "bytes": 1931,
@@ -6470,13 +6470,13 @@
           "anchor": "SteerRatioRate",
           "factsHash": "973cbb821a8c9f24e2121d154452c9014d351bfef15f1d658b1295b79a82f5f0",
           "page": "EN-CustomSteerRatioRatex0.01(100).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "SteerRatioRate",
           "factsHash": "40581abc61c961fd27c3f2b1225608a7e62f398b396d79ce060564d8f433a005",
           "page": "KO-CustomSteerRatioRatex0.01(100).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "SteerRatioRate",
