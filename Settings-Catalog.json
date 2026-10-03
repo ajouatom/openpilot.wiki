@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "076e5cf4cdf27e3166271f0d5dc3f5b2904c35bd",
-  "contentHash": "46bd56fb5ed542f803894e3b7858d592cdd598aa533a2f355436d132b94254c9",
-  "generatedAt": "2026-10-03T01:16:15Z",
+  "catalogCommit": "45e10ac94d2d557ab17b8f5feb3a14cb9af816d1",
+  "contentHash": "7d3c66713715cd37fdfad70f9bae8a6fd6aa2e660a6f682da250247563667f72",
+  "generatedAt": "2026-10-03T07:14:29Z",
   "locales": [
     "ko",
     "en",
@@ -409,8 +409,8 @@
       "hash": "9a7ab0ff468edf0ee04c43d24ccb914d725c0a370d1543f9d5e408d39e8f3660"
     },
     "EN-Laneline-Speed(0).md": {
-      "bytes": 2065,
-      "hash": "064307ba91a9655c1bc71cf1309ae09b0000bae40274c878be3b8043330ecf92"
+      "bytes": 2237,
+      "hash": "99b0118f0e875140586746316fb1628006713baa55a4d833b87c38a91dc1280d"
     },
     "EN-LatSmoothSec(13).md": {
       "bytes": 2029,
@@ -1117,8 +1117,8 @@
       "hash": "97fb92a03e7ea24cc93abff0d3c77701b5623f066c75092266ad5749ae3087b8"
     },
     "KO-레인모드-속도(0).md": {
-      "bytes": 2222,
-      "hash": "2fe99a7da8a6119072e5813c03b3e9c452cb508b949fca768f21429fe72e280f"
+      "bytes": 2431,
+      "hash": "88678d610a1301d522ca32ddcf449d8034c1ecbb1551d27607b81e1d59b26055"
     },
     "KO-레인모드-차선조절옵셋-(0)cm.md": {
       "bytes": 2270,
@@ -2149,8 +2149,8 @@
       "hash": "998138fb88baf5311418d0d1b2c51ee96404a18808609eef09580440c11d1d5c"
     },
     "ZH-车道线-速度-(0).md": {
-      "bytes": 1233,
-      "hash": "cf6d92d724fdc665f8e6b05e14da841c3292e574f2a18ec85842136430489e05"
+      "bytes": 1390,
+      "hash": "4fd6c2b443ff5d59d155dbb9b10008523d9838db042e3d545f6a4c6eda61eee2"
     },
     "ZH-车道置信度阈值.md": {
       "bytes": 1264,
@@ -6731,25 +6731,25 @@
       "locales": {
         "en": {
           "anchor": "UseLaneLineSpeed",
-          "factsHash": "4b299e54e4dab940faf3ffa0634daa4d4f29c2e463bc4d54ac4c6e1d0ccaa655",
+          "factsHash": "3917490bdc292cc494f232eed809a06a3b5a471107ad2d8927beea3144565cf2",
           "page": "EN-Laneline-Speed(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "UseLaneLineSpeed",
-          "factsHash": "c443d365708577d25f4be6dd72dd00ae3106adfbd04dbc7b77bd29c676c43d2d",
+          "factsHash": "fe7250db3dcfeafe1f3a501238d683e757ff2e0c7d2d7b81e32ba2e1325362ba",
           "page": "KO-레인모드-속도(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "UseLaneLineSpeed",
-          "factsHash": "77dbdc4382d862afc1fbb47086533b1fd3924c5269a4d7766f92f4337bc4d3ef",
+          "factsHash": "bf8af05c694a90f7cc72381d17e39bd5363dfc9a4a6f5d6f005f133f647134db",
           "page": "ZH-车道线-速度-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043"
+      "semanticHash": "9482c046d017df996fafb1a43bed6362e51c89952cf90e9d08991f354560e6f3"
     },
     "UseWideCamera": {
       "group": "SYS_CAMERA",

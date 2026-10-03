@@ -13,10 +13,10 @@
 
 `UseLaneLineSpeed`
 
-Switches to LaneMode when speed exceeds the set speed
+Uses lane mode above the set speed. Temporarily switches to laneless if model speed starts below 70% of measured speed or ends below 70% of its starting value; recovery requires about one second of acceptable conditions.
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="4b299e54e4dab940faf3ffa0634daa4d4f29c2e463bc4d54ac4c6e1d0ccaa655" semantic="c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3917490bdc292cc494f232eed809a06a3b5a471107ad2d8927beea3144565cf2" semantic="9482c046d017df996fafb1a43bed6362e51c89952cf90e9d08991f354560e6f3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h`

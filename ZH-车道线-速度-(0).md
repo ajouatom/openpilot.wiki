@@ -13,10 +13,10 @@
 
 `UseLaneLineSpeed`
 
-当速度超过设定速度时切换到车道模式
+超过设定速度时使用车道模式。模型速度轨迹的起点低于实测车速的70%，或终点低于起点的70%时，暂时切换为无车道线模式；正常条件持续约1秒后才可恢复。
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="77dbdc4382d862afc1fbb47086533b1fd3924c5269a4d7766f92f4337bc4d3ef" semantic="c1d3fcc94fb373792b7f1ad242cc5c4b529b009b519117e53d940ac4ecd75043" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="bf8af05c694a90f7cc72381d17e39bd5363dfc9a4a6f5d6f005f133f647134db" semantic="9482c046d017df996fafb1a43bed6362e51c89952cf90e9d08991f354560e6f3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0km/h`
