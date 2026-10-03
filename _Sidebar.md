@@ -55,7 +55,6 @@
           - 조향감
             - [[SteerActuatorDelay(30)|KO-SteerActuatorDelay(30)]]
             - [[LatSmoothSec(13)x0.01|KO-LatSmoothSec(13)x0.01]]
-            - [[조향 복구 모드 (시험)|KO-조향-복구-모드-(시험)]]
             - [[자동조향일시중지각도(300)|KO-자동조향일시중지각도(300)]]
             - [[CustomSteerRatiox0.1(0)|KO-CustomSteerRatiox0.1(0)]]
             - [[CustomSteerRatioRatex0.01(100)|KO-CustomSteerRatioRatex0.01(100)]]

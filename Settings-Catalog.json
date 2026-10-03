@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b3354534acebe83179730d1f3675dd047a2fe83e",
-  "contentHash": "43793add04a35285473a3258e2ed0e836cb2d7b3e955ce56b822e4e3b5f1f8b4",
-  "generatedAt": "2026-10-01T00:20:59Z",
+  "catalogCommit": "076e5cf4cdf27e3166271f0d5dc3f5b2904c35bd",
+  "contentHash": "46bd56fb5ed542f803894e3b7858d592cdd598aa533a2f355436d132b94254c9",
+  "generatedAt": "2026-10-03T01:16:15Z",
   "locales": [
     "ko",
     "en",
@@ -607,10 +607,6 @@
     "EN-SteerActuatorDelay(30).md": {
       "bytes": 2057,
       "hash": "a90bab5bf8094cd9f2f79735187fd4c06bb306fbacde914938c8f042cdfd867b"
-    },
-    "EN-Steering-Handover-Mode-(Test).md": {
-      "bytes": 1872,
-      "hash": "90600653a212e905d7f023a7f207230eb8bbc870709d7d5675115e478fb68f8f"
     },
     "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
       "bytes": 2434,
@@ -1296,10 +1292,6 @@
       "bytes": 2987,
       "hash": "ed1f393e93ae0cbc46bc858cc18b40422056587714a5ad42580525309745fa7d"
     },
-    "KO-조향-복구-모드-(시험).md": {
-      "bytes": 1961,
-      "hash": "8b999397bcb4d6ab9ed09a8b2a3b1dd2bfc5bcaddda67bfa48457cab49f0f40c"
-    },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
       "hash": "9056779c58faa90ebd2c227583f14cd7a4ae681db202338271ada2dffaa0fb88"
@@ -1505,8 +1497,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 90497,
-      "hash": "4315ad06387f629ed41e87d5bf7e013a3f659d3aa395822a64674291ccabaa1b"
+      "bytes": 89986,
+      "hash": "e4661b9a2a22efa29ebf95300fc5d769d680b8198c42a5c6f43f2ece204d2d64"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -2196,10 +2188,6 @@
       "bytes": 1143,
       "hash": "345d32eb03fe5e2094ea008e90e310c73ab3befdc1eb36145100af9daab127f3"
     },
-    "ZH-转向恢复模式(测试).md": {
-      "bytes": 1813,
-      "hash": "b394cfc276fa1ed16ef8901ec7e22e88012793f1278b2edd42ce1ca4ce58138d"
-    },
     "ZH-转向执行器延迟(30).md": {
       "bytes": 1230,
       "hash": "d15f971ba4162b481f8824e9c1c68e4cbf25c9b55c29dc24cf3916321bef149c"
@@ -2259,7 +2247,7 @@
   },
   "review": {
     "current": 28,
-    "needs_review": 159
+    "needs_review": 158
   },
   "schemaVersion": 1,
   "settings": {
@@ -6437,31 +6425,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "d72d913592441b3ae02dcad9b3d9db17842df189841f5d0a1eabaeac094725c6"
-    },
-    "SteerHandoverMode": {
-      "group": "STEER_FEEL",
-      "locales": {
-        "en": {
-          "anchor": "SteerHandoverMode",
-          "factsHash": "7a7dc8729d455365f9126e977233396909aa4610fec0c121a34a31a86c6d0d29",
-          "page": "EN-Steering-Handover-Mode-(Test).md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "SteerHandoverMode",
-          "factsHash": "6006cd36f4d091be72cfdb8983f360ec554dec1e3b3e264f13ac3367fcfb0421",
-          "page": "KO-조향-복구-모드-(시험).md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "SteerHandoverMode",
-          "factsHash": "1e1dc20b354e5bb2e0dc870dc9c3f430abbc606e6e242bb1fc86ed16ef3307a0",
-          "page": "ZH-转向恢复模式(测试).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "0d1c575b6bc61834a13dfde8989c6c13b44c21d04c794d23fb38cb5dce700f2c"
     },
     "SteerRatioRate": {
       "group": "STEER_FEEL",
