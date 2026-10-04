@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "39157c1cf1f3c8e0b921019fdbe413c08b2c3759",
-  "contentHash": "7385803d56be01ee06a603d245330f29df800c7116562338d018b0d5aafe1ceb",
-  "generatedAt": "2026-10-03T10:22:40Z",
+  "catalogCommit": "e169478df32d67f695c5721d21d13cd79c75912d",
+  "contentHash": "9b9c9512e24d20b3dc4290c61530bf4df0c9eb6a92a8bc7f805c6278fd605076",
+  "generatedAt": "2026-10-04T05:55:23Z",
   "locales": [
     "ko",
     "en",
@@ -249,8 +249,8 @@
       "hash": "99dcd49ac03b1be8f589dbbfc5961709dc9ba48179a04c79ed070841d73518f3"
     },
     "EN-Enable-Carrot-Vision.md": {
-      "bytes": 2043,
-      "hash": "ee26e932ad9ca871495d0c81802284a04b18c4d446f76dbf83c2802aa5a4b20d"
+      "bytes": 2079,
+      "hash": "4bfd44eb2468561eec2a5f707891d55f124943c1edd67b25f239c8f6e0b14963"
     },
     "EN-Enable-Corner-radar(0).md": {
       "bytes": 2129,
@@ -801,8 +801,8 @@
       "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
     },
     "KO-Carrot-Vision-사용.md": {
-      "bytes": 2235,
-      "hash": "96628620e987b83ed47de087455b0deb2e87048070d636cb02bb5a3abbbeb68a"
+      "bytes": 2279,
+      "hash": "afd65a8262dc54696c70bcaccaba60cd6c70b684e261e83fec1e5b72c51d5fe6"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2557,
@@ -1725,8 +1725,8 @@
       "hash": "8d510238bae7fda0737096a5a645205fb709db2a36594fffbc6ced5ea322f26b"
     },
     "ZH-启用-Carrot-Vision.md": {
-      "bytes": 1978,
-      "hash": "bbf6ec1d78450aad8dbcfde8c51358c99d525640d02cd04dbb97e39501957282"
+      "bytes": 2009,
+      "hash": "f9fa6c49d83f89d3768843a88b848fae1e77bf872f357c4c46bfe3f4adaa9f90"
     },
     "ZH-启用驾驶员监控(例外设置).md": {
       "bytes": 1623,
@@ -2258,8 +2258,8 @@
     }
   },
   "review": {
-    "current": 28,
-    "needs_review": 159
+    "current": 27,
+    "needs_review": 160
   },
   "schemaVersion": 1,
   "settings": {
@@ -3118,25 +3118,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotVisionEnabled",
-          "factsHash": "4439413f862dbf32efff0cb8d5582ad21e66abe5cbf128a52a77373cd045297d",
+          "factsHash": "e6e69daf703e90f5a161d8710b40cd2c955e2f12240b2318ab03b1b99697c461",
           "page": "EN-Enable-Carrot-Vision.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CarrotVisionEnabled",
-          "factsHash": "9201626c11d3480a11ee2d836c3f2fcbf4dd70b1f8436a236ab2b64baa438775",
+          "factsHash": "d610a7ca8ce001485bfd59cbfb5b7f5a077bb542368b6656bee1546d12e11bf2",
           "page": "KO-Carrot-Vision-사용.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CarrotVisionEnabled",
-          "factsHash": "5dab737fe021c4cfee48372cee64af204805f3531e610b494a4853fa7d07a2ef",
+          "factsHash": "b41a063661f93803d0d13a827f778544d7ebc82f4a4b3272afac1893712f2de6",
           "page": "ZH-启用-Carrot-Vision.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07"
+      "reviewStatus": "needs_review",
+      "semanticHash": "e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1"
     },
     "CarrotYouTubeLive": {
       "group": "SYS_YOUTUBE",

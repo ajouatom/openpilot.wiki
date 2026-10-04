@@ -13,10 +13,10 @@
 
 `CarrotVisionEnabled`
 
-Enables web road-camera streaming independently of driver monitoring. Carrot Vision is unavailable while the USB cluster is enabled.
+Enables web road-camera streaming independently of driver monitoring, including while the external HUD is enabled. Simultaneous video use may increase device load.
 
 <!-- CARROT:AUTO:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="4439413f862dbf32efff0cb8d5582ad21e66abe5cbf128a52a77373cd045297d" semantic="196e1f296cc743239e491c11d519cea88fbf7bde06ad6f1fe40b377fe6758e07" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e6e69daf703e90f5a161d8710b40cd2c955e2f12240b2318ab03b1b99697c461" semantic="e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Off (`0`)
