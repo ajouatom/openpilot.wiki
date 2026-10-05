@@ -28,13 +28,21 @@ Following responsiveness at cruise gap 2. -1 uses the common setting; 0–5 over
 <!-- CARROT:AUTO:END LeadAccelResponseTF2 -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF2 -->
-<!-- CARROT:REVIEW reviewed-for="b39b005769d9bd52aae807e5789dd50016575a6f8778adbe4551a2eb564c4ae5" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="6c52a6ff5396848fdd6754ca0d55c19af3cdecb66b6e99ff303fddc761f3010d" reviewed-at="2026-10-05T01:00:23.768234+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Cruise gap 2 uses either the common response or its selected override. Higher levels follow faster; lower levels recover the gap more gradually.
 
 After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
+
+Additional headroom at levels 0–4 has a distance-limited hold. Reference D is speed × base TF + configured stopping distance, excluding extra headroom.
+
+- Up to 1.2D: existing hold/recovery conditions apply.
+- From 1.2D to 1.5D: the retained envelope and replenishment rate decrease while low-speed recovery restrictions ease.
+- At or above 1.5D: recover at the selected level’s rate even for a pulling-away or stopped lead.
+
+This does not erase the allowance instantly or directly add acceleration. Base TF, stopping distance, braking constraints and level 5’s absence of extra headroom remain unchanged.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
