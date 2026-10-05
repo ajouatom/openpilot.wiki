@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: Off 1: TURZX 9.2 inch USB output is fixed at 10 FPS, switching to 5 FPS while the eGPU is active. CPU placement and priority are managed automatically.
+0: Off 1: TURZX 9.2 inch Applies only to a HUD connected directly to the device by USB. A HUD connected to Jetson starts automatically regardless of this setting. The display turns off with ignition; HUD Debug controls always-on output. Device output is 10 FPS, or 5 FPS with an active eGPU. Jetson output is 10 FPS. CPU placement and priority are managed automatically.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="8f5d2e7ed328d245af0cbaf268cb446acbabb165f90f6c29e46af5d2280a5d17" semantic="dfee0b9d5f62c3b5657fadea6458cee767d675297c12b99b5cb6ca8b2ecac8bc" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="86f77450f5239e02c47ba41c213c4490c0bef5b84edf7d18e5f93c2266359531" semantic="81970d96f2b12ad26616ab2660a22c01a8a3907169656f1ddba0f72849732f59" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

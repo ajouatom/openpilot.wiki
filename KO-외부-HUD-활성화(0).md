@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: 끄기 1: TURZX 9.2인치 USB 출력은 10 FPS로 고정되며 eGPU 활성 시 5 FPS로 전환됩니다. CPU 배치와 우선순위는 자동 관리합니다.
+0: 끄기 1: TURZX 9.2인치 본체에 USB로 연결한 HUD에만 적용됩니다. Jetson에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다. 시동 OFF 시 화면을 끄며, 항상 켜기는 HUD 디버그 설정을 따릅니다. 본체 출력은 10 FPS, eGPU 활성 시 5 FPS이며 Jetson 출력은 10 FPS입니다. CPU 배치와 우선순위는 자동 관리합니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="bce018573ee57af3bcc45c60d4879c52f041ffd183c56a38e81df9c6d065a721" semantic="dfee0b9d5f62c3b5657fadea6458cee767d675297c12b99b5cb6ca8b2ecac8bc" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="749de5aa7749970decd24618950bba1b88ca605c122202b53d8cc79b83ff1fb9" semantic="81970d96f2b12ad26616ab2660a22c01a8a3907169656f1ddba0f72849732f59" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
