@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "e169478df32d67f695c5721d21d13cd79c75912d",
-  "contentHash": "9b9c9512e24d20b3dc4290c61530bf4df0c9eb6a92a8bc7f805c6278fd605076",
-  "generatedAt": "2026-10-04T05:55:23Z",
+  "catalogCommit": "be1a9442f091634f90b766f6435430b79238f6b1",
+  "contentHash": "4e0bf9e757263a20ab3f46dd75876354ad77bf70c4afd8cd7635a17dbfde853c",
+  "generatedAt": "2026-10-05T01:07:35Z",
   "locales": [
     "ko",
     "en",
@@ -325,8 +325,8 @@
       "hash": "26cb2384ab285e3da463602c4c5bb47a710cdb27f5e4666d5ff7c4e068ec1f42"
     },
     "EN-Following-responsiveness-·-common.md": {
-      "bytes": 2639,
-      "hash": "110112870617ec5df51c4874653c7211094e1133b9796d5f54cced3eee0e8bc0"
+      "bytes": 3477,
+      "hash": "bd4d89d789a012f205b95d0167ba248958fbf13f8839fd765ff38c5cf4cde95c"
     },
     "EN-Gap-cycle-levels.md": {
       "bytes": 1510,
@@ -641,20 +641,20 @@
       "hash": "eebab0f93b413e54f308ad7976ee41ea7e13da655571c84cbc9f30ef86d6844c"
     },
     "EN-TF1-following-responsiveness.md": {
-      "bytes": 2566,
-      "hash": "fc19ed1e8e8978d87bf0ee8e3af7af621b9d59f54abdfa2162fdb9c3dad8b08b"
+      "bytes": 3399,
+      "hash": "28fb5a240a6e6c0aeacdb68fb2b0f5b9307b20171e3348f18bcd1c6ac8cf5c54"
     },
     "EN-TF2-following-responsiveness.md": {
-      "bytes": 2566,
-      "hash": "e1574627e0bb200ea6499c0ef3ecc8ff45620eaff8aa18e253750f3228f0397c"
+      "bytes": 3399,
+      "hash": "7b7afa34b7750dc5e4da8baa29f07c4014cdf093fd4d5955906bcc4df2a3b7cd"
     },
     "EN-TF3-following-responsiveness.md": {
-      "bytes": 2566,
-      "hash": "6e2a73c48a3a310be587be22eedbded5532b050d0a333f14e3cc4a9bbb0a35e1"
+      "bytes": 3399,
+      "hash": "ab04ccd9a43f738f29637a9612e68cbc266f25e99ad17ea84f57c28ee9516fa7"
     },
     "EN-TF4-following-responsiveness.md": {
-      "bytes": 2566,
-      "hash": "25845c4329e765d9b3588a270e05814e6746d6873225b0f27c13520fd6689fcb"
+      "bytes": 3399,
+      "hash": "4b9e6aefa74cd8962651fe39a2df74a4490bc26076ee5ce8feebf5b7930ea912"
     },
     "EN-Tire-Trajectory.md": {
       "bytes": 1697,
@@ -913,20 +913,20 @@
       "hash": "d603c0fd9ac513b3ceffc38a7733cd060123edde9b352344473a132c8d2486d5"
     },
     "KO-TF1-추종응답성.md": {
-      "bytes": 2768,
-      "hash": "b325a40a27138e927c3aefb243ed0297c491fa5509b1dd3d7dd816ad5fe78763"
+      "bytes": 3610,
+      "hash": "9f823c5c8c249a4ea9282db8c9cdfffcb9cf59a47d7a422efe5af4d6c03134d6"
     },
     "KO-TF2-추종응답성.md": {
-      "bytes": 2768,
-      "hash": "9dfede5482f90c28939a1b3e9d400240d69d30edf05293b9f8d5f8b4375c26bf"
+      "bytes": 3610,
+      "hash": "b3697b9bb7847625209a61654dfa5c902c612217641c3c71f30116b3936b7fa6"
     },
     "KO-TF3-추종응답성.md": {
-      "bytes": 2768,
-      "hash": "fa82dee532c744c71acc305c5410ee877b363e7fc2c38d1f42a857d18c19162e"
+      "bytes": 3610,
+      "hash": "440d6dbbf29f3591608f0fa574835bec60e16cb8f0bdb7c2d0eb4edcf7511d53"
     },
     "KO-TF4-추종응답성.md": {
-      "bytes": 2768,
-      "hash": "d193f67d67e12d36d816b60a5899d7ebd36b4e1506379616ff1eb3d027299833"
+      "bytes": 3610,
+      "hash": "8e037ff2b7bc2a0a0fc4aa518d2fd4088e8248bd326aa1385d35f53b36829277"
     },
     "KO-TPMS정보-표시.md": {
       "bytes": 1648,
@@ -1361,8 +1361,8 @@
       "hash": "6748b4037ecdffeacc0315d10f7ea55a95fbd40dab7639951848b92121873adb"
     },
     "KO-추종응답성-·-공통.md": {
-      "bytes": 2867,
-      "hash": "1d0244e02f9b3eacb67d057cbb49371dd0fb73f7385572626014ec0cf0f70d5c"
+      "bytes": 3714,
+      "hash": "8226cd16be4e52c931dd8cabe0a5e1cca8d203e6a28ced0d637df70a6b46b3af"
     },
     "KO-카메라YAW보정-0.01deg(0).md": {
       "bytes": 1833,
@@ -1565,20 +1565,20 @@
       "hash": "d2eb6fbd1c5f9df9ec849b0a4ebb4dc519a31fd128d01995a2a262efc310eea9"
     },
     "ZH-TF1-跟车响应性.md": {
-      "bytes": 2437,
-      "hash": "d10da0590a09397a7a3eff6020d97cf8d5ba3031d45710007060ccd85a3128e1"
+      "bytes": 3141,
+      "hash": "316adeef87c72bf65f3a81235b0f71ea2907e9b24bb2019afc24596e0fd1e895"
     },
     "ZH-TF2-跟车响应性.md": {
-      "bytes": 2437,
-      "hash": "7704e150062e3fd00f4d15594eb11671cf1a3462253204a57e0192f66fe399d7"
+      "bytes": 3141,
+      "hash": "e39df726f68d0679e2aa22fed664708870b29db5fe57970bff4d36d9411e56b7"
     },
     "ZH-TF3-跟车响应性.md": {
-      "bytes": 2437,
-      "hash": "844ee1025efe7d610d9c8b7ec0565855f87ff36ba508c018504c497cc9818d51"
+      "bytes": 3141,
+      "hash": "0c4405c23b14f47736ca860d5d0501369e44e1bac95e14f2e1a20e9e3a70c9e5"
     },
     "ZH-TF4-跟车响应性.md": {
-      "bytes": 2437,
-      "hash": "e47956ae6a9f55a92e96b96a3cf511c3ac0897d65ed3a62b841acdd4e3e6a906"
+      "bytes": 3141,
+      "hash": "5d425f1510052bb5b2321d2ab16e4801141b73c9d89e2c8be2b0449107166be0"
     },
     "ZH-YouTube-Live.md": {
       "bytes": 1182,
@@ -2113,8 +2113,8 @@
       "hash": "0659a348c92e5dae6effbd02903356d5695e44c216f0f9d8052b5e414dd7d462"
     },
     "ZH-跟车响应性-·-通用.md": {
-      "bytes": 2479,
-      "hash": "9d9646c31ba37f3e1f66828d0d8bc583fbe4828bf2a080e80903cf2e4e233d7e"
+      "bytes": 3188,
+      "hash": "cd04c15b9457f800ccdf7a2b203aa13cb05507a458d723b96f010696a7293750"
     },
     "ZH-跟车时间(1)-TimeFollow1x0.01s(110).md": {
       "bytes": 1826,
@@ -2258,8 +2258,8 @@
     }
   },
   "review": {
-    "current": 27,
-    "needs_review": 160
+    "current": 26,
+    "needs_review": 161
   },
   "schemaVersion": 1,
   "settings": {
@@ -5143,125 +5143,125 @@
       "locales": {
         "en": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "6f39aa8dc1c7c59ee6e931d766deab9e9560ad5eb3ee62b9f98f0cd5fc14b619",
+          "factsHash": "e04fef8c357623b7363dcd31b3405cb0307a007550b2c0abaff6c7a297709941",
           "page": "EN-Following-responsiveness-·-common.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "193b2a2aaf14bd6abb94b452b3ec69816f1513e8fb9a178c37f92656a4d38482",
+          "factsHash": "3fc02af0161c1bafd90e1e15f4fa609de005e246dae9d5837bf74e229999c10a",
           "page": "KO-추종응답성-·-공통.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
-          "factsHash": "d9b0205dd16685689a10bf490a853df1eb72c5ace171b99afa8888606cd084d7",
+          "factsHash": "2aede0240bcd36f3b0b0b7b6395f77ce8c4c2c889c7a6cd84d9dc0ec18327bf2",
           "page": "ZH-跟车响应性-·-通用.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a"
+      "reviewStatus": "needs_review",
+      "semanticHash": "c487c8bba8fd571071a19fdbed3ea96f03f2b4dcf735b9e796ae232b73870670"
     },
     "LeadAccelResponseTF1": {
       "group": "CRUISE_GAP",
       "locales": {
         "en": {
           "anchor": "LeadAccelResponseTF1",
-          "factsHash": "e99d01c6c3c22a999c4b107a7d06fb35f765a6073a64ff1977e50f5541202fdc",
+          "factsHash": "b24d759353f9531404d0507a24d1c6a7ea3729c34c3c9fe60607aaf0bf5de4ab",
           "page": "EN-TF1-following-responsiveness.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponseTF1",
-          "factsHash": "138a2c31be1b63667a37dcca563b6ebf25fa473e0a1fe33711a04cd13bae9452",
+          "factsHash": "46133dfd30d11d9e9e664a89b571e729ca3b5f0356399040a0fbb503316e22ae",
           "page": "KO-TF1-추종응답성.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponseTF1",
-          "factsHash": "b3ee5710d68a04775a0cf2fffdba734759de6b9d7b7df0b56d63fcff133d26c8",
+          "factsHash": "6fbb220df43d99683b7d5c62d000a8f433b7d0d3435271538c0db134c6a8ac07",
           "page": "ZH-TF1-跟车响应性.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "92118c8853805bdcfe52a1837ccd9c3dd6925e1d8ee95a39b9ae408011a0f056"
+      "semanticHash": "e489f48adf63bb636b62d693a02bbe590dc2ae5b51419954f1d099654d402b62"
     },
     "LeadAccelResponseTF2": {
       "group": "CRUISE_GAP",
       "locales": {
         "en": {
           "anchor": "LeadAccelResponseTF2",
-          "factsHash": "e5226fe497d2e9d3dd48cf0d44af4286266e62aebc350e8ed8e25bb79350c66e",
+          "factsHash": "b9d09db67dab65c4266eb8cdc7e1a7fc2c93992fb6e76719da83a9192c909800",
           "page": "EN-TF2-following-responsiveness.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponseTF2",
-          "factsHash": "04b05a9d86927387260417f45bfe72655d77c05fddd73c3f41e4df3ef1428d73",
+          "factsHash": "7da57860e806211096b0f461d73c7d0b4498a015f1799b389e99629efaed4563",
           "page": "KO-TF2-추종응답성.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponseTF2",
-          "factsHash": "ff003f4e34d8c9ab9610544b0202ff32b8d207fc1b11a4a6f5152c25470cb4a1",
+          "factsHash": "8c412bd04321d4ce0b9d3b8a6a3bca31337e2d68ea0d3d5f6c446f3d91c3c414",
           "page": "ZH-TF2-跟车响应性.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "6c52a6ff5396848fdd6754ca0d55c19af3cdecb66b6e99ff303fddc761f3010d"
+      "semanticHash": "0c8bd3d8951e3c1a99778b2c61c891a8f52ff00e1229e9ffb147c6a75f82e984"
     },
     "LeadAccelResponseTF3": {
       "group": "CRUISE_GAP",
       "locales": {
         "en": {
           "anchor": "LeadAccelResponseTF3",
-          "factsHash": "29ec10f8266232f32376b530ec035746964153a9b913d0817de83b797bff2a9b",
+          "factsHash": "59636bee7326be79ff683af92bbca3097b1a68384b4abc9d20dd3c8406a5594a",
           "page": "EN-TF3-following-responsiveness.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponseTF3",
-          "factsHash": "d4ddc9f28290876651cbdb1d85a6dad03b4e9189518a79671cdd80bcbc463861",
+          "factsHash": "0e45c26434c7896faf543d42a0084f06cffe84687c7b5a4ce89c488d3379e29c",
           "page": "KO-TF3-추종응답성.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponseTF3",
-          "factsHash": "bbce95b50edd60683b68bf8645c737f2ed44e93b28ff0d6c4ea25e37640a1e6f",
+          "factsHash": "850a1c8b25f8c7d55e8cfa30096abd7e0f5540129c9074d5e1f11c930ca8a06e",
           "page": "ZH-TF3-跟车响应性.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "687ab3a0919feb729b8ff37017deb95ce1af5bd88d2d1ff6c5f47ed4b9537618"
+      "semanticHash": "b400be3ff9a2007a0ae7ea396678d9688d44e8e02665e207868a3dc776566de6"
     },
     "LeadAccelResponseTF4": {
       "group": "CRUISE_GAP",
       "locales": {
         "en": {
           "anchor": "LeadAccelResponseTF4",
-          "factsHash": "6d1524050b372d436291bbc2ff54290e3460720b83da64057c607c46f71e2194",
+          "factsHash": "b5b13d85e0d8c9cf1fe08b39d8c9551004132dbaefbe9032b494e3b542be431d",
           "page": "EN-TF4-following-responsiveness.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LeadAccelResponseTF4",
-          "factsHash": "7c8046110a513fb8ba10a975caa01c1b3bc1305e1af0af24420d023b3c39fada",
+          "factsHash": "21ec4d903ec92926c2c76a7d25ee81ac963e090bfda0227bee503710af64d865",
           "page": "KO-TF4-추종응답성.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LeadAccelResponseTF4",
-          "factsHash": "48f18f0cb07700e9a8d2c2760937e34c8f0c09af3370a675166e255a3b7bc78f",
+          "factsHash": "dd194ce2747da7ddcc09a9cd2fc5b310c3a4a487e7ce73a49ac3680f3ff19fdc",
           "page": "ZH-TF4-跟车响应性.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "86649c8bc61cf3c79e9166987b9b53dcf40b9e0456bbfdf0e5093eb888a42174"
+      "semanticHash": "5453ca65408b290554adc242721c41b5123ff45bb279faf90a47147613c37746"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",

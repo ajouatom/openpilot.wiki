@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF4`
 
-Following responsiveness at cruise gap 4. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged.
+Following responsiveness at cruise gap 4. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged. Extra-headroom hold conditions apply up to 1.2 times TF distance (speed × TF + stopping distance), ease progressively from 1.2 to 1.5 times, and no longer pause recovery at or above 1.5 times regardless of lead speed.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF4 -->
-<!-- CARROT:AUTO:SOURCE facts="6d1524050b372d436291bbc2ff54290e3460720b83da64057c607c46f71e2194" semantic="86649c8bc61cf3c79e9166987b9b53dcf40b9e0456bbfdf0e5093eb888a42174" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b5b13d85e0d8c9cf1fe08b39d8c9551004132dbaefbe9032b494e3b542be431d" semantic="5453ca65408b290554adc242721c41b5123ff45bb279faf90a47147613c37746" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Use common (`-1`)

@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF1`
 
-巡航车距1级的跟车响应性。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。
+巡航车距1级的跟车响应性。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。 额外余量保持条件在TF距离（车速×TF＋停车距离）的1.2倍以内适用，在1.2至1.5倍之间逐步解除，达到1.5倍后无论前车速度如何都会回收余量。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF1 -->
-<!-- CARROT:AUTO:SOURCE facts="b3ee5710d68a04775a0cf2fffdba734759de6b9d7b7df0b56d63fcff133d26c8" semantic="92118c8853805bdcfe52a1837ccd9c3dd6925e1d8ee95a39b9ae408011a0f056" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6fbb220df43d99683b7d5c62d000a8f433b7d0d3435271538c0db134c6a8ac07" semantic="e489f48adf63bb636b62d693a02bbe590dc2ae5b51419954f1d099654d402b62" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 使用通用值 (`-1`)
