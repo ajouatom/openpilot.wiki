@@ -13,10 +13,10 @@
 
 `ShareData`
 
-开启后在 comma 设备上识别实线、虚线和摄像头盲点。BSD 仅在车速 30–120 km/h、已指定变道方向且目标车道宽度至少 3 m 时检查该侧。关闭后停止视觉服务，保留车辆原有 BSD。mici 显示车道类型、处理耗时和 BSD 状态。
+开启后在 comma 设备上识别实线、虚线和摄像头盲点。BSD 仅在车速 30–120 km/h、已指定变道方向且目标车道宽度至少 3 m 时检查该侧。关闭后停止视觉服务，保留车辆原有 BSD。mici 显示车道类型、处理耗时和 BSD 状态。 即使已开启，也会等待 onroad 初始化及模型、CAN、Panda 就绪并稳定 0.5 秒后启动，无需启用巡航。Offroad 时停止，下次 onroad 重新等待。
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="0597eb5b80e32927956b504f6ca6c335f716acbed00392e654c95e43742ec177" semantic="a67663a83cbf6b512d805363503b54993ba9ef957d82be9a436632fd3871df50" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="aa4a3e9022f91d133711fc4ae985912cd0bd156da91d38c4bc5b74622f62bcb0" semantic="4b6a66f25d2e197e86a341993c885c6d00e2c1156ecc0bab7cac68c563d9289d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
