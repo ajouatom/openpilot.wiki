@@ -16,7 +16,7 @@
 选择 C4 行车画面的摄像头视频和车道线/行驶路径图形。车道线/路径图形包含前车标记。 不受亮度设置影响，行车中更改后约 5 秒内生效。 即使隐藏两者，速度和警告仍会显示。连接外部 HUD 时，优先遵循“外部 HUD 连接时本机摄像头”设置。
 
 <!-- CARROT:AUTO:BEGIN ShowModelView -->
-<!-- CARROT:AUTO:SOURCE facts="ce3637e9e811827bdd52500841cba0283138d80fb6f6574646817b3d60f838e2" semantic="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ce3637e9e811827bdd52500841cba0283138d80fb6f6574646817b3d60f838e2" semantic="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 摄像头 + 车道线/路径 (`0`)
@@ -28,7 +28,31 @@
 <!-- CARROT:AUTO:END ShowModelView -->
 
 <!-- CARROT:MANUAL:BEGIN ShowModelView -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" reviewed-at="2026-10-08T09:28:59.208385+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 动作
+
+选择 C4 行车画面的视频和图形。车道线/路径图形包含前车标记。
+
+- `0` — 在摄像头视频上显示车道线/路径。
+- `1` — 仅显示摄像头视频。
+- `2` — 在黑色背景上显示车道线/路径。
+- `3` — 隐藏视频和车道线/路径，速度、警告和驾驶员状态仍会显示。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+不受亮度设置影响，进入行车模式后无需额外等待。行车中更改后约五秒内生效，无需重启。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+不适用于 C3/C3X。连接外部 HUD 且 `ShowCameraWithCluster=0` 时，无论此处如何选择，本机摄像头视频和车道线/路径都会隐藏。
+
+不改变摄像头拍摄、驾驶判断或车辆控制。
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END ShowModelView -->
 
 <!-- CARROT:SETTING:END ShowModelView -->

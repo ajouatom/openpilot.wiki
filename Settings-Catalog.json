@@ -1,7 +1,7 @@
 {
   "catalogCommit": "e74e6938ddc4574b1ba19ee7405ff146f3c1728e",
-  "contentHash": "96d81aadfd903390368f243cb6686eb56218ff391101868e29a888276a39956a",
-  "generatedAt": "2026-10-08T09:27:46Z",
+  "contentHash": "00824d7716f318672fd9e421260013c8ef1da2f966095cc61ccd1b37db6e53d5",
+  "generatedAt": "2026-10-08T09:29:20Z",
   "locales": [
     "ko",
     "en",
@@ -241,8 +241,8 @@
       "hash": "c3dccb540630fdfa0017bcae21323dd927ae73088002412a9d94f517e3a2eb84"
     },
     "EN-Driving-Screen-Layout(C4).md": {
-      "bytes": 2118,
-      "hash": "42cf6f4d8393ebd0038fc07adc2f0df1bbd38e4a81c89d15a7b194062a715563"
+      "bytes": 2706,
+      "hash": "0ce33e6ac7f78a3a5ac016b7f1b2b3bd3101ef85b101b910cf8d109ea67f21a1"
     },
     "EN-DrivingMode-Auto.md": {
       "bytes": 2768,
@@ -1305,8 +1305,8 @@
       "hash": "9056779c58faa90ebd2c227583f14cd7a4ae681db202338271ada2dffaa0fb88"
     },
     "KO-주행화면-구성(C4).md": {
-      "bytes": 2306,
-      "hash": "ac89014206fcadf717afd11f004cabd13fb42036348ae836aa6ef842989099ec"
+      "bytes": 2941,
+      "hash": "e0a5ae537f99f7907de12cc41e82eeaaf64a84bfc70ed37abffc96156711f225"
     },
     "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
       "bytes": 3529,
@@ -2097,8 +2097,8 @@
       "hash": "043de2b6f37b23a07e3972df47e6f8b94def156c2f78dcd42874c3456ad2632b"
     },
     "ZH-行车画面布局(C4).md": {
-      "bytes": 1607,
-      "hash": "c2c9e91b620c1b33efc74094ae497fa3509757a324a259ab07e9bbb761b0f930"
+      "bytes": 2646,
+      "hash": "5a0952d9aced600a50bd224c34394363322280a03b16b94ad6c586c9b472cc3e"
     },
     "ZH-解除最小转向速度限制.md": {
       "bytes": 1205,
@@ -2258,8 +2258,8 @@
     }
   },
   "review": {
-    "current": 29,
-    "needs_review": 158
+    "current": 30,
+    "needs_review": 157
   },
   "schemaVersion": 1,
   "settings": {
@@ -5995,22 +5995,22 @@
           "anchor": "ShowModelView",
           "factsHash": "02748511a62d996890c32242f90fff3bb54fce7992fc78fd35152118166dbff6",
           "page": "EN-Driving-Screen-Layout(C4).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ShowModelView",
           "factsHash": "58a4f155f5d0ef2d6458aac58bd6b8e1a241d21895635af99a1acb54d9a0f618",
           "page": "KO-주행화면-구성(C4).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ShowModelView",
           "factsHash": "ce3637e9e811827bdd52500841cba0283138d80fb6f6574646817b3d60f838e2",
           "page": "ZH-行车画面布局(C4).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de"
     },
     "ShowPathColor": {

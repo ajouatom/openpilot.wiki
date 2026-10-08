@@ -16,7 +16,7 @@
 Choose camera video and lane/path graphics on the C4 driving screen. Lane/path graphics include lead-vehicle markers. Applies regardless of brightness; changes while driving appear within about 5 seconds. Speed and alerts stay visible even when both are hidden. When an external HUD is connected, On-device Camera with External HUD takes precedence.
 
 <!-- CARROT:AUTO:BEGIN ShowModelView -->
-<!-- CARROT:AUTO:SOURCE facts="02748511a62d996890c32242f90fff3bb54fce7992fc78fd35152118166dbff6" semantic="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="02748511a62d996890c32242f90fff3bb54fce7992fc78fd35152118166dbff6" semantic="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Camera + lanes/path (`0`)
@@ -28,23 +28,31 @@ Choose camera video and lane/path graphics on the C4 driving screen. Lane/path g
 <!-- CARROT:AUTO:END ShowModelView -->
 
 <!-- CARROT:MANUAL:BEGIN ShowModelView -->
-<!-- CARROT:REVIEW reviewed-for="d26368f707ba92997e6297acbb3e170d45ab8400aa18973add298ff964b310ff" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" reviewed-at="2026-10-08T09:28:59.208385+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-The selected value changes behavior as follows.
+Select the video and graphics on the C4 driving screen. Lane/path graphics include lead-vehicle markers.
 
-- `0` — Show camera and model
-- `1` — Show camera only
-- `2` — Show model only
-- `3` — Hide camera and model
+- `0` — Show lanes/path over camera video.
+- `1` — Show camera video only.
+- `2` — Show lanes/path on a black background.
+- `3` — Hide camera video and lanes/path. Speed, alerts, and driver status stay visible.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-After onroad brightness stabilizes, check camera/model visibility and glare.
+The setting applies regardless of brightness, with no extra wait after entering driving mode. Changes while driving appear within about five seconds without rebooting.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+This setting does not apply to C3/C3X. With an external HUD connected, `ShowCameraWithCluster=0` hides both the on-device camera and lanes/path regardless of this choice.
+
+Camera capture, driving decisions, and vehicle control are unchanged.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END ShowModelView -->
 
 <!-- CARROT:SETTING:END ShowModelView -->
