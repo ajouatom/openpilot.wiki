@@ -28,7 +28,12 @@ Minimum confidence required to treat a vehicle in the detection area as a camera
 <!-- CARROT:AUTO:END OnnxBsdThreshold -->
 
 <!-- CARROT:MANUAL:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Raising this value requires more confidence in the blind-spot-threat class; lowering it allows warnings at lower confidence. The distant/rear-vehicle class does not activate the warning.
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END OnnxBsdThreshold -->
 
 <!-- CARROT:SETTING:END OnnxBsdThreshold -->

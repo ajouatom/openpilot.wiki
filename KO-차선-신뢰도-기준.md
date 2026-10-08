@@ -28,7 +28,12 @@
 <!-- CARROT:AUTO:END OnnxLaneThreshold -->
 
 <!-- CARROT:MANUAL:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+높이면 차선 종류를 더 높은 신뢰도에서만 반영하고, 낮추면 불확실한 분류도 더 쉽게 반영합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END OnnxLaneThreshold -->
 
 <!-- CARROT:SETTING:END OnnxLaneThreshold -->

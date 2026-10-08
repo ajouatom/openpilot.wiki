@@ -26,14 +26,14 @@ Enable on-device solid/dashed lane and camera blindspot detection. BSD checks on
 <!-- CARROT:AUTO:END ShareData -->
 
 <!-- CARROT:MANUAL:BEGIN ShareData -->
-<!-- CARROT:REVIEW reviewed-for="4b6a66f25d2e197e86a341993c885c6d00e2c1156ecc0bab7cac68c563d9289d" reviewed-at="2026-10-07T00:00:00Z" -->
+<!-- CARROT:REVIEW reviewed-for="4b6a66f25d2e197e86a341993c885c6d00e2c1156ecc0bab7cac68c563d9289d" reviewed-at="2026-10-08T00:00:00Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 When enabled, the comma device classifies camera lane markings and checks blind spots. Disabling it stops the vision service while preserving vehicle BSD.
 
 - Lane classification runs continuously while camera frames are available.
-- Camera BSD checks only the requested lane-change side at 30–120 km/h with a target lane at least 3 m wide.
+- Camera BSD alternates across configured sides whose model-estimated lane width is at least 2 m. Speed and lane-change direction do not gate detection.
 
 When enabled, the service waits for onroad initialization and model/CAN/Panda readiness to settle for 0.5 seconds. Engaging cruise is not required; it stops offroad and waits again at the next onroad start.
 <!-- CARROT:SECTION:END BEHAVIOR -->
@@ -44,6 +44,7 @@ When enabled, the service waits for onroad initialization and model/CAN/Panda re
 Use this switch in Carrot Web. Existing saved values are preserved. Once startup conditions are met, the setting and mici display update within a few seconds.
 
 The mici VISION card shows left/right lane types, the latest processing time, and BSD status. Hiding the camera view still leaves the card and BSD warnings visible.
+BSD walls are amber for OEM-only detection, blue for vision-only detection, and light red when both detect. Each side displays its own sources.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

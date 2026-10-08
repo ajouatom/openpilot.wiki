@@ -28,7 +28,12 @@
 <!-- CARROT:AUTO:END OnnxBsdSmoothingMs -->
 
 <!-- CARROT:MANUAL:BEGIN OnnxBsdSmoothingMs -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+提高此值会减慢盲区置信度平滑，降低则更快响应新结果。解除阈值比启动阈值低 15 个百分点，下限为零。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END OnnxBsdSmoothingMs -->
 
 <!-- CARROT:SETTING:END OnnxBsdSmoothingMs -->

@@ -28,7 +28,12 @@
 <!-- CARROT:AUTO:END OnnxBsdThreshold -->
 
 <!-- CARROT:MANUAL:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+提高此值会要求盲区威胁类别具有更高置信度，降低则允许较低置信度触发警告。远处或后方车辆类别不会触发警告。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END OnnxBsdThreshold -->
 
 <!-- CARROT:SETTING:END OnnxBsdThreshold -->

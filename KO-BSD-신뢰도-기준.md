@@ -28,7 +28,12 @@
 <!-- CARROT:AUTO:END OnnxBsdThreshold -->
 
 <!-- CARROT:MANUAL:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+높이면 사각지대 위험 클래스에 더 높은 신뢰도를 요구하고, 낮추면 더 낮은 신뢰도에서도 경고가 켜집니다. 원거리·후방 차량 클래스는 이 경고를 켜지 않습니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END OnnxBsdThreshold -->
 
 <!-- CARROT:SETTING:END OnnxBsdThreshold -->

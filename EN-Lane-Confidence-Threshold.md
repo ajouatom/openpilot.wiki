@@ -28,7 +28,12 @@ Minimum confidence required to accept a solid or dashed lane candidate.
 <!-- CARROT:AUTO:END OnnxLaneThreshold -->
 
 <!-- CARROT:MANUAL:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Raising this value accepts lane classifications only at higher confidence; lowering it accepts more uncertain classifications.
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END OnnxLaneThreshold -->
 
 <!-- CARROT:SETTING:END OnnxLaneThreshold -->
