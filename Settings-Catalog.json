@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "7bce7288acc122e0daae6dc41cb20d0fa60340fc",
-  "contentHash": "c64e054138952b70e7b598369254abd5a36ace46c4037bb01ec4d4a286093ea9",
-  "generatedAt": "2026-10-08T02:42:02Z",
+  "catalogCommit": "e74e6938ddc4574b1ba19ee7405ff146f3c1728e",
+  "contentHash": "96d81aadfd903390368f243cb6686eb56218ff391101868e29a888276a39956a",
+  "generatedAt": "2026-10-08T09:27:46Z",
   "locales": [
     "ko",
     "en",
@@ -239,6 +239,10 @@
     "EN-Driver-Monitoring-Mode.md": {
       "bytes": 5615,
       "hash": "c3dccb540630fdfa0017bcae21323dd927ae73088002412a9d94f517e3a2eb84"
+    },
+    "EN-Driving-Screen-Layout(C4).md": {
+      "bytes": 2118,
+      "hash": "42cf6f4d8393ebd0038fc07adc2f0df1bbd38e4a81c89d15a7b194062a715563"
     },
     "EN-DrivingMode-Auto.md": {
       "bytes": 2768,
@@ -487,10 +491,6 @@
     "EN-On-device-Camera-with-External-HUD(0).md": {
       "bytes": 1213,
       "hash": "64948ef09af206e7b7de42d9fa8322fa0fada8b97e7eb777df84ba5f289958db"
-    },
-    "EN-Onroad-Display-Mode(C4).md": {
-      "bytes": 1768,
-      "hash": "21e4a451930ff3878bb6d27a74f8685a2f39e96e8283d43adf178c5a70296b0c"
     },
     "EN-Onroad-Screen-Brightness(100-).md": {
       "bytes": 1770,
@@ -1304,9 +1304,9 @@
       "bytes": 1840,
       "hash": "9056779c58faa90ebd2c227583f14cd7a4ae681db202338271ada2dffaa0fb88"
     },
-    "KO-주행화면-표시-모드(C4).md": {
-      "bytes": 1900,
-      "hash": "7b69474406726da42b8790aacf9da19609f0db81d536784f90df7b6e6f0ba0a6"
+    "KO-주행화면-구성(C4).md": {
+      "bytes": 2306,
+      "hash": "ac89014206fcadf717afd11f004cabd13fb42036348ae836aa6ef842989099ec"
     },
     "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
       "bytes": 3529,
@@ -1505,8 +1505,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 90471,
-      "hash": "cba5af27b304f5d3f7b2d1fa858497d98a3297310629de848c9e9c36c29e5728"
+      "bytes": 90425,
+      "hash": "e6326cd980b1e633e02001363a5555e7a1ccdbd0cd563e36a7696d157a976ee9"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -2096,9 +2096,9 @@
       "bytes": 1293,
       "hash": "043de2b6f37b23a07e3972df47e6f8b94def156c2f78dcd42874c3456ad2632b"
     },
-    "ZH-行车画面显示模式(C4).md": {
-      "bytes": 1256,
-      "hash": "4accb2df07e4b0fdebf6f3674283997c3dfe52d1a94a0d753b7d1dc183c8623a"
+    "ZH-行车画面布局(C4).md": {
+      "bytes": 1607,
+      "hash": "c2c9e91b620c1b33efc74094ae497fa3509757a324a259ab07e9bbb761b0f930"
     },
     "ZH-解除最小转向速度限制.md": {
       "bytes": 1205,
@@ -5993,25 +5993,25 @@
       "locales": {
         "en": {
           "anchor": "ShowModelView",
-          "factsHash": "775e8bf7547d4ea102b5b77b649acd25e626c362ceaebd4993cba7e37401d591",
-          "page": "EN-Onroad-Display-Mode(C4).md",
-          "reviewStatus": "current"
+          "factsHash": "02748511a62d996890c32242f90fff3bb54fce7992fc78fd35152118166dbff6",
+          "page": "EN-Driving-Screen-Layout(C4).md",
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ShowModelView",
-          "factsHash": "4f301e0699879a723e594f2e0edeabe4b0c816e5562bcdd5d0eb6fa6f408ab2d",
-          "page": "KO-주행화면-표시-모드(C4).md",
-          "reviewStatus": "current"
+          "factsHash": "58a4f155f5d0ef2d6458aac58bd6b8e1a241d21895635af99a1acb54d9a0f618",
+          "page": "KO-주행화면-구성(C4).md",
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ShowModelView",
-          "factsHash": "ecf993b233db7c4f68fde725cb5f439ea78f5282ec6115a51b52d69655276e59",
-          "page": "ZH-行车画面显示模式(C4).md",
+          "factsHash": "ce3637e9e811827bdd52500841cba0283138d80fb6f6574646817b3d60f838e2",
+          "page": "ZH-行车画面布局(C4).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "d26368f707ba92997e6297acbb3e170d45ab8400aa18973add298ff964b310ff"
+      "semanticHash": "c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de"
     },
     "ShowPathColor": {
       "group": "DISP_PATH",

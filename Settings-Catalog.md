@@ -282,7 +282,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 #### 밝기·주행화면
 
 - [주행중 화면밝기(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A3%BC%ED%96%89%EC%A4%91-%ED%99%94%EB%A9%B4%EB%B0%9D%EA%B8%B0%28100-%29) — `ShowCustomBrightness`
-- [주행화면 표시 모드(C4)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A3%BC%ED%96%89%ED%99%94%EB%A9%B4-%ED%91%9C%EC%8B%9C-%EB%AA%A8%EB%93%9C%28C4%29) — `ShowModelView`
+- [주행화면 구성(C4)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A3%BC%ED%96%89%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1%28C4%29) — `ShowModelView`
 - [외부 HUD 연결 시 본체 카메라(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%99%B8%EB%B6%80-HUD-%EC%97%B0%EA%B2%B0-%EC%8B%9C-%EB%B3%B8%EC%B2%B4-%EC%B9%B4%EB%A9%94%EB%9D%BC%280%29) — `ShowCameraWithCluster`
 
 #### 외부 HUD
@@ -628,7 +628,7 @@ Per-setting pages generated from the current settings catalog.
 #### Brightness & View
 
 - [Onroad Screen Brightness(100%)](https://github.com/ajouatom/openpilot/wiki/EN-Onroad-Screen-Brightness%28100-%29) — `ShowCustomBrightness`
-- [Onroad Display Mode(C4)](https://github.com/ajouatom/openpilot/wiki/EN-Onroad-Display-Mode%28C4%29) — `ShowModelView`
+- [Driving Screen Layout(C4)](https://github.com/ajouatom/openpilot/wiki/EN-Driving-Screen-Layout%28C4%29) — `ShowModelView`
 - [On-device Camera with External HUD(0)](https://github.com/ajouatom/openpilot/wiki/EN-On-device-Camera-with-External-HUD%280%29) — `ShowCameraWithCluster`
 
 #### External HUD
@@ -974,7 +974,7 @@ Per-setting pages generated from the current settings catalog.
 #### 亮度与视图
 
 - [行车中屏幕亮度(100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A1%8C%E8%BD%A6%E4%B8%AD%E5%B1%8F%E5%B9%95%E4%BA%AE%E5%BA%A6%28100-%29) — `ShowCustomBrightness`
-- [行车画面显示模式(C4)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A1%8C%E8%BD%A6%E7%94%BB%E9%9D%A2%E6%98%BE%E7%A4%BA%E6%A8%A1%E5%BC%8F%28C4%29) — `ShowModelView`
+- [行车画面布局(C4)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A1%8C%E8%BD%A6%E7%94%BB%E9%9D%A2%E5%B8%83%E5%B1%80%28C4%29) — `ShowModelView`
 - [外部 HUD 连接时本机摄像头(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%A4%96%E9%83%A8-HUD-%E8%BF%9E%E6%8E%A5%E6%97%B6%E6%9C%AC%E6%9C%BA%E6%91%84%E5%83%8F%E5%A4%B4%280%29) — `ShowCameraWithCluster`
 
 #### 外部HUD
