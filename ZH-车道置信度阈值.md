@@ -16,12 +16,12 @@
 将实线或虚线候选判定为有效车道所需的最低置信度。
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="7727dd24fa3b47d591a841526e9b07ac65b67aba08528d252adf85383b3c4b31" semantic="56ac4baafd8ff307fc910d96a311fc80980a1c0fea1856d23de63c9ed008be35" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7f136387b15ed6fd242bfdf194e721c968828d9f2da8d2ffaeb2dae0553840ad" semantic="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `25%`
-- **范围:** `5%` ~ `100%`
-- **步长:** `5`
+- **范围:** `0%` ~ `100%`
+- **步长:** `1`
 - **显示单位:** `%`
 - **菜单:** 驾驶控制 \> 转向 \> ONNX 车道与盲点
 <!-- CARROT:SECTION:END OVERVIEW -->

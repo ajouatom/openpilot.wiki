@@ -16,12 +16,12 @@
 실선·점선 후보를 유효한 차선으로 판단하는 최소 신뢰도입니다.
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="bc94f76d2c8e718417f7f0c8a525d9941332cf6e3ef8edffd859ae7a128ce601" semantic="56ac4baafd8ff307fc910d96a311fc80980a1c0fea1856d23de63c9ed008be35" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c2b7deea22b2eadf67dabb47db3dbc3e7afe5fc5e003021ac8fdc9f4902339d7" semantic="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `25%`
-- **범위:** `5%` ~ `100%`
-- **변경 단위:** `5`
+- **범위:** `0%` ~ `100%`
+- **변경 단위:** `1`
 - **표시 단위:** `%`
 - **메뉴:** 주행 제어 \> 차량 조향 \> ONNX 차선·BSD
 <!-- CARROT:SECTION:END OVERVIEW -->

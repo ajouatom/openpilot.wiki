@@ -16,12 +16,12 @@
 Minimum confidence required to accept a solid or dashed lane candidate.
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="4fbfba49cba5d3dcfee7ef5fadc14c4a07d9ba73f7599e64641d14eeed3dcd82" semantic="56ac4baafd8ff307fc910d96a311fc80980a1c0fea1856d23de63c9ed008be35" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3d83b08609039d2756ef1d11c0729af05db2de8b1bd45af6ab66a19135f97160" semantic="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `25%`
-- **Range:** `5%` ~ `100%`
-- **Step:** `5`
+- **Range:** `0%` ~ `100%`
+- **Step:** `1`
 - **Display unit:** `%`
 - **Menu:** Driving \> Steering \> ONNX Lane & BSD
 <!-- CARROT:SECTION:END OVERVIEW -->

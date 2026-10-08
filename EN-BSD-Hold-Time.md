@@ -13,10 +13,10 @@
 
 `OnnxBsdSmoothingMs`
 
-Time used to hold the BSD decision and reduce short detection fluctuations.
+Smooths BSD confidence; an active warning clears 15 percentage points below its activation threshold.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
-<!-- CARROT:AUTO:SOURCE facts="c7de48acc354185e654e2f964f3027e7e6a5a6d3ae658a67141c62f26189d717" semantic="a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c7cae7fff0027addb2261106c8a30b6fa40796c134620f12fdba9941feb98107" semantic="fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `200ms`

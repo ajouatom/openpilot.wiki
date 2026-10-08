@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "1056db04bc9df76c3da44a3337b37a12b4818680",
-  "contentHash": "1371abc3aaf436443ca941b0b5a32fb785bbbe4a09f029719b0e93d18bdc97ae",
-  "generatedAt": "2026-10-07T08:34:38Z",
+  "catalogCommit": "7bce7288acc122e0daae6dc41cb20d0fa60340fc",
+  "contentHash": "c64e054138952b70e7b598369254abd5a36ace46c4037bb01ec4d4a286093ea9",
+  "generatedAt": "2026-10-08T02:42:02Z",
   "locales": [
     "ko",
     "en",
@@ -101,12 +101,12 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-BSD-Confidence-Threshold.md": {
-      "bytes": 1262,
-      "hash": "7dbe8f56902d8e0f37239d08cb1050a42d4f9170d8cd1736a5f9ea7ef5aa6447"
+      "bytes": 1632,
+      "hash": "d8f5c426170cac6dc966e088ddbadf4c62fa84894fb45969bb3b762ba92f5dad"
     },
     "EN-BSD-Hold-Time.md": {
-      "bytes": 1242,
-      "hash": "6bde85ac7b113ce0ec8e20a3d57638dd669feec1525dbca872cd7b94c3aae4c2"
+      "bytes": 1637,
+      "hash": "ae76108a48896258d12eac6c0bfddc93d9689df9214430c507d886210439192a"
     },
     "EN-BSD-Inference-Interval.md": {
       "bytes": 1238,
@@ -377,8 +377,8 @@
       "hash": "b8c70ec5f8d9a29777208fd877f0f9287a9f55aba05d23ce1ba785a0543839f0"
     },
     "EN-Lane-Confidence-Threshold.md": {
-      "bytes": 1244,
-      "hash": "92d2c4769635564a755826f92ff8980dbece08f8bafb5c6d17836d5ebe44c29a"
+      "bytes": 1555,
+      "hash": "241d2cf193a75d673d5b7205acd42030de162aaea93ce9a819345ee852d5c28a"
     },
     "EN-Lane-Deviation-Left-Right-Correction(0).md": {
       "bytes": 1700,
@@ -481,8 +481,8 @@
       "hash": "a1ced93ba9e8b21c757c42bf9f573d2aff0eb24bcd06eee6e6177d5197c99254"
     },
     "EN-ONNX-Lane-and-BSD-Detection.md": {
-      "bytes": 3142,
-      "hash": "efd8f23c96dadc85c04f44176d383f677369b16a964c5772f314fee07b52a5ec"
+      "bytes": 3328,
+      "hash": "a47fe032f37e9b31d3ac9f548f729ae3903215cb4bd617cf6ed9847164748712"
     },
     "EN-On-device-Camera-with-External-HUD(0).md": {
       "bytes": 1213,
@@ -781,12 +781,12 @@
       "hash": "d68f8162a3648de459468e121f9239a6feabc17aa9b5dc842b1b00722810988f"
     },
     "KO-BSD-신뢰도-기준.md": {
-      "bytes": 1296,
-      "hash": "30883c1a292888409600920bdf457b44d715e319d28e586e40f4748a9ad880f1"
+      "bytes": 1695,
+      "hash": "053da2b97695be846f6c0cdabea981b4c1f17d1cf167e7731836fb1458a0b1d5"
     },
     "KO-BSD-유지-시간.md": {
-      "bytes": 1305,
-      "hash": "709539a019ca3bd5eaf82c412e5efb97efe454d60ac6364c161856634ed2527d"
+      "bytes": 1725,
+      "hash": "8b3dcfd55fc1c433c456e0740c6059bd2744d0febcd32943aca24c92beeb8408"
     },
     "KO-C3X-Lite-하드웨어.md": {
       "bytes": 2300,
@@ -877,8 +877,8 @@
       "hash": "2e3c0893ba5e17d50e6010a8378f22e8076d37edab2a7c158cdd5fe8ac5e0140"
     },
     "KO-ONNX-차선·BSD-인식.md": {
-      "bytes": 3483,
-      "hash": "75d215ed8fa00c56d279241e5383fafc56e85ae9965f4fc35d4fdf91addb72cc"
+      "bytes": 3713,
+      "hash": "0d4447c836e094ff8fa46463b2a2737fdc0ead968a764ac596fa25e390850f03"
     },
     "KO-PCM차량속도제어.md": {
       "bytes": 2129,
@@ -1329,8 +1329,8 @@
       "hash": "fd6dbaaeadd88c9e91d626b8f25c9fec91056528fe2c771379f749ece2ac8393"
     },
     "KO-차선-신뢰도-기준.md": {
-      "bytes": 1299,
-      "hash": "9ef92139601e8bc62374626b22c479d91db2b2b8b2ba9f35d11c767e22c60da3"
+      "bytes": 1613,
+      "hash": "921f2c000ff52ad263ce69fc96bac563e012d6a3fe68c0a03755d5b819331492"
     },
     "KO-차선변경-BSD.md": {
       "bytes": 2071,
@@ -1561,8 +1561,8 @@
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
     },
     "ZH-ONNX-车道与盲点识别.md": {
-      "bytes": 2934,
-      "hash": "6edafe744b1d7d1989a79d0f4188cc0ef5007815007bc79982916f7147cd9f51"
+      "bytes": 3103,
+      "hash": "23626e45bb93d838a379d6609664ef9d6fa575ee47960c5b6f3b55ea778d7821"
     },
     "ZH-TF1-跟车响应性.md": {
       "bytes": 3141,
@@ -2005,12 +2005,12 @@
       "hash": "10b28e1461fba449bc60326d09ad446138a2835168137baa2446901c89c27d31"
     },
     "ZH-盲区保持时间.md": {
-      "bytes": 1264,
-      "hash": "2ce03eb9bc76049b5100f899e65892d1c3db1f261c9b4ba82bb506187bd02569"
+      "bytes": 1618,
+      "hash": "9cbdad852036463f4681fad3f5573007f271321994103c4f8d7925a92a707676"
     },
     "ZH-盲区置信度阈值.md": {
-      "bytes": 1271,
-      "hash": "c2d1a1687dae086f637b4cbe791d5ccde188967fef6cf694f69faad2fb6a73f5"
+      "bytes": 1609,
+      "hash": "471d16468089d5a21a9e04c1b99390b667d148298b89c89b5b4e474bf3ca5280"
     },
     "ZH-盲区计算间隔.md": {
       "bytes": 1258,
@@ -2165,8 +2165,8 @@
       "hash": "4fd6c2b443ff5d59d155dbb9b10008523d9838db042e3d545f6a4c6eda61eee2"
     },
     "ZH-车道置信度阈值.md": {
-      "bytes": 1264,
-      "hash": "ad1079ff302a79dd82e656e86f17d09cf9b4490bfbea708beb0f40f740aac0ce"
+      "bytes": 1546,
+      "hash": "34a7b3a65bf4e26473003a9a2c539e0fcfa16922166a8e1195df90664ecffa15"
     },
     "ZH-车道计算间隔.md": {
       "bytes": 1269,
@@ -2258,8 +2258,8 @@
     }
   },
   "review": {
-    "current": 26,
-    "needs_review": 161
+    "current": 29,
+    "needs_review": 158
   },
   "schemaVersion": 1,
   "settings": {
@@ -5618,50 +5618,50 @@
       "locales": {
         "en": {
           "anchor": "OnnxBsdSmoothingMs",
-          "factsHash": "c7de48acc354185e654e2f964f3027e7e6a5a6d3ae658a67141c62f26189d717",
+          "factsHash": "c7cae7fff0027addb2261106c8a30b6fa40796c134620f12fdba9941feb98107",
           "page": "EN-BSD-Hold-Time.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "OnnxBsdSmoothingMs",
-          "factsHash": "c3db9f2f3273cdb1ea9cd1843f84fef9854aa87351a4dee70a91ce4e42906439",
+          "factsHash": "e2637601c39d2e9ef202c9a41cc608fbea1985f029b891791797f984b0fc63ba",
           "page": "KO-BSD-유지-시간.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "OnnxBsdSmoothingMs",
-          "factsHash": "9b70b8f417bf58302e356c8833e3659825281341dd6568d1794bb4d0c912ae31",
+          "factsHash": "0d8cc9fb3523916cbc4b073249b1355c4c1b93935cf4cc9dc0272fc56ca3509b",
           "page": "ZH-盲区保持时间.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102"
+      "reviewStatus": "current",
+      "semanticHash": "fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375"
     },
     "OnnxBsdThreshold": {
       "group": "STEER_ONNX",
       "locales": {
         "en": {
           "anchor": "OnnxBsdThreshold",
-          "factsHash": "424d7e9f10997ab8b303dfecc6d3275e9ea6b8b51fddafbb6a437fa1ff7ce922",
+          "factsHash": "3b293b576efc4243e18bee30d125ef9e3e60fe05ca8d3a993e71db3e48365182",
           "page": "EN-BSD-Confidence-Threshold.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "OnnxBsdThreshold",
-          "factsHash": "761f1c8afcdff5fa13425380868f308c1e94e527e1887e1ecf7e9bbb292621b5",
+          "factsHash": "d8f43e12f3cfd3d49c55d066605465de1cabdae44248597a0ea691e92a7d4507",
           "page": "KO-BSD-신뢰도-기준.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "OnnxBsdThreshold",
-          "factsHash": "206bd88e9982844ebbd3d4f0bcb48549cb5662a92a81b892f2e4ac673b451911",
+          "factsHash": "594780b0e097502140d82910454a871e3c8262def0ef84e50df16dd4c443b5d5",
           "page": "ZH-盲区置信度阈值.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "d67aa870bbbb0323ff0a133f40c19d68de87591f01453d9c1ed0e3435a82c1d6"
+      "reviewStatus": "current",
+      "semanticHash": "93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07"
     },
     "OnnxLaneIntervalMs": {
       "group": "STEER_ONNX",
@@ -5693,25 +5693,25 @@
       "locales": {
         "en": {
           "anchor": "OnnxLaneThreshold",
-          "factsHash": "4fbfba49cba5d3dcfee7ef5fadc14c4a07d9ba73f7599e64641d14eeed3dcd82",
+          "factsHash": "3d83b08609039d2756ef1d11c0729af05db2de8b1bd45af6ab66a19135f97160",
           "page": "EN-Lane-Confidence-Threshold.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "OnnxLaneThreshold",
-          "factsHash": "bc94f76d2c8e718417f7f0c8a525d9941332cf6e3ef8edffd859ae7a128ce601",
+          "factsHash": "c2b7deea22b2eadf67dabb47db3dbc3e7afe5fc5e003021ac8fdc9f4902339d7",
           "page": "KO-차선-신뢰도-기준.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "OnnxLaneThreshold",
-          "factsHash": "7727dd24fa3b47d591a841526e9b07ac65b67aba08528d252adf85383b3c4b31",
+          "factsHash": "7f136387b15ed6fd242bfdf194e721c968828d9f2da8d2ffaeb2dae0553840ad",
           "page": "ZH-车道置信度阈值.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "56ac4baafd8ff307fc910d96a311fc80980a1c0fea1856d23de63c9ed008be35"
+      "reviewStatus": "current",
+      "semanticHash": "9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32"
     },
     "PaddleMode": {
       "group": "BUTTON_MODE",

@@ -13,10 +13,10 @@
 
 `OnnxBsdSmoothingMs`
 
-짧은 검출 흔들림을 줄이기 위해 BSD 판단을 유지하는 시간입니다.
+BSD 신뢰도를 평활화하며 활성화 후에는 시작 기준보다 15%p 낮아질 때 해제합니다.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
-<!-- CARROT:AUTO:SOURCE facts="c3db9f2f3273cdb1ea9cd1843f84fef9854aa87351a4dee70a91ce4e42906439" semantic="a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e2637601c39d2e9ef202c9a41cc608fbea1985f029b891791797f984b0fc63ba" semantic="fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `200ms`

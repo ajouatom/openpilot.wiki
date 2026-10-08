@@ -13,10 +13,10 @@
 
 `OnnxBsdSmoothingMs`
 
-为减少短时检测波动而保持盲区判断的时间。
+平滑盲区置信度；警告启用后会在低于启动阈值15个百分点时解除。
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
-<!-- CARROT:AUTO:SOURCE facts="9b70b8f417bf58302e356c8833e3659825281341dd6568d1794bb4d0c912ae31" semantic="a06ba99e7bf7bc6f39d3bc8ca429dda2fe59367ed4cd46cb690e19ee6bac1102" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0d8cc9fb3523916cbc4b073249b1355c4c1b93935cf4cc9dc0272fc56ca3509b" semantic="fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `200ms`

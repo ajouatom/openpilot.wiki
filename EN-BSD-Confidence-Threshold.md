@@ -16,12 +16,12 @@
 Minimum confidence required to treat a vehicle in the detection area as a camera blindspot warning.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="424d7e9f10997ab8b303dfecc6d3275e9ea6b8b51fddafbb6a437fa1ff7ce922" semantic="d67aa870bbbb0323ff0a133f40c19d68de87591f01453d9c1ed0e3435a82c1d6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3b293b576efc4243e18bee30d125ef9e3e60fe05ca8d3a993e71db3e48365182" semantic="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `45%`
-- **Range:** `25%` ~ `100%`
-- **Step:** `5`
+- **Default:** `94%`
+- **Range:** `0%` ~ `100%`
+- **Step:** `1`
 - **Display unit:** `%`
 - **Menu:** Driving \> Steering \> ONNX Lane & BSD
 <!-- CARROT:SECTION:END OVERVIEW -->

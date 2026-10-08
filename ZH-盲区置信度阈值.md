@@ -16,12 +16,12 @@
 将在检测区域内的车辆判定为摄像头盲区警告所需的最低置信度。
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="206bd88e9982844ebbd3d4f0bcb48549cb5662a92a81b892f2e4ac673b451911" semantic="d67aa870bbbb0323ff0a133f40c19d68de87591f01453d9c1ed0e3435a82c1d6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="594780b0e097502140d82910454a871e3c8262def0ef84e50df16dd4c443b5d5" semantic="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
-- **默认值:** `45%`
-- **范围:** `25%` ~ `100%`
-- **步长:** `5`
+- **默认值:** `94%`
+- **范围:** `0%` ~ `100%`
+- **步长:** `1`
 - **显示单位:** `%`
 - **菜单:** 驾驶控制 \> 转向 \> ONNX 车道与盲点
 <!-- CARROT:SECTION:END OVERVIEW -->
