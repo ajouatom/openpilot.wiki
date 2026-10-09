@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END SpeedFromPCM -->
 
 <!-- CARROT:MANUAL:BEGIN SpeedFromPCM -->
-<!-- CARROT:REVIEW reviewed-for="e2578c0bde9fbfe94fe505bf01079a3d079c7e03144d1ee843b59dac6e98ec4a" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" reviewed-at="2026-10-09T18:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,7 @@ The selected value changes behavior as follows.
 - `1` — No Button Spamming (Stock SCC)
 - `2` — Curve/Camera Decel
 - `3` — Honda/Toyota
+For Toyota/Lexus, `3` uses stock SET/RES speed as the base control target and stock cluster set speed for display. Mode `1` also uses stock set speed; `0` and `2` retain existing Carrot speed selection. Honda mode `3` is unchanged. This setting does not switch the longitudinal controller or radar availability.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

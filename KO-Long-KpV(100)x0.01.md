@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LongTuningKpV -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKpV -->
-<!-- CARROT:REVIEW reviewed-for="09f2d3cec5549cf84d075e0fe8f677890c8d49801c0ccc76e7e537d585d1e930" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a" reviewed-at="2026-10-09T18:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,7 @@
 - **값을 낮추면:** 해당 항의 영향이 줄어듭니다.
 
 Volkswagen MEB(ID.4 포함)는 Kp와 Ki가 각각 단일 지점이므로 저장된 Kp/Ki/Kf 설정이 적용됩니다. 업데이트는 기존 저장값을 초기화하지 않습니다.
+현대·기아·제네시스는 공통 Kp/Ki/Kf를 1/0/1로 고정합니다. 토요타·렉서스는 전용 차량 제어기가 가속도 추종을 보정하므로 공통 게인을 0/0/1로 고정합니다. 두 브랜드 계열 모두 이 세 설정을 숨기고 저장값을 적용하지 않으며, 정차 제어와 가속도 제한은 유지합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

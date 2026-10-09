@@ -27,7 +27,12 @@
 <!-- CARROT:AUTO:END SpeedFromPCM -->
 
 <!-- CARROT:MANUAL:BEGIN SpeedFromPCM -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" reviewed-at="2026-10-09T18:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### ??
+
+丰田/雷克萨斯的 `3` 使用原厂 SET/RES 设定速度作为基本控制目标，并显示原厂仪表设定速度。`1` 也使用原厂设定速度；`0` 和 `2` 保留现有 Carrot 速度选择。本田的 `3` 行为不变。此设置本身不切换纵向控制器或雷达可用性。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END SpeedFromPCM -->
 
 <!-- CARROT:SETTING:END SpeedFromPCM -->

@@ -27,7 +27,12 @@
 <!-- CARROT:AUTO:END LongTuningKiV -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKiV -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="890d6e836ba4954e05a0e15222637fbca349f1575a424f12c1745f3c51d56f68" reviewed-at="2026-10-09T18:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### ??
+
+现代/起亚/捷尼赛思将通用 Kp/Ki/Kf 固定为 1/0/1。丰田/雷克萨斯由专用车辆控制器补偿加速度，因此通用增益固定为 0/0/1。这两类品牌均隐藏这三个设置且不应用保存值；停车控制和加速度限制保持有效。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END LongTuningKiV -->
 
 <!-- CARROT:SETTING:END LongTuningKiV -->

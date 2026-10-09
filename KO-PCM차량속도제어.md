@@ -27,7 +27,7 @@ PCM(비롱컨)속도제어방법 0:커브/카메라 감속+롱컨 1:버튼스패
 <!-- CARROT:AUTO:END SpeedFromPCM -->
 
 <!-- CARROT:MANUAL:BEGIN SpeedFromPCM -->
-<!-- CARROT:REVIEW reviewed-for="e2578c0bde9fbfe94fe505bf01079a3d079c7e03144d1ee843b59dac6e98ec4a" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" reviewed-at="2026-10-09T18:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,7 @@ PCM(비롱컨)속도제어방법 0:커브/카메라 감속+롱컨 1:버튼스패
 - `1` — 버튼스패밍안함(순정SCC)
 - `2` — 커브/카메라 감속
 - `3` — Honda/Toyota
+토요타·렉서스의 `3`은 순정 SET/RES 설정속도를 기본 목표로 사용하고, 순정 계기판 설정속도를 표시합니다. `1`도 순정 설정속도를 사용하며 `0`과 `2`는 기존 카롯 속도 선택을 유지합니다. Honda의 `3` 동작은 바뀌지 않습니다. 이 설정 자체는 가감속 제어 주체나 레이더 사용 여부를 전환하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
