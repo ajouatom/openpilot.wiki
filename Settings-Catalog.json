@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "50c828b514dad0c554e8768c131239156770e1ce",
-  "contentHash": "392c8dbbde14701fbe3fc2331404c3bfe78014ba96a82bddb77d83ad2ad4ff16",
-  "generatedAt": "2026-10-09T02:45:14Z",
+  "catalogCommit": "32f00cce7a5d58cf364d6ba7a262848bb8978b7d",
+  "contentHash": "b5639b2a4c309fe75f9bb9cea7feb7eb9a14ed42506b8f229e140747799863bc",
+  "generatedAt": "2026-10-09T06:41:22Z",
   "locales": [
     "ko",
     "en",
@@ -696,18 +696,6 @@
       "bytes": 3765,
       "hash": "d6560303562d05a8ac17595c9e365bb86d199205bd5b2e8ce2cd8a0684f94142"
     },
-    "EN-YouTube-Live.md": {
-      "bytes": 1919,
-      "hash": "7284c2c83acfd178db8495889675ff7f5fdc354acb699bc73c0c79151634a318"
-    },
-    "EN-YouTube-Quality.md": {
-      "bytes": 1797,
-      "hash": "706eacdc6a277893c3d80a863586c0651ec729a516a1a8fe4cc65c0345e6f483"
-    },
-    "EN-YouTube-Time-Caption.md": {
-      "bytes": 2146,
-      "hash": "e85b6b4bb520b1f2119440b8c2db3e536a7bde208d42b9c2a2cf7918e750e107"
-    },
     "EN-_CustomSteerDeltaDown(0).md": {
       "bytes": 2219,
       "hash": "276aaf230d0ba133d93f52083c6da42125697b45110c3780c9ac18b9849c5df2"
@@ -935,18 +923,6 @@
     "KO-TrafficStopDistanceAdjust(-150).md": {
       "bytes": 2355,
       "hash": "883e56d19a52ed9076c41fa8d418d00f6510cf815960b1725eb7086549c24fb7"
-    },
-    "KO-YouTube-송출.md": {
-      "bytes": 2129,
-      "hash": "80e31cef14017de44fa66987876b3960206c4d3b93c04eea1493b3ef1bfe7dc0"
-    },
-    "KO-YouTube-시간-자막.md": {
-      "bytes": 2267,
-      "hash": "640645664972d928403f9c00c4de201b69b58051cbb2f3064472fd80972d4361"
-    },
-    "KO-YouTube-화질.md": {
-      "bytes": 1929,
-      "hash": "3ec186621f7bed42cefb1af59673ead5cf1c20a0a466411137e889811df43c0b"
     },
     "KO-_CustomSteerDeltaDown(0).md": {
       "bytes": 2316,
@@ -1505,8 +1481,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 90425,
-      "hash": "e6326cd980b1e633e02001363a5555e7a1ccdbd0cd563e36a7696d157a976ee9"
+      "bytes": 89306,
+      "hash": "10babb38618fc53ca773e5d04059e12221cb1017ef8039201aea25deb84cf27a"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1579,18 +1555,6 @@
     "ZH-TF4-跟车响应性.md": {
       "bytes": 3141,
       "hash": "5d425f1510052bb5b2321d2ab16e4801141b73c9d89e2c8be2b0449107166be0"
-    },
-    "ZH-YouTube-Live.md": {
-      "bytes": 1182,
-      "hash": "b3836134a30f76def99c23f5bc008ea6024e18ccb1d88f458994a25ccedeadae"
-    },
-    "ZH-YouTube-Quality.md": {
-      "bytes": 1267,
-      "hash": "b75aa338d27683e81ec1c811f17591c9c542cb5ba85437efd9e9211986c6a884"
-    },
-    "ZH-YouTube-Time-Caption.md": {
-      "bytes": 1430,
-      "hash": "21b5d4d6cb73de39d93dca467a2886b33507b0cab5e7ce20a387479267da4e00"
     },
     "ZH-上路自动激活.md": {
       "bytes": 1144,
@@ -2259,7 +2223,7 @@
   },
   "review": {
     "current": 30,
-    "needs_review": 157
+    "needs_review": 154
   },
   "schemaVersion": 1,
   "settings": {
@@ -3137,81 +3101,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1"
-    },
-    "CarrotYouTubeLive": {
-      "group": "SYS_YOUTUBE",
-      "locales": {
-        "en": {
-          "anchor": "CarrotYouTubeLive",
-          "factsHash": "090d96037d6ea010bc5b254d29ea9b79fa1a9d585101b749fbac106771bf241c",
-          "page": "EN-YouTube-Live.md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "CarrotYouTubeLive",
-          "factsHash": "7b30e60361aa79e7012a28ab6b3924e6368a9417acda92dbefd40d74cccd18f9",
-          "page": "KO-YouTube-송출.md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "CarrotYouTubeLive",
-          "factsHash": "24896a9c72be97bc9797cb867004640925ff52935c1181f3f9995ab744aac8f4",
-          "page": "ZH-YouTube-Live.md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "30151fca6f30cd7cd19855fdd07de5418e022feee56218c9f1d1dab36daedb91"
-    },
-    "CarrotYouTubeQuality": {
-      "group": "SYS_YOUTUBE",
-      "locales": {
-        "en": {
-          "anchor": "CarrotYouTubeQuality",
-          "factsHash": "7f3c85228ca25f99e534722c7370ebfac06890ab64dae80e0897efb7e1e2f827",
-          "page": "EN-YouTube-Quality.md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "CarrotYouTubeQuality",
-          "factsHash": "e1b9c916144e9b3b098ef9d26d6292c0f1f3dab86b94648ba73c3e8d9a2334db",
-          "page": "KO-YouTube-화질.md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "CarrotYouTubeQuality",
-          "factsHash": "a2aded89d7087dd19a456e11fa8a092e4fadce2f62d1863c6c6c8b120d4d3712",
-          "page": "ZH-YouTube-Quality.md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "ba24c368a5c45769ae2f0b002fb5812c443e966dda941c62b8121a1e703d4f89"
-    },
-    "CarrotYouTubeTimestamp": {
-      "group": "SYS_YOUTUBE",
-      "locales": {
-        "en": {
-          "anchor": "CarrotYouTubeTimestamp",
-          "factsHash": "2ba3631689e6b3cb2bb9d909b9dca7d43e1d373511991a39ad21b5e380e0db32",
-          "page": "EN-YouTube-Time-Caption.md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "CarrotYouTubeTimestamp",
-          "factsHash": "5ebdc9ee7cc2fc91c9c5e3b8a82acd5c7430a6179aac3a1b33a6553a34256b3b",
-          "page": "KO-YouTube-시간-자막.md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "CarrotYouTubeTimestamp",
-          "factsHash": "56e3b4687e97842fe7fec50c7aea3b0697fc4a95e6cde2270862cec7ec4fd62c",
-          "page": "ZH-YouTube-Time-Caption.md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "122b5a9fd85ecfaaf4c18f822952cba3de3d6e5db93200a83c33fe791e371174"
     },
     "ClusterHud": {
       "group": "HUD_BASIC",

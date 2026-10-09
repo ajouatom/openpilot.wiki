@@ -324,12 +324,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [RoadCam녹화](https://github.com/ajouatom/openpilot/wiki/KO-RoadCam%EB%85%B9%ED%99%94) — `RecordRoadCam`
 - [자동전원OFF(분)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9E%90%EB%8F%99%EC%A0%84%EC%9B%90OFF%28%EB%B6%84%29) — `MaxTimeOffroadMin`
 
-##### YouTube 라이브
-
-- [YouTube 송출](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%EC%86%A1%EC%B6%9C) — `CarrotYouTubeLive`
-- [YouTube 화질](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%ED%99%94%EC%A7%88) — `CarrotYouTubeQuality`
-- [YouTube 시간 자막](https://github.com/ajouatom/openpilot/wiki/KO-YouTube-%EC%8B%9C%EA%B0%84-%EC%9E%90%EB%A7%89) — `CarrotYouTubeTimestamp`
-
 #### 카메라
 
 - [광각 전방 카메라 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B4%91%EA%B0%81-%EC%A0%84%EB%B0%A9-%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%82%AC%EC%9A%A9) — `UseWideCamera`
@@ -670,12 +664,6 @@ Per-setting pages generated from the current settings catalog.
 - [Record RoadCam](https://github.com/ajouatom/openpilot/wiki/EN-Record-RoadCam) — `RecordRoadCam`
 - [PowerOffTime(min)](https://github.com/ajouatom/openpilot/wiki/EN-PowerOffTime%28min%29) — `MaxTimeOffroadMin`
 
-##### YouTube Live
-
-- [YouTube Live](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Live) — `CarrotYouTubeLive`
-- [YouTube Quality](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Quality) — `CarrotYouTubeQuality`
-- [YouTube Time Caption](https://github.com/ajouatom/openpilot/wiki/EN-YouTube-Time-Caption) — `CarrotYouTubeTimestamp`
-
 #### Camera
 
 - [Use Wide Road Camera](https://github.com/ajouatom/openpilot/wiki/EN-Use-Wide-Road-Camera) — `UseWideCamera`
@@ -1015,12 +1003,6 @@ Per-setting pages generated from the current settings catalog.
 
 - [记录路面摄像头](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%AE%B0%E5%BD%95%E8%B7%AF%E9%9D%A2%E6%91%84%E5%83%8F%E5%A4%B4) — `RecordRoadCam`
 - [关机时间 (分钟)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%B3%E6%9C%BA%E6%97%B6%E9%97%B4-%28%E5%88%86%E9%92%9F%29) — `MaxTimeOffroadMin`
-
-##### YouTube Live
-
-- [YouTube Live](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Live) — `CarrotYouTubeLive`
-- [YouTube Quality](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Quality) — `CarrotYouTubeQuality`
-- [YouTube Time Caption](https://github.com/ajouatom/openpilot/wiki/ZH-YouTube-Time-Caption) — `CarrotYouTubeTimestamp`
 
 #### 摄像头
 
