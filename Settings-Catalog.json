@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "e74e6938ddc4574b1ba19ee7405ff146f3c1728e",
-  "contentHash": "00824d7716f318672fd9e421260013c8ef1da2f966095cc61ccd1b37db6e53d5",
-  "generatedAt": "2026-10-08T09:29:20Z",
+  "catalogCommit": "50c828b514dad0c554e8768c131239156770e1ce",
+  "contentHash": "392c8dbbde14701fbe3fc2331404c3bfe78014ba96a82bddb77d83ad2ad4ff16",
+  "generatedAt": "2026-10-09T02:45:14Z",
   "locales": [
     "ko",
     "en",
@@ -237,8 +237,8 @@
       "hash": "244efe9ba56aa1d525e2582403b61c1c77cf42c03cde0b27688895d91a0b36dc"
     },
     "EN-Driver-Monitoring-Mode.md": {
-      "bytes": 5615,
-      "hash": "c3dccb540630fdfa0017bcae21323dd927ae73088002412a9d94f517e3a2eb84"
+      "bytes": 5889,
+      "hash": "c2de6b6dc444a698ed243a79fb3d30320954d3fd0d829604cfec361ce525b6df"
     },
     "EN-Driving-Screen-Layout(C4).md": {
       "bytes": 2706,
@@ -1261,8 +1261,8 @@
       "hash": "6aa9b59aa6adb3fb363265ea5948ffc6801ec3feff881690feae8205d777ac1a"
     },
     "KO-운전자-감시-모드.md": {
-      "bytes": 6208,
-      "hash": "1ee4fc1a1a08650a64c6fec67414ea28a7d391413f593b328e52ff80f1958f54"
+      "bytes": 6484,
+      "hash": "d84e89c72b255d1b357daf5ead9727326c75445e3d197cf39c5d8bcdadd9bfa3"
     },
     "KO-운전자-감시-사용-(예외-설정).md": {
       "bytes": 1744,
