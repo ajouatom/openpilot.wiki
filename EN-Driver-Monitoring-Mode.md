@@ -35,6 +35,7 @@
 Standard mode retains comma behavior with a healthy camera and uses separate interaction timing when camera monitoring is unavailable. Experimental mode extends timing on an observed empty road, defers camera warnings after driver/BT input, and resets monitoring with confident forward attention.
 
 Original STEER_TOUCH_2AF wheel touch on Hyundai/Kia/Genesis CAN-FD, validated for layout, checksum, counter and freshness without a vehicle-name whitelist, maintains the interaction timer while held when camera monitoring is unavailable. With a healthy camera, experimental mode counts only new contact after a valid release; holding or reconnecting does not repeatedly renew grace. Healthy-camera standard mode stays stock, and touch cannot clear terminal warnings.
+Camera absence, startup preparation or failure silently selects interaction monitoring; two continuous seconds of healthy required inputs restore camera monitoring. Driver-unresponsive warnings and monitoring-process and vehicle-communication fault detection remain active.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
