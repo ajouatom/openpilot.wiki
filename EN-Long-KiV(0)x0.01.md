@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-Longitudinal integral gain for accumulated error correction. Hyundai, Kia, and Genesis are fixed at Ki 0 for safety, so this setting is hidden and ignored on those vehicles.
+Longitudinal integral gain for accumulated error correction. Hyundai, Kia, and Genesis are fixed at Ki 0 for safety, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Ki=0 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="0da20afa1d65caebf51469bbcdd8ee77fe41e48c1fce23340109bc0b01e0f7a4" semantic="b0182158ff5d544d89a7fc28c9fad7deef4f8c79948b1304b1c0614fb5561d05" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="dd86afd6737647d9bcd7d3ac1049168ba0140f0527cbc210cc6c17213a0e64ef" semantic="890d6e836ba4954e05a0e15222637fbca349f1575a424f12c1745f3c51d56f68" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

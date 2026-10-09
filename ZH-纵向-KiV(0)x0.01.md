@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-纵向控制积分增益。现代、起亚和捷尼赛思车型为确保安全固定为 Ki 0，因此不会显示或应用此设置。
+纵向控制积分增益。现代、起亚和捷尼赛思车型为确保安全固定为 Ki 0，因此不会显示或应用此设置。 丰田/雷克萨斯的通用 Ki=0 固定，以避免与专用控制器重复补偿；此设置隐藏且不应用保存值。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="f36145a4cc9b5909d2e43f2af0f2b765d396e5f7187c52e59bbaeae1d14d303a" semantic="b0182158ff5d544d89a7fc28c9fad7deef4f8c79948b1304b1c0614fb5561d05" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4a8dc4703e5031b16b42529513866eaa889ed75a3e17b5b37f7eaed9d271abed" semantic="890d6e836ba4954e05a0e15222637fbca349f1575a424f12c1745f3c51d56f68" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

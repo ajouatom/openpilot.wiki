@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-롱컨 적분게인(누적오차 보정)입니다. 현대·기아·제네시스는 안전상 Ki 0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다.
+롱컨 적분게인(누적오차 보정)입니다. 현대·기아·제네시스는 안전상 Ki 0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다. 토요타·렉서스는 전용 제어기의 보정을 중복하지 않도록 공통 Ki=0으로 고정되며 이 설정을 숨기고 저장값을 적용하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="556356a382590aa6f31d34e9b07f1f48bf6bcfe28364afc18fa512329dfe6cbc" semantic="b0182158ff5d544d89a7fc28c9fad7deef4f8c79948b1304b1c0614fb5561d05" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="085e8e8f70cb4a2d0114056e0e7c9b24324bc64bae6339c9e874985e386b2f59" semantic="890d6e836ba4954e05a0e15222637fbca349f1575a424f12c1745f3c51d56f68" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

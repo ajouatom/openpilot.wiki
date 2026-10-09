@@ -13,10 +13,10 @@
 
 `SpeedFromPCM`
 
-0: 弯道/摄像头减速 + 纵向控制, 1: 无按钮连发 (原厂 SCC), 2: 弯道/摄像头减速, 3: 本田/丰田
+PCM 车辆速度控制。0: 弯道/摄像头减速 + 纵向控制，1: 使用原厂设定速度且不连续发送按钮，2: 弯道/摄像头减速，3: 本田/丰田（丰田/雷克萨斯使用原厂设定速度，不切换纵向控制模式）
 
 <!-- CARROT:AUTO:BEGIN SpeedFromPCM -->
-<!-- CARROT:AUTO:SOURCE facts="8e4adfae6a9a621b46dbb01a3e47d829bfba9783ea7cdb5c68a879c41622a0c6" semantic="12df39c8561018929165c5ba77886209ce3e244c7e7a9b68cb03c2cb964b8ee7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6ff393b538dcd40de57b609d12f24cb962c10671e9e6a8b33f48024101af66c7" semantic="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `2`

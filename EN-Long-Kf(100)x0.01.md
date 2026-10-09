@@ -13,10 +13,10 @@
 
 `LongTuningKf`
 
-Feeds target acceleration forward in both acceleration and braking directions. Hyundai, Kia, and Genesis are fixed at Kf 1.0 for safety, so this setting is hidden and ignored on those vehicles.
+Feeds target acceleration forward in both acceleration and braking directions. Hyundai, Kia, and Genesis are fixed at Kf 1.0 for safety, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Kf=1 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="dfded2885da4aa92f307c92067ba000f014ea8c86dd3b717a5a82baf8a66c420" semantic="e1af577a82ea48dc2fa4032f19efd1634ebb3f7f986193b27673e42165b5ee72" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="55042c093516e182989484959791508f2f69c8c01752db49f8f84610b5912563" semantic="0f0ca0199f0bc84e2f0e30c77214b0de27af0fa77ceca316981c6b449b9a8234" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

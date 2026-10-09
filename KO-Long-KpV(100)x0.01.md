@@ -13,10 +13,10 @@
 
 `LongTuningKpV`
 
-롱컨 비례게인(오차 즉각 반응). 현대·기아·제네시스는 안전상 Kp 1.0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다.
+롱컨 비례게인(오차 즉각 반응). 현대·기아·제네시스는 안전상 Kp 1.0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다. 토요타·렉서스는 전용 제어기의 보정을 중복하지 않도록 공통 Kp=0으로 고정되며 이 설정을 숨기고 저장값을 적용하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="4fb99d8081e32bcb449e5a4d3758b994a869da17a58832d39d398dfa010aa1d4" semantic="ea9fc8a4a90726cea7b6887d7a8c05a149fc8cb360a33a2ca747ece9fb1fe55f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c4885e9345dbce5397e8e58866dd665241b1b23b866c905880ab57d20774123c" semantic="96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

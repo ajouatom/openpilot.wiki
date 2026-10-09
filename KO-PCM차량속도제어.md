@@ -13,10 +13,10 @@
 
 `SpeedFromPCM`
 
-PCM(비롱컨)속도제어방법 0:커브/카메라 감속+롱컨 1:버튼스패밍안함(순정SCC) 2:커브/카메라 감속 3: Honda/Toyota
+PCM 차량의 속도 제어 방식 0:커브/카메라 감속+롱컨 1:순정 설정속도 사용·버튼스패밍 안 함 2:커브/카메라 감속 3:Honda/Toyota (토요타·렉서스는 순정 설정속도 사용, 가감속 모드 전환 아님)
 
 <!-- CARROT:AUTO:BEGIN SpeedFromPCM -->
-<!-- CARROT:AUTO:SOURCE facts="d50cbfcd58f04601479828bf4338f6baefbf75d094d8ef55f7827e61d8c5cd4e" semantic="12df39c8561018929165c5ba77886209ce3e244c7e7a9b68cb03c2cb964b8ee7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4ecf0822287341163f431b103e6facadaa4663d80a4df0b13d03263d6d1eb6aa" semantic="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `2`
