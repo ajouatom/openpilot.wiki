@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-크루즈가 켜져있지 않아도 조향제어를 허용합니다. 조향에 필요한 입력이 준비되기 전이나 유효하지 않을 때는 조향하지 않습니다. Tesla는 실제 정차 시에도 조향할 수 있으며, 저속 이동 중 조향 제한은 유지됩니다. 0: 끄기, 1: 켜기
+크루즈가 켜져있지 않아도 조향제어를 허용합니다. 시스템 시작 후 최초 입력 준비 확인 전에는 조향하지 않습니다. 한 번 통과하면 이 검사는 다시 차단하지 않으며 기존 주행 중 안전 처리는 유지됩니다. Tesla는 실제 정차 시에도 조향할 수 있으며, 저속 이동 중 조향 제한은 유지됩니다. 0: 끄기, 1: 켜기
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="65aa2c6841f6bfb0e69baade7691f7cc22d92ab585425c9fb728260d8e823eea" semantic="287f6ba6c463428d86809cf6a4ce7b6cbe1574b97e85f27e091cc4a373607d03" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="45c66256e6ffd456ad50aad1889e4be0ddf04c1bea3b776f74332629f0b1cf96" semantic="5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" reviewed-at="2026-10-10T02:38:12+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314" reviewed-at="2026-10-10T05:03:35+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -36,7 +36,7 @@
 이 설정은 조향과 크루즈의 활성 상태를 분리할 뿐이며 가속과 제동에는 영향을 주지 않습니다.
 지원되는 Tesla 차량은 전진 가능한 기어에서 조향 상태가 이미 켜져 있으면 실제 정차 중에도 조향할 수 있습니다. 저속 이동 중 최소 조향 속도 제한은 유지되며, 조향 고장이나 조향 꺼짐 상태에서는 조향하지 않습니다.
 
-조향에 필요한 모델·차량 파라미터·자세 정보가 유효하게 준비되기 전에는 조향하지 않습니다. 작동 중 필수 입력이 끊기거나 유효하지 않으면 조향을 중지하고, 입력이 정상으로 돌아오며 기존 조향 조건을 만족하면 다시 허용합니다. 초기 대기시간 만료만으로는 조향을 시작하지 않습니다.
+시스템 시작 후 모델·차량 파라미터·자세 정보 등 필수 입력의 최초 준비 확인 전에는 조향하지 않습니다. 한 번 통과하면 이 시작 검사는 종료되며, 이후 입력의 일시적 불량이나 조향 해제·재작동으로 다시 차단하지 않습니다. 기존 주행 중 안전 처리는 유지됩니다. 초기 대기시간 만료만으로는 준비를 통과하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-Allow lateral control even when cruise is not active. Steering remains off until required lateral inputs are ready, and stops if they become invalid. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. 0: OFF, 1: ON
+Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. 0: OFF, 1: ON
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="ea824bc4f5ddc5fcc7e8d6a1a71f66269e3bb4412becf19602c52a51f26bd7ef" semantic="287f6ba6c463428d86809cf6a4ce7b6cbe1574b97e85f27e091cc4a373607d03" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9326aa13defddf66dd87beb72771d5607e6746e13415038d05626fd0aee780eb" semantic="5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Allow lateral control even when cruise is not active. Steering remains off until
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="68fe0beae26d6e54e36e481b2840529e7677c10d4c3c5c957284c8b2d2e9e31e" reviewed-at="2026-10-10T02:38:12+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314" reviewed-at="2026-10-10T05:03:35+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,7 +36,7 @@ Allow lateral control even when cruise is not active. Steering remains off until
 This setting separates the steering and cruise activation states; it does not affect acceleration or braking.
 On supported Tesla vehicles, steering can remain available at true standstill in a forward-driving gear when lateral control is already enabled. Minimum steering-speed limits still apply while moving; steering faults and a disabled lateral state still prevent steering.
 
-Steering waits for valid model, vehicle-parameter, pose, and other required lateral inputs. It stops when a required input is unavailable or invalid and is permitted again after inputs recover and the existing steering conditions are met. Expiry of the startup waiting period alone does not permit steering.
+After system startup, steering waits for the first confirmation of valid model, vehicle-parameter, pose, and other required inputs. Once passed, this startup check ends; later input interruptions or disengagement/reengagement do not rearm it. Existing runtime safety handling remains unchanged. Expiry of the startup waiting period alone does not pass this check.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
