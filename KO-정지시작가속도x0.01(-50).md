@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-정지 제어 진입 가속도와 정지 감속 목표를 조정합니다. -100~-50만 설정할 수 있으며 -50은 -0.50m/s²입니다. 더 음수일수록 감속 목표가 강해집니다. 이미 더 강한 감속은 유지하며, 소프트홀드는 차종별 정지 유지 가속도를 사용합니다. 변경은 주행 중에도 약 1초 안에 반영됩니다.
+정지 제어 진입 가속도와 정지 감속 목표를 조정합니다. -100~-50만 설정할 수 있으며 -50은 -0.50m/s²입니다. 더 음수일수록 감속 목표가 강해집니다. 이미 더 강한 감속은 유지하며, 소프트홀드는 차종별 정지 유지 가속도를 사용합니다. 변경은 주행 중에도 약 1초 안에 반영됩니다. 현대·기아 CANFD 오픈파일럿 종방향 제어에서는 StopReq를 켜는 첫 프레임부터 aReqRaw·aReqValue를 0으로 보내므로, 이 설정은 StopReq 유지 중 송신 가속도를 바꾸지 않습니다. 자동 해제·재시도는 제거되었습니다.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="f363e69a4037a794b0541f3940d59096b8423f603e6a1f06e6f6a8ecc89b1530" semantic="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="80fecbfd3f3e9d4f5595a681e2f3a0bf765eb85a6a0a9e9410804b13b63f5677" semantic="804fd76b953b107e414ad27b3ef47d2d75140f0fd06273972f700c8ec2f23490" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-50`
@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-24T23:56:47+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="804fd76b953b107e414ad27b3ef47d2d75140f0fd06273972f700c8ec2f23490" reviewed-at="2026-10-10T09:34:34+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -45,7 +45,7 @@
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-저장값에 0.01을 곱한 m/s²를 사용합니다. 제어에서도 설정 범위를 제한합니다. 순정 ACC 종방향 제어에는 직접 적용되지 않으며, CANFD 정지 재시도는 별도 설정 없이 유지됩니다. 저속 감속 중에는 거리·시간만으로 토글하지 않으며, 실제 속도 재상승 또는 감속 소실이 지속되는지 확인합니다. [정차·재출발 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md#stop-resume)를 참고하세요.
+저장값에 0.01을 곱한 m/s²를 사용합니다. 제어에서도 설정 범위를 제한합니다. 순정 ACC 종방향 제어에는 직접 적용되지 않으며, 현대·기아 CANFD에서는 StopReq 첫 프레임부터 두 aReq를 0으로 보내고 자동 재시도는 하지 않습니다. 이 설정은 정지 진입 판단에 계속 사용하지만 StopReq 유지 중 최종 송신 가속도는 바꾸지 않습니다. 소프트홀드에도 이 예외를 적용합니다. [정차·재출발 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md#stop-resume)를 참고하세요.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StoppingAccel -->
 

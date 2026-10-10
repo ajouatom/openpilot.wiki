@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-Adjust the stop-entry acceleration threshold and stopping target. Only -100 to -50 is allowed; -50 means -0.50 m/s². More negative values request stronger deceleration. Existing stronger braking is retained, and soft hold uses the vehicle-specific hold acceleration. Changes apply within about one second, including while driving.
+Adjust the stop-entry acceleration threshold and stopping target. Only -100 to -50 is allowed; -50 means -0.50 m/s². More negative values request stronger deceleration. Existing stronger braking is retained, and soft hold uses the vehicle-specific hold acceleration. Changes apply within about one second, including while driving. For Hyundai/Kia CANFD openpilot longitudinal control, aReqRaw and aReqValue become zero in the first StopReq frame, so this setting does not change transmitted acceleration while StopReq remains active. Automatic release/retry is removed.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="46d8f13736522d280c17dc3c106dd9f893d2c710aee4b2cffab3b3b319691c4c" semantic="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="dda627c068e414ef029b768b503cebbe4b2df17300d23fcb41e1e7c2f6cdd83e" semantic="804fd76b953b107e414ad27b3ef47d2d75140f0fd06273972f700c8ec2f23490" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-50`
@@ -27,7 +27,7 @@ Adjust the stop-entry acceleration threshold and stopping target. Only -100 to -
 <!-- CARROT:AUTO:END StoppingAccel -->
 
 <!-- CARROT:MANUAL:BEGIN StoppingAccel -->
-<!-- CARROT:REVIEW reviewed-for="8cf920bceda9af4842b28a0d610b27791e27425bd798ac75bc1decc6eb97aa48" reviewed-at="2026-09-24T23:56:47+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="804fd76b953b107e414ad27b3ef47d2d75140f0fd06273972f700c8ec2f23490" reviewed-at="2026-10-10T09:34:33+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -45,7 +45,7 @@ Changes apply within about one second, including while driving. Selecting a weak
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-The stored value is multiplied by 0.01 to obtain m/s². Control also enforces the setting bounds. It does not directly apply to stock ACC longitudinal control; CANFD stop retry remains active without a separate setting. At low speed, time or distance alone does not trigger retry during deceleration; a sustained speed rebound or loss of deceleration is required. See the [stop and resume guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#stop-resume).
+The stored value is multiplied by 0.01 to obtain m/s². Control also enforces the setting bounds. It does not directly apply to stock ACC longitudinal control; Hyundai/Kia CANFD sends both aReq fields as zero from the first StopReq frame, without automatic retry. This setting still affects stop entry but does not change final transmitted acceleration while StopReq remains active, including soft hold. See the [stop and resume guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md#stop-resume).
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StoppingAccel -->
 
