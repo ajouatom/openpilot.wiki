@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2608792bdd39a47434abb8662f2735bddbe8f07c",
-  "contentHash": "255b4bc8a2a4e307e30558f2ee659580187194ebd8e7f21939b9afff6a78f02d",
-  "generatedAt": "2026-10-10T09:36:26Z",
+  "catalogCommit": "910bd82fb744999020c769f6e7e6379826c490af",
+  "contentHash": "cf73ba75dc27e191e14202ce49733027924814c3d29fc0d87600c3c586dfb8d3",
+  "generatedAt": "2026-10-11T08:13:25Z",
   "locales": [
     "ko",
     "en",
@@ -329,8 +329,8 @@
       "hash": "26cb2384ab285e3da463602c4c5bb47a710cdb27f5e4666d5ff7c4e068ec1f42"
     },
     "EN-Following-responsiveness-·-common.md": {
-      "bytes": 3477,
-      "hash": "bd4d89d789a012f205b95d0167ba248958fbf13f8839fd765ff38c5cf4cde95c"
+      "bytes": 3975,
+      "hash": "74319abf0984b17bd25bda50ddab9492fa3c900d2833e6a2b9dbbe7cd8ca6960"
     },
     "EN-Gap-cycle-levels.md": {
       "bytes": 1510,
@@ -1337,8 +1337,8 @@
       "hash": "6748b4037ecdffeacc0315d10f7ea55a95fbd40dab7639951848b92121873adb"
     },
     "KO-추종응답성-·-공통.md": {
-      "bytes": 3714,
-      "hash": "8226cd16be4e52c931dd8cabe0a5e1cca8d203e6a28ced0d637df70a6b46b3af"
+      "bytes": 4323,
+      "hash": "8c246f6013bb07d74750d273840e17117bbca893c46a93e1f0cee69fd9bc9f5a"
     },
     "KO-카메라YAW보정-0.01deg(0).md": {
       "bytes": 1833,
@@ -5034,13 +5034,13 @@
           "anchor": "LeadAccelResponse",
           "factsHash": "e04fef8c357623b7363dcd31b3405cb0307a007550b2c0abaff6c7a297709941",
           "page": "EN-Following-responsiveness-·-common.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LeadAccelResponse",
           "factsHash": "3fc02af0161c1bafd90e1e15f4fa609de005e246dae9d5837bf74e229999c10a",
           "page": "KO-추종응답성-·-공통.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LeadAccelResponse",
