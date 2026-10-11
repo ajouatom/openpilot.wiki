@@ -28,7 +28,7 @@ Used when a gap response is set to Use common. Lower levels follow more graduall
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="642da0e45e37822a53a84280a2fa8db34ece932cf62dd49a24ca1d9ba737377a" reviewed-at="2026-10-05T01:00:23.755214+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="c487c8bba8fd571071a19fdbed3ea96f03f2b4dcf735b9e796ae232b73870670" reviewed-at="2026-10-11T08:11:40.285060+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -42,7 +42,9 @@ Additional headroom at levels 0–4 has a distance-limited hold. Reference D is 
 - From 1.2D to 1.5D: the retained envelope and replenishment rate decrease while low-speed recovery restrictions ease.
 - At or above 1.5D: recover at the selected level’s rate even for a pulling-away or stopped lead.
 
-This does not erase the allowance instantly or directly add acceleration. Base TF, stopping distance, braking constraints and level 5’s absence of extra headroom remain unchanged.
+This does not erase the allowance instantly or directly add acceleration. Level 5 bypasses this opening-gap allowance. Separately, every level can retain a bounded braking-onset distance while both vehicles brake and close, then reduce it gradually as speed falls. Track replacement, invalid input or disengagement clears that memory.
+
+With ample measured and predicted reserve, the comfort TF reference can temporarily decrease by up to 0.4 seconds with a 0.7-second reference floor. This automatic adjustment leaves saved settings and physical-obstacle constraints unchanged; it is not a brake cap or guaranteed safe headway. Actual vehicle clearance and comfort remain unvalidated.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
