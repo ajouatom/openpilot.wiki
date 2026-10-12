@@ -13,10 +13,10 @@
 
 `SignalAssistMode`
 
-0: Assistance off. 1: Recognition, display, alerts and stopped-red departure veto. 2: Mode 1 plus red stop preparation, gradually requesting about -0.5m/s² with valid red evidence and no lead. Changes apply in about one second; observer restart may take longer. Separate from driving-model signal detection. Experimental: false and missed detections remain possible.
+0: Assistance off. 1: Recognition, display, alerts and stopped-red departure veto. 2: Mode 1 plus red stop preparation, gradually requesting about -0.5m/s² with valid red evidence and no lead. At night, at least two aligned red lamps and road-direction support are required; this does not supply a stopping distance. Missing red evidence or conflicting green releases preparation. Changes apply in about one second; observer restart may take longer. Separate from driving-model signal detection. Experimental: false and missed detections remain possible.
 
 <!-- CARROT:AUTO:BEGIN SignalAssistMode -->
-<!-- CARROT:AUTO:SOURCE facts="03d1ef0409fe3065e5ad73cef1e7a2eedb68d60a035bc36b686ea826d7162158" semantic="bbe18a6c19840473a81e3aee6137acfb15029f4377994903ddef0cb9f16071c0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e0ba32afb5f053b317ddb210ed63306b235052351cc768cd9d40e6ea8b4ffbc3" semantic="fbcb1c3cd7ab45645c0510d2c7f8b4a872d317dfdf2e1a347f5b64de5a9a3439" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
