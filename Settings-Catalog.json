@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "910bd82fb744999020c769f6e7e6379826c490af",
-  "contentHash": "cf73ba75dc27e191e14202ce49733027924814c3d29fc0d87600c3c586dfb8d3",
-  "generatedAt": "2026-10-11T08:13:25Z",
+  "catalogCommit": "6d7fede8a10cfdf8d192aaae6f2bd9123f763b92",
+  "contentHash": "740d99a480945a842ba40e0e73fcf452a6554859bc0d73a0e568f356b24656f4",
+  "generatedAt": "2026-10-12T03:28:32Z",
   "locales": [
     "ko",
     "en",
@@ -575,6 +575,10 @@
     "EN-Show-Time-Info.md": {
       "bytes": 1578,
       "hash": "0cfc7d9c5095ba1b84e6f0f4a568259554f8d552056264cbd57884bb8c1a3f2d"
+    },
+    "EN-Signal-Assistance-Mode-(Trial).md": {
+      "bytes": 1530,
+      "hash": "f9c60d63b8795aa01ece1192416b543c7d1a2470c193a21f956c00e9fd00c9d2"
     },
     "EN-Sound-Language.md": {
       "bytes": 1595,
@@ -1164,6 +1168,10 @@
       "bytes": 2247,
       "hash": "76567c20e5bfdf4ed2ba899acdb4e566f449895799e400044ba3d722715659a2"
     },
+    "KO-신호보조-모드-(시험).md": {
+      "bytes": 1611,
+      "hash": "74b150c8a80420124b58e69eb5378f1d66b92d3e4d8601a68bc617160ccd3475"
+    },
     "KO-안전벨트감지안함.md": {
       "bytes": 2033,
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
@@ -1481,8 +1489,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 89306,
-      "hash": "10babb38618fc53ca773e5d04059e12221cb1017ef8039201aea25deb84cf27a"
+      "bytes": 89814,
+      "hash": "39bb50f2862acb2335fa6892de5a66114414abf4ffe807eecb2431b29c8ab690"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1575,6 +1583,10 @@
     "ZH-使用广角前置摄像头.md": {
       "bytes": 1342,
       "hash": "da9cc8ccf7c727def791b29996204426d72e140ffccb38377f68ffa0c47d816e"
+    },
+    "ZH-信号辅助模式(试验).md": {
+      "bytes": 1481,
+      "hash": "69187176b57f23d17f745d2f5a861e24c9155a49b8111bd7f8fdf0163da66e11"
     },
     "ZH-停止-启动灵敏度(50)x0.01.md": {
       "bytes": 2571,
@@ -2223,7 +2235,7 @@
   },
   "review": {
     "current": 33,
-    "needs_review": 151
+    "needs_review": 152
   },
   "schemaVersion": 1,
   "settings": {
@@ -6151,6 +6163,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "fd79f1bf1968efdfc0592e51e5336d2ab76734d8ffd69c233cc4444a22b4c036"
+    },
+    "SignalAssistMode": {
+      "group": "SPEED_TRAFFIC",
+      "locales": {
+        "en": {
+          "anchor": "SignalAssistMode",
+          "factsHash": "03d1ef0409fe3065e5ad73cef1e7a2eedb68d60a035bc36b686ea826d7162158",
+          "page": "EN-Signal-Assistance-Mode-(Trial).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "SignalAssistMode",
+          "factsHash": "6a9e2702a6b0267e26765ee6e0255370cdd758a130c9f78407362468563704cd",
+          "page": "KO-신호보조-모드-(시험).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "SignalAssistMode",
+          "factsHash": "b130c0ea9b3fca74d29583455cc9ffe26538e57be8cc474e8399f93f5fa7adf1",
+          "page": "ZH-信号辅助模式(试验).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "bbe18a6c19840473a81e3aee6137acfb15029f4377994903ddef0cb9f16071c0"
     },
     "SoftHoldOnCancel": {
       "group": "BASIC_AUTOCRUISE",
