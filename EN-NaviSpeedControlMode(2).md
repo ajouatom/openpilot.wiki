@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedCtrlMode`
 
-0: Not Use, 1: Speed cam, 2: cam + speed bump, 3: cam + bump + apn speed cam
+0: Not Use, 1: Speed cam, 2: cam + speed bump, 3: cam + bump + apn speed cam Stock-navigation CAN mobile enforcement zones (blue circle, VehicleNaviCanControl) follow this value too: 3 decelerates and 2 or lower ignores the mobile-zone warning. A warning that also carries a fixed, signal or rear camera always decelerates.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedCtrlMode -->
-<!-- CARROT:AUTO:SOURCE facts="0e34623368f7c241670dfe66ffb109d984a096cbf2f60d7dd0adf58e32b809e1" semantic="6f2497a9aaca1ba59f43a04c236fcf61c4ca09c308acd6e864905094a64a7bf1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="60b1737e96f9bdf17d9a78de685ce678952337df44325f554d15a94aff336c29" semantic="5b13349929a99c31fde786817313f0a97c7480cf55cdbce1da21739b3610e6d5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `2`

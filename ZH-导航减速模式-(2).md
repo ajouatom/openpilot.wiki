@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedCtrlMode`
 
-0: 不使用, 1: 限速摄像头, 2: 摄像头 + 减速带, 3: 摄像头 + 减速带 + APN 限速摄像头
+0: 不使用, 1: 限速摄像头, 2: 摄像头 + 减速带, 3: 摄像头 + 减速带 + APN 限速摄像头 原车导航 CAN（VehicleNaviCanControl）的移动测速区间（导航蓝色圆圈）也遵循此值：3 时减速，2 及以下忽略移动区间警告。同一警告中若同时存在固定、闯红灯或后向摄像头，则始终减速。
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedCtrlMode -->
-<!-- CARROT:AUTO:SOURCE facts="7de09b0b35afbabf449acac60bcd8c6e6aa7a9b80e4de4dc7216595aba2652e5" semantic="6f2497a9aaca1ba59f43a04c236fcf61c4ca09c308acd6e864905094a64a7bf1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="df3710fee95a08a12c7f2eda86687d5e9cbb6de4cfa232fb8c56b6aacc3c06fb" semantic="5b13349929a99c31fde786817313f0a97c7480cf55cdbce1da21739b3610e6d5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `2`

@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "626b887d527ff3c619e885ff65c303255e2933c6",
-  "contentHash": "72bdd995253c58f74870c8e8f839cda75cb8dbd322c41c2d3afd48e1b3607313",
-  "generatedAt": "2026-10-13T01:53:41Z",
+  "catalogCommit": "f513c8f8bb91225a03f6460c44b3a4a36056b9fb",
+  "contentHash": "69092c305e210a4ef3b688e9d3cafe66d9c62db0bad3f522aaff1b3a92ff7870",
+  "generatedAt": "2026-10-13T23:38:10Z",
   "locales": [
     "ko",
     "en",
@@ -228,6 +228,26 @@
       "bytes": 2424,
       "hash": "05ffcd61a9aa22c679daecc181eb02ee8667bb4b2a7f0690c161f418cf708a04"
     },
+    "EN-Deceleration-Cancel-Box-Camera.md": {
+      "bytes": 1371,
+      "hash": "e7aea99e5fcf347eaa2945a0857ea86d9d42decad3ef08bfaafa8fc330c0bb59"
+    },
+    "EN-Deceleration-Cancel-Early-Warning-Correction-Experimental.md": {
+      "bytes": 2182,
+      "hash": "5930cb4f930126e685cb8424f70a6a7d5d7fc735da32e8b5dab90d23d17279ae"
+    },
+    "EN-Deceleration-Cancel-Mobile-Zone.md": {
+      "bytes": 1518,
+      "hash": "5799ef97f7642fe1af89d6ba6013ad06c212ec019a155742b081ee6e03ada2eb"
+    },
+    "EN-Deceleration-Cancel-Speed-Bump.md": {
+      "bytes": 1566,
+      "hash": "fe603118b32f7e697475a694cc58d60070f5255e377ccaca64d400fe7510287c"
+    },
+    "EN-Deceleration-Cancel-Undetected-Camera-Kind-Experimental.md": {
+      "bytes": 1876,
+      "hash": "4e622fd317bbaebeea8d59230a8a6528c201976e2971662aaef2ccf286b4d749"
+    },
     "EN-Deceleration-Gap-Margin-(0-).md": {
       "bytes": 2326,
       "hash": "33900cca0a9623a81ee1ec025fd58de31d333aefa72d9b1ffb7abd34e3008663"
@@ -273,8 +293,8 @@
       "hash": "147e668d39ab3d2d08bafb4015e6042a7e79d4702f25c2d7120a9519c0909586"
     },
     "EN-Enable-radar-tracks(0).md": {
-      "bytes": 7039,
-      "hash": "dcff86207c58bdfd5db9dfc6d44a0838ff16596f4fdf483d738edd16c229310e"
+      "bytes": 7094,
+      "hash": "3ebe93ab37f7b4af2ff718b70c1164e8a8a42bc74f9fa29541e7e8a014921948"
     },
     "EN-External-HUD-Brightness(0).md": {
       "bytes": 1781,
@@ -469,8 +489,8 @@
       "hash": "670620ec6d846d97a70b60ef15cbb70973596b4161648161ba8379a1df853c52"
     },
     "EN-NaviSpeedControlMode(2).md": {
-      "bytes": 2244,
-      "hash": "1ebf6245a94e01def23e8b10041c8dafc9012005fc087c9628674aaf835ccd18"
+      "bytes": 2496,
+      "hash": "1165a535edd008ae0e1ce8302964db642694d02f8541c9ba12f5a9290fc902e6"
     },
     "EN-NaviSpeedDecelRate-0.01m-s^2x(120).md": {
       "bytes": 2299,
@@ -491,6 +511,10 @@
     "EN-On-device-Camera-with-External-HUD(0).md": {
       "bytes": 1213,
       "hash": "64948ef09af206e7b7de42d9fa8322fa0fada8b97e7eb777df84ba5f289958db"
+    },
+    "EN-One-touch-lane-change-request-waits-5-flashes.md": {
+      "bytes": 1605,
+      "hash": "23043f62d887cb3ed04987f02101e21ddeee2f28ae685a0b3c7f26e26ab66fbc"
     },
     "EN-Onroad-Screen-Brightness(100-).md": {
       "bytes": 1770,
@@ -620,6 +644,14 @@
       "bytes": 2434,
       "hash": "fec4698f35b77cd183692b2557308b3cd4320a3d8fe41c907ceaea6884d1167e"
     },
+    "EN-Stock-Navigation-Deceleration-Cancel-Request.md": {
+      "bytes": 1864,
+      "hash": "dda52df12da5cb079cef40683c5f001c2d1a052cc00323346395f6def90ffd9f"
+    },
+    "EN-Stock-Navigation-Section-Average-speed-Control.md": {
+      "bytes": 2117,
+      "hash": "10b469fd6790adb9a121faa103db999b77e6f6c3109dad134fec65a7e93f1089"
+    },
     "EN-StopDistance(600)cm.md": {
       "bytes": 2237,
       "hash": "2dd0ebde055a448586b8d7dc11d06db90efa93517c0c220486d567e97f79c6e7"
@@ -671,6 +703,10 @@
     "EN-TrafficStopDistanceAdjust.md": {
       "bytes": 2296,
       "hash": "adea2dc0f79c9d088a0c626c023b8363eaf3830a208135616b851225e552119f"
+    },
+    "EN-Turn-signal-lever-selects-turn-lane-change-(km-h,-0=off).md": {
+      "bytes": 1727,
+      "hash": "702fa679791909018eb221dade16027b30b7748426a0d4f43d1937fdd3bf12c4"
     },
     "EN-TurnSpeedControlMode.md": {
       "bytes": 1975,
@@ -1012,6 +1048,26 @@
       "bytes": 2519,
       "hash": "ab6b7d3b70e4f707c5a904af586c8adefd4705a1303f30d74e120323b5932833"
     },
+    "KO-감속-중지-경고-조기-시작-보정-실험.md": {
+      "bytes": 2319,
+      "hash": "f895d74cdca2b9bb33e9fbbf324319c1c5a92c0c931d1840148147d4d8907453"
+    },
+    "KO-감속-중지-과속방지턱.md": {
+      "bytes": 1647,
+      "hash": "3b2decb476436019277f41ef2f058f7d79d9ffc5b440801b2da869b80a9eb57f"
+    },
+    "KO-감속-중지-과속카메라-종류-미탐지-건-실험.md": {
+      "bytes": 2008,
+      "hash": "4f07117c69b29531df01990e32df5c24354045dbd8da947620971257601c072c"
+    },
+    "KO-감속-중지-박스형-카메라.md": {
+      "bytes": 1457,
+      "hash": "75e2b5d6e5d6d542a44208957563ffafeb246c113451632f42d10c089b5f95bb"
+    },
+    "KO-감속-중지-이동식-단속-구간.md": {
+      "bytes": 1634,
+      "hash": "b5689f482bb3c801d7c3be0c7c5659ba5e617a8d71ecae351ea47e8a1ab4aac1"
+    },
     "KO-갭-단계-수.md": {
       "bytes": 1646,
       "hash": "d2a6590effae0b74a0db3185395c77077106607817a92a83043a82d98fa2b3c9"
@@ -1048,9 +1104,13 @@
       "bytes": 1430,
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
+    "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
+      "bytes": 1826,
+      "hash": "e6189055163421cae0e4144b57d0b91835d8c15f793554b4f69c82c92111c83a"
+    },
     "KO-네비게이션감속모드(2).md": {
-      "bytes": 2409,
-      "hash": "75b2c4c51a9cae13d78da71aa0ed50221260351be2c6bdffa5921f5f8fe914ee"
+      "bytes": 2707,
+      "hash": "fb5f4e14ea0169bf73b64a8fc33fd434a9ee0c64abf5f213ea1b1a0c77697592"
     },
     "KO-네비알림-카운트다운-방법.md": {
       "bytes": 2485,
@@ -1101,8 +1161,8 @@
       "hash": "4cac71c2a4b8ca4e12c7865b937df6757d25a9dcf7ac178e4058ffbb58b5bb76"
     },
     "KO-레이더트랙,SCC레이더설정(0).md": {
-      "bytes": 7696,
-      "hash": "97fb92a03e7ea24cc93abff0d3c77701b5623f066c75092266ad5749ae3087b8"
+      "bytes": 7763,
+      "hash": "9b6b2da93369e5f3ada6b18e24b6cde52a37a7d0aa45a38bf9f4cbb7a1ba9bea"
     },
     "KO-레인모드-속도(0).md": {
       "bytes": 2431,
@@ -1252,6 +1312,10 @@
       "bytes": 1744,
       "hash": "9d2e2df48483606adaceeb1be6fc57221030da872348b6ebecb94520da900134"
     },
+    "KO-원터치-차선변경-요청-5회-대기.md": {
+      "bytes": 1704,
+      "hash": "f0bbb34ebdcb5ab4b775a7861bbfa032e3c63a34f6a7aae33e603b8e1d4a2666"
+    },
     "KO-자동도로제한속도감속-(50).md": {
       "bytes": 2315,
       "hash": "57d6dca7b2b20a32f057243290cf090f5a631f5470b8a78c3c6127dca47eb90e"
@@ -1299,6 +1363,14 @@
     "KO-차량-내비-CAN-감속-적용-모드.md": {
       "bytes": 3791,
       "hash": "bd65c99b4503c8e247bacb616bac6c10dfa9df53ab2a4a7eea60e7f1f4d9cfaa"
+    },
+    "KO-차량-내비-감속-중지-요청.md": {
+      "bytes": 2024,
+      "hash": "d444f8dfd921e581208673104828a28748303a2ae7467a9c4d6925783591bd53"
+    },
+    "KO-차량-내비-구간단속-평균속도-제어.md": {
+      "bytes": 2293,
+      "hash": "07c99803e2b2721d8e868e1cab6143dda63ccd4a47540701b8b277d2b033f527"
     },
     "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
       "bytes": 2666,
@@ -1489,8 +1561,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 89814,
-      "hash": "39bb50f2862acb2335fa6892de5a66114414abf4ffe807eecb2431b29c8ab690"
+      "bytes": 95701,
+      "hash": "3d3f2978474f84ec19bc03f22c6995de848117adea0e78b73fd95b2d16caf0f9"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1608,6 +1680,26 @@
       "bytes": 1270,
       "hash": "281c5ab3c2285a01489fe261ccc3806ecb5c18ea5b2a1af99ed6f1b0ac750f41"
     },
+    "ZH-减速中止-减速带.md": {
+      "bytes": 1563,
+      "hash": "07c519705fc3dbe50375d53a5195e3e5d4154d3327bd965dba80b55961ee3271"
+    },
+    "ZH-减速中止-提前警告修正-实验.md": {
+      "bytes": 2129,
+      "hash": "acf45985888b9426955ac2cfa43439195deb182a2b63862854ec5311db8abdef"
+    },
+    "ZH-减速中止-未识别类型的测速摄像头-实验.md": {
+      "bytes": 1859,
+      "hash": "854880fea7d3867ab1bc7dd57a12e385ba38dad692900ad0b2493c8782565531"
+    },
+    "ZH-减速中止-移动测速区间.md": {
+      "bytes": 1550,
+      "hash": "fcacf52e09dfd12aff48b342bdcb8b2558ac8e0740cb27f0665a0ea7dba35a03"
+    },
+    "ZH-减速中止-箱式摄像头.md": {
+      "bytes": 1384,
+      "hash": "ff5d70be03b17aece7182068a02b0efaacab22b27a656e9b67a3c5a9894a3e5e"
+    },
     "ZH-减速带减速提前解除距离(200厘米).md": {
       "bytes": 2583,
       "hash": "0ed76adafd8990789ee12662928bd6575053ffebe028ff3ab67bf0ae3072ecff"
@@ -1652,9 +1744,21 @@
       "bytes": 1231,
       "hash": "c732dc376cefc0ae1c37d32d081083b2c1281c90e3cd61b8361a06c6afb10d33"
     },
+    "ZH-单触变道请求等待-5-次闪烁.md": {
+      "bytes": 1516,
+      "hash": "851c68a7576d4d21a00fd748e494a722b9b92d11f92adb9f56a4a76534a5e75d"
+    },
     "ZH-原车导航-30-km-h-区域限速.md": {
       "bytes": 2350,
       "hash": "32fc009bf8874429eb839f41a6be76c39ff7ce6f9c4bd606d23782c68985916c"
+    },
+    "ZH-原车导航减速中止请求.md": {
+      "bytes": 1841,
+      "hash": "faf53676a4b38f39b4444120e606a0c56cce5009750f508da3f9c9ee6f85c1aa"
+    },
+    "ZH-原车导航区间测速平均速度控制.md": {
+      "bytes": 2005,
+      "hash": "ff4af1b90d6f1c1798f408769b15693bf79fe96eccf206efb1a0cb3f09337777"
     },
     "ZH-取消后允许软驻车(0).md": {
       "bytes": 1239,
@@ -1769,8 +1873,8 @@
       "hash": "74fb2a23e3a56413f082d194238e5ae6444d8322098dea5749033863f8738bd5"
     },
     "ZH-导航减速模式-(2).md": {
-      "bytes": 1322,
-      "hash": "d9b3a4c877cd222cfb7d599d4a37f93282c9fc89e44417d3f39ea1c4a8e9ae96"
+      "bytes": 1568,
+      "hash": "8bad278611d7c604b22841ee59f50df7b3a3d258588514a4cb79dd0a3f028d31"
     },
     "ZH-导航减速结束点-(6秒).md": {
       "bytes": 1285,
@@ -1862,7 +1966,7 @@
     },
     "ZH-开启雷达轨迹-(0).md": {
       "bytes": 1601,
-      "hash": "7ccd8a49a21f147fcfdbd81d7c3c36de9618ca00572613a8e63f380350dfee0e"
+      "hash": "75656b48d5d9c68dbb14510387b96deeb9eb0e8d130da6eb57ce9d4ddc482be6"
     },
     "ZH-弯道自动减速下限-(30).md": {
       "bytes": 2115,
@@ -2180,6 +2284,10 @@
       "bytes": 1230,
       "hash": "d15f971ba4162b481f8824e9c1c68e4cbf25c9b55c29dc24cf3916321bef149c"
     },
+    "ZH-转向灯拨杆区分转弯-变道-(km-h,-0=关).md": {
+      "bytes": 1638,
+      "hash": "7d1716cc570227b6278b6762348a481c49228108c9eaaed52d4dbf6a3497abd6"
+    },
     "ZH-转向速度控制模式.md": {
       "bytes": 1273,
       "hash": "c554012614238124f961f3b090d47dcd3f6e578219d1b961c0afc470ec8ca369"
@@ -2235,7 +2343,7 @@
   },
   "review": {
     "current": 33,
-    "needs_review": 152
+    "needs_review": 161
   },
   "schemaVersion": 1,
   "settings": {
@@ -2669,25 +2777,25 @@
       "locales": {
         "en": {
           "anchor": "AutoNaviSpeedCtrlMode",
-          "factsHash": "0e34623368f7c241670dfe66ffb109d984a096cbf2f60d7dd0adf58e32b809e1",
+          "factsHash": "60b1737e96f9bdf17d9a78de685ce678952337df44325f554d15a94aff336c29",
           "page": "EN-NaviSpeedControlMode(2).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoNaviSpeedCtrlMode",
-          "factsHash": "38061cc926f93d35cc4f25985927bf929a756b17bc573eb52721ecd526609d1b",
+          "factsHash": "2a733038713a757b84b0f56dbf7431ab71f7a1a2669b4292e2f27c1e2eeef817",
           "page": "KO-네비게이션감속모드(2).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoNaviSpeedCtrlMode",
-          "factsHash": "7de09b0b35afbabf449acac60bcd8c6e6aa7a9b80e4de4dc7216595aba2652e5",
+          "factsHash": "df3710fee95a08a12c7f2eda86687d5e9cbb6de4cfa232fb8c56b6aacc3c06fb",
           "page": "ZH-导航减速模式-(2).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "6f2497a9aaca1ba59f43a04c236fcf61c4ca09c308acd6e864905094a64a7bf1"
+      "semanticHash": "5b13349929a99c31fde786817313f0a97c7480cf55cdbce1da21739b3610e6d5"
     },
     "AutoNaviSpeedDecelRate": {
       "group": "SPEED_CAMERA",
@@ -2913,6 +3021,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6"
+    },
+    "BlinkerLatchedTurn": {
+      "group": "STEER_LANECHANGE",
+      "locales": {
+        "en": {
+          "anchor": "BlinkerLatchedTurn",
+          "factsHash": "ef1bc08ae9b3e2257a4c52f5b334005fde37f205c089035156c9e2261c8ccba5",
+          "page": "EN-Turn-signal-lever-selects-turn-lane-change-(km-h,-0=off).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "BlinkerLatchedTurn",
+          "factsHash": "d213c0926eece8509fa6bd8a5be72af8b60e3e345b697ed53c69419ac5e1ba59",
+          "page": "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "BlinkerLatchedTurn",
+          "factsHash": "94afd466bb2d112cf21dc88793fc7be0b3c51bfbbec6deee71b0a9ec5076373c",
+          "page": "ZH-转向灯拨杆区分转弯-变道-(km-h,-0=关).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "76514ada656e4e01d74e337bcc01f3dc8948509aca88bc57278eade000b25502"
     },
     "CameraYawTrimDeg": {
       "group": "STEER_CENTER",
@@ -4369,25 +4502,25 @@
       "locales": {
         "en": {
           "anchor": "EnableRadarTracks",
-          "factsHash": "e9b69e178bc35def009e1599c6ba11fc56e81194e4fe84813c9c0485bdba1168",
+          "factsHash": "0d5e1cdebc12922bf6a8ef02eebdd9de495b55302d6af450ec7937009f06f8be",
           "page": "EN-Enable-radar-tracks(0).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "EnableRadarTracks",
-          "factsHash": "31528c660d72ca4d27a1ee7aaa89c574977abd5e934af344ec13213a37880dc1",
+          "factsHash": "fed0dc1e56802fc63a2faf137fd691402fea1fd5166ae669dbd2c5884509ca4f",
           "page": "KO-레이더트랙,SCC레이더설정(0).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "EnableRadarTracks",
-          "factsHash": "d622d98ee4fdbd7fe43f6666fa4e76360c6537b41fb400a7019abe71dd43e25d",
+          "factsHash": "d2673d15516ce2d1b33d40a1a192ccc3f051c9234d1ac1800e4eeb486a7ff718",
           "page": "ZH-开启雷达轨迹-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "d05bc7c1b1e5c408899b1f78d0305ff62087910c701998eaa4f47a9db7c7d322"
+      "semanticHash": "0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218"
     },
     "HDPuse": {
       "group": "VEH_CANFD",
@@ -4613,6 +4746,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792"
+    },
+    "LaneChangeLeverWait": {
+      "group": "STEER_LANECHANGE",
+      "locales": {
+        "en": {
+          "anchor": "LaneChangeLeverWait",
+          "factsHash": "a9789852f0269882642c9dfbf052db7270060c161960cda67ef9ce2817a159fb",
+          "page": "EN-One-touch-lane-change-request-waits-5-flashes.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "LaneChangeLeverWait",
+          "factsHash": "7f4552cbb499e705e9c82ce9c2c87d2b635759eb768e2d7a8c1dfb60f07673e6",
+          "page": "KO-원터치-차선변경-요청-5회-대기.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "LaneChangeLeverWait",
+          "factsHash": "1a67e2b852b4a69fd4e9b0eff065bb38487bb45546e12970cd59b347aa20de67",
+          "page": "ZH-单触变道请求等待-5-次闪烁.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "ea223332818ad995bfa4b772614a0e20f4c64f676f70ec1be8afd5eb871ae2db"
     },
     "LaneChangeNeedTorque": {
       "group": "STEER_LANECHANGE",
@@ -6789,6 +6947,156 @@
       "reviewStatus": "current",
       "semanticHash": "9598e2a6ce6b00dcd5e8a0f1feae8f420e87990f1a27edc0aa0a46bbff15d34b"
     },
+    "VehicleNaviDecelCancel": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviDecelCancel",
+          "factsHash": "2ea9ff9d3d2b513f85cc529218313ef6388c8f232473380a75aaf5ad52a382c0",
+          "page": "EN-Stock-Navigation-Deceleration-Cancel-Request.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviDecelCancel",
+          "factsHash": "15103c79ca00e6ca98b45c32723719bef3c32198766bc1564ee14c086038e8a9",
+          "page": "KO-차량-내비-감속-중지-요청.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviDecelCancel",
+          "factsHash": "74ec3b3d3c8371d326fa73af65f800a55a5ca1274065daad466459000e722690",
+          "page": "ZH-原车导航减速中止请求.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "b4932756ef27f4ad90176e3da43004bb00e3808dc92ffd2bff98e1c48d5fe10f"
+    },
+    "VehicleNaviDecelCancelBox": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviDecelCancelBox",
+          "factsHash": "cc785b565da1aa899ddaeb0273cf18046ff3a0de72ee5a0f9c98811fccfa2de1",
+          "page": "EN-Deceleration-Cancel-Box-Camera.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviDecelCancelBox",
+          "factsHash": "b7652d989d73c78bfe7c7405ed35719e40d947d957a6a7cfbf5219f79101439f",
+          "page": "KO-감속-중지-박스형-카메라.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviDecelCancelBox",
+          "factsHash": "26e1ca0854fdbb68256d294c22644f81a6d4087620c929148f696f8894efaecd",
+          "page": "ZH-减速中止-箱式摄像头.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "42f846ee76666e7420105b1833d0fa4ff8f300b9c3d5efc820cd0fdc3d3d1eef"
+    },
+    "VehicleNaviDecelCancelBump": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviDecelCancelBump",
+          "factsHash": "8a2df07f8ce2bb4682437752222ff748c16c00f5631ae5a4eddd17e389df7766",
+          "page": "EN-Deceleration-Cancel-Speed-Bump.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviDecelCancelBump",
+          "factsHash": "df3174107262cf3a6ea62204e2a0ad0ebb5701860f67630a855e069341b70c70",
+          "page": "KO-감속-중지-과속방지턱.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviDecelCancelBump",
+          "factsHash": "44c7a9d041628b739907874346023551152246c907696b8dd34a1c73c8e5ca7e",
+          "page": "ZH-减速中止-减速带.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd"
+    },
+    "VehicleNaviDecelCancelEarlyWarning": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviDecelCancelEarlyWarning",
+          "factsHash": "6698cb3136efe130c650538fe229419434a585d00cf6c94c4a4513c44481dc18",
+          "page": "EN-Deceleration-Cancel-Early-Warning-Correction-Experimental.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviDecelCancelEarlyWarning",
+          "factsHash": "fe2383fe986ca7ad8f40fe570cd2c5c8c4b507b7123c20b7b18dfd49b772d8ba",
+          "page": "KO-감속-중지-경고-조기-시작-보정-실험.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviDecelCancelEarlyWarning",
+          "factsHash": "475c0a918e24154bef14ab734f4773549c0c842a36df05f029c1f1622d319889",
+          "page": "ZH-减速中止-提前警告修正-实验.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "ca6595f1bd5ba33a43b5c946ad4d3a7cb99440c06da4c111043f7d1654d3b7c6"
+    },
+    "VehicleNaviDecelCancelMobileZone": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviDecelCancelMobileZone",
+          "factsHash": "6fee8eb40848bbba31e8a45004e37d4501c35bf42b5b75bf748e0e4ff1612a01",
+          "page": "EN-Deceleration-Cancel-Mobile-Zone.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviDecelCancelMobileZone",
+          "factsHash": "8a2082774198bddf51e858e15535aab29c003e0fd1304061161b8f08eb8bfdcc",
+          "page": "KO-감속-중지-이동식-단속-구간.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviDecelCancelMobileZone",
+          "factsHash": "8a23742c348875aba6d0d357610d5ba949582640d7050d382689ff0657437b6a",
+          "page": "ZH-减速中止-移动测速区间.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e"
+    },
+    "VehicleNaviDecelCancelUnknown": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviDecelCancelUnknown",
+          "factsHash": "35bd808da8245ab8867b8cb12fb941b772aa0e411bac45bb95e72e3fa527cb40",
+          "page": "EN-Deceleration-Cancel-Undetected-Camera-Kind-Experimental.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviDecelCancelUnknown",
+          "factsHash": "ec03b941ea45973a554f58971e8c970f8708a98d7f2377db922de45c02a40c9f",
+          "page": "KO-감속-중지-과속카메라-종류-미탐지-건-실험.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviDecelCancelUnknown",
+          "factsHash": "4bfda5573816aacceb0682298ff47912c6af2254890b31edddfb2c8b0f85f26b",
+          "page": "ZH-减速中止-未识别类型的测速摄像头-实验.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "bc790dfd91a22232bbc47f0077d136baa937beae69d660870e3b370ffa0052a7"
+    },
     "VehicleNaviSchoolZoneControl": {
       "group": "SPEED_CAMERA",
       "locales": {
@@ -6813,6 +7121,31 @@
       },
       "reviewStatus": "current",
       "semanticHash": "15eb22197321d7512c27030134cd141a289a4cd2499931c4f1406a9fe2630761"
+    },
+    "VehicleNaviSectionAvgControl": {
+      "group": "SPEED_CAMERA",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviSectionAvgControl",
+          "factsHash": "c3e6b77ef9dee82d4fd0755f82843209d501bbbf3aec480c3b3a757bd333efcc",
+          "page": "EN-Stock-Navigation-Section-Average-speed-Control.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviSectionAvgControl",
+          "factsHash": "4ce8279f5ee08be1815918153260a7c2db71ec7a8911e7d07707c3939fda290c",
+          "page": "KO-차량-내비-구간단속-평균속도-제어.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviSectionAvgControl",
+          "factsHash": "7c3d91920081f52569619c204bae7d216dfdee0ad36a93c1fbcb27e4e1244a91",
+          "page": "ZH-原车导航区间测速平均速度控制.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "279eeacf277d306a733765fc4b26354220278af698c6266e606d727260d2e3ec"
     },
     "VehicleSpeedCameraControlMode": {
       "group": "SPEED_CAMERA",

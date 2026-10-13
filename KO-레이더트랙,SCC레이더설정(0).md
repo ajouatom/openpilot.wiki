@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--2: VOACC 비전 only 시험 -1: 비전매치 없이 SCC 항상 사용, SCC 없으면 비전 0: SCC 종거리·상대속도 항상 사용, SCC 없으면 비전 1: SCC 없이 프런트 레이더 비전매치, 실패하면 비전 2: 프런트 레이더 + 저속 SCC 비전매치, 실패하면 비전 3: 프런트 레이더 비전매치 실패 시 SCC 항상 사용, SCC 없으면 비전 ※ 새 비전은 prob 0.40 이상, 모든 SCC는 횡좌표 미사용 ※ 레거시 Mando 32/64슬롯 자동 지원
+-2: VOACC 비전 only 시험 -1: 비전매치 없이 SCC 항상 사용, SCC 없으면 비전 0: SCC 종거리·상대속도 항상 사용, SCC 없으면 비전 1: SCC 없이 프런트 레이더 비전매치, 실패하면 비전 2: 프런트 레이더 + 저속 SCC 비전매치, 실패하면 비전 3: 프런트 레이더 비전매치 실패 시 SCC 사용(같은 차를 전방·코너 레이더가 옆 차로에서 보면 제외), SCC 없으면 비전 ※ 새 비전은 prob 0.40 이상, 모든 SCC는 횡좌표 미사용 ※ 레거시 Mando 32/64슬롯 자동 지원
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="31528c660d72ca4d27a1ee7aaa89c574977abd5e934af344ec13213a37880dc1" semantic="d05bc7c1b1e5c408899b1f78d0305ff62087910c701998eaa4f47a9db7c7d322" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fed0dc1e56802fc63a2faf137fd691402fea1fd5166ae669dbd2c5884509ca4f" semantic="0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `0`
