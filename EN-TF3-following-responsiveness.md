@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF3`
 
-Following responsiveness at cruise gap 3. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged. Extra-headroom hold conditions apply up to 1.2 times TF distance (speed × TF + stopping distance), ease progressively from 1.2 to 1.5 times, and no longer pause recovery at or above 1.5 times regardless of lead speed.
+Following responsiveness at cruise gap 3. -1 uses the common setting; 0–5 overrides it for this gap. Gaps may share the same base TF with different responses. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged. Extra-headroom hold conditions apply up to 1.2 times TF distance (speed × TF + stopping distance), ease progressively from 1.2 to 1.5 times, and no longer pause recovery at or above 1.5 times regardless of lead speed. Braking-onset distance is not separately remembered or held after stopping.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="59636bee7326be79ff683af92bbca3097b1a68384b4abc9d20dd3c8406a5594a" semantic="b400be3ff9a2007a0ae7ea396678d9688d44e8e02665e207868a3dc776566de6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c7eca25875b9c83e380f48ad663aabb84e4ac3223592f68ebf42c0436819849e" semantic="617501c2c26b581e9a4cc61d05c13b2a12622b2e882e4bd1d6302ab0b22b84b8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Use common (`-1`)
