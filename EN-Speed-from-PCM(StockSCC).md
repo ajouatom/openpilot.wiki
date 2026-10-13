@@ -27,7 +27,7 @@ PCM vehicle speed control. 0: Curve/Camera Deceleration + Long, 1: Stock set spe
 <!-- CARROT:AUTO:END SpeedFromPCM -->
 
 <!-- CARROT:MANUAL:BEGIN SpeedFromPCM -->
-<!-- CARROT:REVIEW reviewed-for="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" reviewed-at="2026-10-09T18:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" reviewed-at="2026-10-14T00:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,6 +38,8 @@ The selected value changes behavior as follows.
 - `2` — Curve/Camera Decel
 - `3` — Honda/Toyota
 For Toyota/Lexus, `3` uses stock SET/RES speed as the base control target and stock cluster set speed for display. Mode `1` also uses stock set speed; `0` and `2` retain existing Carrot speed selection. Honda mode `3` is unchanged. This setting does not switch the longitudinal controller or radar availability.
+
+Mode `0` has one exception: on `TOYOTA_RAV4_TSS2_2022` with PCM and openpilot direct longitudinal control, stock set-speed changes or disabled-to-enabled cruise transitions observed through valid CAN update the base target. An initially enabled sample only establishes a reference; local button or Bluetooth speed changes take priority in the same cycle, lower lead/curve/map targets remain effective, and no RES/SET CAN transmission is added.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END ShowRadarInfo -->
 
 <!-- CARROT:MANUAL:BEGIN ShowRadarInfo -->
-<!-- CARROT:REVIEW reviewed-for="fb6304349c3a0b1cfa84b4b40b7437938cd0f850a9949f10e2c90253a72c5c3d" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="fb6304349c3a0b1cfa84b4b40b7437938cd0f850a9949f10e2c90253a72c5c3d" reviewed-at="2026-10-14T00:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,10 @@ The selected value changes behavior as follows.
 - `1` — display
 - `2` — +relative pos
 - `3` — stopped obstacle
+
+On the standard device driving screen for RAV4 2022 with the ARS display stream, `3` also displays adjacent-lane objects separately from control leads. Moving objects show speed, and slow or stationary objects show a star; a visible object is not necessarily a braking target.
+
+CRC, object-age, speed-validity and range conditions remain. Stale, invalid or empty input clears the display. Modes `1` and `2`, other receivers, and web/mici screens keep their existing path. This does not add Toyota side-corner radar support.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

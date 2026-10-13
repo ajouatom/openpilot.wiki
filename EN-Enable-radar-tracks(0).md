@@ -16,7 +16,7 @@
 -2: VOACC vision-only test -1: Always use SCC without vision matching; vision if absent 0: Always use SCC range and relative speed; vision if absent 1: Match front radar without SCC; vision if it fails 2: Match front radar + low-speed SCC; vision if it fails 3: If front-radar vision matching fails, use SCC (not when front/corner radar place that body in another lane); vision if absent New vision requires prob \>= 0.40; all SCC association ignores lateral position Legacy Mando 32/64-slot variants are detected automatically
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="0d5e1cdebc12922bf6a8ef02eebdd9de495b55302d6af450ec7937009f06f8be" semantic="0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0d5e1cdebc12922bf6a8ef02eebdd9de495b55302d6af450ec7937009f06f8be" semantic="0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`
@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END EnableRadarTracks -->
 
 <!-- CARROT:MANUAL:BEGIN EnableRadarTracks -->
-<!-- CARROT:REVIEW reviewed-for="3cf7c6bc1b0e46e53e8ec354e204b3ccc27240cc271b8b53c5acf6007208e881" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218" reviewed-at="2026-10-14T00:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -35,10 +35,10 @@ The selected value determines the L1 radar sources and vision matching policy.
 
 - `-2` — Test vision-only control.
 - `-1` — Use SCC without vision matching; use vision when SCC is absent.
-- `0` — Match SCC to vision; use vision when matching fails.
+- `0` — Always use SCC range and relative speed; use vision when SCC is absent.
 - `1` — Match front radar without SCC to vision; use vision when matching fails.
 - `2` — Match front radar and low-speed SCC to vision; use vision when matching fails.
-- `3` — Use SCC when front-radar/vision matching fails; use vision when SCC is absent.
+- `3` — Use SCC after front-radar/vision matching fails, except when front/corner evidence places that body beside the path. Use vision when SCC is absent or rejected.
 
 A new stationary front-radar object becomes L1 only after corresponding vision or a matching corner object confirms it. Long-range observation age and high track quality alone cannot authorize it; corner confirmation requires continuous agreement in range, lateral position, and speed.
 
@@ -52,6 +52,8 @@ A distant stopped vehicle on a gentle curve can qualify through repeated visual 
 
 A confirmed stopped front can bridge brief visual-range noise while it remains measured and physically continuous, within `|dPath| <= 1.5 m` and 2 m of visual lateral position. Its farther-than-vision allowance is `max(8 m, min(25 m, 25% of vision distance, 2 × xStd))`. The allowance lasts at most 0.50 seconds after range agreement within 8 m or repeated position confirmation. Observation gaps over 0.15 seconds and position/speed jumps reset that history. An unconfirmed new object or a precise nearer visual estimate receives no such allowance. The lead continues to publish current radar distance and speed. These rules do not guarantee 100 m acquisition or zero false detections on every road.
 In modes `EnableRadarTracks=1`–`3`, a confirmed departing front lead can receive bounded future headway relief in ACC when outward radar motion and a visual switch to a farther vehicle agree. See [predicted CUT-OUT behavior](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/radar.md).
+
+Mode 3 bridges missing lateral support for at most one second. Range/speed discontinuities, missing SCC or path, and leaving the mode reset the previous refusal; a reused ID alone does not transfer it to another car.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
