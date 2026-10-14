@@ -26,11 +26,12 @@
 <!-- CARROT:AUTO:END ClusterHud -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHud -->
-<!-- CARROT:REVIEW reviewed-for="81970d96f2b12ad26616ab2660a22c01a8a3907169656f1ddba0f72849732f59" reviewed-at="2026-10-06T07:36:55+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="06b80feb910238f07a5144172d6274adc06d87b5dbdbb76ec98c82ce98ad35d1" reviewed-at="2026-10-14T22:19:45+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-본체 USB에 직접 연결한 HUD를 켜고 끕니다. Jetson에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다.
+본체 USB 또는 등록된 S3 HUD를 켜고 끕니다. Jetson에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다.
+본체 USB HUD 또는 등록된 ESP32-S3 Wi-Fi HUD를 켜고 끕니다. S3는 같은 2.4GHz 네트워크에서 자동 재연결하며 기본 JPEG 품질 50·15 FPS, eGPU 활성 시 최대 5 FPS를 사용합니다. 초기 등록은 UART USB 또는 폰의 CARROT-HUD 설정 페이지로 진행합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END ClusterHudEncoder -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudEncoder -->
-<!-- CARROT:REVIEW reviewed-for="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" reviewed-at="2026-10-14T22:19:45+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,7 @@
 - `1` — JPEG
 - `2` — 하드웨어 H264
 - `3` — 소프트웨어 H264(ffmpeg/libx264)
+등록된 ESP32-S3 Wi-Fi 출력은 이 선택과 무관하게 JPEG를 사용합니다. 직접 USB 출력의 인코더 선택은 기존과 같습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -26,11 +26,12 @@
 <!-- CARROT:AUTO:END ClusterHud -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHud -->
-<!-- CARROT:REVIEW reviewed-for="81970d96f2b12ad26616ab2660a22c01a8a3907169656f1ddba0f72849732f59" reviewed-at="2026-10-06T07:36:55+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="06b80feb910238f07a5144172d6274adc06d87b5dbdbb76ec98c82ce98ad35d1" reviewed-at="2026-10-14T22:19:46+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Switches the HUD attached directly to the device USB port on or off. A HUD attached to Jetson starts automatically regardless of this setting.
+Switches a direct USB or registered S3 HUD on or off. A HUD attached to Jetson starts automatically regardless of this setting.
+Controls a direct USB HUD or a registered ESP32-S3 Wi-Fi HUD. S3 reconnects on the same 2.4 GHz network and defaults to JPEG quality 50 at 15 FPS, capped at 5 FPS with an active eGPU. Register initially over UART USB or the phone-accessible CARROT-HUD setup page.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

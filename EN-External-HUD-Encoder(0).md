@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END ClusterHudEncoder -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHudEncoder -->
-<!-- CARROT:REVIEW reviewed-for="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" reviewed-at="2026-10-14T22:19:46+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,7 @@ The selected value changes behavior as follows.
 - `1` — JPEG
 - `2` — Hardware H264
 - `3` — Software H264 (ffmpeg/libx264)
+Registered ESP32-S3 Wi-Fi output uses JPEG regardless of this selection. Direct USB output retains the existing encoder choices.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
