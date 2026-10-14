@@ -13,10 +13,10 @@
 
 `ClusterHudEncoder`
 
-0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264)
+0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264) Registered S3 Wi-Fi output uses JPEG regardless of this selection.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="650a65c989300d5a59656f501b61f9dca6b7ea606470280c2f3e6419339ad6c6" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="245af7d8fbf554edd06d257b82f3536cfc186e74700e70f66a2e6ee41e2e302c" semantic="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "0245e76f9f6b843bb69a88a94b9823293543b90d",
-  "contentHash": "e631fccfa007c04d1af085d28c4caa7f636a4c28957e72904cbfc869cd831499",
-  "generatedAt": "2026-10-14T10:54:01Z",
+  "catalogCommit": "5a3baf7c7404f36cabc46720768b74870410a4ff",
+  "contentHash": "5d16189ddef7e4550b8923a6dc7333588df54e07290bdc798fdedf078a792d95",
+  "generatedAt": "2026-10-14T13:24:20Z",
   "locales": [
     "ko",
     "en",
@@ -309,12 +309,12 @@
       "hash": "e13b890341da0cfbaf8b5f667e2a828ccf138b487a22ac41f15a474e422dd8b2"
     },
     "EN-External-HUD-Display(0).md": {
-      "bytes": 2118,
-      "hash": "51089ef771f4e34e5aae820a575003559bec75fa0f31b3da3c3266b79cbb87cb"
+      "bytes": 2286,
+      "hash": "f39b78d0fe766676a904dd59ad5a4781214d60c0679945180bee948624d0778b"
     },
     "EN-External-HUD-Encoder(0).md": {
-      "bytes": 1810,
-      "hash": "9fd6107ee76ebc51202550614fc74af431dfa4983f138c9297d429b1dceff6b9"
+      "bytes": 1882,
+      "hash": "ed12fc94a6748d1aa08e13c6e732e905d31a3dc4c9ceba8ba9f32f35e09ca146"
     },
     "EN-External-HUD-Mirror-Mode(0).md": {
       "bytes": 1592,
@@ -1285,8 +1285,8 @@
       "hash": "b3451df844c8add6788b4bf32a4794741145071215175db17958095a2c0dae96"
     },
     "KO-외부-HUD-인코더(0).md": {
-      "bytes": 1905,
-      "hash": "c0e288659fe500af36029663a68fc4fb6bd19842453173ff2e0a3a430abbdf44"
+      "bytes": 1991,
+      "hash": "f9256249151decb65e82770916f756897b1b340f761dc772053bdac224309b78"
     },
     "KO-외부-HUD-좌우-배치(0).md": {
       "bytes": 1585,
@@ -1309,8 +1309,8 @@
       "hash": "aaaf216a7d91dff05acb45723db03b876f763a52501025fdb9755f7a8b6cf96d"
     },
     "KO-외부-HUD-활성화(0).md": {
-      "bytes": 2217,
-      "hash": "6aa9b59aa6adb3fb363265ea5948ffc6801ec3feff881690feae8205d777ac1a"
+      "bytes": 2416,
+      "hash": "dae12542150532c66653c6c22cbd18fe38846107350b20d3f65bf18d44b6a2ca"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1845,16 +1845,16 @@
       "hash": "7ed5ede48b3640771a64c2dc17b1524efecdb4c3012103fe363e73edc06b6e35"
     },
     "ZH-外部-HUD-显示(0).md": {
-      "bytes": 1375,
-      "hash": "3b887f6f4e235baaa6564c8bee6cb8e85776a462b6c27ac1a97888093858d710"
+      "bytes": 1558,
+      "hash": "b46244b1fa8952b76504d1fb466aa1e71272c2149e1ef1e5905f40462b0d137b"
     },
     "ZH-外部-HUD-画面模式(0).md": {
       "bytes": 2775,
       "hash": "6a45da4eadfba0a2d253072a54fe264472b269630b37b6bfb3bf8cffafe57cb3"
     },
     "ZH-外部-HUD-编码器(0).md": {
-      "bytes": 1269,
-      "hash": "2d49822d32d6e3f11075aa810d7e2f368d35e3a2ef94e1ab08d6ec4b2f3bad95"
+      "bytes": 1342,
+      "hash": "b29bcdc684c6c9d2e0069633bc12743474d6dedff7bedc5b5e87042c64f450ed"
     },
     "ZH-外部-HUD-连接时本机摄像头(0).md": {
       "bytes": 1231,
@@ -3264,25 +3264,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHud",
-          "factsHash": "86f77450f5239e02c47ba41c213c4490c0bef5b84edf7d18e5f93c2266359531",
+          "factsHash": "516cdacc82b2036eaf1df681bd5055d4bdd920c306edabbf117058485637e495",
           "page": "EN-External-HUD-Display(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ClusterHud",
-          "factsHash": "749de5aa7749970decd24618950bba1b88ca605c122202b53d8cc79b83ff1fb9",
+          "factsHash": "5d77049ccbf29b2d655805add8c3d6c52a4b56162cacbe22dab4cd5fb2767c58",
           "page": "KO-외부-HUD-활성화(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ClusterHud",
-          "factsHash": "d3e1f307fe812b0fdf5f20e9c566da92f343041f0f0b547ceda762cb771498f9",
+          "factsHash": "c6e901adf59d32c2e271bae723c2f0aaf7c9098b2eb850813f8caff927b1bdd9",
           "page": "ZH-外部-HUD-显示(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "81970d96f2b12ad26616ab2660a22c01a8a3907169656f1ddba0f72849732f59"
+      "semanticHash": "06b80feb910238f07a5144172d6274adc06d87b5dbdbb76ec98c82ce98ad35d1"
     },
     "ClusterHudBrightness": {
       "group": "HUD_BASIC",
@@ -3364,25 +3364,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHudEncoder",
-          "factsHash": "650a65c989300d5a59656f501b61f9dca6b7ea606470280c2f3e6419339ad6c6",
+          "factsHash": "245af7d8fbf554edd06d257b82f3536cfc186e74700e70f66a2e6ee41e2e302c",
           "page": "EN-External-HUD-Encoder(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ClusterHudEncoder",
-          "factsHash": "505dbaca9428b6d745d75af0fb3b16001100ae37a57cceb5416684dc13f6b4a7",
+          "factsHash": "a8fe9db5dc14b9e1c62c3755bd1e1e29dbf2c644690ac5f587d9261f9bb25bc5",
           "page": "KO-외부-HUD-인코더(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ClusterHudEncoder",
-          "factsHash": "4b7e1a46412320db427b40bc26d36e5004ac545af82c13ccb0bb97ded5f47bd0",
+          "factsHash": "05ca5af6d3499c0b7b446e2f7ada3aa02c4a507f352765dc12e50ede5675a8d9",
           "page": "ZH-外部-HUD-编码器(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6"
+      "semanticHash": "025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8"
     },
     "ClusterHudMirror": {
       "group": "HUD_BASIC",
