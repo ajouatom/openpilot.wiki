@@ -16,7 +16,7 @@
 0: 자동(하드웨어 H264 -\> 소프트웨어 H264 -\> JPEG) 1: JPEG 2: 하드웨어 H264 3: 소프트웨어 H264(ffmpeg/libx264) 등록된 S3 Wi-Fi 출력은 이 선택과 무관하게 JPEG를 사용합니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="a8fe9db5dc14b9e1c62c3755bd1e1e29dbf2c644690ac5f587d9261f9bb25bc5" semantic="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a8fe9db5dc14b9e1c62c3755bd1e1e29dbf2c644690ac5f587d9261f9bb25bc5" semantic="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

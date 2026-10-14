@@ -16,7 +16,7 @@
 0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264) Registered S3 Wi-Fi output uses JPEG regardless of this selection.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="245af7d8fbf554edd06d257b82f3536cfc186e74700e70f66a2e6ee41e2e302c" semantic="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="245af7d8fbf554edd06d257b82f3536cfc186e74700e70f66a2e6ee41e2e302c" semantic="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
