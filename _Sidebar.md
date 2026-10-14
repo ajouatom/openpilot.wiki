@@ -81,6 +81,7 @@
             - [[레인모드: 차선조절옵셋 (0)cm|KO-레인모드-차선조절옵셋-(0)cm]]
           - 고급 토크
             - 토크 계수
+              - [[NNFF 토크 제어|KO-NNFF-토크-제어]]
               - [[\_LateralTorqueCustom(0)|KO-_LateralTorqueCustom(0)]]
               - [[\_LateralTorqueAccelFactor\*0.001(2500)|KO-_LateralTorqueAccelFactor-0.001(2500)]]
               - [[\_LateralTorqueFriction\*0.001(100)|KO-_LateralTorqueFriction-0.001(100)]]

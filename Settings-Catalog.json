@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "504a902155e47f6921b1c67e90f22cd8f61efa2b",
-  "contentHash": "5503a1f65b3f3fa5f019258f042e592bf9e322f56008d1f51a9132752bf6a802",
-  "generatedAt": "2026-10-13T23:48:30Z",
+  "catalogCommit": "0245e76f9f6b843bb69a88a94b9823293543b90d",
+  "contentHash": "e631fccfa007c04d1af085d28c4caa7f636a4c28957e72904cbfc869cd831499",
+  "generatedAt": "2026-10-14T10:54:01Z",
   "locales": [
     "ko",
     "en",
@@ -484,6 +484,10 @@
       "bytes": 1883,
       "hash": "1f9f83fea8d0fc864d4c67a853643f9ea8e6e9c79b11f8977dcc4eb6656c5b55"
     },
+    "EN-NNFF-Torque-Control.md": {
+      "bytes": 1521,
+      "hash": "d205d73a53723ec6a9ee22a15ea39f928d41712c9d71d1c70abf9153cba3a841"
+    },
     "EN-NaviCountDownMode.md": {
       "bytes": 2268,
       "hash": "670620ec6d846d97a70b60ef15cbb70973596b4161648161ba8379a1df853c52"
@@ -903,6 +907,10 @@
     "KO-MaxAngleFrames(89).md": {
       "bytes": 2114,
       "hash": "2e3c0893ba5e17d50e6010a8378f22e8076d37edab2a7c158cdd5fe8ac5e0140"
+    },
+    "KO-NNFF-토크-제어.md": {
+      "bytes": 1629,
+      "hash": "e0f03e67479b51f785f74545e9c09123da550617b38c9c6f03343b176f9c7a02"
     },
     "KO-ONNX-차선·BSD-인식.md": {
       "bytes": 3713,
@@ -1561,8 +1569,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 95701,
-      "hash": "3d3f2978474f84ec19bc03f22c6995de848117adea0e78b73fd95b2d16caf0f9"
+      "bytes": 96049,
+      "hash": "6af3433f5ca8aea3ad144c5c7784f96d1e301b2e6687cf58f01ec12b4cabdebe"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1615,6 +1623,10 @@
     "ZH-Mapbox-样式.md": {
       "bytes": 1102,
       "hash": "d7d7eb45c2c12a0720fe486ef21708757e95aa3bc147d61cc97cb691947693c8"
+    },
+    "ZH-NNFF-扭矩控制.md": {
+      "bytes": 1451,
+      "hash": "f21cf1bcdae36ef42c1623af730e41686630d4d58491c80c5fd2a4334ec4d4a4"
     },
     "ZH-ONNX-车道与盲点识别.md": {
       "bytes": 3103,
@@ -2343,7 +2355,7 @@
   },
   "review": {
     "current": 33,
-    "needs_review": 161
+    "needs_review": 162
   },
   "schemaVersion": 1,
   "settings": {
@@ -5646,6 +5658,31 @@
       },
       "reviewStatus": "current",
       "semanticHash": "0704a17d228794f4dfa2ce01cffbcaf023b513a0993d4106e62db6057ef8b025"
+    },
+    "NNFF": {
+      "group": "STEER_TORQUE_COEFF",
+      "locales": {
+        "en": {
+          "anchor": "NNFF",
+          "factsHash": "5d317497fa6933398a05feb2649f404ccc54f2e9823006487693daf11df44d09",
+          "page": "EN-NNFF-Torque-Control.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "NNFF",
+          "factsHash": "7bf26dff3a95af2d27d9c6a1b80870d62ae1eea3f05c00b253e53098af7f40df",
+          "page": "KO-NNFF-토크-제어.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "NNFF",
+          "factsHash": "24ed81a6d63a2ee8a46a37619c165a44888a3867cc1de2eee92ba5b229ea82c7",
+          "page": "ZH-NNFF-扭矩控制.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "bf1b67050f021288a3be062698bf0689878aedc8c326f0f30176feec716d40f2"
     },
     "OnnxBsdIntervalMs": {
       "group": "STEER_ONNX",

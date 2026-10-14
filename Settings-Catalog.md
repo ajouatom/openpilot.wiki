@@ -108,6 +108,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 ###### 토크 계수
 
+- [NNFF 토크 제어](https://github.com/ajouatom/openpilot/wiki/KO-NNFF-%ED%86%A0%ED%81%AC-%EC%A0%9C%EC%96%B4) — `NNFF`
 - [\_LateralTorqueCustom(0)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueCustom%280%29) — `LateralTorqueCustom`
 - [\_LateralTorqueAccelFactor\*0.001(2500)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueAccelFactor-0.001%282500%29) — `LateralTorqueAccelFactor`
 - [\_LateralTorqueFriction\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/KO-_LateralTorqueFriction-0.001%28100%29) — `LateralTorqueFriction`
@@ -458,6 +459,7 @@ Per-setting pages generated from the current settings catalog.
 
 ###### Torque Coefficients
 
+- [NNFF Torque Control](https://github.com/ajouatom/openpilot/wiki/EN-NNFF-Torque-Control) — `NNFF`
 - [\_LateralTorqueCustom(0)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueCustom%280%29) — `LateralTorqueCustom`
 - [\_LateralTorqueAccelFactor\*0.001(2500)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueAccelFactor-0.001%282500%29) — `LateralTorqueAccelFactor`
 - [\_LateralTorqueFriction\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/EN-_LateralTorqueFriction-0.001%28100%29) — `LateralTorqueFriction`
@@ -808,6 +810,7 @@ Per-setting pages generated from the current settings catalog.
 
 ###### 扭矩系数
 
+- [NNFF 扭矩控制](https://github.com/ajouatom/openpilot/wiki/ZH-NNFF-%E6%89%AD%E7%9F%A9%E6%8E%A7%E5%88%B6) — `NNFF`
 - [自定义转向力矩(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%280%29) — `LateralTorqueCustom`
 - [转向力矩加速系数\*0.001(2500)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%E5%8A%A0%E9%80%9F%E7%B3%BB%E6%95%B0-0.001%282500%29) — `LateralTorqueAccelFactor`
 - [转向力矩摩擦系数\*0.001(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9%E6%91%A9%E6%93%A6%E7%B3%BB%E6%95%B0-0.001%28100%29) — `LateralTorqueFriction`
