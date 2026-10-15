@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "5a3baf7c7404f36cabc46720768b74870410a4ff",
-  "contentHash": "5dd2fe337c6475f7972e10bb5f9d197ef60ac3f5a5a1f9522e3bcf6a5f27c551",
-  "generatedAt": "2026-10-14T13:26:42Z",
+  "catalogCommit": "9e00517607445fa884270d10222adb3b3055f002",
+  "contentHash": "b042bc4d0ffe9a8e78ddae83fcbbf7aacb5a3ef3565d36294e7faf9cadda0503",
+  "generatedAt": "2026-10-15T06:41:19Z",
   "locales": [
     "ko",
     "en",
@@ -309,8 +309,8 @@
       "hash": "e13b890341da0cfbaf8b5f667e2a828ccf138b487a22ac41f15a474e422dd8b2"
     },
     "EN-External-HUD-Display(0).md": {
-      "bytes": 2530,
-      "hash": "f482ef2878778df4c121101b4d5b4800994d71b50c3159c50bf9524f5ff1fabd"
+      "bytes": 2802,
+      "hash": "737940f5ac8af017292117a159f05d1c23b378846b6392faa32ae072d64f9f37"
     },
     "EN-External-HUD-Encoder(0).md": {
       "bytes": 2006,
@@ -1309,8 +1309,8 @@
       "hash": "aaaf216a7d91dff05acb45723db03b876f763a52501025fdb9755f7a8b6cf96d"
     },
     "KO-외부-HUD-활성화(0).md": {
-      "bytes": 2713,
-      "hash": "5990cd785e8a9c76651de990604d7dd4ebedd7beb9ebd64f59b2dbae49b214c2"
+      "bytes": 3049,
+      "hash": "30d0c71be29551876ea23758e24a912cedc7b0ecb7662c541d53e4f6b0a54e54"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
