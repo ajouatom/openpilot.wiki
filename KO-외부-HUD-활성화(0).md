@@ -31,7 +31,9 @@
 ### 동작
 
 본체 USB 또는 등록된 S3 HUD를 켜고 끕니다. Jetson에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다.
-본체 USB HUD 또는 등록된 ESP32-S3 Wi-Fi HUD를 켜고 끕니다. S3는 같은 2.4GHz 네트워크에서 자동 재연결하며 기본 JPEG 품질 50·15 FPS, eGPU 활성 시 최대 5 FPS를 사용합니다. 초기 등록은 UART USB 또는 폰의 CARROT-HUD 설정 페이지로 진행합니다.
+본체 USB HUD 또는 등록된 ESP32-S3 Wi-Fi HUD를 켜고 끕니다. S3는 같은 2.4GHz 네트워크에서 자동 재연결하며 기본 JPEG 품질 50·15 FPS, eGPU 활성 시 최대 10 FPS를 사용합니다. 초기 등록은 UART USB 또는 폰의 CARROT-HUD 설정 페이지로 진행합니다.
+
+[일반 사용자용 S3 설치 페이지·펌웨어 다운로드](https://upload.shind0.synology.me/models/carrot-s3/index.html): N16R8 보드, USB 배선, PC 브라우저 설치, 폰/C4 등록과 SSID 변경을 설명합니다. S3 1.1.0은 소등 확인/재시도를 추가했으며 기존 등록을 보존해 업데이트합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
