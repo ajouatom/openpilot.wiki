@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "31254e6538aa4a7b863077d9bcb3ef1f275cbcbd",
-  "contentHash": "faf7de10deecc510ace3f3a69110cf7a8d84f406d6ccdefe789461771fec0a07",
-  "generatedAt": "2026-10-15T06:58:49Z",
+  "catalogCommit": "8cf5570f6962bd9cb17ec384bbfa12a3a167a5a8",
+  "contentHash": "ab0a46126c691d3e131cbdf29318facaf50ecf94f1e444b5eb867a9fd27a47d3",
+  "generatedAt": "2026-10-15T22:32:00Z",
   "locales": [
     "ko",
     "en",
@@ -605,8 +605,8 @@
       "hash": "0cfc7d9c5095ba1b84e6f0f4a568259554f8d552056264cbd57884bb8c1a3f2d"
     },
     "EN-Signal-Assistance-Mode-(Trial).md": {
-      "bytes": 1718,
-      "hash": "1608df1aed3e50d4d3588c2d446b819d3a6b66d01a205eb4f6a0ed77bd7915d1"
+      "bytes": 1903,
+      "hash": "dd29867885654e01ddee1a148123e808246b12b5827d29acc508a1d0fed85456"
     },
     "EN-Sound-Language.md": {
       "bytes": 1595,
@@ -1237,8 +1237,8 @@
       "hash": "76567c20e5bfdf4ed2ba899acdb4e566f449895799e400044ba3d722715659a2"
     },
     "KO-신호보조-모드-(시험).md": {
-      "bytes": 1820,
-      "hash": "5563ea6e56fe81f82a5919d5ebea8d69ef28915d0b42914fcf76aa3009b4cb68"
+      "bytes": 2124,
+      "hash": "c1e392dae9febc4c36e0bb2b16fb0ac89d0adcb6b37f8c0bd48262b23779b546"
     },
     "KO-안전벨트감지안함.md": {
       "bytes": 2033,
@@ -1669,8 +1669,8 @@
       "hash": "da9cc8ccf7c727def791b29996204426d72e140ffccb38377f68ffa0c47d816e"
     },
     "ZH-信号辅助模式(试验).md": {
-      "bytes": 1625,
-      "hash": "a481ce8c15b9316c2371d5b38f3385fc1108714b4123113b069f4409355d9270"
+      "bytes": 1792,
+      "hash": "595f728afb6696668ab9c125ba84f0681c4865a111d1ccc1fc99f3c477d1a4c1"
     },
     "ZH-停止-启动灵敏度(50)x0.01.md": {
       "bytes": 2571,
@@ -6364,25 +6364,25 @@
       "locales": {
         "en": {
           "anchor": "SignalAssistMode",
-          "factsHash": "e0ba32afb5f053b317ddb210ed63306b235052351cc768cd9d40e6ea8b4ffbc3",
+          "factsHash": "4c0818e533e0e4381290e827d15e4e32372ba0ada987e2df47e8050e4e0387bd",
           "page": "EN-Signal-Assistance-Mode-(Trial).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "SignalAssistMode",
-          "factsHash": "64c9a81b64008549eb5b611109ee7d7b7008398593c03a251f0b9a6487b0c208",
+          "factsHash": "6f9d917df58e217b8a6948cfdd9d30894a38dc1ca70f014ad4915479c98953de",
           "page": "KO-신호보조-모드-(시험).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "SignalAssistMode",
-          "factsHash": "60c0d6ef838c9dc50d557c92a6816589aed538fbdb4bc681105666f0eb566f47",
+          "factsHash": "f897b41f55bc75fb5d5525f0148de08807f4d17a4ed7804050fa6233695c970f",
           "page": "ZH-信号辅助模式(试验).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "fbcb1c3cd7ab45645c0510d2c7f8b4a872d317dfdf2e1a347f5b64de5a9a3439"
+      "semanticHash": "d73ee4f2ca30765380ddc56fc5543148ebe0e124bbfb939de19cf39a7cef9961"
     },
     "SoftHoldOnCancel": {
       "group": "BASIC_AUTOCRUISE",
