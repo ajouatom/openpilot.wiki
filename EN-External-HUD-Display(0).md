@@ -16,7 +16,7 @@
 0: Off 1: TURZX 9.2 inch Applies to a direct USB HUD or a registered ESP32-S3 Wi-Fi HUD. A HUD connected to Jetson starts automatically regardless of this setting. The display turns off with ignition; HUD Debug controls always-on output. Device output is 10 FPS, or 5 FPS with an active eGPU. Jetson output is 10 FPS. CPU placement and priority are managed automatically. Updated C4 and S3 firmware 1.2.0 automatically use H.264; older firmware uses JPEG. The target is 15 FPS, capped at 10 FPS with an active eGPU; actual speed depends on wireless conditions. Initial USB or phone registration and the same 2.4 GHz network are required.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="efcd2d63752ae53d296171e52e797ecb65a715b0319d6a241a1e11b581cf3e7f" semantic="17e8e51b49d27978d564c982b7216d47db6b18c9d4a636e239f4306d3b9cdf96" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="efcd2d63752ae53d296171e52e797ecb65a715b0319d6a241a1e11b581cf3e7f" semantic="17e8e51b49d27978d564c982b7216d47db6b18c9d4a636e239f4306d3b9cdf96" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,14 +26,15 @@
 <!-- CARROT:AUTO:END ClusterHud -->
 
 <!-- CARROT:MANUAL:BEGIN ClusterHud -->
-<!-- CARROT:REVIEW reviewed-for="06b80feb910238f07a5144172d6274adc06d87b5dbdbb76ec98c82ce98ad35d1" reviewed-at="2026-10-14T22:19:46+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="17e8e51b49d27978d564c982b7216d47db6b18c9d4a636e239f4306d3b9cdf96" reviewed-at="2026-10-16T21:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Switches a direct USB or registered S3 HUD on or off. A HUD attached to Jetson starts automatically regardless of this setting.
-Controls a direct USB HUD or a registered ESP32-S3 Wi-Fi HUD. S3 reconnects on the same 2.4 GHz network and defaults to JPEG quality 50 at 15 FPS, capped at 10 FPS with an active eGPU. Register initially over UART USB or the phone-accessible CARROT-HUD setup page.
 
-[S3 installer, firmware download and setup guide](https://upload.shind0.synology.me/models/carrot-s3/index.html) covers N16R8 hardware, wiring, browser installation and phone/C4 registration. S3 1.1.0 confirms/retries shutdown and preserves registration during updates.
+Updated C4 and S3 firmware 1.2.0 automatically use H.264; older firmware or missing capability replies use JPEG. The target is 15 FPS, capped at 10 FPS with an active eGPU; actual speed depends on content and wireless conditions.
+
+[Installation, firmware and registration](https://upload.shind0.synology.me/models/carrot-s3/index.html) explains the one-time S3 1.2.0 update. Wi-Fi/C4 registration is preserved, and the display reconnects on the same 2.4 GHz network.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
