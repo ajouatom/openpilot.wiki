@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "9c9ca39c2cee1e962a7d400d608d16cbac1e2a5a",
-  "contentHash": "77f09fb4dc1a0b352daa375c708e9cac9235619c0b2e7e4bd1155cf44270e45d",
-  "generatedAt": "2026-10-15T22:48:51Z",
+  "catalogCommit": "d34224b49616882279d6b5f7884ce55f5a71ab82",
+  "contentHash": "30fa20dd988a66e4b2648c35293d8d5220b457cbcb348becf4e69bf32ee60c15",
+  "generatedAt": "2026-10-16T12:21:53Z",
   "locales": [
     "ko",
     "en",
@@ -443,6 +443,10 @@
     "EN-LatSmoothSec(13).md": {
       "bytes": 2029,
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
+    },
+    "EN-Lead-Brake-Lamp-Observation-(Trial).md": {
+      "bytes": 1492,
+      "hash": "2a1e1a83178dfe9d0d1559fb196235283a7e7923ca87db72561cea60d938f1ac"
     },
     "EN-Long-Kf(100)x0.01.md": {
       "bytes": 2937,
@@ -1244,6 +1248,10 @@
       "bytes": 2033,
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
     },
+    "KO-앞차-브레이크등-관찰-(실험).md": {
+      "bytes": 1661,
+      "hash": "eb8ac99c1b2f22ef6d1eba4a76676967d927751bd7fdce917427b2998da5b563"
+    },
     "KO-오토인게이지.md": {
       "bytes": 2667,
       "hash": "b10423ab7d019fc37d8adafc68858a5a2a35b634a8db03c1b69f2fd3c56eb14e"
@@ -1569,8 +1577,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 96049,
-      "hash": "6af3433f5ca8aea3ad144c5c7784f96d1e301b2e6687cf58f01ec12b4cabdebe"
+      "bytes": 96614,
+      "hash": "4edf7daad25cf403d0da575839e4d8c13ff74b0365dac8452c66888555c9f8c7"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1220,
@@ -1727,6 +1735,10 @@
     "ZH-减速时车距余量-(0-).md": {
       "bytes": 2154,
       "hash": "74697d8c8c3b34134f282f4b03f4ea3ee59dc71438114c8f5db5b5e4443f2328"
+    },
+    "ZH-前车制动灯观察(试验).md": {
+      "bytes": 1351,
+      "hash": "aeadae16db76016ae08e246654f06eb11e41a9c30ce59d54e375e5197d9bc6e5"
     },
     "ZH-加速度设置-0-0km-h(160).md": {
       "bytes": 1234,
@@ -2355,7 +2367,7 @@
   },
   "review": {
     "current": 33,
-    "needs_review": 162
+    "needs_review": 163
   },
   "schemaVersion": 1,
   "settings": {
@@ -5333,6 +5345,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "1ba75908085b9f26e5d53b7dc81d6a62affb9d3d2f28ba0d3b586f36056ba154"
+    },
+    "LeadBrakeLights": {
+      "group": "SPEED_TRAFFIC",
+      "locales": {
+        "en": {
+          "anchor": "LeadBrakeLights",
+          "factsHash": "0fa2b265e92306b1fcbe6ef73a06058cd27e6207f22f8e64005b4fb111198e6d",
+          "page": "EN-Lead-Brake-Lamp-Observation-(Trial).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "LeadBrakeLights",
+          "factsHash": "f40f44a3fb0671b4e0908e06bcc21674985b923337afa1943d235505213f740c",
+          "page": "KO-앞차-브레이크등-관찰-(실험).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "LeadBrakeLights",
+          "factsHash": "af87df5b1b719ee89bf9b0032481ec19f7c68e8b17a72ba46323544e93a6c2e9",
+          "page": "ZH-前车制动灯观察(试验).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "1c52b548b46d979bac0118c3daafe7304a87141b48ac8f9662b240448cd8289a"
     },
     "LfaButtonMode": {
       "group": "BUTTON_MODE",
