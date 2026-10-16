@@ -13,10 +13,10 @@
 
 `ClusterHudEncoder`
 
-0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264) 已注册的 S3 Wi-Fi 输出始终使用 JPEG，不受此选择影响。
+0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264) S3 Wi-Fi 确认固件 1.2.0 支持后自动选择 H.264。此设置选择硬件或软件编码器，不覆盖 Wi-Fi 编解码器选择。旧固件使用 JPEG。
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="05ca5af6d3499c0b7b446e2f7ada3aa02c4a507f352765dc12e50ede5675a8d9" semantic="025ef865567c473bd84b58ab05212c6f3e7bbd3bcdc12788db3b9fe5533089b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b8c37edc82555552828888ba6c1ccc29872ef193cb4cd5b5130ab2e81feeafdb" semantic="bfbf70df61e7ca677ecf0cdf6ba8f498aa2ce1b76fb9fc7641423889a6f5810c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
