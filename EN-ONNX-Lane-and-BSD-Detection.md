@@ -16,7 +16,7 @@
 Enable on-device lane-type detection. Camera BSD runs only when the separate OnnxBsdEnabled setting is on; it defaults to off and alternates across configured sides whose model-estimated lane width is at least 2 m. Turning this off stops the vision service and preserves vehicle BSD. When enabled, the service starts after onroad initialization and model/CAN/Panda readiness have settled for 0.5 seconds. Engaging cruise is not required. It stops offroad and waits again at the next onroad start.
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="13c45d979a9ede52011a160f91276e1131a14ad5ab994e8945a89d3bb285a0db" semantic="0ea20987779bff6e6de29f186065d105a554022ef87fd4b93b59b42d499ee336" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="13c45d979a9ede52011a160f91276e1131a14ad5ab994e8945a89d3bb285a0db" semantic="0ea20987779bff6e6de29f186065d105a554022ef87fd4b93b59b42d499ee336" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,14 +26,14 @@ Enable on-device lane-type detection. Camera BSD runs only when the separate Onn
 <!-- CARROT:AUTO:END ShareData -->
 
 <!-- CARROT:MANUAL:BEGIN ShareData -->
-<!-- CARROT:REVIEW reviewed-for="4b6a66f25d2e197e86a341993c885c6d00e2c1156ecc0bab7cac68c563d9289d" reviewed-at="2026-10-08T00:00:00Z" -->
+<!-- CARROT:REVIEW reviewed-for="0ea20987779bff6e6de29f186065d105a554022ef87fd4b93b59b42d499ee336" reviewed-at="2026-10-20T08:49:07+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-When enabled, the comma device classifies camera lane markings and checks blind spots. Disabling it stops the vision service while preserving vehicle BSD.
+When enabled, the comma device classifies camera lane markings and also checks blind spots when `OnnxBsdEnabled` is enabled. Disabling it stops the vision service while preserving vehicle BSD.
 
 - Lane classification runs continuously while camera frames are available.
-- Camera BSD alternates across configured sides whose model-estimated lane width is at least 2 m. Speed and lane-change direction do not gate detection.
+- With `OnnxBsdEnabled` enabled, camera BSD alternates across configured sides whose model-estimated lane width is at least 2 m. Speed and lane-change direction do not gate detection.
 
 When enabled, the service waits for onroad initialization and model/CAN/Panda readiness to settle for 0.5 seconds. Engaging cruise is not required; it stops offroad and waits again at the next onroad start.
 <!-- CARROT:SECTION:END BEHAVIOR -->
