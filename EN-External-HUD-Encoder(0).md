@@ -13,10 +13,10 @@
 
 `ClusterHudEncoder`
 
-0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264) S3 Wi-Fi automatically selects H.264 after confirming firmware 1.2.0 support. This setting selects its hardware/software encoder, not the Wi-Fi codec. Older firmware uses JPEG.
+0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264)
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="5739f6f73d39354836ce768681dd913557c22cc264066f8c008ca56147639a13" semantic="bfbf70df61e7ca677ecf0cdf6ba8f498aa2ce1b76fb9fc7641423889a6f5810c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="650a65c989300d5a59656f501b61f9dca6b7ea606470280c2f3e6419339ad6c6" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

@@ -13,10 +13,10 @@
 
 `ClusterHudEncoder`
 
-0: 자동(하드웨어 H264 -\> 소프트웨어 H264 -\> JPEG) 1: JPEG 2: 하드웨어 H264 3: 소프트웨어 H264(ffmpeg/libx264) S3 Wi-Fi는 펌웨어 1.2.0의 지원 확인 후 H.264를 자동 선택합니다. 이 설정은 H.264의 하드웨어/소프트웨어 인코더에 적용되며 Wi-Fi 코덱 선택을 덮어쓰지 않습니다. 이전 펌웨어는 JPEG를 사용합니다.
+0: 자동(하드웨어 H264 -\> 소프트웨어 H264 -\> JPEG) 1: JPEG 2: 하드웨어 H264 3: 소프트웨어 H264(ffmpeg/libx264)
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="40290e954945a6363e309934b3770f7de2f5f63ada63e92d6b136dc20060b7b2" semantic="bfbf70df61e7ca677ecf0cdf6ba8f498aa2ce1b76fb9fc7641423889a6f5810c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="505dbaca9428b6d745d75af0fb3b16001100ae37a57cceb5416684dc13f6b4a7" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

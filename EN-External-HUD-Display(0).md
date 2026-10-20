@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: Off 1: TURZX 9.2 inch Applies to a direct USB HUD or a registered ESP32-S3 Wi-Fi HUD. A HUD connected to Jetson starts automatically regardless of this setting. The display turns off with ignition; HUD Debug controls always-on output. Device output is 10 FPS, or 5 FPS with an active eGPU. Jetson output is 10 FPS. CPU placement and priority are managed automatically. Updated C4 and S3 firmware 1.2.0 automatically use H.264; older firmware uses JPEG. The target is 15 FPS, capped at 10 FPS with an active eGPU; actual speed depends on wireless conditions. Initial USB or phone registration and the same 2.4 GHz network are required.
+0: Off 1: TURZX 9.2 inch Applies to a USB HUD connected to this device. A USB HUD connected to Jetson starts automatically regardless of this setting. The display turns off with ignition; HUD Debug controls always-on output. On carrot-nav, Jetson receives HUD and navigation data from comma over dedicated Wi-Fi, without USB display fallback. Device output is 10 FPS, or 5 FPS with an active eGPU. Jetson targets 10 FPS.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="efcd2d63752ae53d296171e52e797ecb65a715b0319d6a241a1e11b581cf3e7f" semantic="17e8e51b49d27978d564c982b7216d47db6b18c9d4a636e239f4306d3b9cdf96" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="59ce7d126906ee1509da3f35257729a25d4708ff454570a3a73acde4322f613a" semantic="1eea8d4e77fea59ad5356ad0df59461e8ac30e21f23f278d0ce96609d9f07123" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

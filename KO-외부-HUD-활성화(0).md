@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: 끄기 1: TURZX 9.2인치 본체에 USB로 연결한 HUD 또는 등록된 ESP32-S3 Wi-Fi HUD에 적용됩니다. Jetson에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다. 시동 OFF 시 화면을 끄며, 항상 켜기는 HUD 디버그 설정을 따릅니다. 본체 출력은 10 FPS, eGPU 활성 시 5 FPS이며 Jetson 출력은 10 FPS입니다. CPU 배치와 우선순위는 자동 관리합니다. S3 Wi-Fi는 최신 C4와 S3 1.2.0에서 H.264를 자동 사용하고 이전 펌웨어는 JPEG로 연결합니다. 목표 15 FPS, eGPU 활성 시 최대 10 FPS이며 실제 속도는 무선 상태에 따라 달라집니다. 초기 USB 또는 폰 등록과 같은 2.4GHz 네트워크가 필요합니다.
+0: 끄기 1: TURZX 9.2인치 본체 USB에 연결한 HUD에 적용됩니다. Jetson USB에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다. 시동 OFF 시 화면을 끄며, 항상 켜기는 HUD 디버그 설정을 따릅니다. carrot-nav의 Jetson은 콤마에서 전용 Wi-Fi로 HUD·지도 데이터를 받습니다. USB HUD 전송으로 되돌아가지 않습니다. 본체 출력은 10 FPS, eGPU 활성 시 5 FPS이며 Jetson 목표 출력은 10 FPS입니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="543afc726183fe2d5f76199703a24ac25c88f97bd995b3c23e1ed1c4baf55493" semantic="17e8e51b49d27978d564c982b7216d47db6b18c9d4a636e239f4306d3b9cdf96" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="81a12fa7e9d44343591221cc49f42108d5ecaa434f5ede645d938125abe743ae" semantic="1eea8d4e77fea59ad5356ad0df59461e8ac30e21f23f278d0ce96609d9f07123" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
