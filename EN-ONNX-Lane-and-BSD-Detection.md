@@ -13,10 +13,10 @@
 
 `ShareData`
 
-Enable on-device solid/dashed lane and camera blindspot detection. BSD checks only the requested lane-change side at 30–120 km/h with a target lane at least 3 m wide. Turning this off stops the vision service and preserves vehicle BSD. mici shows lane types, processing time, and BSD status. When enabled, the service starts after onroad initialization and model/CAN/Panda readiness have settled for 0.5 seconds. Engaging cruise is not required. It stops offroad and waits again at the next onroad start.
+Enable on-device lane-type detection. Camera BSD runs only when the separate OnnxBsdEnabled setting is on; it defaults to off and alternates across configured sides whose model-estimated lane width is at least 2 m. Turning this off stops the vision service and preserves vehicle BSD. When enabled, the service starts after onroad initialization and model/CAN/Panda readiness have settled for 0.5 seconds. Engaging cruise is not required. It stops offroad and waits again at the next onroad start.
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="9e49d8171b64758afb2bed390b5a980315dfce60ce97193f63996ffd2baf40e2" semantic="4b6a66f25d2e197e86a341993c885c6d00e2c1156ecc0bab7cac68c563d9289d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="13c45d979a9ede52011a160f91276e1131a14ad5ab994e8945a89d3bb285a0db" semantic="0ea20987779bff6e6de29f186065d105a554022ef87fd4b93b59b42d499ee336" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

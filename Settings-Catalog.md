@@ -60,6 +60,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 ##### ONNX 차선·BSD
 
 - [ONNX 차선·BSD 인식](https://github.com/ajouatom/openpilot/wiki/KO-ONNX-%EC%B0%A8%EC%84%A0%C2%B7BSD-%EC%9D%B8%EC%8B%9D) — `ShareData`
+- [ONNX 시각 BSD](https://github.com/ajouatom/openpilot/wiki/KO-ONNX-%EC%8B%9C%EA%B0%81-BSD) — `OnnxBsdEnabled`
 - [차선 신뢰도 기준](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0-%EC%8B%A0%EB%A2%B0%EB%8F%84-%EA%B8%B0%EC%A4%80) — `OnnxLaneThreshold`
 - [차선 계산 간격](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0-%EA%B3%84%EC%82%B0-%EA%B0%84%EA%B2%A9) — `OnnxLaneIntervalMs`
 - [BSD 신뢰도 기준](https://github.com/ajouatom/openpilot/wiki/KO-BSD-%EC%8B%A0%EB%A2%B0%EB%8F%84-%EA%B8%B0%EC%A4%80) — `OnnxBsdThreshold`
@@ -412,6 +413,7 @@ Per-setting pages generated from the current settings catalog.
 ##### ONNX Lane & BSD
 
 - [ONNX Lane and BSD Detection](https://github.com/ajouatom/openpilot/wiki/EN-ONNX-Lane-and-BSD-Detection) — `ShareData`
+- [ONNX Vision BSD](https://github.com/ajouatom/openpilot/wiki/EN-ONNX-Vision-BSD) — `OnnxBsdEnabled`
 - [Lane Confidence Threshold](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Confidence-Threshold) — `OnnxLaneThreshold`
 - [Lane Inference Interval](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Inference-Interval) — `OnnxLaneIntervalMs`
 - [BSD Confidence Threshold](https://github.com/ajouatom/openpilot/wiki/EN-BSD-Confidence-Threshold) — `OnnxBsdThreshold`
@@ -764,6 +766,7 @@ Per-setting pages generated from the current settings catalog.
 ##### ONNX 车道与盲点
 
 - [ONNX 车道与盲点识别](https://github.com/ajouatom/openpilot/wiki/ZH-ONNX-%E8%BD%A6%E9%81%93%E4%B8%8E%E7%9B%B2%E7%82%B9%E8%AF%86%E5%88%AB) — `ShareData`
+- [ONNX 摄像头盲点识别](https://github.com/ajouatom/openpilot/wiki/ZH-ONNX-%E6%91%84%E5%83%8F%E5%A4%B4%E7%9B%B2%E7%82%B9%E8%AF%86%E5%88%AB) — `OnnxBsdEnabled`
 - [车道置信度阈值](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E7%BD%AE%E4%BF%A1%E5%BA%A6%E9%98%88%E5%80%BC) — `OnnxLaneThreshold`
 - [车道计算间隔](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E9%81%93%E8%AE%A1%E7%AE%97%E9%97%B4%E9%9A%94) — `OnnxLaneIntervalMs`
 - [盲区置信度阈值](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%9B%B2%E5%8C%BA%E7%BD%AE%E4%BF%A1%E5%BA%A6%E9%98%88%E5%80%BC) — `OnnxBsdThreshold`
