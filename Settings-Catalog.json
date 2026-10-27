@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "3c025cb4f58b0186a9ac5ee3cb317f1886a63cc0",
-  "contentHash": "64c21219bb032a03ae37bc031191c949a65b2ba4877e1f05eead896193b7d9c4",
-  "generatedAt": "2026-10-27T07:22:58Z",
+  "catalogCommit": "29fd046a4bd06391ebd84159a691bc2af24b32f7",
+  "contentHash": "a2ccc10d18a10a87bb4f3427a530df20e0d5fbe9a8ccc7ce964a435ca0a16cb7",
+  "generatedAt": "2026-10-27T07:27:44Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 2255,
-      "hash": "1a6bc1632c97ad40a655bb98e1d2a74efeab7ef60ee18b612ab73e8d0bdf0232"
+      "bytes": 2680,
+      "hash": "e637bb6da814f04914cbee8871433e233d15ba8d05c19b4b20864f7a5a3c9d29"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2027,
@@ -101,8 +101,8 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-Automatic-turn-signals.md": {
-      "bytes": 1621,
-      "hash": "22ed42a062c94bd3ced2ee5b2a1cb77f11c38b9622ce5e0adf644b46a91b9ed5"
+      "bytes": 4172,
+      "hash": "3000e60d49bb7c1623b18b6b4bf033abd2603e41d4c9acfe0f24d378d7da1bc5"
     },
     "EN-BSD-Confidence-Threshold.md": {
       "bytes": 1632,
@@ -717,8 +717,8 @@
       "hash": "d48b7af9cc518b6ad7d8c0264151785a8e77dd877ee23b7b6550b1586539b5d4"
     },
     "EN-Tesla-Automatic-Turn-Signals.md": {
-      "bytes": 1452,
-      "hash": "7b68d658f8daed3103d11f5271b4104ca0a76e9233162a31ba49f62aa9668cf9"
+      "bytes": 3178,
+      "hash": "c66acb672924e169c0c9d0cf0dcd110d91b8fafa47c8e04e3db58deac9a05522"
     },
     "EN-Tire-Trajectory.md": {
       "bytes": 1697,
@@ -817,8 +817,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 2410,
-      "hash": "45e0c5172c5f50a4df1a132d877ce865f5f15b1e3d9b56823a35ae12f55258b9"
+      "bytes": 2928,
+      "hash": "895a4589c84a39ac6314e17bd2e67920214ea1ed387c3d33f16127dc21e39c3f"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2121,
@@ -1001,8 +1001,8 @@
       "hash": "2818bd4eeabd596a4bc99d3757235e9a8123685fb3c9091a1bcd7d056fdf3757"
     },
     "KO-Tesla-자동-방향지시등.md": {
-      "bytes": 1558,
-      "hash": "35860c80b0f063c8aa190484cbd1318b95e9924d74ebe2cbd3b14ace7b16bf13"
+      "bytes": 3392,
+      "hash": "b91d92133fdc6eb6d42433f794d381f3702edead4d5ee4baac53fe3d07d86065"
     },
     "KO-TrafficStopDistanceAdjust(-150).md": {
       "bytes": 2355,
@@ -1149,8 +1149,8 @@
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
     "KO-깜박이-자동제어.md": {
-      "bytes": 1712,
-      "hash": "200795645f4a4a257d86b30655a7ae1267b166b0d83b9edf27711c7be5a842a3"
+      "bytes": 4484,
+      "hash": "b2f13144182ed8ebf02647ab621e7b877d15ef12b0c6b2a5dfc22fdc276e0042"
     },
     "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
       "bytes": 2563,
@@ -1621,8 +1621,8 @@
       "hash": "fb77c38ccb5029c69b740e8f25d9470a455085f9678f3720b3adade552c87f75"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 1445,
-      "hash": "818a5fe05069e6cf25743f86c444c32eb4fb7e8f1672ad14702a3f6bfa2cb010"
+      "bytes": 2490,
+      "hash": "5fe085a9cc47764948d10dd9c8c629536e4f5fe2f08515c9d4a42a0d1a552312"
     },
     "ZH-ATC-转向速度(20).md": {
       "bytes": 1307,
@@ -2153,8 +2153,8 @@
       "hash": "aea116f385103a36f7490569efe37b63cbf9dfd0959fe0447f44181056b8710c"
     },
     "ZH-特斯拉自动转向灯.md": {
-      "bytes": 1450,
-      "hash": "7155e72844968767cf5c895a197f09e7b84df3b9ac8e9e730a556e5622a07dca"
+      "bytes": 3025,
+      "hash": "058524eae585a6f4b9806bbe692e88ccfe6ac033e73fab9dd70d61a095484faa"
     },
     "ZH-现代-仅配备-LDWS-的车辆-(0).md": {
       "bytes": 1101,
@@ -2538,13 +2538,13 @@
           "anchor": "AutoBlinkerControl",
           "factsHash": "e2fd36790dd18b470e8e3f99b5b0d1dc01dcc82a1b8ed40d272aefcbb35a8d6c",
           "page": "EN-Automatic-turn-signals.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoBlinkerControl",
           "factsHash": "3b0e09899cfae670351432b6677d028fc2fa914b0290dc8ad3eaf61552b6f13d",
           "page": "KO-깜박이-자동제어.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoBlinkerControl",
