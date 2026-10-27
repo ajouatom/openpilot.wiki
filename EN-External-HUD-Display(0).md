@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: Off 1: TURZX 9.2 inch Applies to a USB HUD connected to this device. A USB HUD connected to Jetson starts automatically regardless of this setting. The display turns off with ignition; HUD Debug controls always-on output. On carrot-nav, Jetson receives HUD and navigation data from comma over dedicated Wi-Fi, without USB display fallback. Device output is 10 FPS, or 5 FPS with an active eGPU. Jetson targets 10 FPS.
+0: Off 1: TURZX 9.2 inch Applies to a USB HUD connected to this device. A USB HUD connected to Jetson starts automatically regardless of this setting. The display turns off with ignition; HUD Debug controls always-on output. Supported Jetson runtimes receive HUD, navigation and signal information over USB during inference. Older receivers retain their Wi-Fi path until updated. Device output is 10 FPS, or 5 FPS with an active eGPU. Jetson targets 10 FPS.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="59ce7d126906ee1509da3f35257729a25d4708ff454570a3a73acde4322f613a" semantic="1eea8d4e77fea59ad5356ad0df59461e8ac30e21f23f278d0ce96609d9f07123" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9873e980f18a309e8e86af56441593317405c1fff4ae054352bce42f2abb7632" semantic="9edf824457ea89ad8d62580c7ca4d5e4fc5c4e9c21e0b81860547c9d4b2bb10e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

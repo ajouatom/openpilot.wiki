@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "10cd6868d3715d7068bd38634bf7b808ba9d1834",
-  "contentHash": "6a5d40d44d40ed42236e070bd18247bb8a4bdb56cf8d4272f06d847bd787aa4b",
-  "generatedAt": "2026-10-20T08:54:16Z",
+  "catalogCommit": "3c025cb4f58b0186a9ac5ee3cb317f1886a63cc0",
+  "contentHash": "64c21219bb032a03ae37bc031191c949a65b2ba4877e1f05eead896193b7d9c4",
+  "generatedAt": "2026-10-27T07:22:58Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 1990,
-      "hash": "ebc4b226108b35d96dc842b368e140a8f639f4630d7ab6b79033253ed2d12b48"
+      "bytes": 2255,
+      "hash": "1a6bc1632c97ad40a655bb98e1d2a74efeab7ef60ee18b612ab73e8d0bdf0232"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2027,
@@ -100,6 +100,10 @@
       "bytes": 2203,
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
+    "EN-Automatic-turn-signals.md": {
+      "bytes": 1621,
+      "hash": "22ed42a062c94bd3ced2ee5b2a1cb77f11c38b9622ce5e0adf644b46a91b9ed5"
+    },
     "EN-BSD-Confidence-Threshold.md": {
       "bytes": 1632,
       "hash": "d8f5c426170cac6dc966e088ddbadf4c62fa84894fb45969bb3b762ba92f5dad"
@@ -115,6 +119,10 @@
     "EN-C3X-Lite-Hardware.md": {
       "bytes": 2162,
       "hash": "d41fddb82939d80ec9fae05721005fb503c81d8ffb322224ed220bc348220fbf"
+    },
+    "EN-CAN-FD-SPAS-indicators-(trial).md": {
+      "bytes": 1496,
+      "hash": "87dd4ac5403613a6c8985f35deb04b1502ebaf3c7b8b6340a4cadadd2687a5e1"
     },
     "EN-CANFD-Debug(0).md": {
       "bytes": 1966,
@@ -309,8 +317,8 @@
       "hash": "e13b890341da0cfbaf8b5f667e2a828ccf138b487a22ac41f15a474e422dd8b2"
     },
     "EN-External-HUD-Display(0).md": {
-      "bytes": 2626,
-      "hash": "7f85e9b67f2518920dad3a8c5ccefaff118d8b6a53e1c62a9d53c016d59af65e"
+      "bytes": 2663,
+      "hash": "40c6ccb264f62c459ef23131ab2391cbd70aa64b6adb47102f6c77897f162535"
     },
     "EN-External-HUD-Encoder(0).md": {
       "bytes": 2018,
@@ -337,8 +345,8 @@
       "hash": "bb00d3395732771737cd2516cc5b33f1349bb47e23c1890a3f6f5336465a25f6"
     },
     "EN-External-HUD-Screen-Mode(0).md": {
-      "bytes": 2902,
-      "hash": "bba23a0e5f232ba459effdff8c0bcf1cbc6f6b38262341a5c0286ffb156fcaed"
+      "bytes": 2976,
+      "hash": "5d30480b1982f9fca52cd33965c04e7830592d3548b818a1e363fc354d2c1b94"
     },
     "EN-External-HUD-Screen-Rotation(0).md": {
       "bytes": 1407,
@@ -536,6 +544,10 @@
       "bytes": 1898,
       "hash": "359794608b72984772dba9a886776e1acc0d8780b511cfee934f730b03614fe4"
     },
+    "EN-Parked-SPAS-indicator-test.md": {
+      "bytes": 2248,
+      "hash": "fe36df3af0e85e6dbfebc67fb342af810b9761bedae1bfa6b539767bac56c970"
+    },
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
       "hash": "21afff923fbe90ff557bcd8bfc177952584d83d9653e92a632c16db84743c000"
@@ -704,6 +716,10 @@
       "bytes": 3475,
       "hash": "d48b7af9cc518b6ad7d8c0264151785a8e77dd877ee23b7b6550b1586539b5d4"
     },
+    "EN-Tesla-Automatic-Turn-Signals.md": {
+      "bytes": 1452,
+      "hash": "7b68d658f8daed3103d11f5271b4104ca0a76e9233162a31ba49f62aa9668cf9"
+    },
     "EN-Tire-Trajectory.md": {
       "bytes": 1697,
       "hash": "4e58345c17b639cd99ea1cfaac91262e9e29ea22d26ad020f487c4be8c770c4f"
@@ -801,8 +817,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 2092,
-      "hash": "dfbdbb1cb2784882de9dcaa7373ad921fee12dae502bd18f482c863ec8e38a7f"
+      "bytes": 2410,
+      "hash": "45e0c5172c5f50a4df1a132d877ce865f5f15b1e3d9b56823a35ae12f55258b9"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2121,
@@ -831,6 +847,10 @@
     "KO-C3X-Lite-하드웨어.md": {
       "bytes": 2300,
       "hash": "4aaedccb663b7a0a40a0fd329ff3357b9b42852dd1c050a2e1ed71b23fb42b59"
+    },
+    "KO-CAN-FD-SPAS-깜박이-사용(시험).md": {
+      "bytes": 1618,
+      "hash": "855285f32b31b79cc3e7564578fb2f224b052ea4d53b7c99fa0d9c0842e34fe9"
     },
     "KO-CANFD-Debug(0).md": {
       "bytes": 2030,
@@ -980,6 +1000,10 @@
       "bytes": 1648,
       "hash": "2818bd4eeabd596a4bc99d3757235e9a8123685fb3c9091a1bcd7d056fdf3757"
     },
+    "KO-Tesla-자동-방향지시등.md": {
+      "bytes": 1558,
+      "hash": "35860c80b0f063c8aa190484cbd1318b95e9924d74ebe2cbd3b14ace7b16bf13"
+    },
     "KO-TrafficStopDistanceAdjust(-150).md": {
       "bytes": 2355,
       "hash": "883e56d19a52ed9076c41fa8d418d00f6510cf815960b1725eb7086549c24fb7"
@@ -1123,6 +1147,10 @@
     "KO-광각-전방-카메라-사용.md": {
       "bytes": 1430,
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
+    },
+    "KO-깜박이-자동제어.md": {
+      "bytes": 1712,
+      "hash": "200795645f4a4a257d86b30655a7ae1267b166b0d83b9edf27711c7be5a842a3"
     },
     "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
       "bytes": 2563,
@@ -1317,16 +1345,16 @@
       "hash": "48cdd0bf7f3e1bc475225a8e96b3671c16a1821dca4b06e43865866fd8379542"
     },
     "KO-외부-HUD-화면-모드(0).md": {
-      "bytes": 3117,
-      "hash": "674c5d5035d6895736615508331b792d2e719e3bf20bb0b34e912f35532bbb63"
+      "bytes": 3191,
+      "hash": "441f939fcc8986fd5708a81f1ce3d77b99a1bb61aad41da889100fecc33b726b"
     },
     "KO-외부-HUD-화면-회전(0).md": {
       "bytes": 1384,
       "hash": "aaaf216a7d91dff05acb45723db03b876f763a52501025fdb9755f7a8b6cf96d"
     },
     "KO-외부-HUD-활성화(0).md": {
-      "bytes": 2839,
-      "hash": "e4d5a5c66580bf33840bbfab21b4d6bf2f1b074bd23204fded420f182e41f7b0"
+      "bytes": 2877,
+      "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1371,6 +1399,10 @@
     "KO-정지출발민감도(50)x0.01.md": {
       "bytes": 2987,
       "hash": "ed1f393e93ae0cbc46bc858cc18b40422056587714a5ad42580525309745fa7d"
+    },
+    "KO-정차-SPAS-깜박이-시험.md": {
+      "bytes": 2256,
+      "hash": "1e2cad201b93cd8de7180ec62ac825d510831444265083bc962de09534205da9"
     },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
@@ -1585,12 +1617,12 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 97002,
-      "hash": "1513c0099cdbe183c430fe59fe42ef739883c26357a988fe6d9d07f4db271adf"
+      "bytes": 98829,
+      "hash": "fb77c38ccb5029c69b740e8f25d9470a455085f9678f3720b3adade552c87f75"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 1220,
-      "hash": "6daa046a56a2322a21587d283f7e98479c25cf56b30b9113d3d4df57472cc720"
+      "bytes": 1445,
+      "hash": "818a5fe05069e6cf25743f86c444c32eb4fb7e8f1672ad14702a3f6bfa2cb010"
     },
     "ZH-ATC-转向速度(20).md": {
       "bytes": 1307,
@@ -1611,6 +1643,10 @@
     "ZH-C3X-Lite-硬件.md": {
       "bytes": 1224,
       "hash": "1fb30d114981a8108e83d6d481966b6f81f06c1410989541f444ba454ca0b86b"
+    },
+    "ZH-CAN-FD-SPAS-indicators-(trial).md": {
+      "bytes": 1499,
+      "hash": "f50fb519abe958d34e9f7425a246d32062c00b3d4a905c98775615a82d103416"
     },
     "ZH-CANFD-HDA2-(0).md": {
       "bytes": 1039,
@@ -1651,6 +1687,10 @@
     "ZH-ONNX-车道与盲点识别.md": {
       "bytes": 3170,
       "hash": "f1d161b3d2325aa53f4b4398a4574859a76456116562c626f9c631099df6b5fd"
+    },
+    "ZH-Parked-SPAS-indicator-test.md": {
+      "bytes": 2253,
+      "hash": "a87319f51509ed49617475a189d1644c0f7c23cc07d52e576453ac4b651e01c8"
     },
     "ZH-TF1-跟车响应性.md": {
       "bytes": 3220,
@@ -1869,12 +1909,12 @@
       "hash": "7ed5ede48b3640771a64c2dc17b1524efecdb4c3012103fe363e73edc06b6e35"
     },
     "ZH-外部-HUD-显示(0).md": {
-      "bytes": 2077,
-      "hash": "72bd9a871d9ed17f4fd475b4c0ad0d80cc44980ac05feda3fb06eb545871449e"
+      "bytes": 2103,
+      "hash": "c94c1f6b0693e4f1f86389889ad3bc3eda1ab50e9c5f7931282481aa463e684c"
     },
     "ZH-外部-HUD-画面模式(0).md": {
-      "bytes": 2775,
-      "hash": "6a45da4eadfba0a2d253072a54fe264472b269630b37b6bfb3bf8cffafe57cb3"
+      "bytes": 2836,
+      "hash": "99a47e2bd50a121c13018b5dee38b001450c3a98a2ca2f93f3805527397b6f97"
     },
     "ZH-外部-HUD-编码器(0).md": {
       "bytes": 1703,
@@ -2112,6 +2152,10 @@
       "bytes": 1176,
       "hash": "aea116f385103a36f7490569efe37b63cbf9dfd0959fe0447f44181056b8710c"
     },
+    "ZH-特斯拉自动转向灯.md": {
+      "bytes": 1450,
+      "hash": "7155e72844968767cf5c895a197f09e7b84df3b9ac8e9e730a556e5622a07dca"
+    },
     "ZH-现代-仅配备-LDWS-的车辆-(0).md": {
       "bytes": 1101,
       "hash": "2f0a7f2e632f59532d5fcaaa197176365fcbfcfdd0129a963d6172e61c8c8647"
@@ -2179,6 +2223,10 @@
     "ZH-自动更新巡航速度.md": {
       "bytes": 1216,
       "hash": "10bbc50eac8276ffe051d54ff94e1e9fde1b5f249008847a29be926510e8228e"
+    },
+    "ZH-自动转向灯.md": {
+      "bytes": 1520,
+      "hash": "8f56b8fd16ca2b137da557e9d3f3912823268f743cb963f52ac4280359c9b6c0"
     },
     "ZH-自动道路限速调整-(50).md": {
       "bytes": 1290,
@@ -2378,8 +2426,8 @@
     }
   },
   "review": {
-    "current": 34,
-    "needs_review": 163
+    "current": 33,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -2482,6 +2530,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "8039edb57e0c4c2bb0d6e9911d247c64a6f0c42f2e912402bc572f0a4701f388"
+    },
+    "AutoBlinkerControl": {
+      "group": "STEER_LANECHANGE",
+      "locales": {
+        "en": {
+          "anchor": "AutoBlinkerControl",
+          "factsHash": "e2fd36790dd18b470e8e3f99b5b0d1dc01dcc82a1b8ed40d272aefcbb35a8d6c",
+          "page": "EN-Automatic-turn-signals.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "AutoBlinkerControl",
+          "factsHash": "3b0e09899cfae670351432b6677d028fc2fa914b0290dc8ad3eaf61552b6f13d",
+          "page": "KO-깜박이-자동제어.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "AutoBlinkerControl",
+          "factsHash": "73b8dddda30a6cded664a875b2fe0869938effc7073f52a0ae20ef16085c5b50",
+          "page": "ZH-自动转向灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "aabe60b4f8fc45b8ca7b6c6373d85b1b03f56f273efd022229e24f8b3e8334cb"
     },
     "AutoCruiseControl": {
       "group": "BASIC_AUTOCRUISE",
@@ -2963,25 +3036,25 @@
       "locales": {
         "en": {
           "anchor": "AutoTurnControl",
-          "factsHash": "9ec00c019dcfb097b719ff137bb00d4cd615bf80c114cf616c169295aed182cf",
+          "factsHash": "214b3039af8ee79014b5ab5a582a6e83bf8a30ffda3a502f908c6e9658d131c1",
           "page": "EN-ATC-AutoTurnControl.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoTurnControl",
-          "factsHash": "540625868c6ad712fc81028e6f29cd126239d0f5fe11efe0f3bd3fc6a9225fdb",
+          "factsHash": "02ed088a7ddd999aab3017c94764fb96a45a47b2e86cde012376b0360858d67d",
           "page": "KO-ATC-AutoTurnControl(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoTurnControl",
-          "factsHash": "9ef88ed01359cac7d8a3a1e4c76bc43cbbe1cdfbee4f84ebbf145303ffebfca7",
+          "factsHash": "319829395acfa36eded62b24d52a50a22ab47a4e118e915d980fcc9afd691936",
           "page": "ZH-ATC-自动转向控制.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "395ce47dc3b88a396faac9483902c4c841892bacea402c00176e328b040db78d"
+      "semanticHash": "171bd3d28ba9fc32f0b4656f2e324a2b7c90b67e8509e4b3ad2e537f80eb687c"
     },
     "AutoTurnControlSpeedTurn": {
       "group": "STEER_LANECHANGE",
@@ -3132,6 +3205,56 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "3a5b61a8a0ff59fd0ac9cd4cb53b19b9c3f8b4e3a4a5aaae74449a4c4e87df04"
+    },
+    "CanfdBlinkerControl": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CanfdBlinkerControl",
+          "factsHash": "ce6b3a2c6ecf74c755f5a2bdb5c27920f82af55eef22e5baafed17d133d8e135",
+          "page": "EN-CAN-FD-SPAS-indicators-(trial).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CanfdBlinkerControl",
+          "factsHash": "11f1458ec493209d651f5f8ef30328c05276d4450d1d5731c7b97c0055d6b5df",
+          "page": "KO-CAN-FD-SPAS-깜박이-사용(시험).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CanfdBlinkerControl",
+          "factsHash": "b5b06b43ae34dad42ebece5dd390c5f7ce595516e5059985f5bf7aaad3832f75",
+          "page": "ZH-CAN-FD-SPAS-indicators-(trial).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "b9c8da21ba0961eca86e2eeeedd9232360297164deac532d95f215a0433ae12c"
+    },
+    "CanfdBlinkerTest": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CanfdBlinkerTest",
+          "factsHash": "a04d8a83ccd9cf373103bd71aabd1d42ba3f1981315e51b48700a603128be9fc",
+          "page": "EN-Parked-SPAS-indicator-test.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CanfdBlinkerTest",
+          "factsHash": "237f0de6a8d6eb97f93fbecbdaa7f56cecb9c59c7b2b191f9a66e78e586b9c7c",
+          "page": "KO-정차-SPAS-깜박이-시험.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CanfdBlinkerTest",
+          "factsHash": "318e126dfa3c165e02623307a54f7933af15fbd0e81a4f60f51032756b85fcda",
+          "page": "ZH-Parked-SPAS-indicator-test.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "fb7269f5f606690f79807f0151cfbd3c0ce1118aee4eacbe624733fae2caa93e"
     },
     "CanfdDebug": {
       "group": "VEH_CANFD",
@@ -3288,25 +3411,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHud",
-          "factsHash": "59ce7d126906ee1509da3f35257729a25d4708ff454570a3a73acde4322f613a",
+          "factsHash": "9873e980f18a309e8e86af56441593317405c1fff4ae054352bce42f2abb7632",
           "page": "EN-External-HUD-Display(0).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ClusterHud",
-          "factsHash": "81a12fa7e9d44343591221cc49f42108d5ecaa434f5ede645d938125abe743ae",
+          "factsHash": "deec0b8e3dd2913fc6d794b12e2e6ecfef9c6c6089dd33202fb70a9fb3598890",
           "page": "KO-외부-HUD-활성화(0).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ClusterHud",
-          "factsHash": "7290f140ce5c5df8a3ccbd04d81e1bb30028892bbd9b269926f16ba974ef0224",
+          "factsHash": "38b537c8b45f6a307b87edb23883362b07124339c529169a48752f7136bfd487",
           "page": "ZH-外部-HUD-显示(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "1eea8d4e77fea59ad5356ad0df59461e8ac30e21f23f278d0ce96609d9f07123"
+      "semanticHash": "9edf824457ea89ad8d62580c7ca4d5e4fc5c4e9c21e0b81860547c9d4b2bb10e"
     },
     "ClusterHudBrightness": {
       "group": "HUD_BASIC",
@@ -3563,25 +3686,25 @@
       "locales": {
         "en": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "0aa910bc769d1474ec826faaeec872ccbb10fc6b113377985277e969ed10e5fe",
+          "factsHash": "6c3f4fc66c6254c6451136b82637c2d4ecc4adba895d90e341e2285a203e00b4",
           "page": "EN-External-HUD-Screen-Mode(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "34bee4d21a750147a35f1200b275a5ea67a3f53913547548d4107b1f38afed79",
+          "factsHash": "27746a46e83e8f8e289dc11dc3f62c8fd6881cc34dc06e1ba3cbee05961f8b1b",
           "page": "KO-외부-HUD-화면-모드(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ClusterHudScreenMode",
-          "factsHash": "bc0f6143077f46c96b57c50550846a14efa0027b82c8840a82e7b8ccab333fcf",
+          "factsHash": "543e704d5329f1733ce83060658197b49072dffb076bbdf5feaa01300be023fd",
           "page": "ZH-外部-HUD-画面模式(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "627a973ecafa1b31a96e570c3d02499497c8b6d45ab1e2366aa65ab21435fe93"
+      "reviewStatus": "needs_review",
+      "semanticHash": "b3baef1970d10895e96749914d2b71390408e36e8fb7eefa28f65aa77561855f"
     },
     "ClusterHudTheme": {
       "group": "HUD_BASIC",
@@ -6857,6 +6980,31 @@
       },
       "reviewStatus": "current",
       "semanticHash": "a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817"
+    },
+    "TeslaAutoTurnSignals": {
+      "group": "BASIC_START",
+      "locales": {
+        "en": {
+          "anchor": "TeslaAutoTurnSignals",
+          "factsHash": "e6ea95fe0ada8c3717f317d17d0a50d2ce07bda649883363641a9e6036ea2bf9",
+          "page": "EN-Tesla-Automatic-Turn-Signals.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "TeslaAutoTurnSignals",
+          "factsHash": "6dd33203dd6588ddc807e10f17992bfb2351f93415d003288d1b8b2c2f0ffdf5",
+          "page": "KO-Tesla-자동-방향지시등.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "TeslaAutoTurnSignals",
+          "factsHash": "ac7212668b8602bb5901fe736d841e057d60fa994b068517d847389dfe5ea0d4",
+          "page": "ZH-特斯拉自动转向灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "0912f991df949c07965f756aeb9ad220d8f0c74259752c5a26e626eca1a077c8"
     },
     "TrafficLightDetectMode": {
       "group": "SPEED_TRAFFIC",

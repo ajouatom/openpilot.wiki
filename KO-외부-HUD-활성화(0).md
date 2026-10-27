@@ -13,10 +13,10 @@
 
 `ClusterHud`
 
-0: 끄기 1: TURZX 9.2인치 본체 USB에 연결한 HUD에 적용됩니다. Jetson USB에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다. 시동 OFF 시 화면을 끄며, 항상 켜기는 HUD 디버그 설정을 따릅니다. carrot-nav의 Jetson은 콤마에서 전용 Wi-Fi로 HUD·지도 데이터를 받습니다. USB HUD 전송으로 되돌아가지 않습니다. 본체 출력은 10 FPS, eGPU 활성 시 5 FPS이며 Jetson 목표 출력은 10 FPS입니다.
+0: 끄기 1: TURZX 9.2인치 본체 USB에 연결한 HUD에 적용됩니다. Jetson USB에 연결한 HUD는 이 설정과 무관하게 자동 실행됩니다. 시동 OFF 시 화면을 끄며, 항상 켜기는 HUD 디버그 설정을 따릅니다. Jetson은 지원 런타임에서 추론 중 USB로 HUD·지도·신호등 정보를 받습니다. 구형 수신기는 업데이트 전까지 기존 Wi-Fi 경로를 사용합니다. 본체 출력은 10 FPS, eGPU 활성 시 5 FPS이며 Jetson 목표 출력은 10 FPS입니다.
 
 <!-- CARROT:AUTO:BEGIN ClusterHud -->
-<!-- CARROT:AUTO:SOURCE facts="81a12fa7e9d44343591221cc49f42108d5ecaa434f5ede645d938125abe743ae" semantic="1eea8d4e77fea59ad5356ad0df59461e8ac30e21f23f278d0ce96609d9f07123" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="deec0b8e3dd2913fc6d794b12e2e6ecfef9c6c6089dd33202fb70a9fb3598890" semantic="9edf824457ea89ad8d62580c7ca4d5e4fc5c4e9c21e0b81860547c9d4b2bb10e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

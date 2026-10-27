@@ -15,6 +15,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [오토인게이지](https://github.com/ajouatom/openpilot/wiki/KO-%EC%98%A4%ED%86%A0%EC%9D%B8%EA%B2%8C%EC%9D%B4%EC%A7%80) — `AutoEngage`
 - [상시 조향](https://github.com/ajouatom/openpilot/wiki/KO-%EC%83%81%EC%8B%9C-%EC%A1%B0%ED%96%A5) — `AlwaysLateral`
+- [Tesla 자동 방향지시등](https://github.com/ajouatom/openpilot/wiki/KO-Tesla-%EC%9E%90%EB%8F%99-%EB%B0%A9%ED%96%A5%EC%A7%80%EC%8B%9C%EB%93%B1) — `TeslaAutoTurnSignals`
 - [저속조향제한해제](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%80%EC%86%8D%EC%A1%B0%ED%96%A5%EC%A0%9C%ED%95%9C%ED%95%B4%EC%A0%9C) — `DisableMinSteerSpeed`
 
 ##### 오토크루즈
@@ -87,6 +88,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [ATC: 시간거리(3)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%8B%9C%EA%B0%84%EA%B1%B0%EB%A6%AC%283%29) — `AutoTurnControlTurnEnd`
 - [ATC Helper 맵전환(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-Helper-%EB%A7%B5%EC%A0%84%ED%99%98%280%29) — `AutoTurnMapChange`
 - [차선변경 조향토크 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A1%B0%ED%96%A5%ED%86%A0%ED%81%AC-%EC%82%AC%EC%9A%A9) — `LaneChangeNeedTorque`
+- [깜박이 자동제어](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%9E%90%EB%8F%99%EC%A0%9C%EC%96%B4) — `AutoBlinkerControl`
 - [깜빡이 레버로 회전/차선변경 구분 (km/h, 0=끔)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B9%9C%EB%B9%A1%EC%9D%B4-%EB%A0%88%EB%B2%84%EB%A1%9C-%ED%9A%8C%EC%A0%84-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B5%AC%EB%B6%84-%28km-h%2C-0%3D%EB%81%94%29) — `BlinkerLatchedTurn`
 - [원터치 차선변경 요청 5회 대기](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9B%90%ED%84%B0%EC%B9%98-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%9A%94%EC%B2%AD-5%ED%9A%8C-%EB%8C%80%EA%B8%B0) — `LaneChangeLeverWait`
 - [차선변경 지연시간x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A7%80%EC%97%B0%EC%8B%9C%EA%B0%84x0.1s%280%29) — `LaneChangeDelay`
@@ -241,6 +243,8 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 #### CANFD·HDA
 
+- [정차 SPAS 깜박이 시험](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%B0%A8-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%8B%9C%ED%97%98) — `CanfdBlinkerTest`
+- [CAN-FD SPAS 깜박이 사용(시험)](https://github.com/ajouatom/openpilot/wiki/KO-CAN-FD-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%82%AC%EC%9A%A9%28%EC%8B%9C%ED%97%98%29) — `CanfdBlinkerControl`
 - [HDP 사용(CCNC)](https://github.com/ajouatom/openpilot/wiki/KO-HDP-%EC%82%AC%EC%9A%A9%28CCNC%29) — `HDPuse`
 - [CANFD HDA2지원(0)](https://github.com/ajouatom/openpilot/wiki/KO-CANFD-HDA2%EC%A7%80%EC%9B%90%280%29) — `CanfdHDA2`
 - [계기판 CAN 직접 송신](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%84%EA%B8%B0%ED%8C%90-CAN-%EC%A7%81%EC%A0%91-%EC%86%A1%EC%8B%A0) — `HyundaiCanfdClusterDirectTx`
@@ -368,6 +372,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [Auto Engage on onroad](https://github.com/ajouatom/openpilot/wiki/EN-Auto-Engage-on-onroad) — `AutoEngage`
 - [Always Lateral](https://github.com/ajouatom/openpilot/wiki/EN-Always-Lateral) — `AlwaysLateral`
+- [Tesla Automatic Turn Signals](https://github.com/ajouatom/openpilot/wiki/EN-Tesla-Automatic-Turn-Signals) — `TeslaAutoTurnSignals`
 - [DisableMinSteerSpeed](https://github.com/ajouatom/openpilot/wiki/EN-DisableMinSteerSpeed) — `DisableMinSteerSpeed`
 
 ##### Auto Cruise
@@ -440,6 +445,7 @@ Per-setting pages generated from the current settings catalog.
 - [ATC: Speed Ctrl left Time(3)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Speed-Ctrl-left-Time%283%29) — `AutoTurnControlTurnEnd`
 - [ATC Helper Map display(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Helper-Map-display%280%29) — `AutoTurnMapChange`
 - [LaneChange use steering torque](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-use-steering-torque) — `LaneChangeNeedTorque`
+- [Automatic turn signals](https://github.com/ajouatom/openpilot/wiki/EN-Automatic-turn-signals) — `AutoBlinkerControl`
 - [Turn-signal lever selects turn / lane change (km/h, 0=off)](https://github.com/ajouatom/openpilot/wiki/EN-Turn-signal-lever-selects-turn-lane-change-%28km-h%2C-0%3Doff%29) — `BlinkerLatchedTurn`
 - [One-touch lane change request waits 5 flashes](https://github.com/ajouatom/openpilot/wiki/EN-One-touch-lane-change-request-waits-5-flashes) — `LaneChangeLeverWait`
 - [LaneChange delayx0.1s(0)](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-delayx0.1s%280%29) — `LaneChangeDelay`
@@ -594,6 +600,8 @@ Per-setting pages generated from the current settings catalog.
 
 #### CANFD·HDA
 
+- [Parked SPAS indicator test](https://github.com/ajouatom/openpilot/wiki/EN-Parked-SPAS-indicator-test) — `CanfdBlinkerTest`
+- [CAN-FD SPAS indicators (trial)](https://github.com/ajouatom/openpilot/wiki/EN-CAN-FD-SPAS-indicators-%28trial%29) — `CanfdBlinkerControl`
 - [Use HDP(CCNC)](https://github.com/ajouatom/openpilot/wiki/EN-Use-HDP%28CCNC%29) — `HDPuse`
 - [CANFD HDA2(0)](https://github.com/ajouatom/openpilot/wiki/EN-CANFD-HDA2%280%29) — `CanfdHDA2`
 - [Cluster CAN Direct Send](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-CAN-Direct-Send) — `HyundaiCanfdClusterDirectTx`
@@ -721,6 +729,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [上路自动激活](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%B8%8A%E8%B7%AF%E8%87%AA%E5%8A%A8%E6%BF%80%E6%B4%BB) — `AutoEngage`
 - [全时横向控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%A8%E6%97%B6%E6%A8%AA%E5%90%91%E6%8E%A7%E5%88%B6) — `AlwaysLateral`
+- [特斯拉自动转向灯](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%89%B9%E6%96%AF%E6%8B%89%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E7%81%AF) — `TeslaAutoTurnSignals`
 - [解除最小转向速度限制](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%A7%A3%E9%99%A4%E6%9C%80%E5%B0%8F%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E9%99%90%E5%88%B6) — `DisableMinSteerSpeed`
 
 ##### 自动巡航
@@ -793,6 +802,7 @@ Per-setting pages generated from the current settings catalog.
 - [ATC: 速度控制剩余时间(3)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E5%89%A9%E4%BD%99%E6%97%B6%E9%97%B4%283%29) — `AutoTurnControlTurnEnd`
 - [ATC 辅助地图显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BE%85%E5%8A%A9%E5%9C%B0%E5%9B%BE%E6%98%BE%E7%A4%BA%280%29) — `AutoTurnMapChange`
 - [变道使用转向力矩](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E4%BD%BF%E7%94%A8%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9) — `LaneChangeNeedTorque`
+- [自动转向灯](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E7%81%AF) — `AutoBlinkerControl`
 - [转向灯拨杆区分转弯/变道 (km/h, 0=关)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E7%81%AF%E6%8B%A8%E6%9D%86%E5%8C%BA%E5%88%86%E8%BD%AC%E5%BC%AF-%E5%8F%98%E9%81%93-%28km-h%2C-0%3D%E5%85%B3%29) — `BlinkerLatchedTurn`
 - [单触变道请求等待 5 次闪烁](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8D%95%E8%A7%A6%E5%8F%98%E9%81%93%E8%AF%B7%E6%B1%82%E7%AD%89%E5%BE%85-5-%E6%AC%A1%E9%97%AA%E7%83%81) — `LaneChangeLeverWait`
 - [变道延迟 x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%BB%B6%E8%BF%9F-x0.1s%280%29) — `LaneChangeDelay`
@@ -947,6 +957,8 @@ Per-setting pages generated from the current settings catalog.
 
 #### CANFD·HDA
 
+- [Parked SPAS indicator test](https://github.com/ajouatom/openpilot/wiki/ZH-Parked-SPAS-indicator-test) — `CanfdBlinkerTest`
+- [CAN-FD SPAS indicators (trial)](https://github.com/ajouatom/openpilot/wiki/ZH-CAN-FD-SPAS-indicators-%28trial%29) — `CanfdBlinkerControl`
 - [使用 HDP (CCNC)](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-HDP-%28CCNC%29) — `HDPuse`
 - [CANFD HDA2 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-CANFD-HDA2-%280%29) — `CanfdHDA2`
 - [仪表 CAN 直接发送](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BB%AA%E8%A1%A8-CAN-%E7%9B%B4%E6%8E%A5%E5%8F%91%E9%80%81) — `HyundaiCanfdClusterDirectTx`

@@ -13,14 +13,14 @@
 
 `ClusterHudScreenMode`
 
--1: 3D全屏 0: 默认(导航/驾驶报告) 1: 调试 2: 调试(系统) 3: 调试(图表1) 4: 调试(图表2) 5: 驾驶报告
+-1: 3D全屏 0: 默认(导航/驾驶报告) 1: 调试 2: 调试(系统) 3: 调试(图表1) 4: 调试(图表2) 5: 驾驶报告 6: 外部导航全屏 7: 驾驶画面 + 右侧Nav地图
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="bc0f6143077f46c96b57c50550846a14efa0027b82c8840a82e7b8ccab333fcf" semantic="627a973ecafa1b31a96e570c3d02499497c8b6d45ab1e2366aa65ab21435fe93" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="543e704d5329f1733ce83060658197b49072dffb076bbdf5feaa01300be023fd" semantic="b3baef1970d10895e96749914d2b71390408e36e8fb7eefa28f65aa77561855f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`
-- **范围:** `-1` ~ `5`
+- **范围:** `-1` ~ `7`
 - **步长:** `1`
 - **菜单:** 显示 \> 外部HUD \> 画面·摄像头
 <!-- CARROT:SECTION:END OVERVIEW -->

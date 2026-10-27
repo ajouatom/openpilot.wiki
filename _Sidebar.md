@@ -13,6 +13,7 @@
           - 시작 동작
             - [[오토인게이지|KO-오토인게이지]]
             - [[상시 조향|KO-상시-조향]]
+            - [[Tesla 자동 방향지시등|KO-Tesla-자동-방향지시등]]
             - [[저속조향제한해제|KO-저속조향제한해제]]
           - 오토크루즈
             - [[크루즈ON거리(0cm)|KO-크루즈ON거리(0cm)]]
@@ -65,6 +66,7 @@
             - [[ATC: 시간거리(3)|KO-ATC-시간거리(3)]]
             - [[ATC Helper 맵전환(0)|KO-ATC-Helper-맵전환(0)]]
             - [[차선변경 조향토크 사용|KO-차선변경-조향토크-사용]]
+            - [[깜박이 자동제어|KO-깜박이-자동제어]]
             - [[깜빡이 레버로 회전/차선변경 구분 (km/h, 0=끔)|KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔)]]
             - [[원터치 차선변경 요청 5회 대기|KO-원터치-차선변경-요청-5회-대기]]
             - [[차선변경 지연시간x0.1s(0)|KO-차선변경-지연시간x0.1s(0)]]
@@ -182,6 +184,8 @@
           - [[HYUNDAI: CAMERA SCC|KO-HYUNDAI-CAMERA-SCC]]
           - [[HYUNDAI: LDWS ONLY CAR(0)|KO-HYUNDAI-LDWS-ONLY-CAR(0)]]
         - CANFD·HDA
+          - [[정차 SPAS 깜박이 시험|KO-정차-SPAS-깜박이-시험]]
+          - [[CAN-FD SPAS 깜박이 사용(시험)|KO-CAN-FD-SPAS-깜박이-사용(시험)]]
           - [[HDP 사용(CCNC)|KO-HDP-사용(CCNC)]]
           - [[CANFD HDA2지원(0)|KO-CANFD-HDA2지원(0)]]
           - [[계기판 CAN 직접 송신|KO-계기판-CAN-직접-송신]]
