@@ -27,31 +27,29 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="395ce47dc3b88a396faac9483902c4c841892bacea402c00176e328b040db78d" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-The selected value changes behavior as follows.
-
-- `1` — laneChange
-- `2` — laneChange+speed
-- `3` — speed
+- `0`: Off.
+- `1`: Existing ATC lane changes.
+- `2`: Existing ATC lane changes and speed control.
+- `3`: ATC speed control only.
+- `4`: At an eligible lane-change speed and within 250 m of a TBT right turn, trigger only the physical right indicator before turning starts. The existing lane-change controller receives actual lamp feedback. This does not enable mode 2 speed control.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Test where lane markings are clear and nearby traffic is absent, checking the wait, lane validation, and completion timing after signaling.
+Mode 4 requires the supported Ioniq 5 PE/Jetson USB2CAN profile, automatic indicators mode 2, and lane changes without torque confirmation. It checks the right lane, BSD and fresh rear distance; gaps below 20 m, saturated and invalid observations block the trigger. Completion and lamps off require a new check before another trigger; driver steering cancels.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-<!-- CARROT:NOTICE level="NOTE" -->
-> [!NOTE]
-> ATC can request lane changes or speed control only when ATC route information is available.
-<!-- CARROT:NOTICE:END -->
+The distance is a fixed 250 m, not speed plus distance. No detection does not prove free rear space, and road safety has not been validated. Existing manual and remote lane-change conditions are unchanged.
 <!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END AutoTurnControl -->
 
 <!-- CARROT:SETTING:END AutoTurnControl -->

@@ -27,32 +27,29 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="395ce47dc3b88a396faac9483902c4c841892bacea402c00176e328b040db78d" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-선택값에 따라 다음과 같이 동작합니다.
-
-- `0` — 사용안함
-- `1` — 차선변경
-- `2` — 차선변경+속도
-- `3` — 속도
+- `0`: 사용하지 않습니다.
+- `1`: 기존 ATC 차선변경 기능입니다.
+- `2`: 기존 ATC 차선변경과 속도 제어를 사용합니다.
+- `3`: ATC 속도 제어만 사용합니다.
+- `4`: 차선변경 가능 속도이면서 TBT 우회전까지 250m 이내일 때 턴 시작 전까지 우측 깜박이만 켭니다. 기존 차선변경 코드가 실제 램프 입력을 처리합니다. 2번의 속도 제어를 함께 켜지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-차선이 명확하고 주변 차량이 없는 구간에서 방향지시등 작동 후 대기·차선 확인·완료 시점을 확인합니다.
+4번은 지원하는 Ioniq 5 PE·Jetson USB2CAN 구성, 깜박이 자동제어 2번, 토크 확인 없이 차선변경 설정이 필요합니다. 우측 차선·BSD·신선한 후방 거리 조건을 확인하고, 20m 미만·포화값·무효 입력은 막습니다. 차선변경 완료와 램프 꺼짐 후 재확인하며 운전자 핸들 조작은 취소합니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
 
-<!-- CARROT:NOTICE level="NOTE" -->
-> [!NOTE]
-> ATC 경로 정보가 제공될 때만 차선 변경 또는 속도 제어 요청을 만들 수 있습니다.
-<!-- CARROT:NOTICE:END -->
+거리 기준은 고정 250m이며 속도를 더하지 않습니다. 미검출은 후방 공간이 비었다는 보장이 아니며 실제 도로에서의 안전성이 검증된 기능은 아닙니다. 기존 수동·리모컨 차선변경 조건은 바꾸지 않습니다.
 <!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END AutoTurnControl -->
 
 <!-- CARROT:SETTING:END AutoTurnControl -->

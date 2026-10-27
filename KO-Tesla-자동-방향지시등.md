@@ -27,6 +27,18 @@
 
 <!-- CARROT:MANUAL:BEGIN TeslaAutoTurnSignals -->
 <!-- CARROT:REVIEW reviewed-for="" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+기존 동작 동안 램프를 요청하며 회전은 조향 판단과 별개로 회전 시작과 안정된 직진 복귀를 확인합니다. 반복마다 새 유휴 템플릿과 TX 에코가 필요하며 템플릿·피드백 상실 시 자동 세션을 종료합니다. 출처 불명·자동 램프는 운전자 확인이 아닙니다. 스토크·비상등·예상 밖 반대 램프 감지 시 자동 출력을 멈추고 신선한 스토크 중립과 안정된 실제 OFF 이후 취소합니다. 취소 미확인 시 해당 주행의 추가 자동 출력을 중지합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+기본 꺼짐이며 변경 후 재부팅합니다. 지원 Model 3/Y, 속도 휠과 공유하는 CAN1 확장선 감지(`0x3DF`), 신선한 실제 스토크 입력과 일치하는 Panda 펌웨어가 필요합니다. 수신된 CAN1 스토크를 우선하고 시간 초과·충돌 시 출력을 차단합니다. 램프 템플릿과 UI·실제 램프 피드백은 별도로 필요하며 App 요청도 기존 동작 완료까지 유지합니다. `blocked:*`, `waiting:*`는 화면 경고가 아닌 기록용 진단입니다. 조향·출발 권한은 늘리지 않습니다. 일반 도로 사용 전 해당 차량의 폐쇄 시험장에서 좌우 동작·고장·운전자 개입을 확인하세요. CAN 단절이나 장치 전원 상실 시 소등은 보장할 수 없습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+실행: `openpilot/selfdrive/car/tesla_turn_signals.py`. 의도: `openpilot/selfdrive/controls/lib/desire_helper.py`. 안전: `opendbc_repo/opendbc/safety/safety/safety_tesla_turn_signals.h`. 진단과 제한은 Tesla 사용자 가이드를 참고하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END TeslaAutoTurnSignals -->
 
 <!-- CARROT:SETTING:END TeslaAutoTurnSignals -->

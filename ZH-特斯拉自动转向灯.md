@@ -27,6 +27,18 @@
 
 <!-- CARROT:MANUAL:BEGIN TeslaAutoTurnSignals -->
 <!-- CARROT:REVIEW reviewed-for="" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+沿用现有动作请求灯光；转弯另需实际开始和稳定回正证据，不跟随转向欲望提前结束。每次重复须有新 idle 模板和 TX 回报；模板或灯反馈丢失时结束自动会话。未知来源或自动灯不作为驾驶员确认。拨杆、双闪或意外对侧灯优先，立即停止自动输出；清理取消延后至新鲜拨杆中立且双侧稳定真关闭，未确认取消则本次运行不再自动输出。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+默认关闭，修改后需重启。要求受支持的 Model 3/Y、与自动巡航滚轮共用的 CAN1 拓展线检测（`0x3DF`）、有效且新鲜的真实拨杆输入及匹配的 Panda 固件。收到 CAN1 拨杆后优先使用该来源；输入陈旧或冲突时禁止自动输出。仍需独立的灯控模板及 UI/物理灯反馈；App 请求保持至既有动作完成。`blocked:*`、`waiting:*` 用于记录具体阻断原因，不是新增屏幕告警。不增加转向或起步权限。公共道路使用前必须在目标车辆的封闭场地验证左右灯、故障和人工接管；CAN 断线或设备断电时无法保证物理熄灯。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+执行：`openpilot/selfdrive/car/tesla_turn_signals.py`。意图：`openpilot/selfdrive/controls/lib/desire_helper.py`。安全层：`opendbc_repo/opendbc/safety/safety/safety_tesla_turn_signals.h`。诊断与限制见 Tesla 用户指南。
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END TeslaAutoTurnSignals -->
 
 <!-- CARROT:SETTING:END TeslaAutoTurnSignals -->
