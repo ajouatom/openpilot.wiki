@@ -13,14 +13,14 @@
 
 `AutoTurnControl`
 
-0: off, 1: lane change, 2: lane change + speed, 3: speed, 4: TBT right indicator trigger at an eligible lane-change speed AND within 250 metres, until the turn starts. Requires AutoBlinkerControl=2 and no torque confirmation. Checks BSD, rear corner gap \>=20m and a right lane; existing lane-change logic handles lamp feedback.
+0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Enable the separate 250m right lane-change add-on in details; it operates only with mode 1 or 2.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="214b3039af8ee79014b5ab5a582a6e83bf8a30ffda3a502f908c6e9658d131c1" semantic="171bd3d28ba9fc32f0b4656f2e324a2b7c90b67e8509e4b3ad2e537f80eb687c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="17f068dbd2124bf05d124a269654645dbad0496bba59917db00852103e370ee0" semantic="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **Type:** Select
+- **Type:** Segmented choice
 - **Default:** `0`
-- **Range:** `0` ~ `4`
+- **Range:** `0` ~ `3`
 - **Step:** `1`
 - **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
 <!-- CARROT:SECTION:END OVERVIEW -->

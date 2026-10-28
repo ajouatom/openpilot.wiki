@@ -1,0 +1,32 @@
+<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="AutoTurnControlRightLaneChange" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# Automatic right lane change within 250m of a turn
+
+**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+
+---
+
+<!-- CARROT:SETTING:BEGIN AutoTurnControlRightLaneChange -->
+<a id="AutoTurnControlRightLaneChange"></a>
+
+## Automatic right lane change within 250m of a turn
+
+`AutoTurnControlRightLaneChange`
+
+Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 250m of a TBT right turn, requests the right indicator until the turn starts. Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Checks fresh BSD/corner inputs, a right lane and a valid rear gap of at least 20m for a detected vehicle. Driver steering/manual intervention cancels it.
+
+<!-- CARROT:AUTO:BEGIN AutoTurnControlRightLaneChange -->
+<!-- CARROT:AUTO:SOURCE facts="9172224948d019e3d2f7e6e7618e624ee67fc48382bb3bfcb9203bf1911ed3e6" semantic="c508db622b6bf5c1c188859e60e5b6070c3d6f67a66e7b7390ebbf3c59c36d05" review="needs_review" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **Type:** Toggle
+- **Default:** `0`
+- **Range:** `0` ~ `1`
+- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
+
+<!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
+<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
+
+<!-- CARROT:SETTING:END AutoTurnControlRightLaneChange -->

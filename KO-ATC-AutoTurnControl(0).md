@@ -13,14 +13,14 @@
 
 `AutoTurnControl`
 
-0:사용안함 1:차선변경 2:차선변경+속도 3:속도 4:TBT 우회전 깜박이 트리거. 차선변경 가능 속도이면서 우회전까지 250m 이내인 경우, 실제 턴 시작 전까지 확인합니다. AutoBlinkerControl=2, 토크 확인 없음 필요. BSD·코너 후방 20m 및 우측 차선 확인 후 점등하며 기존 차선변경 코드를 사용합니다.
+0:사용안함 1:차선변경·턴 2:차선변경·턴+속도 3:속도 우회전 전 250m 자동 차선변경은 세부 설정에서 별도로 켭니다. 추가 기능은 1·2번에서만 작동합니다.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="02ed088a7ddd999aab3017c94764fb96a45a47b2e86cde012376b0360858d67d" semantic="171bd3d28ba9fc32f0b4656f2e324a2b7c90b67e8509e4b3ad2e537f80eb687c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8191c4a0ab2af886725bf4a1aed5d386b6a50793127ce64b45a1a04546e79ebb" semantic="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **종류:** 선택
+- **종류:** 구간 선택
 - **기본값:** `0`
-- **범위:** `0` ~ `4`
+- **범위:** `0` ~ `3`
 - **변경 단위:** `1`
 - **메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
 <!-- CARROT:SECTION:END OVERVIEW -->
