@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "1ef27534f8bf2ee2c488c854b62b2167e1c7bdd0",
-  "contentHash": "4a5f4749ad720c78f18068741525a3317732d6dc6d3df628e6344ff52254e40a",
-  "generatedAt": "2026-10-28T23:15:56Z",
+  "catalogCommit": "f5e4f8b8a1589e908811c751ea0a2ab2218bd4a3",
+  "contentHash": "b9b9e5f5655b1f4d469a27d74f59f020b8a74a09fa3da545fddf6709a8ef8f60",
+  "generatedAt": "2026-10-28T23:46:08Z",
   "locales": [
     "ko",
     "en",
@@ -153,8 +153,8 @@
       "hash": "c2e361d9205639156bb1fa40bc6f43fa1920831761e47f2f6ce53f8a85f9cad7"
     },
     "EN-Center-of-gravity-ratio.md": {
-      "bytes": 1573,
-      "hash": "33fabad4bf2956fc1d16238f21fa3d7bd44e6a38a2b4849004e4c842fa00b436"
+      "bytes": 1559,
+      "hash": "ea716f9993a69369449316faad81e30e44581ea9abe838b803354a21cf605ebb"
     },
     "EN-Cluster-CAN-Direct-Send.md": {
       "bytes": 1434,
@@ -235,10 +235,6 @@
     "EN-CurveSpeedFactor(100-).md": {
       "bytes": 2613,
       "hash": "327b60b8bee16ef8c1e7e14513848f2203b19f7e5f6a8d14979993cb11058f6e"
-    },
-    "EN-Custom-center-of-gravity-ratio.md": {
-      "bytes": 1363,
-      "hash": "57874a70de1d2b8b3c4133cc09c2997b05aa9bb3ce2455ac204afba34679dab3"
     },
     "EN-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2400,
@@ -1244,13 +1240,9 @@
       "bytes": 2556,
       "hash": "d6d3e32250804d8ce7348b58e352909f5a1c29e9b8683e307a05e19bcc01ae83"
     },
-    "KO-무게중심-비율-직접-설정.md": {
-      "bytes": 1418,
-      "hash": "f591004564482450c408054c264c1785e95d21a8ac4ed2a7e3a7c8e7bb1c21b8"
-    },
     "KO-무게중심-비율.md": {
-      "bytes": 1663,
-      "hash": "9f8f24233cdb47bede265c4fdcbca5a4ff8870a3a8ebf0de9b6c5808dce4520e"
+      "bytes": 1686,
+      "hash": "71aa57058375adcaeac7034c3d415c403b86081a4b1b46237c3a54271f8de4fa"
     },
     "KO-방지턱-감속-조기-종료-거리(200cm).md": {
       "bytes": 2946,
@@ -1641,8 +1633,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 100434,
-      "hash": "90ccaef213507fdcb5e3f4ab6f97a40fae7e58e1f5145b49bd6a0a9c2c456947"
+      "bytes": 99885,
+      "hash": "ee12d2e291404dad02c49c5b80d2c55ae5785206754339dd393fc06459daa2c5"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1984,
@@ -2284,10 +2276,6 @@
       "bytes": 1228,
       "hash": "428abcc975595971b5d079b68da8766cf8713b05acc47e4ce344f7b4a65414b0"
     },
-    "ZH-自定义重心位置比例.md": {
-      "bytes": 1369,
-      "hash": "17ba8e755ef4b5ef8f40e193d50e81033f784b1d3386e6f2701d13b630de258c"
-    },
     "ZH-行车中屏幕亮度(100-).md": {
       "bytes": 1293,
       "hash": "043de2b6f37b23a07e3972df47e6f8b94def156c2f78dcd42874c3456ad2632b"
@@ -2421,8 +2409,8 @@
       "hash": "d501a1a6c970ac2470c6645fd89a7b4be5d388468448cae6694a2e00a0f056f0"
     },
     "ZH-重心位置比例.md": {
-      "bytes": 1520,
-      "hash": "2802154ec2b44e04c9040e820a52dffa662a6d5184f2b3055c9274de3ca70f1f"
+      "bytes": 1566,
+      "hash": "1c9fa14fb1e36750057e35cf838cc666d053f81c8d4fba6833d62e991fceed76"
     },
     "ZH-集群导航地图-FPS(1).md": {
       "bytes": 1389,
@@ -2463,7 +2451,7 @@
   },
   "review": {
     "current": 35,
-    "needs_review": 169
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -3472,50 +3460,25 @@
       "locales": {
         "en": {
           "anchor": "CenterToFrontRatio",
-          "factsHash": "4ac93272f8ce298f2840c71473c78af2d10122d9a1562ceeb5a512f64ccc709b",
+          "factsHash": "0c8945826d8c4764c3d876bbb2cce1a21f8517cc8cbe65a66cd742c661b3afd4",
           "page": "EN-Center-of-gravity-ratio.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CenterToFrontRatio",
-          "factsHash": "1217dee63687c888c7036e30e716e26636b0baa858b4f708d4be5b2469edd9a4",
+          "factsHash": "706bd8909b807d26e7cd0b9894329b9bd9cc75dffcef679e78ce5616692745ba",
           "page": "KO-무게중심-비율.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CenterToFrontRatio",
-          "factsHash": "35c3671fe86e828e65e288e028975f63d3e6dca29245d7581149f3b7c955d08f",
+          "factsHash": "0c3cc16f8866eeaf794520db690539f2944c51f45cc3d9d0d5f3d8329b770e09",
           "page": "ZH-重心位置比例.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "7824f84e064584ab26854f86c690f3abf38f091e63f17d3ece942333a1daeb88"
-    },
-    "CenterToFrontRatioEnabled": {
-      "group": "STEER_FEEL",
-      "locales": {
-        "en": {
-          "anchor": "CenterToFrontRatioEnabled",
-          "factsHash": "8a4a2b9278d87547769cc9320dcc4f0ac70870adf2c32d7e9cc27d01ee4fb360",
-          "page": "EN-Custom-center-of-gravity-ratio.md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "CenterToFrontRatioEnabled",
-          "factsHash": "c47b5628536163813040a8e28393bf84ca7d2c8ab8f67b6ce56a437aa1be9e1d",
-          "page": "KO-무게중심-비율-직접-설정.md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "CenterToFrontRatioEnabled",
-          "factsHash": "ba9c5a742fc1dc1e19bf67ff649b97108838dbd4f746a11d4be348d3936395b8",
-          "page": "ZH-自定义重心位置比例.md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "fdb52be59af3f5c547342b0eadf5ad450c66d3c0ed44cf983a23c0ecaacbce23"
+      "semanticHash": "ffcefcd7552894afdf0dbf200567b02117bac3fdd8a60a8f29a28907d3976f52"
     },
     "ClusterHud": {
       "group": "HUD_BASIC",

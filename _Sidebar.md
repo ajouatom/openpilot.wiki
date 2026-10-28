@@ -56,7 +56,6 @@
             - [[카메라YAW보정\*0.01deg(0)|KO-카메라YAW보정-0.01deg(0)]]
           - 조향감
             - [[SteerActuatorDelay(30)|KO-SteerActuatorDelay(30)]]
-            - [[무게중심 비율 직접 설정|KO-무게중심-비율-직접-설정]]
             - [[무게중심 비율|KO-무게중심-비율]]
             - [[LatSmoothSec(13)x0.01|KO-LatSmoothSec(13)x0.01]]
             - [[자동조향일시중지각도(300)|KO-자동조향일시중지각도(300)]]
