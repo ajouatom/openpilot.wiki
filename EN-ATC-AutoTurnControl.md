@@ -16,7 +16,7 @@
 0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Enable the separate 250m right lane-change add-on in details; it operates only with mode 1 or 2.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="17f068dbd2124bf05d124a269654645dbad0496bba59917db00852103e370ee0" semantic="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="17f068dbd2124bf05d124a269654645dbad0496bba59917db00852103e370ee0" semantic="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
@@ -27,27 +27,23 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-- `0`: Off.
-- `1`: Existing ATC lane changes.
-- `2`: Existing ATC lane changes and speed control.
-- `3`: ATC speed control only.
-- `4`: At an eligible lane-change speed and within 250 m of a TBT right turn, trigger only the physical right indicator before turning starts. The existing lane-change controller receives actual lamp feedback. This does not enable mode 2 speed control.
+0: Off. 1: ATC lane changes/turns. 2: ATC lane changes/turns and speed control. 3: Speed control only.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Mode 4 requires the supported Ioniq 5 PE/Jetson USB2CAN profile, automatic indicators mode 2, and lane changes without torque confirmation. It checks the right lane, BSD and fresh rear distance; gaps below 20 m, saturated and invalid observations block the trigger. Completion and lamps off require a new check before another trigger; driver steering cancels.
+Enable the separate 250m right lane-change option in ATC details. It adds to modes 1 and 2 while preserving existing ATC turns/lane changes.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-The distance is a fixed 250 m, not speed plus distance. No detection does not prove free rear space, and road safety has not been validated. Existing manual and remote lane-change conditions are unchanged.
+On restart, retired mode 4 migrates to mode 1 with the add-on enabled. An already specified add-on value is preserved; speed control is not newly enabled.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END AutoTurnControl -->
