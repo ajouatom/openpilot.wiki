@@ -1,7 +1,7 @@
 {
   "catalogCommit": "bd1ea4eb006b9e6ca8059a0a64fa01c37ae7dee7",
-  "contentHash": "2c9e7830601da36ba96f5ac5bc2adcee55e808d7727530fcbf95c63b6f07723c",
-  "generatedAt": "2026-10-29T22:49:55Z",
+  "contentHash": "a671f237b9f2eda090beefe005cbd15435f362b99a1cb7f127ac79daee4f0038",
+  "generatedAt": "2026-10-29T22:51:20Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 2036,
-      "hash": "ef6314db698dd47d3b403843de0f60730428d455c6bd9798c4e0bbd70eef199a"
+      "bytes": 2258,
+      "hash": "6f885da9af707a5980b8d59f32bc86fcbd3de010d77f31034096613bd33cc83a"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2027,
@@ -101,8 +101,8 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-Automatic-right-lane-change-within-250m-of-a-turn.md": {
-      "bytes": 2733,
-      "hash": "5eec2980cf20c5decd4f9cc60c3f97bd5c615f19cfc0b99474ba9afe819d2dd5"
+      "bytes": 2903,
+      "hash": "7acd0200b2a4bb6680f1bdeaeee05335377409c30b23500ae1ef1682e916eaa6"
     },
     "EN-Automatic-turn-signals.md": {
       "bytes": 4172,
@@ -481,8 +481,8 @@
       "hash": "b5523344a4795db00ab320c59287f5cb0dd5b1a1f047526b49e79ed41b848e52"
     },
     "EN-Manual-lane-change-indicator-(trial).md": {
-      "bytes": 1620,
-      "hash": "a33688e718f7ce724e6b641ac8d7b46f42811fccfb50fe4568da3ba361501291"
+      "bytes": 2709,
+      "hash": "e77c026feb9a78e810d83061d1bb554b8a5af3a30a6dc57f0705dfa9dbd65631"
     },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
@@ -829,8 +829,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 2159,
-      "hash": "4079e24e6fb0d9561a5c27fd3d091f98839d4611de42726bad3adab877695109"
+      "bytes": 2414,
+      "hash": "754b2155c0a1e807e30314b2b2bb5118209578b8b358ee37d58adfe6d70fe4a7"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2121,
@@ -1285,8 +1285,8 @@
       "hash": "7f259e1e459f09aa56e26177ea39ecb80dbc72faef95bd155ee65526f1144591"
     },
     "KO-수동-차선변경-깜박이(시험).md": {
-      "bytes": 1745,
-      "hash": "9e889dfdd28f9c0c3d869789dcf913cf4092efaea2d3e2b9abfa32d92d72a853"
+      "bytes": 2974,
+      "hash": "2aaee99f6977f2cc63410d4841a1608918c7ed5ea10e2417a6eb281d45d5960e"
     },
     "KO-시간정보표시.md": {
       "bytes": 1668,
@@ -1377,8 +1377,8 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-250m-자동-차선변경.md": {
-      "bytes": 2898,
-      "hash": "e9f0525a1ae6a661dc08e7009aab895f9c004088b5ac26e3ad8fade421383075"
+      "bytes": 3114,
+      "hash": "b9ce15375365238247112f34f39679abf1c4ac18fd359ca576795a0cac087d5f"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -2081,8 +2081,8 @@
       "hash": "acc05e52e8ecc658ac0d002a6bfa86b5db4ec2f3aace9cad06fe55ef40d3e288"
     },
     "ZH-手动变道转向灯(试验).md": {
-      "bytes": 1545,
-      "hash": "942675aa876bddd4ba7fe4479e61cc79bbcb57d0a6fef64bb8c71b8e651da115"
+      "bytes": 2503,
+      "hash": "67d71b91571d7c4ede5802047564b77cced32fe189e79b44f1c346529e2ed2a1"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
@@ -2462,8 +2462,8 @@
     }
   },
   "review": {
-    "current": 35,
-    "needs_review": 169
+    "current": 36,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -5724,22 +5724,22 @@
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "96d8378c87552a5d6bf226ea123f0358f920d442ead8a0be0a4a6519b198c915",
           "page": "EN-Manual-lane-change-indicator-(trial).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "48fc3fb361de8c9d9f446ef53e4504b582bd210985a4bd1411cc76b5fe24cadd",
           "page": "KO-수동-차선변경-깜박이(시험).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "7d7d958ba553b7977b5d9c15440527598541dbac1e4f615e00ef5cad40253a63",
           "page": "ZH-手动变道转向灯(试验).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a"
     },
     "MapTurnSpeedFactor": {
