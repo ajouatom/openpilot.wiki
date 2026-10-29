@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a" reviewed-at="2026-10-30T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启后，在驾驶员持续同向转向且两侧车道边界可靠移动时，请求一次现有转向灯输出。仅适用于 Ioniq 5 PE 的 Jetson USB2CAN 与 AutoBlinkerControl 1 或 2，不使用 SPAS，ATC 动作期间不发起请求。关闭后不产生新请求。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+驾驶员自行完成转向。此转向灯不会请求自动变道转向；同侧灯反馈和合成拨杆输入至少隔离 12 秒，并等待确认熄灭。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+关闭后，已经请求的原车一次触发闪烁可能继续。实车灯光和真实变道识别尚未验证；本功能不判断后方交通或安全间距。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:SETTING:END ManualLaneChangeIndicator -->

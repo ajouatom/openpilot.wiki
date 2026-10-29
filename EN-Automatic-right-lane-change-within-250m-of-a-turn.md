@@ -31,6 +31,8 @@ Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 
 ### Behavior
 
 Off retains existing ATC alone. On adds a right-indicator request to ATC modes 1 and 2 at an eligible lane-change speed and within 250m of a TBT right turn, until turning starts.
+
+Matching ATC right-lane preparation does not block this indicator trigger. All lane/rear/BSD and driver conditions still apply; an already started change is not joined.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
