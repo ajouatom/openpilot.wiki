@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "bd1ea4eb006b9e6ca8059a0a64fa01c37ae7dee7",
-  "contentHash": "a671f237b9f2eda090beefe005cbd15435f362b99a1cb7f127ac79daee4f0038",
-  "generatedAt": "2026-10-29T22:51:20Z",
+  "catalogCommit": "3be19f6332b89a632b6545cd360312152b6e41e6",
+  "contentHash": "505de15f957c4940b66d98f4b0e4db97847e6ae26984dfe936b1966442dac567",
+  "generatedAt": "2026-10-29T23:08:10Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 2258,
-      "hash": "6f885da9af707a5980b8d59f32bc86fcbd3de010d77f31034096613bd33cc83a"
+      "bytes": 2230,
+      "hash": "9149ba5218cc4ab0d6bc9d10e77575d8193bf4da2db5bd8b8c93a197da5f3b35"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2027,
@@ -480,10 +480,6 @@
       "bytes": 2331,
       "hash": "b5523344a4795db00ab320c59287f5cb0dd5b1a1f047526b49e79ed41b848e52"
     },
-    "EN-Manual-lane-change-indicator-(trial).md": {
-      "bytes": 2709,
-      "hash": "e77c026feb9a78e810d83061d1bb554b8a5af3a30a6dc57f0705dfa9dbd65631"
-    },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
       "hash": "ff0cd0585e944d9efb358cdb80654598d253244888d56f0613a0cb3f6c2ef5a1"
@@ -829,8 +825,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 2414,
-      "hash": "754b2155c0a1e807e30314b2b2bb5118209578b8b358ee37d58adfe6d70fe4a7"
+      "bytes": 2360,
+      "hash": "1ecfdc5b87ff0cdf94c192ffdc7f7e3bf08c694358af7f42de4edce425b28c96"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2121,
@@ -1284,10 +1280,6 @@
       "bytes": 2356,
       "hash": "7f259e1e459f09aa56e26177ea39ecb80dbc72faef95bd155ee65526f1144591"
     },
-    "KO-수동-차선변경-깜박이(시험).md": {
-      "bytes": 2974,
-      "hash": "2aaee99f6977f2cc63410d4841a1608918c7ed5ea10e2417a6eb281d45d5960e"
-    },
     "KO-시간정보표시.md": {
       "bytes": 1668,
       "hash": "c272aa56dc0f1de37b33d14b9c9f0f62bf32dc52f1f056b2637d7a9b1f4f0778"
@@ -1641,8 +1633,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 100480,
-      "hash": "85f6d5a4593f2f6f20e9db8c859a23456fc0f3fdb98dabf376b0534406129f4f"
+      "bytes": 99885,
+      "hash": "ee12d2e291404dad02c49c5b80d2c55ae5785206754339dd393fc06459daa2c5"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 1984,
@@ -2080,10 +2072,6 @@
       "bytes": 2462,
       "hash": "acc05e52e8ecc658ac0d002a6bfa86b5db4ec2f3aace9cad06fe55ef40d3e288"
     },
-    "ZH-手动变道转向灯(试验).md": {
-      "bytes": 2503,
-      "hash": "67d71b91571d7c4ede5802047564b77cced32fe189e79b44f1c346529e2ed2a1"
-    },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
       "hash": "95467e7bdced8e04f98ab04c681b1d1d41783b740b3eef3e2f446745368865ba"
@@ -2462,7 +2450,7 @@
     }
   },
   "review": {
-    "current": 36,
+    "current": 35,
     "needs_review": 168
   },
   "schemaVersion": 1,
@@ -5716,31 +5704,6 @@
       },
       "reviewStatus": "current",
       "semanticHash": "96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a"
-    },
-    "ManualLaneChangeIndicator": {
-      "group": "STEER_LANECHANGE",
-      "locales": {
-        "en": {
-          "anchor": "ManualLaneChangeIndicator",
-          "factsHash": "96d8378c87552a5d6bf226ea123f0358f920d442ead8a0be0a4a6519b198c915",
-          "page": "EN-Manual-lane-change-indicator-(trial).md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "ManualLaneChangeIndicator",
-          "factsHash": "48fc3fb361de8c9d9f446ef53e4504b582bd210985a4bd1411cc76b5fe24cadd",
-          "page": "KO-수동-차선변경-깜박이(시험).md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "ManualLaneChangeIndicator",
-          "factsHash": "7d7d958ba553b7977b5d9c15440527598541dbac1e4f615e00ef5cad40253a63",
-          "page": "ZH-手动变道转向灯(试验).md",
-          "reviewStatus": "current"
-        }
-      },
-      "reviewStatus": "current",
-      "semanticHash": "23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a"
     },
     "MapTurnSpeedFactor": {
       "group": "SPEED_CURVE",

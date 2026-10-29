@@ -85,7 +85,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 ##### 차로 변경 (자동 턴)
 
 - [ATC: AutoTurnControl(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-AutoTurnControl%280%29) — `AutoTurnControl`
-- [수동 차선변경 깜박이(시험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%88%98%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B9%9C%EB%B0%95%EC%9D%B4%28%EC%8B%9C%ED%97%98%29) — `ManualLaneChangeIndicator`
 - [우회전 전 250m 자동 차선변경](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-250m-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD) — `AutoTurnControlRightLaneChange`
 - [ATC: 턴속도(20)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%84%B4%EC%86%8D%EB%8F%84%2820%29) — `AutoTurnControlSpeedTurn`
 - [ATC: 시간거리(3)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%8B%9C%EA%B0%84%EA%B1%B0%EB%A6%AC%283%29) — `AutoTurnControlTurnEnd`
@@ -445,7 +444,6 @@ Per-setting pages generated from the current settings catalog.
 ##### Lane Change (Auto Turn)
 
 - [ATC: AutoTurnControl](https://github.com/ajouatom/openpilot/wiki/EN-ATC-AutoTurnControl) — `AutoTurnControl`
-- [Manual lane-change indicator (trial)](https://github.com/ajouatom/openpilot/wiki/EN-Manual-lane-change-indicator-%28trial%29) — `ManualLaneChangeIndicator`
 - [Automatic right lane change within 250m of a turn](https://github.com/ajouatom/openpilot/wiki/EN-Automatic-right-lane-change-within-250m-of-a-turn) — `AutoTurnControlRightLaneChange`
 - [ATC: Turn Speed(20)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Turn-Speed%2820%29) — `AutoTurnControlSpeedTurn`
 - [ATC: Speed Ctrl left Time(3)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Speed-Ctrl-left-Time%283%29) — `AutoTurnControlTurnEnd`
@@ -805,7 +803,6 @@ Per-setting pages generated from the current settings catalog.
 ##### 变道 (自动转向)
 
 - [ATC: 自动转向控制](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E6%8E%A7%E5%88%B6) — `AutoTurnControl`
-- [手动变道转向灯（试验）](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%89%8B%E5%8A%A8%E5%8F%98%E9%81%93%E8%BD%AC%E5%90%91%E7%81%AF%28%E8%AF%95%E9%AA%8C%29) — `ManualLaneChangeIndicator`
 - [右转前250米自动向右变道](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D250%E7%B1%B3%E8%87%AA%E5%8A%A8%E5%90%91%E5%8F%B3%E5%8F%98%E9%81%93) — `AutoTurnControlRightLaneChange`
 - [ATC: 转向速度(20)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%2820%29) — `AutoTurnControlSpeedTurn`
 - [ATC: 速度控制剩余时间(3)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E5%89%A9%E4%BD%99%E6%97%B6%E9%97%B4%283%29) — `AutoTurnControlTurnEnd`
