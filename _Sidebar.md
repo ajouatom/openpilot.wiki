@@ -63,6 +63,7 @@
             - [[CustomSteerRatioRatex0.01(100)|KO-CustomSteerRatioRatex0.01(100)]]
           - 차로 변경 (자동 턴)
             - [[ATC: AutoTurnControl(0)|KO-ATC-AutoTurnControl(0)]]
+            - [[수동 차선변경 깜박이(시험)|KO-수동-차선변경-깜박이(시험)]]
             - [[우회전 전 250m 자동 차선변경|KO-우회전-전-250m-자동-차선변경]]
             - [[ATC: 턴속도(20)|KO-ATC-턴속도(20)]]
             - [[ATC: 시간거리(3)|KO-ATC-시간거리(3)]]
