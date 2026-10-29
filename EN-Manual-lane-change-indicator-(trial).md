@@ -26,7 +26,27 @@ Requests a one-touch indicator when the driver steers toward a lane boundary. It
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a" reviewed-at="2026-10-30T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+On requests one existing indicator tap when sustained driver steering and reliable movement of both lane boundaries indicate a manual crossing. It is limited to the Ioniq 5 PE Jetson USB2CAN path with AutoBlinkerControl 1 or 2; SPAS and active ATC maneuvers are excluded. Off prevents new requests.
+
+This option is independent of ATC and the 250m option; it can be used with both disabled.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+The driver steers the maneuver. This indicator does not request automatic lane-change steering. Matching lamp feedback and synthesized stalk counts remain excluded for at least 12 seconds and until lamp extinction is confirmed.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+Disabling may leave an already requested OEM one-touch sequence flashing. Physical lamps and real crossing detection are not yet validated. The feature does not assess rear traffic or a safe gap.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:SETTING:END ManualLaneChangeIndicator -->
