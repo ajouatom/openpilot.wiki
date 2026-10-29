@@ -33,7 +33,7 @@
 
 0: Off. 1: ATC lane changes/turns. 2: ATC lane changes/turns and speed control. 3: Speed control only.
 
-Lane-change preparation is announced for both fork and ATC left/right preparation transitions. Preparation is independent of the 250m add-on; actual steering still uses the existing lane, road-edge and side-object gates.
+Existing preparation, audio and lane-change decisions retain the pre-250m implementation. The separate 250m option only requests a physical right indicator and does not change these ATC gates.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
