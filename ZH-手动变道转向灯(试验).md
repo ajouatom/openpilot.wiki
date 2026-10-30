@@ -16,7 +16,7 @@
 驾驶员转向并接近车道边界时请求一次转向灯；该信号不会触发自动变道。需要至少30km/h、同方向转向输入及连续接近车道边界。独立于ATC设置和准备提示；边界置信度降低后最多跟踪1秒。不与正在执行的自动变道或其他转向灯请求重叠。默认关闭，仅支持Ioniq 5 PE、Jetson USB2CAN及AutoBlinkerControl 1或2。实车验证尚未完成。 再次请求须间隔至少3秒、转向灯连续熄灭1秒，并重新满足转向及接近车道线条件。防止反馈触发自动转向的保护仍保持至少12秒。
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="01be183749d56adf7e065b763b305fd691e9a70d81f0bcd57d942ed1a16c7cde" semantic="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="01be183749d56adf7e065b763b305fd691e9a70d81f0bcd57d942ed1a16c7cde" semantic="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
