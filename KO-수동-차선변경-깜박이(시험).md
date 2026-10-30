@@ -16,7 +16,7 @@
 운전자가 직접 조향하며 차선 경계에 접근하면 깜박이만 한 번 요청합니다. 이 신호는 자동 차선변경 요청에서 제외됩니다. 30km/h 이상에서 같은 방향의 조향 입력과 연속적인 경계 접근을 확인합니다. ATC 설정·준비 안내와 독립적이며, 넘으려는 차선의 신뢰도가 잠시 낮아지면 마지막 인식 후 최대 1초만 추적합니다. 이미 실행 중인 자동 차선변경이나 다른 깜박이 요청과 중복 실행하지 않습니다. 기본 꺼짐. 아이오닉5 PE·Jetson USB2CAN, 자동 깜박이 제어 1·2번에서 지원합니다. 실차 점등 검증은 아직 완료되지 않았습니다.
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="21a9d6beff0d484ce83aae356bf010dbb7bdb4804682a1cce90d18c7c241cbd6" semantic="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="21a9d6beff0d484ce83aae356bf010dbb7bdb4804682a1cce90d18c7c241cbd6" semantic="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
