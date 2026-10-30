@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-驾驶员转向并接近车道边界时请求一次转向灯；该信号不会触发自动变道。需要至少30km/h、同方向转向输入及两侧车道线。ATC操作期间不启动。默认关闭，仅支持Ioniq 5 PE、Jetson USB2CAN及AutoBlinkerControl 1或2。实车验证尚未完成。
+驾驶员转向并接近车道边界时请求一次转向灯；该信号不会触发自动变道。需要至少30km/h、同方向转向输入及连续接近车道边界。独立于ATC设置和准备提示；边界置信度降低后最多跟踪1秒。不与正在执行的自动变道或其他转向灯请求重叠。默认关闭，仅支持Ioniq 5 PE、Jetson USB2CAN及AutoBlinkerControl 1或2。实车验证尚未完成。
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="7d7d958ba553b7977b5d9c15440527598541dbac1e4f615e00ef5cad40253a63" semantic="23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d9c45d663ea9a1d13ff78c44cf20b9fb914036e360e23b4e0581433a2f72e944" semantic="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
