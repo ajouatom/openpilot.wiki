@@ -13,10 +13,10 @@
 
 `AutoTurnControlRightLaneChange`
 
-Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 250m of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Checks fresh BSD/corner inputs, a right lane and a valid rear gap of at least 20m for a detected vehicle. Steering before a request resets confirmation; driver intervention after a request cancels it.
+Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 250m of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Rear admission uses fresh OEM BSD warnings only, without corner distances. Every detected right-lane front target must be at least 5m away now and after a three-second constant-relative-speed projection. Radar errors or stale input block initiation. Steering before a request resets confirmation; driver intervention after a request cancels it.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="2f6b396672ba5c4d54901884e3d25bae3ff205fd929e04262826d29df828c5b5" semantic="5ee9c83f27af361078663b80a7a24e519c3a19f7b4c9011562b1408f63e057b7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="475e51e78f8d8ab94fc428f3972617164766b64bc63e7ecf4c4f92ccd1ebba60" semantic="c48692fb9d93a2cecfd991f2cf1acb911d8c58ea34708f69059fdc357f413f5d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
