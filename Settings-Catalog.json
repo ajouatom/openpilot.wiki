@@ -1,7 +1,7 @@
 {
   "catalogCommit": "0b10f006ae72b1699cc8a20b7766144fc741f517",
-  "contentHash": "061488f699104d049a4d26957e630157daa95547daed7f9449a988ea49c28124",
-  "generatedAt": "2026-10-30T01:54:12Z",
+  "contentHash": "820065506e07ea777d0b07ae729ced9365ac8c526f720cd0830ddf6696de424b",
+  "generatedAt": "2026-10-30T01:55:41Z",
   "locales": [
     "ko",
     "en",
@@ -101,8 +101,8 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-Automatic-right-lane-change-within-250m-of-a-turn.md": {
-      "bytes": 3252,
-      "hash": "4059830e43131857b289cc181646dbca6492219949b4703d3c66607617999e44"
+      "bytes": 3443,
+      "hash": "7ef83ef76891e077755961bd87e3f806741b4d03aa7971af8bf2174552fe57d8"
     },
     "EN-Automatic-turn-signals.md": {
       "bytes": 4172,
@@ -1377,8 +1377,8 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-250m-자동-차선변경.md": {
-      "bytes": 3541,
-      "hash": "7eea0ea60dccd288df9e3dda6d5dc8bad01616c32642f98ad29f5a9f23f6a1c2"
+      "bytes": 3758,
+      "hash": "cb60b7a527a748ee3c2ab01d8ef4bc3424f00d5486cc2db07e9e4dc2489eefa9"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1897,8 +1897,8 @@
       "hash": "e5d5262ec38e12c9a7afff3547cd7cbf1dc84c685b082e805b9d8ae3bb0166bb"
     },
     "ZH-右转前250米自动向右变道.md": {
-      "bytes": 2820,
-      "hash": "d6a47f103739a622d50be06ff60c15248ceae09dd4846a2981aa3e641341ddd4"
+      "bytes": 2987,
+      "hash": "19db9e36358599b7e9733984a33b0b748aa1e4849cdf3314ac138eddd3864151"
     },
     "ZH-后向摄像头通过后保持距离(m).md": {
       "bytes": 2966,
@@ -2462,8 +2462,8 @@
     }
   },
   "review": {
-    "current": 35,
-    "needs_review": 169
+    "current": 36,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -3099,22 +3099,22 @@
           "anchor": "AutoTurnControlRightLaneChange",
           "factsHash": "475e51e78f8d8ab94fc428f3972617164766b64bc63e7ecf4c4f92ccd1ebba60",
           "page": "EN-Automatic-right-lane-change-within-250m-of-a-turn.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControlRightLaneChange",
           "factsHash": "17cb20c707f01edc928351244d64c01de953fdd521a2e4d208bd8e13834644dd",
           "page": "KO-우회전-전-250m-자동-차선변경.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControlRightLaneChange",
           "factsHash": "20744e5d569010144a5e263e2826e6ec0dfeb4b37c93e556d3aa7f9f2edd4543",
           "page": "ZH-右转前250米自动向右变道.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "c48692fb9d93a2cecfd991f2cf1acb911d8c58ea34708f69059fdc357f413f5d"
     },
     "AutoTurnControlSpeedTurn": {
