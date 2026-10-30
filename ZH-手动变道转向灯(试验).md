@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" reviewed-at="2026-10-30T11:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-30T02:07:44+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -40,6 +40,7 @@
 ### 使用
 
 驾驶员自行完成转向。此转向灯不会请求自动变道转向；同侧灯反馈和合成拨杆输入至少隔离 12 秒，并等待确认熄灭。
+再次请求须距上次至少3秒，转向灯状态有效且连续熄灭1秒，并重新满足驾驶员转向及接近车道线条件。不会每3秒自动重复。快速请求相反方向时，仍保留原方向的自动转向反馈隔离保护。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

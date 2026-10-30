@@ -26,7 +26,7 @@ Requests a one-touch indicator when the driver steers toward a lane boundary. It
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" reviewed-at="2026-10-30T11:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-30T02:07:44+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -40,6 +40,7 @@ The crossed boundary must have been confidently observed within one second; cont
 ### Usage
 
 The driver steers the maneuver. This indicator does not request automatic lane-change steering. Matching lamp feedback and synthesized stalk counts remain excluded for at least 12 seconds and until lamp extinction is confirmed.
+A new request requires at least three seconds since the previous request, one continuous second of valid lamp extinction, and fresh driver steering/boundary approach conditions. It does not repeat every three seconds. A quick opposite request retains the previous direction’s automatic-steering feedback isolation.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

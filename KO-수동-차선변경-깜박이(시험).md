@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" reviewed-at="2026-10-30T11:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-30T02:07:44+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -40,6 +40,7 @@ ATC 및 250m 옵션과 별개이며, 두 옵션을 꺼도 사용할 수 있습�
 ### 사용
 
 차선변경 조향은 운전자가 직접 합니다. 이 깜박이는 자동 차선변경 조향을 요청하지 않습니다. 같은 쪽 점등 피드백과 합성 레버 입력은 최소 12초 및 소등 확인까지 조향 요청에서 제외합니다.
+재요청은 이전 요청에서 최소 3초가 지나고, 깜박이가 유효한 상태로 연속 1초 꺼져 있으며, 새로운 운전자 조향·차선 경계 접근 조건을 만족해야 합니다. 3초마다 자동 반복하는 기능이 아닙니다. 빠르게 반대 방향을 요청해도 이전 방향의 자동 조향 피드백 차단은 유지됩니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
