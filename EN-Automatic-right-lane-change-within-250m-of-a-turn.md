@@ -26,7 +26,7 @@ Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="5ee9c83f27af361078663b80a7a24e519c3a19f7b4c9011562b1408f63e057b7" reviewed-at="2026-10-30T11:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="c48692fb9d93a2cecfd991f2cf1acb911d8c58ea34708f69059fdc357f413f5d" reviewed-at="2026-10-30T01:54:38.756463+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,7 +38,7 @@ Matching ATC right-lane or right-fork preparation does not block this indicator 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Checks the right lane and fresh BSD/corner inputs; a detected rear vehicle needs a valid gap of at least 20m. Saturated, special and stale values block the trigger.
+Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. The additional rear gate uses fresh OEM BSD warnings only, without corner distances or the former 20m threshold. Right-front targets must satisfy both current distance >=5m and `distance + relative speed × 3 seconds >=5m`. Checks the full right radar list; stale or faulty radar/BSD input blocks initiation. Existing lane and side-object checks remain.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
