@@ -26,13 +26,13 @@ Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="c508db622b6bf5c1c188859e60e5b6070c3d6f67a66e7b7390ebbf3c59c36d05" -->
+<!-- CARROT:REVIEW reviewed-for="5ee9c83f27af361078663b80a7a24e519c3a19f7b4c9011562b1408f63e057b7" reviewed-at="2026-10-30T11:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Off retains existing ATC alone. On adds a right-indicator request to ATC modes 1 and 2 at an eligible lane-change speed and within 250m of a TBT right turn, until turning starts.
+Off retains existing ATC alone. On adds a right-indicator request to ATC modes 1 and 2 at an eligible lane-change speed and within 250m of a TBT right turn or right fork, until turning starts.
 
-Matching ATC right-lane preparation does not block this indicator trigger. All lane/rear/BSD and driver conditions still apply; an already started change is not joined.
+Matching ATC right-lane or right-fork preparation does not block this indicator trigger. All lane/rear/BSD and driver conditions still apply; an already started change is not joined.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -44,7 +44,7 @@ Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTo
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-Actual indicator feedback enters existing lane-change logic. A repeat requires completion, lamps off, a two-second wait and one-second confirmation. Steering/manual intervention cancels. No detection is not proof of rear safety; road acceptance remains pending.
+Actual indicator feedback enters existing lane-change logic. A repeat requires completion, lamps off, a two-second wait and one-second confirmation. Steering before any request restarts confirmation; intervention after a request cancels the current session. No detection is not proof of rear safety; road acceptance remains pending.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->

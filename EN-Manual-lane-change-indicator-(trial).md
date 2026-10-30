@@ -26,13 +26,14 @@ Requests a one-touch indicator when the driver steers toward a lane boundary. It
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a" reviewed-at="2026-10-30T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" reviewed-at="2026-10-30T11:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-On requests one existing indicator tap when sustained driver steering and reliable movement of both lane boundaries indicate a manual crossing. It is limited to the Ioniq 5 PE Jetson USB2CAN path with AutoBlinkerControl 1 or 2; SPAS and active ATC maneuvers are excluded. Off prevents new requests.
+On requests one existing indicator tap when sustained driver steering and reliable movement of both lane boundaries indicate a manual crossing. It is limited to the Ioniq 5 PE Jetson USB2CAN path with AutoBlinkerControl 1 or 2; SPAS is excluded. ATC preparation does not block detection, while an executing automatic lane change or another indicator request takes precedence. Off prevents new requests.
 
 This option is independent of ATC and the 250m option; it can be used with both disabled.
+The crossed boundary must have been confidently observed within one second; continuous motion of both boundaries is still required. Gaps, boundary jumps and opposing steering discard the candidate.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

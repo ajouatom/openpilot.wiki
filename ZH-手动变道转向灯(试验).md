@@ -26,13 +26,14 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a" reviewed-at="2026-10-30T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" reviewed-at="2026-10-30T11:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-开启后，在驾驶员持续同向转向且两侧车道边界可靠移动时，请求一次现有转向灯输出。仅适用于 Ioniq 5 PE 的 Jetson USB2CAN 与 AutoBlinkerControl 1 或 2，不使用 SPAS，ATC 动作期间不发起请求。关闭后不产生新请求。
+开启后，在驾驶员持续同向转向且两侧车道边界可靠移动时，请求一次现有转向灯输出。仅适用于 Ioniq 5 PE 的 Jetson USB2CAN 与 AutoBlinkerControl 1 或 2，不使用 SPAS；ATC 准备期间仍可检测，但正在执行的自动变道或其他转向灯请求优先。关闭后不产生新请求。
 
 本选项独立于 ATC 和 250 米选项，两者关闭时仍可使用。
+要跨越的边界必须在最近1秒内被可靠识别，两侧边界仍须连续一致移动。输入中断、边界突变或反向转向会丢弃候选。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

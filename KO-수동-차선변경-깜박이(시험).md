@@ -26,13 +26,14 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="23cd752ea4e7397efa49774fd601f501712d78230a3a74c40ea7a58c8114d46a" reviewed-at="2026-10-30T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="69036d20fa9e1fc1c74bfb0595ec810a3a772bc419e05aae9db7a16a3bcc76fd" reviewed-at="2026-10-30T11:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-켜면 운전자의 지속적인 조향과 신뢰 가능한 양쪽 차선 경계 이동으로 수동 차선변경을 감지하여 기존 깜박이를 한 번 요청합니다. 아이오닉5 PE·Jetson USB2CAN과 자동 깜박이 제어 1·2번에 한하며 SPAS 및 진행 중인 ATC에서는 요청하지 않습니다. 끄면 새 요청을 만들지 않습니다.
+켜면 운전자의 지속적인 조향과 신뢰 가능한 양쪽 차선 경계 이동으로 수동 차선변경을 감지하여 기존 깜박이를 한 번 요청합니다. 아이오닉5 PE·Jetson USB2CAN과 자동 깜박이 제어 1·2번에 한하며 SPAS는 제외합니다. ATC 준비 중에도 감지하며, 이미 실행 중인 자동 차선변경이나 다른 깜박이 요청은 우선합니다. 끄면 새 요청을 만들지 않습니다.
 
 ATC 및 250m 옵션과 별개이며, 두 옵션을 꺼도 사용할 수 있습니다.
+넘으려는 경계를 최근 1초 안에 확실히 인식해야 하며, 양쪽 경계가 계속 일관되게 움직여야 합니다. 입력 끊김·경계 급변·반대 조향에서는 후보를 버립니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
