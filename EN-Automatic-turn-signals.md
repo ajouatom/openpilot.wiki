@@ -13,10 +13,10 @@
 
 `AutoBlinkerControl`
 
-0: Off (Bluetooth one-touch remains). 1: Hold Bluetooth signals started at or below 5 km/h until the turn completes; indicate from the ATC audioTurn cue through intersection stops until the vehicle turns and the steering returns near center. 2: Also indicate during actual ATC lane changes, excluding waiting. Same direction cancels a hold; opposite direction switches. Stock lever has priority. Requires a supported Jetson USB-CAN/B1 vehicle.
+0: Off (Bluetooth one-touch remains). 1: Hold Bluetooth signals started at or below 5 km/h until the turn completes; indicate from the ATC audioTurn cue through intersection stops until the vehicle turns and the steering returns near center. 2: Also indicate during actual ATC lane changes, excluding waiting. Same direction cancels a hold; opposite direction switches. Stock lever has priority. Requires a supported Jetson USB-CAN/B1 vehicle. ATC permits one retry after confirmed transmission without illumination. A confirmed straight passage using a valid TBT point and raw vehicle GPS cancels the indication. Uncertain location disables this location-based cancellation.
 
 <!-- CARROT:AUTO:BEGIN AutoBlinkerControl -->
-<!-- CARROT:AUTO:SOURCE facts="e2fd36790dd18b470e8e3f99b5b0d1dc01dcc82a1b8ed40d272aefcbb35a8d6c" semantic="aabe60b4f8fc45b8ca7b6c6373d85b1b03f56f273efd022229e24f8b3e8334cb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ede22a0cc0fda64c585b39eb6c4737015c0dadf5c559b60a5a1caee6659d658d" semantic="8d622e9c03e78b2dce7d0923d868fd7b3d5b15e53ec85de8637b771dbe489eb5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
