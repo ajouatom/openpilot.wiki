@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-Requests a one-touch indicator when the driver steers toward a lane boundary. Its feedback is excluded from automatic lane-change requests. Requires at least 30km/h, same-direction driver steering and continuous boundary approach. Independent of ATC settings/preparation; tracks the crossed boundary for at most one second after its last confident observation. Does not overlap an executing automatic lane change or another indicator request. Default OFF. Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2 only. Physical lamp validation is pending. A new request requires three seconds since the last request, one second of continuous lamp extinction and fresh steering/approach conditions. Feedback isolation from automatic steering remains at least 12 seconds.
+At 30km/h or above, same-direction steering is confirmed for 0.15s. Release or brief countersteer does not erase continued boundary approach: recent intent is retained for up to 1.5s. Approach stopping for over 0.3s, retreat exceeding 0.15m or a four-second episode limit cancels tracking. Requires fresh OEM white-line classification plus model evidence of the outer lane boundary, adjacent lane width and road-edge clearance. Yellow lines including dashed yellow, road edges/barriers, unknown markings or unconfirmed adjacent lanes block requests. A distant road edge alone does not qualify a shoulder. Independent of ATC and the 250m option; never requests automatic steering. Default OFF; Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2 only. New requests need three seconds and one second of lamp extinction; steering-feedback isolation remains at least 12 seconds. Detection does not guarantee a real lane or safe gap. Revised behavior needs physical validation.
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="ade3ed98418719129571d2575d65487fcfca440e8fddd99474a23b64d57edae9" semantic="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d56819f677fb2f653c37b836ee428a992a9b409c3a2e61d2ec50aa25142a8c1b" semantic="f73e8366014e8c72672a396ff9a8b8b7145f4c4662d688181a8b9efb892590b6" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

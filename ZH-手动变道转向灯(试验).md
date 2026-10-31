@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-驾驶员转向并接近车道边界时请求一次转向灯；该信号不会触发自动变道。需要至少30km/h、同方向转向输入及连续接近车道边界。独立于ATC设置和准备提示；边界置信度降低后最多跟踪1秒。不与正在执行的自动变道或其他转向灯请求重叠。默认关闭，仅支持Ioniq 5 PE、Jetson USB2CAN及AutoBlinkerControl 1或2。实车验证尚未完成。 再次请求须间隔至少3秒、转向灯连续熄灭1秒，并重新满足转向及接近车道线条件。防止反馈触发自动转向的保护仍保持至少12秒。
+车速至少30km/h，确认同方向转向0.15秒后，松手或短暂反向施力但仍接近边界时最多保留意图1.5秒；停止接近超过0.3秒、回退超过0.15米或单次跟踪超过4秒则取消。须有新鲜的原车白色车道线识别、相邻车道外侧线和道路边缘余量；黄色中央线、道路边缘及未知相邻车道均阻止触发。 独立于ATC及250米选项，不请求自动转向。默认关闭，仅支持Ioniq 5 PE、Jetson USB2CAN及自动转向灯模式1或2。再次请求须间隔3秒且连续熄灯1秒，自动转向反馈隔离至少12秒。不能保证真实车道或安全间距，修改后仍需实车验证。
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="01be183749d56adf7e065b763b305fd691e9a70d81f0bcd57d942ed1a16c7cde" semantic="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e41f45ea7007dc68bd15759297274fa83f73321fedabacb0e0ec7a13f9240e78" semantic="f73e8366014e8c72672a396ff9a8b8b7145f4c4662d688181a8b9efb892590b6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
