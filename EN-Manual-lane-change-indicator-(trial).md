@@ -26,14 +26,13 @@ Requests a one-touch indicator when the driver steers toward a lane boundary. It
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-31T02:32:43+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f73e8366014e8c72672a396ff9a8b8b7145f4c4662d688181a8b9efb892590b6" reviewed-at="2026-10-31T03:35:36+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-On requests one existing indicator tap when sustained driver steering and reliable movement of both lane boundaries indicate a manual crossing. It is limited to the Ioniq 5 PE Jetson USB2CAN path with AutoBlinkerControl 1 or 2; SPAS is excluded. ATC preparation does not block detection, while an executing automatic lane change or another indicator request takes precedence. Off prevents new requests.
+After 0.15s of same-direction driver steering, release or brief countersteer retains recent intent for up to 1.5s while boundary approach continues. Stopped approach, retreat or invalid inputs cancel it. One tap requires fresh white-line classification and an outer lane boundary, adjacent lane width and road-edge clearance. Yellow centre lines, road edges and unknown adjacent lanes block requests.
 
-This option is independent of ATC and the 250m option; it can be used with both disabled.
-The crossed boundary must have been confidently observed within one second; continuous motion of both boundaries is still required. Gaps, boundary jumps and opposing steering discard the candidate.
+Independent of ATC and the 250m option; never requests automatic steering. Existing vehicle/hardware support is unchanged. Off stops new requests.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
@@ -48,7 +47,7 @@ A new request requires at least three seconds since the previous request, one co
 
 Disabling may leave an already requested OEM one-touch sequence flashing. Physical lamps and real crossing detection are not yet validated. The feature does not assess rear traffic or a safe gap.
 
-With this option enabled on supported vehicles, a separate observer logs recent steering, boundary approach, hypothetical indication, retreat and tracking failures at most once per second. The observer never requests lamps or steering; existing indication remains unchanged. Its 0.9 m half-width is a diagnostic assumption, not measured tire contact or confirmed lane-change intent.
+With this option enabled on supported vehicles, a separate observer logs recent steering, boundary approach, hypothetical indication, retreat and tracking failures at most once per second. The observer never requests lamps or steering; observer predictions do not replace the actual indication gates. Its 0.9 m half-width is a diagnostic assumption, not measured tire contact or confirmed lane-change intent.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
