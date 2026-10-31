@@ -16,7 +16,7 @@
 Requests a one-touch indicator when the driver steers toward a lane boundary. Its feedback is excluded from automatic lane-change requests. Requires at least 30km/h, same-direction driver steering and continuous boundary approach. Independent of ATC settings/preparation; tracks the crossed boundary for at most one second after its last confident observation. Does not overlap an executing automatic lane change or another indicator request. Default OFF. Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2 only. Physical lamp validation is pending. A new request requires three seconds since the last request, one second of continuous lamp extinction and fresh steering/approach conditions. Feedback isolation from automatic steering remains at least 12 seconds.
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="ade3ed98418719129571d2575d65487fcfca440e8fddd99474a23b64d57edae9" semantic="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ade3ed98418719129571d2575d65487fcfca440e8fddd99474a23b64d57edae9" semantic="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

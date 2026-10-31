@@ -1,7 +1,7 @@
 {
   "catalogCommit": "f85599bd070206cc3572642f8359fdd3a4e217ca",
-  "contentHash": "14a4a60c98167a6622ec5c91d32c61e12dc5d65698678fe260303d9312540cb6",
-  "generatedAt": "2026-10-31T02:33:53Z",
+  "contentHash": "75042ad2a89a9731f5c955618f11f1a7e8e181f82edbec73ae61c2b2b51e8050",
+  "generatedAt": "2026-10-31T03:38:04Z",
   "locales": [
     "ko",
     "en",
@@ -481,8 +481,8 @@
       "hash": "b5523344a4795db00ab320c59287f5cb0dd5b1a1f047526b49e79ed41b848e52"
     },
     "EN-Manual-lane-change-indicator-(trial).md": {
-      "bytes": 4199,
-      "hash": "d86220db8866d15a68b8a637e062c73175307f635f5080fc9d34837a5bf7870e"
+      "bytes": 4087,
+      "hash": "2c267c363b4a722b7b387e29584f6cd132b6d15987c0792580ac7d12def97f13"
     },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
@@ -1285,8 +1285,8 @@
       "hash": "7f259e1e459f09aa56e26177ea39ecb80dbc72faef95bd155ee65526f1144591"
     },
     "KO-수동-차선변경-깜박이(시험).md": {
-      "bytes": 4566,
-      "hash": "fbf97c871721e32b21e35846b81f4944e4988452f1835f0a80bae7105d55d81a"
+      "bytes": 4459,
+      "hash": "d1fec28752e5e3569eb5cc2f83b98e6af2f33557e5798f68185d92d550cae8ee"
     },
     "KO-시간정보표시.md": {
       "bytes": 1668,
@@ -2462,8 +2462,8 @@
     }
   },
   "review": {
-    "current": 37,
-    "needs_review": 167
+    "current": 36,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -5724,13 +5724,13 @@
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "ade3ed98418719129571d2575d65487fcfca440e8fddd99474a23b64d57edae9",
           "page": "EN-Manual-lane-change-indicator-(trial).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "dd878bc642293cc6f561a15386789c81e2bbaf864f6270c402299bf8d5927baf",
           "page": "KO-수동-차선변경-깜박이(시험).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "ManualLaneChangeIndicator",
@@ -5739,7 +5739,7 @@
           "reviewStatus": "current"
         }
       },
-      "reviewStatus": "current",
+      "reviewStatus": "needs_review",
       "semanticHash": "d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a"
     },
     "MapTurnSpeedFactor": {
