@@ -1,7 +1,7 @@
 {
   "catalogCommit": "dcd5f9ebcea007832448a58a6bc21ed4fe764d53",
-  "contentHash": "2aa1ed3673815ca9aac1e5397cc4f36492b1256991b9805ae9407d9698df28e5",
-  "generatedAt": "2026-10-31T02:11:23Z",
+  "contentHash": "f83a1b4be14d5a8723ce0c68893590e0bf959f998df1b02dc9c88bd567b1d5aa",
+  "generatedAt": "2026-10-31T02:13:31Z",
   "locales": [
     "ko",
     "en",
@@ -105,8 +105,8 @@
       "hash": "7ef83ef76891e077755961bd87e3f806741b4d03aa7971af8bf2174552fe57d8"
     },
     "EN-Automatic-turn-signals.md": {
-      "bytes": 4409,
-      "hash": "79069a775c99fe9dc287a9fdcfd24b1dae6274228b08c577552da6f61cdd5c6e"
+      "bytes": 5019,
+      "hash": "6a344d1e11acbbbab94ed29e0c70e292d2813e60bc4e3459e125981c9f21bf6d"
     },
     "EN-BSD-Confidence-Threshold.md": {
       "bytes": 1632,
@@ -1161,8 +1161,8 @@
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
     "KO-깜박이-자동제어.md": {
-      "bytes": 4729,
-      "hash": "127ddbdf55a23b1e9225e8df019ba5c1079c1d801559a845de04840b1fe0bf37"
+      "bytes": 5435,
+      "hash": "457efc98c9c7a38e84779a6bc083b98145ae4d08e6c84845a3b3cbb981edfcf3"
     },
     "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
       "bytes": 2563,
@@ -2257,8 +2257,8 @@
       "hash": "10bbc50eac8276ffe051d54ff94e1e9fde1b5f249008847a29be926510e8228e"
     },
     "ZH-自动转向灯.md": {
-      "bytes": 1695,
-      "hash": "8a8fc9244a0b6d4a92b0ab180230d78c62b005be1d35a6651abf35a273aeadc9"
+      "bytes": 2960,
+      "hash": "c86a385b05e5c47181ebf8160262e33a4498c3f494ac5e2a39f89b702e35f17c"
     },
     "ZH-自动道路限速调整-(50).md": {
       "bytes": 1290,
@@ -2462,8 +2462,8 @@
     }
   },
   "review": {
-    "current": 36,
-    "needs_review": 168
+    "current": 37,
+    "needs_review": 167
   },
   "schemaVersion": 1,
   "settings": {
@@ -2574,22 +2574,22 @@
           "anchor": "AutoBlinkerControl",
           "factsHash": "ede22a0cc0fda64c585b39eb6c4737015c0dadf5c559b60a5a1caee6659d658d",
           "page": "EN-Automatic-turn-signals.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoBlinkerControl",
           "factsHash": "056caca28bb52fec1f9bd151335baaee03338471ad5e33a4fa8180c963373c43",
           "page": "KO-깜박이-자동제어.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoBlinkerControl",
           "factsHash": "428982a64d96d3c8adb154598e264b9f484fd25fb06808f3a378918c9926552d",
           "page": "ZH-自动转向灯.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "8d622e9c03e78b2dce7d0923d868fd7b3d5b15e53ec85de8637b771dbe489eb5"
     },
     "AutoCruiseControl": {
