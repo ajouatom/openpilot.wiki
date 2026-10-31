@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-30T02:07:44+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-31T02:32:43+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -47,6 +47,8 @@
 ### 参考
 
 关闭后，已经请求的原车一次触发闪烁可能继续。实车灯光和真实变道识别尚未验证；本功能不判断后方交通或安全间距。
+
+支持车辆开启此选项时，独立观察器每秒最多记录一次近期转向、车道边界接近、假设亮灯、回退与识别失败原因。观察器不请求亮灯或自动转向，原有灯光逻辑保持不变。0.9米半宽仅为验证假设，不代表实际轮胎接触或已确认的变道意图。
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->

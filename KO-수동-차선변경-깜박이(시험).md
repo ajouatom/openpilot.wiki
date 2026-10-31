@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-30T02:07:44+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="d55612c9bb6b541e4a40b8c68b7f7a69b822d85c55649674f9013d00b553118a" reviewed-at="2026-10-31T02:32:43+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -47,6 +47,8 @@ ATC 및 250m 옵션과 별개이며, 두 옵션을 꺼도 사용할 수 있습�
 ### 참고
 
 끄더라도 이미 요청한 순정 원터치 점멸은 끝날 수 있습니다. 실차 점등과 실제 차선변경 검출률은 아직 검증하지 않았습니다. 후방 차량이나 안전한 차간을 판단하는 기능은 아닙니다.
+
+지원 차량에서 이 옵션을 켜면 별도의 관찰기가 최근 조향·경계 접근·예상 점등·복귀·인식 실패 이유를 최대 초당 1회 기록합니다. 새 관찰기는 램프나 조향을 요청하지 않으며 기존 점등은 유지합니다. 반폭 0.9m는 검증용 가정이므로 실제 타이어 접촉이나 차선변경 의도를 확정하지 않습니다.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
