@@ -16,7 +16,7 @@
 Indicates repeated dominant model turn/lane-change predictions of at least 50%. Starts with lateral control active, at 10km/h for turns or 30km/h for lane changes. Does not add an automatic steering request. Default OFF; Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2. Physical lamp and road validation remain separate.
 
 <!-- CARROT:AUTO:BEGIN ModelDesireIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="b81fb159e2b2aa1ab0247e73579fa23cbaec0b0a342cb776c095a7043c9c9c34" semantic="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b81fb159e2b2aa1ab0247e73579fa23cbaec0b0a342cb776c095a7043c9c9c34" semantic="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
