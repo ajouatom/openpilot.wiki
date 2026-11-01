@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "715183396a055ff8274a29b1f881f5a051370d13",
-  "contentHash": "46963b6ebdcd6943c3c8852aa21020029e9dacadfc74df9a327c080ab6f6e08a",
-  "generatedAt": "2026-10-31T03:38:45Z",
+  "catalogCommit": "e0f285d39185f19aa1fb706c551ecb4e84224ba0",
+  "contentHash": "2d4331a913d85bf87aafffad40b7a0111dd7a7935321fc6cca5c57b1d343a061",
+  "generatedAt": "2026-11-01T00:34:17Z",
   "locales": [
     "ko",
     "en",
@@ -481,8 +481,8 @@
       "hash": "b5523344a4795db00ab320c59287f5cb0dd5b1a1f047526b49e79ed41b848e52"
     },
     "EN-Manual-lane-change-indicator-(trial).md": {
-      "bytes": 4290,
-      "hash": "2d0c53d415d1d3e56defe56af514bcffadffa471031635c85ffb607f0464fb6c"
+      "bytes": 4585,
+      "hash": "d42441ebe488b2b48b3dc56c137ec4b4c30ba4efee525c0bd3030b9126df3a42"
     },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
@@ -1285,8 +1285,8 @@
       "hash": "7f259e1e459f09aa56e26177ea39ecb80dbc72faef95bd155ee65526f1144591"
     },
     "KO-수동-차선변경-깜박이(시험).md": {
-      "bytes": 4637,
-      "hash": "b07f654e5b22118b255e66b04fd90bca525b56b83125dbd166b61afd1c3dd6dc"
+      "bytes": 5034,
+      "hash": "3b16cd08c0c44c9345118958dc5628b98e561c0279f1a207881f787f9229a866"
     },
     "KO-시간정보표시.md": {
       "bytes": 1668,
@@ -2081,8 +2081,8 @@
       "hash": "acc05e52e8ecc658ac0d002a6bfa86b5db4ec2f3aace9cad06fe55ef40d3e288"
     },
     "ZH-手动变道转向灯(试验).md": {
-      "bytes": 3741,
-      "hash": "0c356d2f054de52b26486791c86fc25b845e6eac01c04d225537278031cdd7fe"
+      "bytes": 3782,
+      "hash": "14da3ecdb6077e4a74ba452216f184ec1640232f3603e0f72fcab38e405ef13f"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
@@ -2462,8 +2462,8 @@
     }
   },
   "review": {
-    "current": 36,
-    "needs_review": 168
+    "current": 37,
+    "needs_review": 167
   },
   "schemaVersion": 1,
   "settings": {
@@ -5722,25 +5722,25 @@
       "locales": {
         "en": {
           "anchor": "ManualLaneChangeIndicator",
-          "factsHash": "d56819f677fb2f653c37b836ee428a992a9b409c3a2e61d2ec50aa25142a8c1b",
+          "factsHash": "46bfa06bb324494912cad09fb3a771f919b1efa8a33aeaa0e46b30bb7dc40011",
           "page": "EN-Manual-lane-change-indicator-(trial).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ManualLaneChangeIndicator",
-          "factsHash": "82af39cab7504a75c69a2bc784eac2a2749ae5ebd880883eb1ae08833ccc10fe",
+          "factsHash": "2dd3176f301e079e5b8501564c216a8d7eca7d4b20a43a615e0dd36617d940fe",
           "page": "KO-수동-차선변경-깜박이(시험).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ManualLaneChangeIndicator",
-          "factsHash": "e41f45ea7007dc68bd15759297274fa83f73321fedabacb0e0ec7a13f9240e78",
+          "factsHash": "05fced40243aea0799cd96a1b6c6aeb9f95c494a667b076390f39660c84a5dbf",
           "page": "ZH-手动变道转向灯(试验).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "f73e8366014e8c72672a396ff9a8b8b7145f4c4662d688181a8b9efb892590b6"
+      "reviewStatus": "current",
+      "semanticHash": "bb3f25d651a76c2b209a2a4982885284e464f0ec134def6f69c11a469a237227"
     },
     "MapTurnSpeedFactor": {
       "group": "SPEED_CURVE",
