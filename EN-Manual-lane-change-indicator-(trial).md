@@ -26,11 +26,11 @@ At 30km/h or above, same-direction steering is confirmed for 0.15s. Release or b
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="f73e8366014e8c72672a396ff9a8b8b7145f4c4662d688181a8b9efb892590b6" reviewed-at="2026-10-31T03:35:36+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="bb3f25d651a76c2b209a2a4982885284e464f0ec134def6f69c11a469a237227" reviewed-at="2026-11-01T00:32:36.730780+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-After 0.15s of same-direction driver steering, release or brief countersteer retains recent intent for up to 1.5s while boundary approach continues. Stopped approach, retreat or invalid inputs cancel it. One tap requires fresh white-line classification and an outer lane boundary, adjacent lane width and road-edge clearance. Yellow centre lines, road edges and unknown adjacent lanes block requests.
+After 0.15s of same-direction driver steering, release or brief countersteer retains recent intent for up to 1.5s while boundary approach continues. Stopped approach, retreat or invalid inputs cancel it. On the left, fresh OEM white-line classification excludes centre lines; yellow, unknown or stale classifications block requests. On the right, road-edge clearance beyond the approached boundary must be at least 2.5m both nearby and ahead. Outer-line probability, adjacent lane width and road-edge standard deviation are not admission conditions. A wide shoulder can also pass the distance condition.
 
 Independent of ATC and the 250m option; never requests automatic steering. Existing vehicle/hardware support is unchanged. Off stops new requests.
 <!-- CARROT:SECTION:END BEHAVIOR -->
