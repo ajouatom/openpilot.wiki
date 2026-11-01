@@ -26,30 +26,14 @@ At 30km/h or above, same-direction steering is confirmed for 0.15s. Release or b
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="bb3f25d651a76c2b209a2a4982885284e464f0ec134def6f69c11a469a237227" reviewed-at="2026-11-01T00:32:36.730780+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="389114a5186af01081f70cb856c4521588f0d1354c9ff9a94143a786aaa058e8" reviewed-at="2026-11-01T02:30:35.278765+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-After 0.15s of same-direction driver steering, release or brief countersteer retains recent intent for up to 1.5s while boundary approach continues. Stopped approach, retreat or invalid inputs cancel it. On the left, fresh OEM white-line classification excludes centre lines; yellow, unknown or stale classifications block requests. On the right, road-edge clearance beyond the approached boundary must be at least 2.5m both nearby and ahead. Outer-line probability, adjacent lane width and road-edge standard deviation are not admission conditions. A wide shoulder can also pass the distance condition.
+Indicates recent driver intent with continuous boundary approach. Entry anchors target-line confidence of at least 10% and applies left centre-line and right road-edge exclusions.
 
-Independent of ATC and the 250m option; never requests automatic steering. Existing vehicle/hardware support is unchanged. Off stops new requests.
+After a request it tracks completion, return and invalid inputs without requesting automatic steering. OEM one-touch flashing may remain after the hold ends.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
-<!-- CARROT:SECTION:BEGIN USAGE -->
-### Usage
-
-The driver steers the maneuver. This indicator does not request automatic lane-change steering. Matching lamp feedback and synthesized stalk counts remain excluded for at least 12 seconds and until lamp extinction is confirmed.
-A new request requires at least three seconds since the previous request, one continuous second of valid lamp extinction, and fresh driver steering/boundary approach conditions. It does not repeat every three seconds. A quick opposite request retains the previous direction’s automatic-steering feedback isolation.
-<!-- CARROT:SECTION:END USAGE -->
-
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### Reference
-
-Disabling may leave an already requested OEM one-touch sequence flashing. Physical lamps and real crossing detection are not yet validated. The feature does not assess rear traffic or a safe gap.
-
-With this option enabled on supported vehicles, a separate observer logs recent steering, boundary approach, hypothetical indication, retreat and tracking failures at most once per second. The observer never requests lamps or steering; observer predictions do not replace the actual indication gates. Its 0.9 m half-width is a diagnostic assumption, not measured tire contact or confirmed lane-change intent.
-<!-- CARROT:SECTION:END REFERENCE -->
-
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:SETTING:END ManualLaneChangeIndicator -->

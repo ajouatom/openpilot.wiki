@@ -27,37 +27,14 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="8d622e9c03e78b2dce7d0923d868fd7b3d5b15e53ec85de8637b771dbe489eb5" reviewed-at="2026-10-31T02:12:20+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="baacce384e9f9b69d160e0f1a0ab2a0526806fd4565ff717a5cc40da9fcfe9fb" reviewed-at="2026-11-01T02:30:35.280769+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Controls physical lamps on supported Jetson USB-CAN/B1 vehicles. Operating the stock lever ends the owned request.
+Manages physical BT/ATC indicator requests and holds on supported vehicles. Existing mode meanings remain; model indication uses separate options.
 
-- **0:** Disables automatic control; Bluetooth one-touch remains available.
-- **1:** Holds signals started by Bluetooth at or below 5 km/h until turn completion, and indicates from the ATC audioTurn cue through intersection stops until the vehicle turns and the steering returns near center.
-- **2:** Also indicates from actual ATC lane-change start through completion. Waiting does not activate the lamps.
-A fresh audioTurn can start at a full stop while lateral permission remains valid. After confirmed receiver transmission, both lamps staying off for 1.5 seconds permits one retry per turn, including initially unlit requests; driver cancellation, unconfirmed transmission and communication failures forbid retry.
-
-A valid TBT point and raw vehicle GPS supplement turn completion and cancel a confirmed straight passage. Uncertain position or curved approaches disable this location-based cancellation. A fresh opposite cue waits at most three seconds for physical completion of the preceding turn.
+TBT turns use the distance at audioTurn and subsequent travel to track through 30m past the turn. Opposite driver torque/angle with measured reverse heading cancels; crossing steering zero alone does not.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
-<!-- CARROT:SECTION:BEGIN USAGE -->
-### Usage
-
-Map remote buttons to Turn on left/right indicator. During a hold, the same button cancels and the opposite button switches direction.
-
-Check illumination and cancellation while parked first. Basic one-touch remains available while driving; this setting does not change steering or lane-change admission.
-<!-- CARROT:SECTION:END USAGE -->
-
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### Reference
-
-Bluetooth turn completion requires steering at least 30 degrees toward the selected turn, then returning within 10 degrees for 0.4 seconds while moving. Departure alone does not cancel; the maximum hold is five minutes. ATC turns also require at least 20 degrees of measured heading change toward the turn while moving. Stopping or losing turn desire alone does not cancel. Waiting requires continued lateral permission; driver cancellation, navigation cancellation before physical entry, and stale inputs still release the request.
-
-USB-CAN requests the initial blink; the existing vehicle indicator-hold function maintains it. Input, vehicle-state or communication loss expires the hold request. A hold request is cancelled if initial illumination is not confirmed within four seconds. A rapid opposite input waits for the current OEM sequence to end, keeping only the latest request for at most 3.2 seconds. Cancelling a hold may still allow the remaining OEM flashes to finish. Existing lane-change settings may react to the actual lamp input.
-An ATC retry gets a new four-second activation deadline without extending the original five-minute maximum. Repeated guidance for the same straight-pass-cancelled point, direction and session is suppressed for 60 seconds. This does not predict straight-through intent before the junction; physical validation is still pending.
-<!-- CARROT:SECTION:END REFERENCE -->
-
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 
 <!-- CARROT:SETTING:END AutoBlinkerControl -->

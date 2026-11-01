@@ -26,27 +26,14 @@ Adds to existing ATC modes 1 and 2. At an eligible lane-change speed and within 
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="c48692fb9d93a2cecfd991f2cf1acb911d8c58ea34708f69059fdc357f413f5d" reviewed-at="2026-10-30T01:54:38.756463+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b11cc7a47c78cbe585ebcaa35680ff4be0bf61d063daa920a4c10522733b89e2" reviewed-at="2026-11-01T02:30:35.279765+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Off retains existing ATC alone. On adds a right-indicator request to ATC modes 1 and 2 at an eligible lane-change speed and within 250m of a TBT right turn or right fork, until turning starts.
+Within 250m of a right TBT, checks the right lane/edge clearance, valid BSD and current/projected three-second front gaps. Existing ATC preparation, audio and execution conditions remain.
 
-Matching ATC right-lane or right-fork preparation does not block this indicator trigger. All lane/rear/BSD and driver conditions still apply; an already started change is not joined.
+Signals started below 30km/h remain indication-only until they end. Starts at or above 30km/h enter ordinary lane-change handling, whose admission still determines execution.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
-<!-- CARROT:SECTION:BEGIN USAGE -->
-### Usage
-
-Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. The additional rear gate uses fresh OEM BSD warnings only, without corner distances or the former 20m threshold. Right-front targets must satisfy both current distance >=5m and `distance + relative speed × 3 seconds >=5m`. Checks the full right radar list; stale or faulty radar/BSD input blocks initiation. Existing lane and side-object checks remain.
-<!-- CARROT:SECTION:END USAGE -->
-
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### Reference
-
-Actual indicator feedback enters existing lane-change logic. A repeat requires completion, lamps off, a two-second wait and one-second confirmation. Steering before any request restarts confirmation; intervention after a request cancels the current session. No detection is not proof of rear safety; road acceptance remains pending.
-<!-- CARROT:SECTION:END REFERENCE -->
-
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:SETTING:END AutoTurnControlRightLaneChange -->

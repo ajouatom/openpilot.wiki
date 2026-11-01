@@ -27,24 +27,14 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="8d622e9c03e78b2dce7d0923d868fd7b3d5b15e53ec85de8637b771dbe489eb5" reviewed-at="2026-10-31T02:12:24+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="baacce384e9f9b69d160e0f1a0ab2a0526806fd4565ff717a5cc40da9fcfe9fb" reviewed-at="2026-11-01T02:30:35.284284+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
-### 动作
+### 行为
 
-0关闭自动控制但保留蓝牙单次请求；1保持低速蓝牙信号并从ATC转弯提示开始指示；2增加实际自动变道期间的指示。确认发送后双侧灯持续熄灭1.5秒，可在每次转弯中重试一次；驾驶员取消、发送未确认或通信错误不会重试。
+在支持的车辆上管理BT及ATC实际转向灯请求与保持。保留原有模式含义，模型显示通过独立选项选择。
 
-有效TBT坐标与车辆GPS可辅助确认转弯完成，并在确认直行通过后取消。位置不可靠或弯曲接近路段不使用此位置取消判断；相反方向的新提示最多等待3秒，前一次实际转弯完成后才交接。
+TBT按audioTurn时距离及后续行驶距离跟踪至转弯点后30米。反向驾驶员扭矩、反向转角和实际方向回转同时确认时取消；仅转角经过零点不会结束。
 <!-- CARROT:SECTION:END BEHAVIOR -->
-<!-- CARROT:SECTION:BEGIN USAGE -->
-### 使用
-
-仅支持既有Jetson USB-CAN/B1车辆配置。原车拨杆与蓝牙取消优先，保持原有转向与变道准入条件。
-<!-- CARROT:SECTION:END USAGE -->
-<!-- CARROT:SECTION:BEGIN REFERENCE -->
-### 参考
-
-每次请求有4秒亮灯确认限制，重试不延长原有5分钟总上限。同一地点、方向、会话在直行取消后抑制重复提示60秒。该功能不能提前预测驾驶员直行意图，实车验证仍待完成。
-<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 
 <!-- CARROT:SETTING:END AutoBlinkerControl -->
