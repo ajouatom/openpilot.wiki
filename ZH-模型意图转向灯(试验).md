@@ -26,13 +26,14 @@
 <!-- CARROT:AUTO:END ModelDesireIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelDesireIndicator -->
-<!-- CARROT:REVIEW reviewed-for="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" reviewed-at="2026-11-01T02:30:35.281768+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" reviewed-at="2026-11-01T04:38:46.047274+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 横向控制激活时，重复确认模型明显占优的转弯或变道预测后显示信号。不改变既有ATC条件，也不新增转向请求。
 
 同方向其他原因接续现有信号，不重复轻触。实际点灯及检出率需要另行验证。
+手动及模型显示仅在请求时间、方向和拨杆计数一致时有限识别自身轻触反馈。反向输入、拨杆锁定或接收端检测到驾驶员介入时取消。先于发送完成应答的点灯反馈会短暂记忆，但保持仍须匹配应答；短暂发送期间同方向人工操作无法仅凭这些信息完全区分。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelDesireIndicator -->
 

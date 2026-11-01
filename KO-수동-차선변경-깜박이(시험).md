@@ -26,13 +26,16 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="389114a5186af01081f70cb856c4521588f0d1354c9ff9a94143a786aaa058e8" reviewed-at="2026-11-01T02:30:35.274679+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="304f20fed009a417762a7c2440a33a84150480ecb8da0794915cfc6c5a895844" reviewed-at="2026-11-01T04:38:46.043259+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 최근 운전자 조향 의도와 연속적인 차선 접근을 확인하여 표시합니다. 접근 시작 시 대상 차선 신뢰도 10% 이상을 확인하고, 좌측 중앙선·우측 로드에지 제외 조건을 적용합니다.
 
 요청 후에는 완료·복귀·입력 오류를 추적하며 자동 조향 요청을 만들지 않습니다. 종료 요청 뒤에도 순정 원터치 점멸은 남을 수 있습니다.
+측정한 차선 접근 속도로 0.3초 뒤를 예측하여 점등 시점을 앞당깁니다. 차체 중심과 대상 경계의 거리 기준은 기존 0.9m에서 최대 1.2m까지만 앞당기며, 실제 0.15m 접근·운전자 의도·양쪽 경계의 일관된 이동 조건은 유지합니다.
+
+수동·모델 표시 요청이 보낸 짧은 원터치 피드백은 요청 시각·방향·레버 카운터가 일치할 때만 제한적으로 구분합니다. 반대 방향·레버 고정 조작·수신기의 운전자 개입 판정은 취소하며, 점등이 전송 완료 응답보다 먼저 보이면 짧게 기억한 뒤 일치하는 응답을 받아 유지합니다. 같은 방향을 아주 짧은 송신 구간에 직접 누른 경우에는 이 정보만으로 완전히 구별할 수 없습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 

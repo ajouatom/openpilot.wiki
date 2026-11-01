@@ -26,13 +26,14 @@ Indicates repeated dominant model turn/lane-change predictions of at least 50%. 
 <!-- CARROT:AUTO:END ModelDesireIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelDesireIndicator -->
-<!-- CARROT:REVIEW reviewed-for="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" reviewed-at="2026-11-01T02:30:35.278765+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" reviewed-at="2026-11-01T04:38:46.044761+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Indicates repeated dominant model turn or lane-change predictions while lateral control is active. It neither changes existing ATC admission nor adds a steering request.
 
 Another same-direction origin shares the continuing signal without another tap. Physical illumination and detection rates require separate verification.
+Manual/model indication distinguishes its short one-touch echo only with matching request time, direction and stalk counters. Opposite input, a latched lever or receiver-detected driver intervention cancels. Lamp feedback preceding the completed-send response is remembered briefly; holding still requires the matching response. Same-direction physical input during the brief transmission interval cannot be uniquely distinguished from these fields alone.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelDesireIndicator -->
 

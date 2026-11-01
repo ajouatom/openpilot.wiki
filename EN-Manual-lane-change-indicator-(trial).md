@@ -26,13 +26,16 @@ At 30km/h or above, same-direction steering is confirmed for 0.15s. Release or b
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="389114a5186af01081f70cb856c4521588f0d1354c9ff9a94143a786aaa058e8" reviewed-at="2026-11-01T02:30:35.278765+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="304f20fed009a417762a7c2440a33a84150480ecb8da0794915cfc6c5a895844" reviewed-at="2026-11-01T04:38:46.044761+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Indicates recent driver intent with continuous boundary approach. Entry anchors target-line confidence of at least 10% and applies left centre-line and right road-edge exclusions.
 
 After a request it tracks completion, return and invalid inputs without requesting automatic steering. OEM one-touch flashing may remain after the hold ends.
+Measured boundary approach projects 0.3 seconds ahead to request indication earlier. The centre-to-boundary distance threshold advances from 0.9m to at most 1.2m; at least 0.15m of actual approach, driver intent and consistent movement of both boundaries remain required.
+
+Manual/model indication distinguishes its short one-touch echo only with matching request time, direction and stalk counters. Opposite input, a latched lever or receiver-detected driver intervention cancels. Lamp feedback preceding the completed-send response is remembered briefly; holding still requires the matching response. Same-direction physical input during the brief transmission interval cannot be uniquely distinguished from these fields alone.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 

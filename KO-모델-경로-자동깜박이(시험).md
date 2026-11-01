@@ -26,13 +26,14 @@
 <!-- CARROT:AUTO:END ModelPathIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelPathIndicator -->
-<!-- CARROT:REVIEW reviewed-for="09c4851f68312e9070186bb23698703b51d5b7dce50dbeca5e9cb4cf5626b6c8" reviewed-at="2026-11-01T02:30:35.275679+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="09c4851f68312e9070186bb23698703b51d5b7dce50dbeca5e9cb4cf5626b6c8" reviewed-at="2026-11-01T04:38:46.044761+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 모델 경로와 곡선 차선을 같은 전방 위치에서 비교하여 지속적인 경계 횡단을 감지합니다. 대상 차선 신뢰도 10% 이상과 연속적인 기하·반복 관측·도로 곡률 대비 같은 방향의 제어가 필요합니다.
 
 차선 재인식만으로 새 요청을 만들지 않으며 자동 조향 요청은 차단합니다. 넓은 갓길과 교차로 등에서는 경계 추정의 한계가 있습니다.
+수동·모델 표시 요청이 보낸 짧은 원터치 피드백은 요청 시각·방향·레버 카운터가 일치할 때만 제한적으로 구분합니다. 반대 방향·레버 고정 조작·수신기의 운전자 개입 판정은 취소하며, 점등이 전송 완료 응답보다 먼저 보이면 짧게 기억한 뒤 일치하는 응답을 받아 유지합니다. 같은 방향을 아주 짧은 송신 구간에 직접 누른 경우에는 이 정보만으로 완전히 구별할 수 없습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelPathIndicator -->
 

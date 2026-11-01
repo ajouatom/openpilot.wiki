@@ -26,13 +26,16 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="389114a5186af01081f70cb856c4521588f0d1354c9ff9a94143a786aaa058e8" reviewed-at="2026-11-01T02:30:35.281768+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="304f20fed009a417762a7c2440a33a84150480ecb8da0794915cfc6c5a895844" reviewed-at="2026-11-01T04:38:46.047274+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 结合近期驾驶员转向意图与连续边界接近进行显示。开始时确认目标线置信度至少10%，并应用左侧中央线和右侧道路边缘排除条件。
 
 请求后跟踪完成、返回及输入失效，不请求自动转向。保持请求结束后原车轻触闪灯仍可能继续。
+根据测得的车道边界接近速度预测0.3秒后的位置，提前请求转向灯。车体中心至边界的距离阈值从0.9米最多提前至1.2米，仍要求至少0.15米实际接近、驾驶员意图及两侧边界一致移动。
+
+手动及模型显示仅在请求时间、方向和拨杆计数一致时有限识别自身轻触反馈。反向输入、拨杆锁定或接收端检测到驾驶员介入时取消。先于发送完成应答的点灯反馈会短暂记忆，但保持仍须匹配应答；短暂发送期间同方向人工操作无法仅凭这些信息完全区分。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 

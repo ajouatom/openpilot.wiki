@@ -26,13 +26,14 @@
 <!-- CARROT:AUTO:END ModelPathIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelPathIndicator -->
-<!-- CARROT:REVIEW reviewed-for="09c4851f68312e9070186bb23698703b51d5b7dce50dbeca5e9cb4cf5626b6c8" reviewed-at="2026-11-01T02:30:35.283275+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="09c4851f68312e9070186bb23698703b51d5b7dce50dbeca5e9cb4cf5626b6c8" reviewed-at="2026-11-01T04:38:46.048274+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 在相同前方位置比较模型路径与弯曲边界，检测持续越线。要求目标线置信度至少10%、连续几何、重复观测，以及相对道路曲率一致的控制方向。
 
 仅重新识别车道线不会产生新请求，生成的信号不会请求转向。宽路肩及路口仍存在边界估计局限。
+手动及模型显示仅在请求时间、方向和拨杆计数一致时有限识别自身轻触反馈。反向输入、拨杆锁定或接收端检测到驾驶员介入时取消。先于发送完成应答的点灯反馈会短暂记忆，但保持仍须匹配应答；短暂发送期间同方向人工操作无法仅凭这些信息完全区分。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelPathIndicator -->
 
