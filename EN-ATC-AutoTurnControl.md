@@ -13,10 +13,10 @@
 
 `AutoTurnControl`
 
-0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Enable the separate 250m right lane-change add-on in details; it operates only with mode 1 or 2.
+0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Set the right lane-change distance in details. Zero metres disables it. The add-on operates with mode 1 or 2.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="17f068dbd2124bf05d124a269654645dbad0496bba59917db00852103e370ee0" semantic="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="64653571dbab02bb4fa4e0a769088d32ba07e3b3e10ab903da2d6a077c0eb171" semantic="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="AutoTurnControlRightLaneChange" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# Automatic right lane change within 250m of a turn
+# Right lane-change distance before a turn (m)
 
 **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
 
@@ -9,18 +9,19 @@
 <!-- CARROT:SETTING:BEGIN AutoTurnControlRightLaneChange -->
 <a id="AutoTurnControlRightLaneChange"></a>
 
-## Automatic right lane change within 250m of a turn
+## Right lane-change distance before a turn (m)
 
 `AutoTurnControlRightLaneChange`
 
-Adds to existing ATC modes 1 and 2. At 10km/h or above and within 250m of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Rear admission uses fresh OEM BSD warnings only, without corner distances. Every detected right-lane front target must be at least 5m away now and after a three-second constant-relative-speed projection. Radar errors or stale input block initiation. Steering before a request resets confirmation; driver intervention after a request cancels it. Signals started below 30km/h remain indication-only until they end; only starts at or above 30km/h enter ordinary lane-change handling. Requires at least 2.5m beyond the right boundary to the road edge.
+Zero metres disables the add-on. Set the distance to begin checking conditions. A value of 250m retains the former range, and 300–400m can also be selected. The former ON setting migrates to 250m at startup. Adds to existing ATC modes 1 and 2. At 10km/h or above and within the configured distance of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Rear admission uses fresh OEM BSD warnings only, without corner distances. Every detected right-lane front target must be at least 5m away now and after a three-second constant-relative-speed projection. Radar errors or stale input block initiation. Steering before a request resets confirmation; driver intervention after a request cancels it. Signals started below 30km/h remain indication-only until they end; only starts at or above 30km/h enter ordinary lane-change handling. Requires at least 2.5m beyond the right boundary to the road edge.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="5f64caf0142e6a1741f77ba49fe11e4838aed92578097ebdabf7552d89331de8" semantic="b11cc7a47c78cbe585ebcaa35680ff4be0bf61d063daa920a4c10522733b89e2" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="69f345289c078e233e7e0546de33c7004169918a0234a9843b4b9667bcc7e3ca" semantic="3008498ad9b26c4e6721da72acaa56057939a66d7d15c51954adbc9bb64b1584" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
-- **Type:** Toggle
+- **Type:** Number
 - **Default:** `0`
-- **Range:** `0` ~ `1`
+- **Range:** `0` ~ `500`
+- **Step:** `50`
 - **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->

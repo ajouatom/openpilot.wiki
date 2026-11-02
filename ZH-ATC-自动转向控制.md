@@ -13,10 +13,10 @@
 
 `AutoTurnControl`
 
-0: 关闭，1: 变道/转弯，2: 变道/转弯+速度，3: 速度。右转前250米自动变道在详细设置中单独开启，仅在模式1或2下工作。
+0: 关闭，1: 变道/转弯，2: 变道/转弯+速度，3: 速度。右转前自动变道距离在详细设置中调整，0米关闭，仅在模式1或2下工作。
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="d68954848f1dee535b8ccfcb7376207d6a350015158f61371767f9f592d21c3c" semantic="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3d0e31c8b1f9f8ea943a70ef47c4b99a502d197a20beec1975fd764860a7f31b" semantic="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
