@@ -1,7 +1,7 @@
 {
   "catalogCommit": "1196a59d345ee52da6fe91f147108bb49398f430",
-  "contentHash": "b06f4792b0db60dc928c5b6a10668cfca4e24573640488940738e9012537b865",
-  "generatedAt": "2026-11-02T22:15:29Z",
+  "contentHash": "7d765e321d2e195b41be7c987d75178648c7140b0dc77b771e384d319a0f20c8",
+  "generatedAt": "2026-11-02T22:16:10Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 2248,
-      "hash": "082c9d7982a429961605ef9b292e089d28d2c19f494727145bf29daff31d2e99"
+      "bytes": 2192,
+      "hash": "95d84a9f0f447ba980ac132d9e333838b3312be474a8cbae19f9690a1972a0b8"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2027,
@@ -101,8 +101,8 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-Automatic-turn-signals.md": {
-      "bytes": 3316,
-      "hash": "663eeba50a1ed064b04f361dfd6fd05e94d1903d66e068e76bf9d7e6986f175a"
+      "bytes": 3306,
+      "hash": "da63fbb05ce641be2a3422c7943f4fad07db5502972de98e16e36c9931cd1f2e"
     },
     "EN-BSD-Confidence-Threshold.md": {
       "bytes": 1632,
@@ -477,8 +477,8 @@
       "hash": "b5523344a4795db00ab320c59287f5cb0dd5b1a1f047526b49e79ed41b848e52"
     },
     "EN-Manual-lane-change-indicator-(trial).md": {
-      "bytes": 4135,
-      "hash": "ec861159f34df617944194e3e7ed961f26903b6cc2a622d743dedc9c92b2cdf9"
+      "bytes": 4130,
+      "hash": "3aed0c848ce7446bf62c67314c5b2fe4d27d59cf907cbbd52fb39fcfc0820961"
     },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
@@ -581,8 +581,8 @@
       "hash": "17dfdfbd24de8c71f975450f198ba7db6bbcd9a5b152a8ca70c673d877eab8dd"
     },
     "EN-Right-lane-change-distance-before-a-turn-(m).md": {
-      "bytes": 2910,
-      "hash": "0ef423cdf32a054f6f64558b87b3c760b7dd113bc6794978caae9426dd710769"
+      "bytes": 2964,
+      "hash": "56d2f41d4360fda11c9d480efe7b1231814b7f5bdeff1c872d3ada33a480c902"
     },
     "EN-RoadSpeedLimitOffset(-1).md": {
       "bytes": 2138,
@@ -837,8 +837,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 2386,
-      "hash": "42dc8cd9ed814f93be89eace1f36a97c135b6da6eab2ce0f9ba62d7a43fbfc23"
+      "bytes": 2343,
+      "hash": "32541b721b60f5f4f4cb10d9c3424fd18b6395890dbb77760cffb90895866cb7"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2121,
@@ -1169,8 +1169,8 @@
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
     "KO-깜박이-자동제어.md": {
-      "bytes": 3630,
-      "hash": "f704f7b1ccc00008e1190f42e13e9d931b0af867e4896c7b5743f10d415700f8"
+      "bytes": 3577,
+      "hash": "49ee1be3fd2f3290daa5dc8bea93b69a4f71ff9eff5d0824268596f1bf4f3f9a"
     },
     "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
       "bytes": 2563,
@@ -1301,8 +1301,8 @@
       "hash": "7f259e1e459f09aa56e26177ea39ecb80dbc72faef95bd155ee65526f1144591"
     },
     "KO-수동-차선변경-깜박이(시험).md": {
-      "bytes": 4567,
-      "hash": "a7c17092e3ba61219f0a8a3b23536ac1970d748dffe46147a82acfc89c398b21"
+      "bytes": 4562,
+      "hash": "a35d0a5e7447b82c3aca6f173acc4e95aef6787f0f47255c4729707ca91b79c8"
     },
     "KO-시간정보표시.md": {
       "bytes": 1668,
@@ -1393,8 +1393,8 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-자동-차선변경-거리(m).md": {
-      "bytes": 3174,
-      "hash": "f2c2e678557cfb740e0fec6e66adbb5629fc912daec217e18d4b7985a0f57dde"
+      "bytes": 3235,
+      "hash": "f21e60bfbee9f1f9ec7b2dfb2b7a2fd5b446d0fdd29c3a7affc8ce364e073a81"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1661,8 +1661,8 @@
       "hash": "bd6ef1a468cf4582150012651f4e2650109bc7b087185c72ac66ddea32dac656"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 1996,
-      "hash": "ddef84f29dd939c9eae32f1ba4ed2b0c64bd0df89f96c093365856bd72c0969c"
+      "bytes": 2106,
+      "hash": "f2777594d4d76fde13acee6ac6b834ad2acb9ccd12d5764d5735965c975d913b"
     },
     "ZH-ATC-转向速度(20).md": {
       "bytes": 1307,
@@ -1913,8 +1913,8 @@
       "hash": "e5d5262ec38e12c9a7afff3547cd7cbf1dc84c685b082e805b9d8ae3bb0166bb"
     },
     "ZH-右转前自动变道距离(米).md": {
-      "bytes": 2608,
-      "hash": "c7c1b105ea75aadf8045c6ea4d3071ef3bc78beb5d07a751106fa2c3559f9508"
+      "bytes": 2672,
+      "hash": "afbabe8a0428179175369966c53f86026f68ce525b3d560df7d2ea923b6f3023"
     },
     "ZH-后向摄像头通过后保持距离(m).md": {
       "bytes": 2966,
@@ -2097,8 +2097,8 @@
       "hash": "acc05e52e8ecc658ac0d002a6bfa86b5db4ec2f3aace9cad06fe55ef40d3e288"
     },
     "ZH-手动变道转向灯(试验).md": {
-      "bytes": 3591,
-      "hash": "6bc9469e8f49715670e6c68ea298a2c61829cf58dfa10f99db0985ebd71e3e60"
+      "bytes": 3586,
+      "hash": "e76d805069a4a0acf0116ec033c7b66d576afa31a5d8453532d392433d124e62"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
@@ -2281,8 +2281,8 @@
       "hash": "10bbc50eac8276ffe051d54ff94e1e9fde1b5f249008847a29be926510e8228e"
     },
     "ZH-自动转向灯.md": {
-      "bytes": 2989,
-      "hash": "1f58683866c1dc7c69e19d8ce199258f4ebdc01d8da91457557cddb42bb28e71"
+      "bytes": 2938,
+      "hash": "cc25897e1f80ab79b4e084b44130926007c1c2f7b012d31574b7d5fc0589de76"
     },
     "ZH-自动道路限速调整-(50).md": {
       "bytes": 1290,
@@ -2486,8 +2486,8 @@
     }
   },
   "review": {
-    "current": 35,
-    "needs_review": 171
+    "current": 39,
+    "needs_review": 167
   },
   "schemaVersion": 1,
   "settings": {
@@ -2598,22 +2598,22 @@
           "anchor": "AutoBlinkerControl",
           "factsHash": "5b42804da7dc65f29fef2ef49e1ac175fe5cc7f4160d4c9288d97ca462f0d84a",
           "page": "EN-Automatic-turn-signals.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoBlinkerControl",
           "factsHash": "3b821fc9bfa8cb7042ebfc30a200ffa4600908e06e5312e1793f42ad01ea7b17",
           "page": "KO-깜박이-자동제어.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoBlinkerControl",
           "factsHash": "cf5c824c45b98c85358d2a45c9980d4bc007a311f96affe78365a175db677908",
           "page": "ZH-自动转向灯.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "cbcdd61f0c571ba3d3961fe742a7f71f426e36b40441d8422b5e61be50352bde"
     },
     "AutoCruiseControl": {
@@ -3098,22 +3098,22 @@
           "anchor": "AutoTurnControl",
           "factsHash": "64653571dbab02bb4fa4e0a769088d32ba07e3b3e10ab903da2d6a077c0eb171",
           "page": "EN-ATC-AutoTurnControl.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControl",
           "factsHash": "f3a8a67a911690494be79e9e0b046b4346d4b8086ea1221974ce23bdcc281b70",
           "page": "KO-ATC-AutoTurnControl(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControl",
           "factsHash": "3d0e31c8b1f9f8ea943a70ef47c4b99a502d197a20beec1975fd764860a7f31b",
           "page": "ZH-ATC-自动转向控制.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d"
     },
     "AutoTurnControlRightLaneChange": {
@@ -3123,22 +3123,22 @@
           "anchor": "AutoTurnControlRightLaneChange",
           "factsHash": "69f345289c078e233e7e0546de33c7004169918a0234a9843b4b9667bcc7e3ca",
           "page": "EN-Right-lane-change-distance-before-a-turn-(m).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControlRightLaneChange",
           "factsHash": "2ce0eb39ba7fd3168a5d0e67859dd95f9e10600aba3cdee6ef0833c39a797e16",
           "page": "KO-우회전-전-자동-차선변경-거리(m).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControlRightLaneChange",
           "factsHash": "1ef251bdf4ed77a75adec8ba99c887ca893b07f5c36bc58023c1fa7723c3a510",
           "page": "ZH-右转前自动变道距离(米).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "3008498ad9b26c4e6721da72acaa56057939a66d7d15c51954adbc9bb64b1584"
     },
     "AutoTurnControlSpeedTurn": {
@@ -5748,22 +5748,22 @@
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "1d0ebe7aef2ab21bc11d4e9768ff18d9a036dcda2804c0396347ebe1d24316cd",
           "page": "EN-Manual-lane-change-indicator-(trial).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "d3c1bc5a7d028ef8fa8ac36c42441b279e57f9318f9936b19eb7e84939e603d2",
           "page": "KO-수동-차선변경-깜박이(시험).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ManualLaneChangeIndicator",
           "factsHash": "ae31d7d6027d2909b3e9b3b2aee4f295a6c7b67ee0d1e413dc0cb463105e56b7",
           "page": "ZH-手动变道转向灯(试验).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "e55d3cf8d24a82ff8ac14f3539be5ead9f11129f47c4dc9b25a7f9d06939cc32"
     },
     "MapTurnSpeedFactor": {
