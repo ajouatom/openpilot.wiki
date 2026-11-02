@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="b11cc7a47c78cbe585ebcaa35680ff4be0bf61d063daa920a4c10522733b89e2" reviewed-at="2026-11-01T02:30:35.276766+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="3008498ad9b26c4e6721da72acaa56057939a66d7d15c51954adbc9bb64b1584" reviewed-at="2026-11-02T22:15:29.542142+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-우측 TBT 250m 이내에서 우측 차선·로드에지 여유, 유효한 BSD와 현재·3초 뒤 전방 간격을 확인합니다. 기존 ATC의 준비·음성·실행 조건은 유지합니다.
+0m는 끄기이며 값을 높이면 우회전·우측 분기에 더 먼 거리부터 조건을 확인합니다. 250m는 기존 범위에 해당하며, 기존 켜짐 값은 재시작 시 250m로 전환합니다.
 
-10~30km/h에서 시작한 신호는 끝날 때까지 표시 전용입니다. 30km/h 이상에서 시작해야 기존 차선변경 흐름에 연결되며, 실제 변경 여부는 그 흐름의 조건에 따릅니다.
+10km/h 이상에서 우측 차선·로드에지, 유효한 BSD와 현재 및 3초 예측 전방 거리를 확인합니다. 30km/h 미만에 시작한 신호는 표시 전용이고, 그 이상에서 시작한 신호는 기존 차선변경 판단으로 연결됩니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 

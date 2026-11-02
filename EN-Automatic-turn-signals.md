@@ -27,13 +27,15 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="480ec37316b79acfbb759d2acb82d210bdfb7793769b866f678790c39d9c2ddd" reviewed-at="2026-11-02T13:17:25.956475+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="cbcdd61f0c571ba3d3961fe742a7f71f426e36b40441d8422b5e61be50352bde" reviewed-at="2026-11-02T22:15:29.514979+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Manages physical BT/ATC indicator requests and holds on supported vehicles. Existing mode meanings remain; model indication uses separate options.
+Manages physical BT/ATC indicator requests and holds on supported vehicles.
 
-TBT turns track the audioTurn distance and wheel-speed travel through 30m past the turn. After selected-side steering exceeds 30 degrees and heading rotates at least 20 degrees, wheel return within ±30 degrees at 1km/h or above immediately ends the hold. Pre-turn traffic-light waits remain held. A fresh next-turn cue is handed over at completion; opposite driver torque/angle with measured reverse rotation cancels. Immediate OEM lamp extinction is not guaranteed.
+After confirmed turn entry, wheel return within ±15 degrees while moving completes the TBT turn. Travel beyond the turn point also supplies completion criteria. After steering at least 30 degrees toward the turn, opposite driver torque crossing zero into the opposite direction cancels it.
+
+A TBT hold with confirmed transmission and illumination continues through receiver driver_override until completion. A missing initial transmission acknowledgement prevents hold activation. A fresh next-turn cue is handed over at completion.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

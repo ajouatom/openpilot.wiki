@@ -27,13 +27,15 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="480ec37316b79acfbb759d2acb82d210bdfb7793769b866f678790c39d9c2ddd" reviewed-at="2026-11-02T13:17:25.956475+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="cbcdd61f0c571ba3d3961fe742a7f71f426e36b40441d8422b5e61be50352bde" reviewed-at="2026-11-02T22:15:29.537143+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-지원 차량에서 BT·ATC의 실제 깜박이 요청과 유지 상태를 관리합니다. 기존 모드 구분을 유지하며 모델 표시 기능은 별도 옵션으로 선택합니다.
+지원 차량에서 BT·ATC의 실제 깜박이 요청과 유지 상태를 관리합니다.
 
-TBT 턴은 audioTurn 당시 거리와 이동 거리로 턴 지점 이후 30m를 추적합니다. 단 해당 방향 조향 30도 초과 및 차체 회전 20도 이상을 확인한 뒤, 1km/h 이상에서 핸들이 ±30도 안으로 돌아오면 즉시 유지 요청을 종료합니다. 턴 진입 전 신호 대기에서는 유지합니다. 새 다음 턴 안내는 현재 턴 완료 후 이어받으며, 운전자의 반대 토크·조향각과 실제 방향 복귀가 함께 확인되면 취소합니다. 순정 램프의 즉시 소등은 보장하지 않습니다.
+TBT 턴은 실제 회전 진입을 확인한 뒤 이동 중 핸들이 ±15도 이내로 돌아오면 정상 종료합니다. 턴 지점 이후 이동 거리도 종료 판단에 사용합니다. 해당 방향으로 30도 이상 조향한 뒤 운전자가 반대 토크로 0도를 넘어 반대 방향으로 꺾으면 취소합니다.
+
+전송 승인과 점등을 확인한 TBT 신호는 수신부 driver_override 상태에서도 턴 종료까지 유지합니다. 최초 전송 승인이 없는 경우에는 유지 출력을 시작할 수 없습니다. 새 다음 턴 안내는 현재 턴 완료 후 이어받습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

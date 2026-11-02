@@ -26,7 +26,7 @@ At 30km/h or above, same-direction steering is confirmed for 0.15s. Release or b
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="304f20fed009a417762a7c2440a33a84150480ecb8da0794915cfc6c5a895844" reviewed-at="2026-11-01T04:38:46.044761+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="e55d3cf8d24a82ff8ac14f3539be5ead9f11129f47c4dc9b25a7f9d06939cc32" reviewed-at="2026-11-02T22:15:29.522504+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 

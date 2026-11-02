@@ -27,23 +27,23 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" -->
+<!-- CARROT:REVIEW reviewed-for="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" reviewed-at="2026-11-02T22:15:29.548185+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-0: 关闭。1: ATC变道/转弯。2: ATC变道/转弯及速度控制。3: 仅速度控制。
+0关闭ATC，1控制变道和转弯，2同时控制速度，3仅控制速度。右转距离附加功能在模式1或2下于设定距离内请求右转向灯。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-在ATC详细设置中单独开启右转前250米自动变道。仅附加于模式1或2，保留原有ATC转弯和变道。
+在ATC详细设置中选择右转前自动变道距离。增大距离会更早检查条件，减小距离则靠近转弯后检查。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 参考
 
-重启时旧模式4转换为模式1并开启附加选项。如果附加选项已有设置则保留，不新增速度控制。
+重启时旧模式4转换为模式1。没有单独距离设置时使用250米，已明确设置的值予以保留。
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END AutoTurnControl -->

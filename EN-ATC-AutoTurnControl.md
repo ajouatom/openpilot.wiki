@@ -27,25 +27,23 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="58458e90d4761aa634870cc02797cd8fb5a9471568f5abcc919b09f281813461" -->
+<!-- CARROT:REVIEW reviewed-for="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" reviewed-at="2026-11-02T22:15:29.511960+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-0: Off. 1: ATC lane changes/turns. 2: ATC lane changes/turns and speed control. 3: Speed control only.
-
-Existing preparation, audio and lane-change decisions retain the pre-250m implementation. The separate 250m option only requests a physical right indicator and does not change these ATC gates.
+Mode 0 disables ATC, 1 controls lane changes and turns, 2 also controls speed, and 3 controls speed only. The right-turn distance add-on requests a right indicator within its selected distance in modes 1 and 2.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Enable the separate 250m right lane-change option in ATC details. It adds to modes 1 and 2 while preserving existing ATC turns/lane changes.
+Select the right lane-change distance in ATC details. Higher values check conditions earlier, while lower values wait until closer to the turn.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-On restart, retired mode 4 migrates to mode 1 with the add-on enabled. An already specified add-on value is preserved; speed control is not newly enabled.
+On restart, retired mode 4 migrates to mode 1. The distance becomes 250m when no separate value exists, and an explicit value is preserved.
 <!-- CARROT:SECTION:END REFERENCE -->
 
 <!-- CARROT:MANUAL:END AutoTurnControl -->

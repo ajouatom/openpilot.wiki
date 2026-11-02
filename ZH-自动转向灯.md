@@ -27,13 +27,15 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="480ec37316b79acfbb759d2acb82d210bdfb7793769b866f678790c39d9c2ddd" reviewed-at="2026-11-02T13:17:25.957485+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="cbcdd61f0c571ba3d3961fe742a7f71f426e36b40441d8422b5e61be50352bde" reviewed-at="2026-11-02T22:15:29.559802+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-在支持的车辆上管理BT及ATC实际转向灯请求与保持。保留原有模式含义，模型显示通过独立选项选择。
+在支持的车辆上管理BT和ATC实际转向灯请求及保持。
 
-TBT按audioTurn距离及行驶距离跟踪至转弯点后30米。确认对应方向转角超过30度且车身方向变化至少20度后，车速至少1km/h时方向盘回到±30度以内立即结束保持。进入转弯前的信号灯停车仍保持。新的下一转弯提示在当前转弯结束后接续；驾驶员反向扭矩、转角及实际方向回转同时确认时取消。不能保证原车灯立即熄灭。
+确认进入转弯后，行驶中方向盘回到±15度以内即正常结束，也使用转弯点后的行驶距离判断结束。对应方向转角达到30度后，驾驶员反向施力使转角越过零点进入反方向时取消。
+
+已确认发送及亮灯的TBT保持可在接收端driver_override状态下继续至转弯结束。缺少首次发送确认时无法启用保持。新的下一转弯提示在当前转弯结束后接续。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

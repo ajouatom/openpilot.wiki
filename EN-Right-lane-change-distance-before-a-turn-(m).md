@@ -27,13 +27,13 @@ Zero metres disables the add-on. Set the distance to begin checking conditions. 
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="b11cc7a47c78cbe585ebcaa35680ff4be0bf61d063daa920a4c10522733b89e2" reviewed-at="2026-11-01T02:30:35.279765+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="3008498ad9b26c4e6721da72acaa56057939a66d7d15c51954adbc9bb64b1584" reviewed-at="2026-11-02T22:15:29.514979+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Within 250m of a right TBT, checks the right lane/edge clearance, valid BSD and current/projected three-second front gaps. Existing ATC preparation, audio and execution conditions remain.
+Zero metres disables the add-on. Higher values check conditions farther before a right turn or fork. A value of 250m uses the former range, and the former ON setting migrates to 250m at restart.
 
-Signals started below 30km/h remain indication-only until they end. Starts at or above 30km/h enter ordinary lane-change handling, whose admission still determines execution.
+At 10km/h or above, checks the right lane/edge, valid BSD and current/projected three-second front gaps. Signals started below 30km/h remain indication-only, while starts at or above 30km/h enter ordinary lane-change handling.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 
