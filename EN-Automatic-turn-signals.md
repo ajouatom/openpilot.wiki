@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="baacce384e9f9b69d160e0f1a0ab2a0526806fd4565ff717a5cc40da9fcfe9fb" reviewed-at="2026-11-01T02:30:35.280769+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="480ec37316b79acfbb759d2acb82d210bdfb7793769b866f678790c39d9c2ddd" reviewed-at="2026-11-02T13:17:25.956475+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Manages physical BT/ATC indicator requests and holds on supported vehicles. Existing mode meanings remain; model indication uses separate options.
 
-TBT turns use the distance at audioTurn and subsequent travel to track through 30m past the turn. Opposite driver torque/angle with measured reverse heading cancels; crossing steering zero alone does not.
+TBT turns track the audioTurn distance and wheel-speed travel through 30m past the turn. After selected-side steering exceeds 30 degrees and heading rotates at least 20 degrees, wheel return within ±30 degrees at 1km/h or above immediately ends the hold. Pre-turn traffic-light waits remain held. A fresh next-turn cue is handed over at completion; opposite driver torque/angle with measured reverse rotation cancels. Immediate OEM lamp extinction is not guaranteed.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

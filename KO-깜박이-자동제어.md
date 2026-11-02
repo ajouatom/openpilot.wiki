@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="baacce384e9f9b69d160e0f1a0ab2a0526806fd4565ff717a5cc40da9fcfe9fb" reviewed-at="2026-11-01T02:30:35.277767+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="480ec37316b79acfbb759d2acb82d210bdfb7793769b866f678790c39d9c2ddd" reviewed-at="2026-11-02T13:17:25.956475+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 지원 차량에서 BT·ATC의 실제 깜박이 요청과 유지 상태를 관리합니다. 기존 모드 구분을 유지하며 모델 표시 기능은 별도 옵션으로 선택합니다.
 
-TBT 턴은 audioTurn 시점 거리와 이후 이동 거리로 턴 지점 이후 30m까지 추적합니다. 운전자의 반대 토크·반대 조향각과 실제 방향 복귀가 함께 확인되면 취소하며, 단순한 0도 통과로는 종료하지 않습니다.
+TBT 턴은 audioTurn 당시 거리와 이동 거리로 턴 지점 이후 30m를 추적합니다. 단 해당 방향 조향 30도 초과 및 차체 회전 20도 이상을 확인한 뒤, 1km/h 이상에서 핸들이 ±30도 안으로 돌아오면 즉시 유지 요청을 종료합니다. 턴 진입 전 신호 대기에서는 유지합니다. 새 다음 턴 안내는 현재 턴 완료 후 이어받으며, 운전자의 반대 토크·조향각과 실제 방향 복귀가 함께 확인되면 취소합니다. 순정 램프의 즉시 소등은 보장하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 
