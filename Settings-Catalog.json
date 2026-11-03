@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "36fbbbae3afa124f6d16c7ca6fe5122434a4ebe7",
-  "contentHash": "b4729880278053a8f660d6f3211d2840fa71fe03587d0ef6e8b3e67e4a7203c5",
-  "generatedAt": "2026-11-03T03:00:35Z",
+  "catalogCommit": "a2b4460ff31b33871176dd0385f43738da2d4c7d",
+  "contentHash": "d2407358a6b463d1250b08b89269234146b7505074ba76a97d0758f3a7ca0968",
+  "generatedAt": "2026-11-03T05:22:29Z",
   "locales": [
     "ko",
     "en",
@@ -167,6 +167,10 @@
     "EN-Cluster-Navi-Map-Type(0).md": {
       "bytes": 2100,
       "hash": "f896a54ccba5a4138911f9107939d25749871e960cc4142f7eedea3ff146f11e"
+    },
+    "EN-Comma-Pedal-longitudinal-control.md": {
+      "bytes": 2384,
+      "hash": "961c64cd621289da0db5416306b11db8ccf6043b01a413374f052d71736e4c4e"
     },
     "EN-Cruise-Button-Long-Delay-(40).md": {
       "bytes": 2123,
@@ -883,6 +887,10 @@
     "KO-Carrot-Vision-사용.md": {
       "bytes": 2279,
       "hash": "afd65a8262dc54696c70bcaccaba60cd6c70b684e261e83fec1e5b72c51d5fe6"
+    },
+    "KO-Comma-Pedal사용.md": {
+      "bytes": 2558,
+      "hash": "7071ac3e42c3cc251a8cafe5de44e3e14924773c363b64f0855b6377557a10e1"
     },
     "KO-CustomSteerRatioRatex0.01(100).md": {
       "bytes": 2557,
@@ -1657,8 +1665,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 101616,
-      "hash": "bd6ef1a468cf4582150012651f4e2650109bc7b087185c72ac66ddea32dac656"
+      "bytes": 102027,
+      "hash": "a5850f9aa03ff35204a18d59801102cc25b9430f3d40d6fdaf3891336fcfbfa1"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1695,6 +1703,10 @@
     "ZH-CANFD-调试-(0).md": {
       "bytes": 1073,
       "hash": "dc5e4f352fdaf8411519c8862cc913dda2b13e051a8f4b6522586ca306d91574"
+    },
+    "ZH-Comma-Pedal纵向控制.md": {
+      "bytes": 2240,
+      "hash": "dc26808f84138f78a1593b0e67210125af9472c46eb69441629910ac41d0e8e6"
     },
     "ZH-External-HUD-Camera-View-Mode(0).md": {
       "bytes": 1490,
@@ -2486,7 +2498,7 @@
     }
   },
   "review": {
-    "current": 40,
+    "current": 41,
     "needs_review": 166
   },
   "schemaVersion": 1,
@@ -3915,6 +3927,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "cecc953658fa7976938bc4de62a707ed52b4d1c7a0755356e26cbb8c2f7e090e"
+    },
+    "CommaPedalEnabled": {
+      "group": "VEH_DEVICE",
+      "locales": {
+        "en": {
+          "anchor": "CommaPedalEnabled",
+          "factsHash": "f63c5b14b9d98e7bfdb1bf35e44c6e7b88ae795752eb99b3502f55f03b56e822",
+          "page": "EN-Comma-Pedal-longitudinal-control.md",
+          "reviewStatus": "current"
+        },
+        "ko": {
+          "anchor": "CommaPedalEnabled",
+          "factsHash": "48d199f4fb88442c56de6b6c8fd2c4e5e4159bbd6ace466b52ee0089d60d2554",
+          "page": "KO-Comma-Pedal사용.md",
+          "reviewStatus": "current"
+        },
+        "zh": {
+          "anchor": "CommaPedalEnabled",
+          "factsHash": "52fbfd486cb2c70e588edda2a559bcc4e10fda08634e2344e3940a2c079963f4",
+          "page": "ZH-Comma-Pedal纵向控制.md",
+          "reviewStatus": "current"
+        }
+      },
+      "reviewStatus": "current",
+      "semanticHash": "5cbde9f56254e3cc6a7304e4b3cf2da6b07f9ec7b1a494bfc3889cd0e17da671"
     },
     "CruiseButtonLongDelay": {
       "group": "BUTTON_UNIT",

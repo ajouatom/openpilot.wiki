@@ -209,6 +209,7 @@
           - [[PCM차량속도제어|KO-PCM차량속도제어]]
           - [[MaxAngleFrames(89)|KO-MaxAngleFrames(89)]]
         - 기기 하드웨어
+          - [[Comma Pedal사용|KO-Comma-Pedal사용]]
           - [[C3X Lite 하드웨어|KO-C3X-Lite-하드웨어]]
       - 화면 표시
         - 정보 표시

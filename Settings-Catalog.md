@@ -276,6 +276,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 #### 기기 하드웨어
 
+- [Comma Pedal사용](https://github.com/ajouatom/openpilot/wiki/KO-Comma-Pedal%EC%82%AC%EC%9A%A9) — `CommaPedalEnabled`
 - [C3X Lite 하드웨어](https://github.com/ajouatom/openpilot/wiki/KO-C3X-Lite-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4) — `HardwareC3xLite`
 
 ### 화면 표시
@@ -638,6 +639,7 @@ Per-setting pages generated from the current settings catalog.
 
 #### Device Hardware
 
+- [Comma Pedal longitudinal control](https://github.com/ajouatom/openpilot/wiki/EN-Comma-Pedal-longitudinal-control) — `CommaPedalEnabled`
 - [C3X Lite Hardware](https://github.com/ajouatom/openpilot/wiki/EN-C3X-Lite-Hardware) — `HardwareC3xLite`
 
 ### Display
@@ -1000,6 +1002,7 @@ Per-setting pages generated from the current settings catalog.
 
 #### 设备硬件
 
+- [Comma Pedal纵向控制](https://github.com/ajouatom/openpilot/wiki/ZH-Comma-Pedal%E7%BA%B5%E5%90%91%E6%8E%A7%E5%88%B6) — `CommaPedalEnabled`
 - [C3X Lite 硬件](https://github.com/ajouatom/openpilot/wiki/ZH-C3X-Lite-%E7%A1%AC%E4%BB%B6) — `HardwareC3xLite`
 
 ### 显示
