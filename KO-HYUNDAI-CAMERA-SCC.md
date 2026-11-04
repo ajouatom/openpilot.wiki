@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END HyundaiCameraSCC -->
 
 <!-- CARROT:MANUAL:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:REVIEW reviewed-for="37b2919113d60dd86989f5899c5ec5ff580ff7614b2ebcd329c51159e69f283b" reviewed-at="2026-11-03T12:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="287a1e4a7254a0c59acf4e381efa7c629c34796276cbd8584241a52c4a779f28" reviewed-at="2026-11-04T12:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,6 +38,8 @@
 
 설정이 꺼져 있고 카메라 SCC가 적용되지 않은 차량에서, 이번 onroad의 카메라 버스(bus2 또는 다중 Panda의 해당 버스)에 `SCC_CONTROL`(CAN-FD)이나 `SCC12`(일반 CAN) 수신 이력이 있으면 CAN 오류 시 **CameraSCC 설정을 켜 주세요** 안내가 표시됩니다. 설정을 자동 변경하지 않으며 기존 제어 해제와 진입 차단은 유지됩니다.
 CAN-FD CameraSCC에서 캐럿 롱컨과 코너레이더가 켜져 있으면, 정상 CAN·D단·브레이크 해제·시속 10.8km 초과 조건에서 꺼진 순정 SCC MAIN을 주기적으로 켜도록 요청합니다. AutoEngage와 캐럿 크루즈 활성 여부에 관계없이 적용하며, MAIN이 이미 켜져 있으면 이 경로의 추가 요청은 끝납니다. SET·재출발 요청에는 기존 캐럿 크루즈 활성 조건이 적용됩니다.
+
+CAN-FD CameraSCC에서 캐럿 롱컨을 사용하는 경우 계기판용 순정 SCC MAIN 상태와 캐럿의 활성 선택을 분리해 처리합니다. 조향 활성은 AutoEngage 초기 설정과 기존 운전자 버튼 설정을 따릅니다.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 

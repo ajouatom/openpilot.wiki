@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END HyundaiCameraSCC -->
 
 <!-- CARROT:MANUAL:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:REVIEW reviewed-for="37b2919113d60dd86989f5899c5ec5ff580ff7614b2ebcd329c51159e69f283b" reviewed-at="2026-11-03T12:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="287a1e4a7254a0c59acf4e381efa7c629c34796276cbd8584241a52c4a779f28" reviewed-at="2026-11-04T12:00:00+09:00" -->
 <!-- CARROT:MANUAL:END HyundaiCameraSCC -->
 
 <!-- CARROT:SETTING:END HyundaiCameraSCC -->

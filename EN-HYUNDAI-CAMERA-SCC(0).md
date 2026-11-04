@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END HyundaiCameraSCC -->
 
 <!-- CARROT:MANUAL:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:REVIEW reviewed-for="37b2919113d60dd86989f5899c5ec5ff580ff7614b2ebcd329c51159e69f283b" reviewed-at="2026-11-03T12:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="287a1e4a7254a0c59acf4e381efa7c629c34796276cbd8584241a52c4a779f28" reviewed-at="2026-11-04T12:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,6 +38,8 @@
 
 When this setting is off and camera SCC is not already applied, receiving `SCC_CONTROL` (CAN-FD) or `SCC12` (classic CAN) on the camera bus (bus2, or its multi-Panda equivalent) during the current onroad session adds **Enable CameraSCC** to CAN error alerts. The setting is never changed automatically, and existing disengagement and engagement blocking remain active.
 With CAN-FD CameraSCC, openpilot longitudinal control and corner radar enabled, valid CAN, Drive, released brakes and speed above 10.8 km/h allow periodic requests to switch on stock SCC MAIN. This applies independently of AutoEngage and Carrot cruise engagement, and these requests stop once MAIN is on. SET and standstill-resume requests retain the existing Carrot cruise engagement requirement.
+
+With CAN-FD CameraSCC and openpilot longitudinal control, the OEM SCC MAIN state used for cluster display is tracked separately from Carrot engagement intent. Steering activation follows AutoEngage initialization and the existing driver-button settings.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
