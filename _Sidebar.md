@@ -5,6 +5,12 @@
   - [[처음 설치|Getting-Started-Installation]]
   - [[차량별 장착과 하네스|Getting-Started-Vehicle-Hardware]]
   - [[최초 설정과 점검|Getting-Started-First-Setup]]
+- 깜빡이 제어 장치
+  - [[지원 장치 목록|KO-깜빡이-제어-장치]]
+  - [[CANable: 사진·배선·PC/젯슨 설치|KO-CANable-2.0-설치]]
+  - [[S3 BLE 만들기|KO-S3-BLE-설치]]
+  - [[PEAK PCAN-USB 연결|KO-PEAK-PCAN-USB-연결]]
+  - [[English adapter guides|EN-Indicator-Adapters]]
 - 사용 설명서
   - [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md)
     - [[전체 설정|Settings-Catalog]] <!-- CARROT:SETTINGS-CATALOG:BEGIN -->

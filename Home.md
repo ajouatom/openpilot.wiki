@@ -11,6 +11,7 @@ carrotpilot을 처음 접하는 사용자부터 설정과 주행감을 조정하
 
 | 상황 | 먼저 읽을 문서 |
 |---|---|
+| 깜빡이 제어 장치를 선택하고 설치하고 싶다 | [지원 장치 목록 — CANable·S3·PEAK](KO-깜빡이-제어-장치) |
 | 새 장치에 처음 설치한다 | [처음 설치](Getting-Started-Installation) |
 | 내 차의 하네스 위치와 장착 방식을 확인하고 싶다 | [차량별 장착과 하네스](Getting-Started-Vehicle-Hardware) |
 | 설치는 끝났지만 무엇을 확인할지 모르겠다 | [최초 설정과 점검](Getting-Started-First-Setup) |
