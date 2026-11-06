@@ -12,6 +12,7 @@
   - [[PEAK PCAN-USB 연결|KO-PEAK-PCAN-USB-연결]]
   - [[English adapter guides|EN-Indicator-Adapters]]
 - 사용 설명서
+  - [[CarrotAssist 음성 도우미|Guide-CarrotAssist]]
   - [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md)
     - [[전체 설정|Settings-Catalog]] <!-- CARROT:SETTINGS-CATALOG:BEGIN -->
       - 주행 제어

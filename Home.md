@@ -18,6 +18,7 @@ carrotpilot을 처음 접하는 사용자부터 설정과 주행감을 조정하
 | 설정 항목이 너무 많다 | [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md) |
 | 차로 변경이 언제 시작되고 무엇을 조절할 수 있는지 알고 싶다 | [차로 변경 이해하기](Guide-Lane-Change) |
 | 휴대폰이나 PC에서 장치를 관리하고 싶다 | [Carrot Web](Guide-Carrot-Web) |
+| 휴대폰에서 음성으로 당근 설정을 찾고 변경하고 싶다 | [CarrotAssist](Guide-CarrotAssist) |
 | 이상 동작 로그를 보내고 싶다 | [대시캠 분석 로그 전송](Guide-Dashcam-Log-Sharing) |
 | 조향·가감속 느낌을 조절하고 싶다 | [튜닝 입문](Guide-Tuning) |
 | 문제가 생겼다 | [자주 묻는 질문](FAQ) |
