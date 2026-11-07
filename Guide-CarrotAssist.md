@@ -4,15 +4,19 @@ CarrotAssist는 Android에서 당근 기기를 자동으로 찾고 Carrot Web과
 
 - [한국어 설치·연결·사용 설명서](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/carrot-assist.md)
 - [English guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/carrot-assist.md)
-- [Android APK 다운로드](https://github.com/ajouatom/openpilot/releases/tag/carrot-assist-v0.2.1)
+- [Android APK 다운로드](https://github.com/ajouatom/openpilot/releases/tag/carrot-assist-v0.2.2)
 
 ## IP가 바뀌거나 다른 당근을 선택했을 때
 
-앱0.2.1·중계 서버0.7.1부터 최초 연결 후 **현재 앱에서 연 당근웹**으로 ChatGPT 연결 대상을 자동 변경합니다. 이전과 같은 기기인지 구별하지 않으며, IP가 바뀌었다고 코드를 다시 입력하지 않습니다. 여러 기기가 검색되면 선택합니다. 앱으로 돌아왔을 때 이전 주소가 응답하지 않으면 다시 검색합니다.
+앱0.2.2·중계 서버0.7.1부터 최초 연결 후 **현재 앱에서 연 당근웹**으로 ChatGPT 연결 대상을 자동 변경합니다. 이전과 같은 기기인지 구별하지 않으며, IP가 바뀌었다고 코드를 다시 입력하지 않습니다. 여러 기기가 검색되면 선택합니다. 앱으로 돌아왔을 때 이전 주소가 응답하지 않으면 다시 검색합니다.
 
 설정 변경·운전·도구 권한은 현재 당근웹에서 허용한 범위를 따릅니다. 최신 기기 코드에서는 IP 변경 뒤 기존 로컬 권한도 복구합니다. 다른 기기에 없는 권한을 자동으로 새로 허용하지 않으며, 권한 복구 실패가 계정 연결을 막지는 않습니다. 이전 주소에 남은 명령은 재실행하지 않습니다.
 
-기존 앱은 상단 기기 이름에서 업데이트를 확인하세요. 삭제 후 재설치하지 마세요. 로컬 권한 복구는 당근 기기도 정차 후 GitPull·재시작해야 합니다. 에뮬레이터·서버 시험은 통과했고, 실제 폰의 네트워크 전환 시험은 아직 남아 있습니다.
+기존 앱은 상단 기기 이름에서 업데이트를 확인하세요. 삭제 후 재설치하지 마세요. 로컬 권한 복구는 당근 기기도 정차 후 GitPull·재시작해야 합니다. 0.2.1에서 이전 IP의 저장 정보를 못 찾던 경우를 수정했습니다. 0.2.2를 실제 폰에 설치한 뒤 새 코드나 기기 GitPull 없이 기존 연결 복구와 설정 화면 열기 완료를 확인했습니다.
+
+## English users
+
+App0.2.2 shows native search, connection and update text in English on non-Korean phones. Select English separately in Carrot Web. Relay0.7.2 shows English consent for English browsers and instructs the AI to reply in the user's language. English search, native search UI and consent-page tests pass; spoken-English recognition has not been separately verified. Speed commands use km/h.
 
 ## 연결 코드, 어디에 넣나요?
 
