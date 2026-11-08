@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. 0: OFF, 1: ON
+Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. On Tesla with the vehicle CAN extension, each distinct three-finger screen contact toggles this setting live, not Experimental Mode. OFF does not disengage steering under active cruise. 0: OFF, 1: ON
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="9326aa13defddf66dd87beb72771d5607e6746e13415038d05626fd0aee780eb" semantic="5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c2d3cba2f0b9f2cdef6690275e81aecb923706a96d10a7bf6ddf36263b8d42c9" semantic="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

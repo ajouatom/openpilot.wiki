@@ -13,10 +13,10 @@
 
 `TeslaAutoTurnSignals`
 
-차량 CAN 버스와 유효한 실제 스토크 입력이 있는 Model 3/Y에서 기존 ATC 회전·차로변경 요청에 따라 방향지시등을 제어합니다. 운전자 조작을 우선하며 조향·출발 권한은 변경하지 않습니다. 기본 꺼짐, 변경 후 재부팅이 필요합니다. 실차 검증 전 일반 도로에서 사용하지 마세요.
+차량 CAN과 실제 스토크가 있는 Model 3/Y: 회전 desire 시작 시 점등, 실측 방위·핸들 복귀로 완료. 확인된 회전만 신선한 허용 아래 정차 유지하며 차로변경 준비 점등은 유지합니다. 운전자 우선, 조향·출발 권한은 그대로입니다. 기본 꺼짐, 변경 후 재부팅 필요. 실차 검증 전 일반 도로에서 사용하지 마세요.
 
 <!-- CARROT:AUTO:BEGIN TeslaAutoTurnSignals -->
-<!-- CARROT:AUTO:SOURCE facts="6dd33203dd6588ddc807e10f17992bfb2351f93415d003288d1b8b2c2f0ffdf5" semantic="0912f991df949c07965f756aeb9ad220d8f0c74259752c5a26e626eca1a077c8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a658f06c8ad01c490b020b650c7b0af3c62b79cb4d94a838c12ddc07e4dce71f" semantic="8b6946fdb18666d41bbb517905b3d386b2941ffcbbf16b84ab7bf6f7eb3920a6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

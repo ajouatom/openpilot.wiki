@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a24cf9cc64758d577b66dfe0c5ea8b8ece701efe",
-  "contentHash": "839af71b18753e22f1a5d7f675ae51963955be90896838fc7bb5316184db1db4",
-  "generatedAt": "2026-11-08T00:50:25Z",
+  "catalogCommit": "ee8d90a3ff6fcdc757a22f71a1605b4d773336af",
+  "contentHash": "84469daa15b9c3c8dfa428c4c2e2be22df3c41499ca8f6f80c70cb927833a623",
+  "generatedAt": "2026-11-08T01:12:45Z",
   "locales": [
     "ko",
     "en",
@@ -61,8 +61,8 @@
       "hash": "3aa2a950e33b8bcd0bcbf412bc818de4a95f7fa1a49dc9c30065faba2ff85d58"
     },
     "EN-Always-Lateral.md": {
-      "bytes": 3438,
-      "hash": "cc908a1e575f3c98f0ccd889bc5887e79f27dcac1a6977fbd3aa9b75eb5b9c2c"
+      "bytes": 3629,
+      "hash": "a10b094e75e15448f4cdf0b86eab2cf9b825f2146badef976c5e7cb86f712046"
     },
     "EN-Auto-Cruise-Accelerator-Tap-Start-Speed.md": {
       "bytes": 1902,
@@ -741,8 +741,24 @@
       "hash": "d48b7af9cc518b6ad7d8c0264151785a8e77dd877ee23b7b6550b1586539b5d4"
     },
     "EN-Tesla-Automatic-Turn-Signals.md": {
-      "bytes": 3178,
-      "hash": "c66acb672924e169c0c9d0cf0dcd110d91b8fafa47c8e04e3db58deac9a05522"
+      "bytes": 3242,
+      "hash": "e9190bb1fe1d5ee31dbdf6ba6cdd8a7d6be2409eec594ef6d05adfb1910b7fd4"
+    },
+    "EN-Tesla-CAN-Red-Light-Stop.md": {
+      "bytes": 1695,
+      "hash": "4a41d8e88ca9792256b44693a30f9502de1072ffc2b9bf18472737a47e4a8b65"
+    },
+    "EN-Tesla-Manual-Lane-Lamps.md": {
+      "bytes": 1585,
+      "hash": "3bd36f901a662286fc2dcef0640dcb1eaf0a8b65116dd1faeeb30c81a933bebe"
+    },
+    "EN-Tesla-Model-Desire-Lamps.md": {
+      "bytes": 1569,
+      "hash": "7faac20f6e3bb5bfe21aee0ccf1f2972c16752254e9af9f441683ddb5005d96b"
+    },
+    "EN-Tesla-Model-Path-Lamps.md": {
+      "bytes": 1535,
+      "hash": "43dd4ecc8ef7b9826ff8455084a025a2e3b7a5560077c9a773b91a6887dff41e"
     },
     "EN-Tire-Trajectory.md": {
       "bytes": 1697,
@@ -1028,9 +1044,25 @@
       "bytes": 1648,
       "hash": "2818bd4eeabd596a4bc99d3757235e9a8123685fb3c9091a1bcd7d056fdf3757"
     },
+    "KO-Tesla-CAN-빨간불-정지.md": {
+      "bytes": 1856,
+      "hash": "45448d0575d45dbaeef489d1a946ecdae0342998cc02cca1a5824895fbad6301"
+    },
+    "KO-Tesla-모델-경로-램프.md": {
+      "bytes": 1658,
+      "hash": "e521c80aff9e395fcdf4e6984eac73e9eeabfce8491ae7b9fcf1a0b0eca4bf39"
+    },
+    "KO-Tesla-모델-의도-램프.md": {
+      "bytes": 1649,
+      "hash": "595c527afa315c5bdb1b7f149ff5d90618af2bccb909557db187372d371f1a1b"
+    },
+    "KO-Tesla-수동-차로변경-램프.md": {
+      "bytes": 1719,
+      "hash": "03f0be259752e5300cbcd24084f038b5b367bb75aecfa49f65dce3261e7c172e"
+    },
     "KO-Tesla-자동-방향지시등.md": {
-      "bytes": 3392,
-      "hash": "b91d92133fdc6eb6d42433f794d381f3702edead4d5ee4baac53fe3d07d86065"
+      "bytes": 3428,
+      "hash": "13ee071f09014ead64b6efcc00aa87211bd42ad51141794e81b7fd45100289bb"
     },
     "KO-TrafficStopDistanceAdjust(-150).md": {
       "bytes": 2355,
@@ -1297,8 +1329,8 @@
       "hash": "3d1ae419798959b73fdafc072d49cc3b87e738b8631ba6ba2058833d89f9c80e"
     },
     "KO-상시-조향.md": {
-      "bytes": 3816,
-      "hash": "2293ee8bf5e01b095e6a0ebe52ca6d2388a8f935eceaf40c58b0633267cacf9d"
+      "bytes": 4050,
+      "hash": "b05c3f3f346922d1d4c045609e7926167d366a020beb4621dfa52dd294bcd5ff"
     },
     "KO-소프트웨어메뉴활성화.md": {
       "bytes": 2078,
@@ -1665,8 +1697,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 102027,
-      "hash": "a5850f9aa03ff35204a18d59801102cc25b9430f3d40d6fdaf3891336fcfbfa1"
+      "bytes": 103940,
+      "hash": "3ee2e1197e68de85f185f6360999e72c0f624800f77b6d48c044747b9d5e2a38"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1797,8 +1829,8 @@
       "hash": "bf05c09a1e0bc63672b3362989f4761cde7269ea1aea959635262300c334c2bc"
     },
     "ZH-全时横向控制.md": {
-      "bytes": 2407,
-      "hash": "fad1fb294684e1ba320cbf1417805e782cf429ace51c53af7d02e5ff67e65b8a"
+      "bytes": 2577,
+      "hash": "68152bdb58425fb709c186cc8f83f4e991271911808ecbc8ae53543f00173f93"
     },
     "ZH-关机时间-(分钟).md": {
       "bytes": 1270,
@@ -2220,9 +2252,25 @@
       "bytes": 1176,
       "hash": "aea116f385103a36f7490569efe37b63cbf9dfd0959fe0447f44181056b8710c"
     },
+    "ZH-特斯拉-CAN-红灯停车.md": {
+      "bytes": 1705,
+      "hash": "a40fbf79b01251886a8cf8749ed490389489980969f2cd99092e1f4125c58817"
+    },
+    "ZH-特斯拉手动变道灯.md": {
+      "bytes": 1623,
+      "hash": "ba851d4798b7f251fef0393290c26ad49ee931e12049a3042a6998f089588e7a"
+    },
+    "ZH-特斯拉模型意图灯.md": {
+      "bytes": 1545,
+      "hash": "5d2c2e7c7d473c5869989f8731e68894a6dcdc09ee9d8ccda336e2a376d63044"
+    },
+    "ZH-特斯拉模型路径灯.md": {
+      "bytes": 1539,
+      "hash": "a483b53a853c52d993331f7a00c256703267e055098bb1e6bf00b92d680bdaa3"
+    },
     "ZH-特斯拉自动转向灯.md": {
-      "bytes": 3025,
-      "hash": "058524eae585a6f4b9806bbe692e88ccfe6ac033e73fab9dd70d61a095484faa"
+      "bytes": 3122,
+      "hash": "e1f5b484c302b1b60ab1443da701cefb344aaf55e3804026ab3e0940cdeaf02c"
     },
     "ZH-现代-仅配备-LDWS-的车辆-(0).md": {
       "bytes": 1101,
@@ -2498,8 +2546,8 @@
     }
   },
   "review": {
-    "current": 41,
-    "needs_review": 166
+    "current": 40,
+    "needs_review": 171
   },
   "schemaVersion": 1,
   "settings": {
@@ -2558,25 +2606,25 @@
       "locales": {
         "en": {
           "anchor": "AlwaysLateral",
-          "factsHash": "9326aa13defddf66dd87beb72771d5607e6746e13415038d05626fd0aee780eb",
+          "factsHash": "c2d3cba2f0b9f2cdef6690275e81aecb923706a96d10a7bf6ddf36263b8d42c9",
           "page": "EN-Always-Lateral.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AlwaysLateral",
-          "factsHash": "45c66256e6ffd456ad50aad1889e4be0ddf04c1bea3b776f74332629f0b1cf96",
+          "factsHash": "665d75bc86abcc835f07eb22ea95788dfb6662d25d0eb9ad6e692556bb6ec052",
           "page": "KO-상시-조향.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AlwaysLateral",
-          "factsHash": "8db59f254fb3473ad1d6e3522a786feee75642bef6e6d06106c7237e88223cbd",
+          "factsHash": "cbb53404214ae310c3f6612db7025e35d984ad7c2b5ae1d1a13d9f7b2084149c",
           "page": "ZH-全时横向控制.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314"
+      "reviewStatus": "needs_review",
+      "semanticHash": "0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca"
     },
     "ApplyModelSpeed": {
       "group": "SPEED_CURVE",
@@ -7208,25 +7256,125 @@
       "locales": {
         "en": {
           "anchor": "TeslaAutoTurnSignals",
-          "factsHash": "e6ea95fe0ada8c3717f317d17d0a50d2ce07bda649883363641a9e6036ea2bf9",
+          "factsHash": "fbd1e8cc2bfd851ecf9f6eb78bc1e444815bbd66c105ec11865fdebf41484ff7",
           "page": "EN-Tesla-Automatic-Turn-Signals.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "TeslaAutoTurnSignals",
-          "factsHash": "6dd33203dd6588ddc807e10f17992bfb2351f93415d003288d1b8b2c2f0ffdf5",
+          "factsHash": "a658f06c8ad01c490b020b650c7b0af3c62b79cb4d94a838c12ddc07e4dce71f",
           "page": "KO-Tesla-자동-방향지시등.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "TeslaAutoTurnSignals",
-          "factsHash": "ac7212668b8602bb5901fe736d841e057d60fa994b068517d847389dfe5ea0d4",
+          "factsHash": "b0b37580d3a0b62378714acbee08274a36c8ca5dd81310092a64459db41866e2",
           "page": "ZH-特斯拉自动转向灯.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "0912f991df949c07965f756aeb9ad220d8f0c74259752c5a26e626eca1a077c8"
+      "semanticHash": "8b6946fdb18666d41bbb517905b3d386b2941ffcbbf16b84ab7bf6f7eb3920a6"
+    },
+    "TeslaCanTrafficStop": {
+      "group": "BASIC_START",
+      "locales": {
+        "en": {
+          "anchor": "TeslaCanTrafficStop",
+          "factsHash": "eaca4d6bd2f28e2d2dd50a8805776aad81eed15ed488ef536d90f8cf32c66c32",
+          "page": "EN-Tesla-CAN-Red-Light-Stop.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "TeslaCanTrafficStop",
+          "factsHash": "13d1f4d9dff19151c8bb5b930803b89c92d692a931031b27001fb57d48310baf",
+          "page": "KO-Tesla-CAN-빨간불-정지.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "TeslaCanTrafficStop",
+          "factsHash": "51ef6fd35dac41fd4bca7eea57db084c388d3291a52ea924f03841f1deda44da",
+          "page": "ZH-特斯拉-CAN-红灯停车.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "046215718bed37d52f0c6633e5d551de2ff163be2a341b1cb647fab8b5f803dc"
+    },
+    "TeslaManualLaneSignals": {
+      "group": "BASIC_START",
+      "locales": {
+        "en": {
+          "anchor": "TeslaManualLaneSignals",
+          "factsHash": "cef5057e173b03073358bf9bc2f899a61d40886ab8aef27181970f184429f5aa",
+          "page": "EN-Tesla-Manual-Lane-Lamps.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "TeslaManualLaneSignals",
+          "factsHash": "8e55bfe22c5a7c6cf65f63771a9214b0dc83aa5b54465814922fdf588fd9e96a",
+          "page": "KO-Tesla-수동-차로변경-램프.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "TeslaManualLaneSignals",
+          "factsHash": "674105a72bf617da6635870fdade48405b1639bcf24f46efb717a65d0133fa03",
+          "page": "ZH-特斯拉手动变道灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "669db437b176b1b2fdb9d4effef75f18f63f9ba24fa2385698d782ce9d784aec"
+    },
+    "TeslaModelDesireSignals": {
+      "group": "BASIC_START",
+      "locales": {
+        "en": {
+          "anchor": "TeslaModelDesireSignals",
+          "factsHash": "944d2b2cbfc8a225841f21077edd1c752fd6aa41c1a8f26deb5a69be4f8082d8",
+          "page": "EN-Tesla-Model-Desire-Lamps.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "TeslaModelDesireSignals",
+          "factsHash": "20c4d36828baab210b5afa26d44e64c071e8890c00d04969e57a1f18d3d2aa28",
+          "page": "KO-Tesla-모델-의도-램프.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "TeslaModelDesireSignals",
+          "factsHash": "4d36ecd6b0a1ee03ae8f32d4c48b11a60c07da43abdb62250a41a998f83e0caa",
+          "page": "ZH-特斯拉模型意图灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "bca04977c235f3a14fba9b7ea53e0b0d380d401a15291409e8f45d1bfb0bedc7"
+    },
+    "TeslaModelPathSignals": {
+      "group": "BASIC_START",
+      "locales": {
+        "en": {
+          "anchor": "TeslaModelPathSignals",
+          "factsHash": "24f31c2a98eee2978e77ab62a55cde4cd33f2e8f9440c78a723348351b72b463",
+          "page": "EN-Tesla-Model-Path-Lamps.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "TeslaModelPathSignals",
+          "factsHash": "389a6e712ec9667a9c0391e6dec1209923f894997a2e7b9ded7989b2a221ebed",
+          "page": "KO-Tesla-모델-경로-램프.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "TeslaModelPathSignals",
+          "factsHash": "b0763e0a0c7b77c6e41879f1214d58889fcef2d0bb9f3669c866936269c2b6e8",
+          "page": "ZH-特斯拉模型路径灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "edf04a247afa9d6aaf6f0a28c3a2a9441df5e3bfed9758d06e290ced61ea05b0"
     },
     "TrafficLightDetectMode": {
       "group": "SPEED_TRAFFIC",
