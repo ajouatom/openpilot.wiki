@@ -16,7 +16,7 @@
 Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. On Tesla with the vehicle CAN extension, each distinct three-finger screen contact toggles this setting live, not Experimental Mode. OFF does not disengage steering under active cruise. 0: OFF, 1: ON
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="c2d3cba2f0b9f2cdef6690275e81aecb923706a96d10a7bf6ddf36263b8d42c9" semantic="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c2d3cba2f0b9f2cdef6690275e81aecb923706a96d10a7bf6ddf36263b8d42c9" semantic="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Allow lateral control even when cruise is not active. Steering waits for initial
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="5fc68ec493f1645fd3a7ba6703d314077bc294f7385cf50f341d48d7d194a314" reviewed-at="2026-10-10T05:03:35+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" reviewed-at="2026-11-08T01:13:19.620051+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -43,6 +43,7 @@ After system startup, steering waits for the first confirmation of valid model, 
 ### Usage
 
 To start with steering available while keeping cruise manual, use `AutoEngage=1`, `AlwaysLateral=1`, and `AutoCruiseControl=0`. On the next drive, check steering once with cruise off and once while pressing the brake during motion.
+Tesla with the vehicle CAN extension can toggle this setting live with each distinct three-finger infotainment contact. Release before repeating; held or duplicate presses do not repeat. Experimental/Chill mode and its confirmation are not changed or required. Existing saved values are preserved during upgrade. This is not an emergency disengagement gesture.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
