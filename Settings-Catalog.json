@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "f6731121a185ddf8d796253d0daf3a5b340bbddd",
-  "contentHash": "c82a36cb012f0460548246c0767407944e46bd65cc39c4a2ecc49bc9fa079a4c",
-  "generatedAt": "2026-11-08T12:39:17Z",
+  "catalogCommit": "2e588afad63ff64f816af16d24708e47498a6572",
+  "contentHash": "5d09ec1c088702e3bec3bdfa83e70090d4fe164ca563b10536858f0dc77ebf26",
+  "generatedAt": "2026-11-08T12:46:01Z",
   "locales": [
     "ko",
     "en",
@@ -485,8 +485,8 @@
       "hash": "3aed0c848ce7446bf62c67314c5b2fe4d27d59cf907cbbd52fb39fcfc0820961"
     },
     "EN-Manual-turn-indicator-(trial).md": {
-      "bytes": 2993,
-      "hash": "3b1e51004cba153a396a88c4bf02aec9c8c3719caac69daa28b7870f42e77c62"
+      "bytes": 3158,
+      "hash": "f46ae256fd40650e97aafc9fdcf9543c49b3c7f7b29ddcccfdbe7ad0bcf668ac"
     },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
@@ -1349,8 +1349,8 @@
       "hash": "a35d0a5e7447b82c3aca6f173acc4e95aef6787f0f47255c4729707ca91b79c8"
     },
     "KO-수동-턴-자동깜박이(시험).md": {
-      "bytes": 3259,
-      "hash": "fe2114fdd735702a53fdbdd673de1d028dd348509c0dd3b071c3c68edc688d75"
+      "bytes": 3443,
+      "hash": "0c52cf5cf550aa8b61c61b888187a90f066193cfb23bcd0f9f6ae1f8d74d7cf7"
     },
     "KO-시간정보표시.md": {
       "bytes": 1668,
@@ -2153,8 +2153,8 @@
       "hash": "e76d805069a4a0acf0116ec033c7b66d576afa31a5d8453532d392433d124e62"
     },
     "ZH-手动转弯转向灯(试验).md": {
-      "bytes": 2664,
-      "hash": "bdb384fddb82482d04913d02fe7bc4fbbae34a80b283ad6a2a3bfc9a72492d51"
+      "bytes": 2801,
+      "hash": "80aee9c6a029a9f8a15040466232ada23b291914a7b0fb51558b6c5a35e5e53d"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1207,
@@ -5868,25 +5868,25 @@
       "locales": {
         "en": {
           "anchor": "ManualTurnIndicator",
-          "factsHash": "0b15920afcec9038ed5f082825446b3471ef15c551efe86e800993dbccd72e83",
+          "factsHash": "ee534ae5553734f36e35112db8a494ecd7969994b63a4b613a0cf0288f9e0f1a",
           "page": "EN-Manual-turn-indicator-(trial).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ManualTurnIndicator",
-          "factsHash": "092e83bbec758cd24cabe9a73ad5ea19b4c5d28d4592b498bad26e777aa24c7f",
+          "factsHash": "87e85105067793e89ab0a8baf0953cd7fcc41c3cf436b56bfa5e08ce4b3b39eb",
           "page": "KO-수동-턴-자동깜박이(시험).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ManualTurnIndicator",
-          "factsHash": "3ca8fa173dd1e5c860e4d5082fcb55179a2b10f0ac6b332cffbe53c655c0a808",
+          "factsHash": "ebe7c32d295e044664b14a99f88083b35e3b21ae1434907753390558f397e4fb",
           "page": "ZH-手动转弯转向灯(试验).md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "22be019565a950610d3a81665e39ae81b3e6e980f3dc2c3cf93ce81bb2895b52"
+      "semanticHash": "376bcf8235f7ad9de6c1ed48484745355356b0c0edbb66be12b5637052655754"
     },
     "MapTurnSpeedFactor": {
       "group": "SPEED_CURVE",
