@@ -16,7 +16,7 @@
 结合驾驶员转向力、方向盘转动及车辆实际旋转识别左右转弯，独立于ATC，支持车道线不清晰的路口。起始速度5–60km/h，同向转向力持续0.15秒，转角至少45度且增加25度，并确认同向车身旋转。方向盘回到±15度且旋转稳定、驾驶员反向转向或持续30秒后结束。默认关闭，适用于Ioniq 5 PE、支持的转向灯设备及自动转向灯模式1或2。停车场转弯也可能触发，弯道及避让动作可能误触发，实车灯光验证待完成。
 
 <!-- CARROT:AUTO:BEGIN ManualTurnIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="3ca8fa173dd1e5c860e4d5082fcb55179a2b10f0ac6b332cffbe53c655c0a808" semantic="22be019565a950610d3a81665e39ae81b3e6e980f3dc2c3cf93ce81bb2895b52" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3ca8fa173dd1e5c860e4d5082fcb55179a2b10f0ac6b332cffbe53c655c0a808" semantic="22be019565a950610d3a81665e39ae81b3e6e980f3dc2c3cf93ce81bb2895b52" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,27 @@
 <!-- CARROT:AUTO:END ManualTurnIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualTurnIndicator -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="22be019565a950610d3a81665e39ae81b3e6e980f3dc2c3cf93ce81bb2895b52" reviewed-at="2026-11-08T01:25:40.188487+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 动作
+
+结合驾驶员同向转向力、方向盘角度增加及新鲜的车身旋转数据识别转弯。独立于ATC和横向控制激活状态，灯光反馈受到自动转向请求隔离。
+
+方向盘回正且旋转稳定后结束，驾驶员反向转向、输入异常或关闭设置时取消。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+Git Pull后重启comma并开启此选项。适用于Ioniq 5 PE、支持的转向灯设备及自动转向灯模式1或2。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+停车场通道、坡道及泊车转向也可能触发。无清晰车道线的弯道和避让动作可能误触发，实际灯光验证待完成。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END ManualTurnIndicator -->
 
 <!-- CARROT:SETTING:END ManualTurnIndicator -->
