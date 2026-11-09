@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-크루즈가 켜져있지 않아도 조향제어를 허용합니다. 시스템 시작 후 최초 입력 준비 확인 전에는 조향하지 않습니다. 한 번 통과하면 이 검사는 다시 차단하지 않으며 기존 주행 중 안전 처리는 유지됩니다. Tesla는 실제 정차 시에도 조향할 수 있으며, 저속 이동 중 조향 제한은 유지됩니다. 차량 CAN 확장이 있는 Tesla는 화면의 세 손가락 접촉마다 이 설정을 즉시 전환합니다. 실험 모드는 바뀌지 않습니다. 끄더라도 활성 크루즈의 조향까지 해제하지는 않습니다. 0: 끄기, 1: 켜기
+크루즈가 켜져있지 않아도 조향제어를 허용합니다. 시스템 시작 후 최초 입력 준비 확인 전에는 조향하지 않습니다. 한 번 통과하면 이 검사는 다시 차단하지 않으며 기존 주행 중 안전 처리는 유지됩니다. Tesla는 실제 정차 시에도 조향할 수 있으며, 저속 이동 중 조향 제한은 유지됩니다. 차량 CAN 확장이 있는 Tesla는 화면의 세 손가락 접촉마다 이 설정을 즉시 전환합니다. 실험 모드는 바뀌지 않습니다. 끄더라도 활성 크루즈의 조향까지 해제하지는 않습니다. 지속적인 CAN 제어기 오류 또는 반복되는 캐스퍼 전방 안전 시스템 오류가 확인되면 경고와 함께 상시 조향도 해제되며, 오류가 해소되기 전에는 다시 켤 수 없습니다. 0: 끄기, 1: 켜기
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="665d75bc86abcc835f07eb22ea95788dfb6662d25d0eb9ad6e692556bb6ec052" semantic="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a12e05b19d05c7b0de5acfa20761d44df70a871dcf252ccf594a596c44f001a7" semantic="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" reviewed-at="2026-11-08T01:13:19.626585+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" reviewed-at="2026-11-09T00:00:00+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,7 @@
 지원되는 Tesla 차량은 전진 가능한 기어에서 조향 상태가 이미 켜져 있으면 실제 정차 중에도 조향할 수 있습니다. 저속 이동 중 최소 조향 속도 제한은 유지되며, 조향 고장이나 조향 꺼짐 상태에서는 조향하지 않습니다.
 
 시스템 시작 후 모델·차량 파라미터·자세 정보 등 필수 입력의 최초 준비 확인 전에는 조향하지 않습니다. 한 번 통과하면 이 시작 검사는 종료되며, 이후 입력의 일시적 불량이나 조향 해제·재작동으로 다시 차단하지 않습니다. 기존 주행 중 안전 처리는 유지됩니다. 초기 대기시간 만료만으로는 준비를 통과하지 않습니다.
+지속적인 CAN 제어기 오류 또는 반복되는 캐스퍼 전방 안전 시스템 오류가 확인되면 경고와 함께 상시 조향도 해제되며, 오류가 해소되기 전에는 다시 켤 수 없습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

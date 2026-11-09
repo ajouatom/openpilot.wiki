@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. On Tesla with the vehicle CAN extension, each distinct three-finger screen contact toggles this setting live, not Experimental Mode. OFF does not disengage steering under active cruise. 0: OFF, 1: ON
+Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. On Tesla with the vehicle CAN extension, each distinct three-finger screen contact toggles this setting live, not Experimental Mode. OFF does not disengage steering under active cruise. Confirmed persistent CAN-controller errors or recurring Casper front-safety-system faults trigger an alert and disable always-on steering too; re-engagement is blocked until the fault clears. 0: OFF, 1: ON
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="c2d3cba2f0b9f2cdef6690275e81aecb923706a96d10a7bf6ddf36263b8d42c9" semantic="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="58bac5b7ae7b433fb1127b814ed884efdbf9068bef65be3d4b54feffdc6a06d7" semantic="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Allow lateral control even when cruise is not active. Steering waits for initial
 <!-- CARROT:AUTO:END AlwaysLateral -->
 
 <!-- CARROT:MANUAL:BEGIN AlwaysLateral -->
-<!-- CARROT:REVIEW reviewed-for="0cface7f66fd48c498d180be378061037a08a1d818543188204901e8bec1a2ca" reviewed-at="2026-11-08T01:13:19.620051+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" reviewed-at="2026-11-09T00:00:00+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,7 @@ This setting separates the steering and cruise activation states; it does not af
 On supported Tesla vehicles, steering can remain available at true standstill in a forward-driving gear when lateral control is already enabled. Minimum steering-speed limits still apply while moving; steering faults and a disabled lateral state still prevent steering.
 
 After system startup, steering waits for the first confirmation of valid model, vehicle-parameter, pose, and other required inputs. Once passed, this startup check ends; later input interruptions or disengagement/reengagement do not rearm it. Existing runtime safety handling remains unchanged. Expiry of the startup waiting period alone does not pass this check.
+Confirmed persistent CAN-controller errors or recurring Casper front-safety-system faults trigger an alert and disable always-on steering too; re-engagement is blocked until the fault clears.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
