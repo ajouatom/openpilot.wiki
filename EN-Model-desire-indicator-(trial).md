@@ -13,10 +13,10 @@
 
 `ModelDesireIndicator`
 
-Indicates repeated dominant model turn/lane-change predictions of at least 50%. Starts with lateral control active, at 10km/h for turns or 30km/h for lane changes. Does not add an automatic steering request. Default OFF; Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2. Physical lamp and road validation remain separate.
+Indicates repeated dominant model turn/lane-change predictions of at least 50%. Starts with lateral control active, at 10km/h for turns or 30km/h for lane changes. Does not add an automatic steering request. Default OFF; Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2. Physical lamp and road validation remain separate. At 30 km/h or above, the two nearest model forecasts can also trigger an indication when both predict the same lane change with at least 65% probability and both measured lane boundaries show the vehicle approaching that side. A forecast alone does not light the indicator or request steering.
 
 <!-- CARROT:AUTO:BEGIN ModelDesireIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="b81fb159e2b2aa1ab0247e73579fa23cbaec0b0a342cb776c095a7043c9c9c34" semantic="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="caedd5bb00e7bdc91d0a7309ffa2caa843daa057bfec8b8359a94e64c231cf87" semantic="c3613facdbb0e3e37332a148caa4c48bab1de1813a7780e61b058cf706450b6e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Indicates repeated dominant model turn/lane-change predictions of at least 50%. 
 <!-- CARROT:AUTO:END ModelDesireIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelDesireIndicator -->
-<!-- CARROT:REVIEW reviewed-for="d2564c08996092d2dc40a95249656536f914993f25e9a86b8e2b09d8a84f5e0f" reviewed-at="2026-11-01T04:38:46.044761+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="c3613facdbb0e3e37332a148caa4c48bab1de1813a7780e61b058cf706450b6e" reviewed-at="2026-11-10T10:42:17.888514+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -34,6 +34,8 @@ Indicates repeated dominant model turn or lane-change predictions while lateral 
 
 Another same-direction origin shares the continuing signal without another tap. Physical illumination and detection rates require separate verification.
 Manual/model indication distinguishes its short one-touch echo only with matching request time, direction and stalk counters. Opposite input, a latched lever or receiver-detected driver intervention cancels. Lamp feedback preceding the completed-send response is remembered briefly; holding still requires the matching response. Same-direction physical input during the brief transmission interval cannot be uniquely distinguished from these fields alone.
+
+At 30 km/h or above, the two nearest model forecasts can also trigger an indication when both predict the same lane change with at least 65% probability and both measured lane boundaries show the vehicle approaching that side. A forecast alone does not light the indicator or request steering.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelDesireIndicator -->
 
