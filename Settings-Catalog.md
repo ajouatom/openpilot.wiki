@@ -217,7 +217,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [Long KpV(100)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-Long-KpV%28100%29x0.01) — `LongTuningKpV`
 - [Long Kf(100)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-Long-Kf%28100%29x0.01) — `LongTuningKf`
-- [Long KiV(0)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-Long-KiV%280%29x0.01) — `LongTuningKiV`
+- [Long KiV(0)x0.001](https://github.com/ajouatom/openpilot/wiki/KO-Long-KiV%280%29x0.001) — `LongTuningKiV`
 - [LongActuatorDelay(20)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-LongActuatorDelay%2820%29x0.01) — `LongActuatorDelay`
 
 ##### 차간거리
@@ -585,7 +585,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [Long KpV(100)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-Long-KpV%28100%29x0.01) — `LongTuningKpV`
 - [Long Kf(100)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-Long-Kf%28100%29x0.01) — `LongTuningKf`
-- [Long KiV(0)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-Long-KiV%280%29x0.01) — `LongTuningKiV`
+- [Long KiV(0)x0.001](https://github.com/ajouatom/openpilot/wiki/EN-Long-KiV%280%29x0.001) — `LongTuningKiV`
 - [LongActuatorDelay(20)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-LongActuatorDelay%2820%29x0.01) — `LongActuatorDelay`
 
 ##### Follow Gap
@@ -953,7 +953,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [纵向 KpV(100)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-KpV%28100%29x0.01) — `LongTuningKpV`
 - [纵向 Kf(100)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-Kf%28100%29x0.01) — `LongTuningKf`
-- [纵向 KiV(0)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-KiV%280%29x0.01) — `LongTuningKiV`
+- [纵向 KiV(0)x0.001](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91-KiV%280%29x0.001) — `LongTuningKiV`
 - [纵向执行器延迟(20)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%B5%E5%90%91%E6%89%A7%E8%A1%8C%E5%99%A8%E5%BB%B6%E8%BF%9F%2820%29x0.01) — `LongActuatorDelay`
 
 ##### 车距

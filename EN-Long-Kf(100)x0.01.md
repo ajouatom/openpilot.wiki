@@ -13,10 +13,10 @@
 
 `LongTuningKf`
 
-Feeds target acceleration forward in both acceleration and braking directions. Hyundai, Kia, and Genesis are fixed at Kf 1.0 for safety, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Kf=1 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored.
+Feeds target acceleration forward in both acceleration and braking directions. Standard Hyundai, Kia, and Genesis longitudinal control is fixed at Kf 1.0, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Kf=1 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored. An identified Ray EV Comma Pedal configuration exposes this setting and applies the saved value to speed PID within approximately one second.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="55042c093516e182989484959791508f2f69c8c01752db49f8f84610b5912563" semantic="0f0ca0199f0bc84e2f0e30c77214b0de27af0fa77ceca316981c6b449b9a8234" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="554c2c2be58d81a5c77b5a2dca03da39d608387c82bc4e5dbdc0cba1837645ae" semantic="b3ec7b2deffaf3c3c23388c2c4847d52984e1061625b5bb1cf8f304f7afcd1e5" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

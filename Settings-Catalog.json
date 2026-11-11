@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "9945cdb9d2f413f40cda3698dc14645bd7801f5a",
-  "contentHash": "b22d782583904fec068c4d743380728647886d1d1dd4b1ee072b2277cc4968bc",
-  "generatedAt": "2026-11-11T05:34:30Z",
+  "catalogCommit": "bc8eb4c2e1aac3023c99f3914e657ed9638beab7",
+  "contentHash": "adaac22a3df0816e488101aad92097b82353778811b510d907f96630f1bd4d84",
+  "generatedAt": "2026-11-11T05:35:13Z",
   "locales": [
     "ko",
     "en",
@@ -465,16 +465,16 @@
       "hash": "2a1e1a83178dfe9d0d1559fb196235283a7e7923ca87db72561cea60d938f1ac"
     },
     "EN-Long-Kf(100)x0.01.md": {
-      "bytes": 3072,
-      "hash": "53d300aac0e9506a6ea3c3cbeae4e8307814d2cb07418cece0ea8501f8e8abbe"
+      "bytes": 3227,
+      "hash": "d54b50a5cf248448f044dcd577162657ccb48c77878eb7f018f81f966c992737"
     },
-    "EN-Long-KiV(0)x0.01.md": {
-      "bytes": 3156,
-      "hash": "020ce0a94be5a35f8ca2b558f0392dbca6540f6d58f440c76169cdcc9c4dbd09"
+    "EN-Long-KiV(0)x0.001.md": {
+      "bytes": 3364,
+      "hash": "c1d6835920373627266373323cff64e743c0f425d17c43b2d482f694fdc24a6e"
     },
     "EN-Long-KpV(100)x0.01.md": {
-      "bytes": 3057,
-      "hash": "9c22988caeb5697772536e83b7c33d10c8041f9944ecc092519c71b30cf8f072"
+      "bytes": 3212,
+      "hash": "bc8d6755465e5802662d4ad47dff53e767b1c8cc4995e20107c9e8ca4276cd16"
     },
     "EN-LongActuatorDelay(20)x0.01.md": {
       "bytes": 2331,
@@ -965,16 +965,16 @@
       "hash": "31121611ce9f6649e9cfd16bc24448f24945b052496782a5d03d6883b36b0577"
     },
     "KO-Long-Kf(100)x0.01.md": {
-      "bytes": 3316,
-      "hash": "2393e31729f9abf93fbfc8c5856b3d3a690ea3adf1552e369c6fc5882401fe4d"
+      "bytes": 3512,
+      "hash": "94d68cd3d2d23dec2a6910ea1b1d219559120e06c70b1682fdb0843288186a78"
     },
-    "KO-Long-KiV(0)x0.01.md": {
-      "bytes": 3380,
-      "hash": "9dabe303957f6b57520a2bd6cb47036f469bc3beaf613e0b4556e992a98e06cc"
+    "KO-Long-KiV(0)x0.001.md": {
+      "bytes": 3619,
+      "hash": "249d9c0d316d36c824258e25137fa869af6d48408b8c6302ab6b70c15969d94b"
     },
     "KO-Long-KpV(100)x0.01.md": {
-      "bytes": 3272,
-      "hash": "a6b5d7fe3f03de8e1bcf32b876e3939d762c048000c6609be21b865f0cea2c8b"
+      "bytes": 3468,
+      "hash": "e634e67d985fb2b7ea9397644df9b98ce2826199089972b15b848ad42d389ef2"
     },
     "KO-LongActuatorDelay(20)x0.01.md": {
       "bytes": 2420,
@@ -1705,8 +1705,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 104491,
-      "hash": "015460c2d7282f6e92fe62de180042fcae50fcd1db3116dedb1d728cb0c6acda"
+      "bytes": 104497,
+      "hash": "43c0c93ce2694817f0245386cb81a0dffdab033d889946b45ccc013bc52430f2"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -2309,16 +2309,16 @@
       "hash": "cb26356004d1d426163cd9f6060bc836f8e0886b710973f14068f6c28a552210"
     },
     "ZH-纵向-Kf(100)x0.01.md": {
-      "bytes": 1976,
-      "hash": "0e516d422687922f23be96ec394d4dd9fc8e0102699ed7726c27cd315f1ba5d6"
+      "bytes": 2083,
+      "hash": "7826d8a2fa12d0985b40bff04baca6dbec7a87ee27295529e40738595a8d790b"
     },
-    "ZH-纵向-KiV(0)x0.01.md": {
-      "bytes": 2041,
-      "hash": "11f18436846265a48a79d69271836656d87131a50dd68f705027e68bbc8d0eef"
+    "ZH-纵向-KiV(0)x0.001.md": {
+      "bytes": 2188,
+      "hash": "d9fcfb95ecbb708e2191aabc4c9694304d9627fdda66b5fe523efc77af9a2498"
     },
     "ZH-纵向-KpV(100)x0.01.md": {
-      "bytes": 1960,
-      "hash": "f8707cfc7a9c3e1fba59395a7ff12265521248ccd65f021eac7b8a45cdf6b8ea"
+      "bytes": 2067,
+      "hash": "22fd350ff4d67ac447a7ff4f3028357da7b7f6af243a14d62f611386532b6937"
     },
     "ZH-纵向执行器延迟(20)x0.01.md": {
       "bytes": 1263,
@@ -2558,8 +2558,8 @@
     }
   },
   "review": {
-    "current": 44,
-    "needs_review": 168
+    "current": 47,
+    "needs_review": 165
   },
   "schemaVersion": 1,
   "settings": {
@@ -5768,75 +5768,75 @@
       "locales": {
         "en": {
           "anchor": "LongTuningKf",
-          "factsHash": "55042c093516e182989484959791508f2f69c8c01752db49f8f84610b5912563",
+          "factsHash": "554c2c2be58d81a5c77b5a2dca03da39d608387c82bc4e5dbdc0cba1837645ae",
           "page": "EN-Long-Kf(100)x0.01.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LongTuningKf",
-          "factsHash": "c184bfa825993f4b7286896530c8f1ecec6c277206621a16bf7aa1d69c77aa76",
+          "factsHash": "1c75de1b22ca04b40520f972a5abf39644934451c108b7daba3ee5fc8409298b",
           "page": "KO-Long-Kf(100)x0.01.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LongTuningKf",
-          "factsHash": "c79fd6408546bcd215771d68e76ab0391e823a9251262b4c816d0b28b0ff6f52",
+          "factsHash": "535d30707981a06baa12dd365790808d7d74152b80a4793aa23e05d775536257",
           "page": "ZH-纵向-Kf(100)x0.01.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "0f0ca0199f0bc84e2f0e30c77214b0de27af0fa77ceca316981c6b449b9a8234"
+      "reviewStatus": "current",
+      "semanticHash": "b3ec7b2deffaf3c3c23388c2c4847d52984e1061625b5bb1cf8f304f7afcd1e5"
     },
     "LongTuningKiV": {
       "group": "CRUISE_LONGTUNE",
       "locales": {
         "en": {
           "anchor": "LongTuningKiV",
-          "factsHash": "dd86afd6737647d9bcd7d3ac1049168ba0140f0527cbc210cc6c17213a0e64ef",
-          "page": "EN-Long-KiV(0)x0.01.md",
-          "reviewStatus": "needs_review"
+          "factsHash": "afa4f04878a1aa65031d580537a083fd34bfdd1294fc64cefadf7e5611af1cb7",
+          "page": "EN-Long-KiV(0)x0.001.md",
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LongTuningKiV",
-          "factsHash": "085e8e8f70cb4a2d0114056e0e7c9b24324bc64bae6339c9e874985e386b2f59",
-          "page": "KO-Long-KiV(0)x0.01.md",
-          "reviewStatus": "needs_review"
+          "factsHash": "5f257422a42d5be0954982f8708a196bffcf856c29b8b516a1d5cb112fc0bf8b",
+          "page": "KO-Long-KiV(0)x0.001.md",
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LongTuningKiV",
-          "factsHash": "4a8dc4703e5031b16b42529513866eaa889ed75a3e17b5b37f7eaed9d271abed",
-          "page": "ZH-纵向-KiV(0)x0.01.md",
-          "reviewStatus": "needs_review"
+          "factsHash": "b038d0f6a4e9537c25b607c4a8f53b7ab6a092ae2fb4fc24404426f913409b9e",
+          "page": "ZH-纵向-KiV(0)x0.001.md",
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "890d6e836ba4954e05a0e15222637fbca349f1575a424f12c1745f3c51d56f68"
+      "reviewStatus": "current",
+      "semanticHash": "408a16f2cac3b273bfca7a6a8fe50a70b9f2aed1b3ad6042d70f49451eb04700"
     },
     "LongTuningKpV": {
       "group": "CRUISE_LONGTUNE",
       "locales": {
         "en": {
           "anchor": "LongTuningKpV",
-          "factsHash": "96f3808c124aae3fb39ec7d13eb92b955d94fe6c39255b2c38ff363bb469e1db",
+          "factsHash": "c15cb741f3b432869213cc6589137983ce63573b17de7068872b1f4a3592f5d9",
           "page": "EN-Long-KpV(100)x0.01.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LongTuningKpV",
-          "factsHash": "c4885e9345dbce5397e8e58866dd665241b1b23b866c905880ab57d20774123c",
+          "factsHash": "c6d5cab7f862f03eadcb2616f832d17d3218e07294107468f8bb2857c116bf8a",
           "page": "KO-Long-KpV(100)x0.01.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LongTuningKpV",
-          "factsHash": "4b6b58387b59c05d76d2d49cdd35c9e4dee2187de0bb70d86a736d879062d92a",
+          "factsHash": "f069b8b5780d90d17026d832211c4423c95a51b5cd09698e65690ea9fe57403c",
           "page": "ZH-纵向-KpV(100)x0.01.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a"
+      "reviewStatus": "current",
+      "semanticHash": "da83b19cd7c1eaed65e221d1571b66a8f33f00b0c83097c2f56007bccd5323c1"
     },
     "ManualLaneChangeIndicator": {
       "group": "STEER_LANECHANGE",

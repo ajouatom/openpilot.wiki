@@ -174,7 +174,7 @@
           - 가감속 튜닝
             - [[Long KpV(100)x0.01|KO-Long-KpV(100)x0.01]]
             - [[Long Kf(100)x0.01|KO-Long-Kf(100)x0.01]]
-            - [[Long KiV(0)x0.01|KO-Long-KiV(0)x0.01]]
+            - [[Long KiV(0)x0.001|KO-Long-KiV(0)x0.001]]
             - [[LongActuatorDelay(20)x0.01|KO-LongActuatorDelay(20)x0.01]]
           - 차간거리
             - [[갭 단계 수|KO-갭-단계-수]]
