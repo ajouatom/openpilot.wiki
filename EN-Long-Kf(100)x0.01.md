@@ -27,7 +27,7 @@ Feeds target acceleration forward in both acceleration and braking directions. H
 <!-- CARROT:AUTO:END LongTuningKf -->
 
 <!-- CARROT:MANUAL:BEGIN LongTuningKf -->
-<!-- CARROT:REVIEW reviewed-for="0f0ca0199f0bc84e2f0e30c77214b0de27af0fa77ceca316981c6b449b9a8234" reviewed-at="2026-10-09T18:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="b3ec7b2deffaf3c3c23388c2c4847d52984e1061625b5bb1cf8f304f7afcd1e5" reviewed-at="2026-11-11T05:33:10.280724+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,7 +37,9 @@ Sets the longitudinal feedforward coefficient applied to predicted acceleration 
 - **Lower:** Reduces that contribution.
 
 Volkswagen MEB vehicles, including ID.4, have single-point Kp and Ki tunes, so saved Kp/Ki/Kf settings apply. Updating does not reset previously saved values.
-Hyundai/Kia/Genesis fix common Kp/Ki/Kf at 1/0/1. Toyota/Lexus fix them at 0/0/1 because their dedicated vehicle controller already corrects acceleration tracking. Both brand families hide and ignore these three saved settings; stopping control and acceleration limits remain active.
+On Ray EV with a detected Comma Pedal and active openpilot longitudinal control, Long Kp/Ki/Kf are visible and their saved values apply to the speed PID. Values load at startup and refresh about once per second during operation.
+
+Other Hyundai/Kia/Genesis configurations fix common Kp/Ki/Kf at 1/0/1. Toyota/Lexus fix them at 0/0/1 because their dedicated vehicle controller corrects acceleration tracking.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
