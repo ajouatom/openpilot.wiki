@@ -16,7 +16,7 @@
 Longitudinal proportional gain for immediate error response. Hyundai, Kia, and Genesis are fixed at Kp 1.0 for safety, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Kp=0 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="96f3808c124aae3fb39ec7d13eb92b955d94fe6c39255b2c38ff363bb469e1db" semantic="96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="96f3808c124aae3fb39ec7d13eb92b955d94fe6c39255b2c38ff363bb469e1db" semantic="96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

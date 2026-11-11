@@ -16,7 +16,7 @@
 목표 가속도를 가속과 감속 양쪽에 미리 반영하는 피드포워드입니다. 현대·기아·제네시스는 안전상 Kf 1.0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다. 토요타·렉서스는 전용 제어기의 보정을 중복하지 않도록 공통 Kf=1으로 고정되며 이 설정을 숨기고 저장값을 적용하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="c184bfa825993f4b7286896530c8f1ecec6c277206621a16bf7aa1d69c77aa76" semantic="0f0ca0199f0bc84e2f0e30c77214b0de27af0fa77ceca316981c6b449b9a8234" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c184bfa825993f4b7286896530c8f1ecec6c277206621a16bf7aa1d69c77aa76" semantic="0f0ca0199f0bc84e2f0e30c77214b0de27af0fa77ceca316981c6b449b9a8234" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

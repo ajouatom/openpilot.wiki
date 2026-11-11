@@ -16,7 +16,7 @@
 纵向控制比例增益。现代、起亚和捷尼赛思车型为确保安全固定为 Kp 1.0，因此不会显示或应用此设置。 丰田/雷克萨斯的通用 Kp=0 固定，以避免与专用控制器重复补偿；此设置隐藏且不应用保存值。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="4b6b58387b59c05d76d2d49cdd35c9e4dee2187de0bb70d86a736d879062d92a" semantic="96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4b6b58387b59c05d76d2d49cdd35c9e4dee2187de0bb70d86a736d879062d92a" semantic="96ba70a4e95412f94c37fcb323f7e9aba3eae6d99eb6c87289c27dc0bcce4b2a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`
