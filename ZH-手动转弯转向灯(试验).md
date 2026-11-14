@@ -16,7 +16,7 @@
 结合驾驶员转向力、方向盘转动及车辆实际旋转识别左右转弯，独立于ATC，支持车道线不清晰的路口。起始速度5–60km/h，同向转向力持续0.15秒，转角至少42度且增加22度，并确认同向车身旋转。方向盘回到±15度且旋转稳定、驾驶员反向转向或持续30秒后结束。默认关闭，适用于Ioniq 5 PE、支持的转向灯设备及自动转向灯模式1或2。停车场转弯也可能触发，弯道及避让动作可能误触发，实车灯光验证待完成。 手动变道指示期间满足同向手动转弯条件时，延续原请求并按转弯完成条件跟踪。 路口边界位置跳变不会重置通过驾驶员转向力、转角增加和实际旋转确认的手动转弯。D挡确认静止时，零附近的微小负速度估计不会终止已建立的指示。
 
 <!-- CARROT:AUTO:BEGIN ManualTurnIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="cf06d8f755d9a1005beb75a85c9d921b26e2583aa603d843b1672358e17cf05c" semantic="053e768a41e190ee58a310baa798ea10010dbd18f01b7fa8ece7dece78074edb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="cf06d8f755d9a1005beb75a85c9d921b26e2583aa603d843b1672358e17cf05c" semantic="053e768a41e190ee58a310baa798ea10010dbd18f01b7fa8ece7dece78074edb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
