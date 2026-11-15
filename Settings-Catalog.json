@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "640cd8535977bcda7ae2dd2f5548d80a19c293a8",
-  "contentHash": "c4ee80a04d3f97112696bf56509069aa606cef9c6d88d3dcb954804a3b7a2ad9",
-  "generatedAt": "2026-11-15T22:56:02Z",
+  "catalogCommit": "6393f9518dc7da12bdd9ae06a9df728f556d9d45",
+  "contentHash": "3b0b00ebc47acf1e196991d0b23671a7751f6beffe7a184679141693da795f2d",
+  "generatedAt": "2026-11-15T23:33:58Z",
   "locales": [
     "ko",
     "en",
@@ -117,8 +117,8 @@
       "hash": "2163d278297ea2ae570ec27aabbf6cbc22275285c2def159181f0042af522e64"
     },
     "EN-Blinker-for-Model-Lane-Changes.md": {
-      "bytes": 3013,
-      "hash": "aa08e8e6cce197ae97ecce7f780d80db9af70bac8ed660cca1b866a7a303c19d"
+      "bytes": 3258,
+      "hash": "5aa2708edc283ac6cb3a42f4c1b98a9af366c3e91268e4e6c5f35eee459558c4"
     },
     "EN-C3X-Lite-Hardware.md": {
       "bytes": 2162,
@@ -429,8 +429,8 @@
       "hash": "0a011eb8cc4f854a385b33baf3ab2c861ccac6f92984941cfe81c68a45286af7"
     },
     "EN-Lane-Change-Auto-Blinker.md": {
-      "bytes": 3527,
-      "hash": "e0e097115e7c5d44f8b0a5f223a05f69aa2c6a38469c0c41d7c4af47a7792a74"
+      "bytes": 3889,
+      "hash": "91dfcf08366e9060628ac6ced53b78a4a5ea4482864e73ad362abf4a5eee81fc"
     },
     "EN-Lane-Change-Response-(100-).md": {
       "bytes": 2636,
@@ -1345,8 +1345,8 @@
       "hash": "d6d3e32250804d8ce7348b58e352909f5a1c29e9b8683e307a05e19bcc01ae83"
     },
     "KO-모델-차로변경-깜빡이.md": {
-      "bytes": 3305,
-      "hash": "f250ce62b54eed8ba7a4e4c319243f719b8a374a93f927416d446f99aa9a7089"
+      "bytes": 3554,
+      "hash": "fb34853bcbfa6aaf8412717ab625ff963a9ac7fb069018c0c334c0ef2f8e58ab"
     },
     "KO-무게중심-비율.md": {
       "bytes": 1686,
@@ -1577,8 +1577,8 @@
       "hash": "35d07235a38237c203c77e840a5976795cb3d3f5a86735c2362450578ea4b02d"
     },
     "KO-차로변경-깜빡이-자동.md": {
-      "bytes": 3765,
-      "hash": "2d4a421b9e309fedfd4200d49213693e1c652f3fa3fe2e34422edf923fba3131"
+      "bytes": 4187,
+      "hash": "4ff45a986e9a8d0e779b912295368dc5c2ca06cb473e98266d0987aaa43ac5d9"
     },
     "KO-차선-계산-간격.md": {
       "bytes": 1311,
@@ -2021,8 +2021,8 @@
       "hash": "5ffa987f071cbc56f1faaa8ba85d3f634589dafcb847787f1b96ad3b12cbd3d2"
     },
     "ZH-变道自动转向灯.md": {
-      "bytes": 3149,
-      "hash": "da5dc8e5f88ec83b884da84a0b2590e4473ede9360f8cc255cf67d127ed4c971"
+      "bytes": 3450,
+      "hash": "55d7bb5cdce8b03b22dc263e7af20ddd33bfa07f0e605a123213793b5620a9d8"
     },
     "ZH-变道自动转向灯发送方式.md": {
       "bytes": 2107,
@@ -2305,8 +2305,8 @@
       "hash": "efec0671ab9988d8c2369bb9503604c92a27f55fa1d4502b1ec1d500f9157a4c"
     },
     "ZH-模型变道转向灯.md": {
-      "bytes": 2818,
-      "hash": "59e7eeba28fc5219e3ce0e3308ea98028ab2e6f30f3b9b3c6f6f463cc8953695"
+      "bytes": 2995,
+      "hash": "229b8ce916bfb5b43bc58c890ea2262ee52d1853b0e70928866d5ff6771ac070"
     },
     "ZH-模型意图转向灯(试验).md": {
       "bytes": 3990,
@@ -2642,8 +2642,8 @@
     }
   },
   "review": {
-    "current": 54,
-    "needs_review": 165
+    "current": 52,
+    "needs_review": 167
   },
   "schemaVersion": 1,
   "settings": {
@@ -3477,25 +3477,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "d54b4d9968519b671f41345466215885db8422d6872dd640d33db47320b8f6bf",
+          "factsHash": "e8bce25da449ba0d4459d5fe6967bf3810af5b18c9e13e8d39e9212c85604f2f",
           "page": "EN-Lane-Change-Auto-Blinker.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "c4dc4ef29d4d2e4a59494265e347110412e0a593d045262e68794ae7e841a5f8",
+          "factsHash": "3b11785b01e97dd5f897045a2b2b362da980f72d91c171d1b1bc7ba1aac10def",
           "page": "KO-차로변경-깜빡이-자동.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "5207c80f9775d53b51a3bdb9f8429ea740ba613ea462a010eb5b1001d403844d",
+          "factsHash": "3464445f57b9b402ab406cfd6fa294b944d3d18ba986de0d73c3610f9f760095",
           "page": "ZH-变道自动转向灯.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671"
+      "reviewStatus": "needs_review",
+      "semanticHash": "c70ceaa518d79284ca71d10831390b0121cafb55162d59b5490e3b78a11a2ef5"
     },
     "CanfdBlinkerKickMode": {
       "group": "VEH_CANFD",
@@ -3527,25 +3527,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdBlinkerKickModelMode",
-          "factsHash": "77d5562605ada5f066290d925de814e7ed84eba1e7271dd56679e121db432fc1",
+          "factsHash": "c572ffb787236901c7268cde58b9ab13e78e01814e0435372c13abafa05c488b",
           "page": "EN-Blinker-for-Model-Lane-Changes.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CanfdBlinkerKickModelMode",
-          "factsHash": "6f0bfef656344e57775b5830e59528a90e4e755b3aaa719fc561c42dcba6b812",
+          "factsHash": "19cfd14cbd2efeceb0024c96e11eb97448b20c9a585c4ebddadd991023dba703",
           "page": "KO-모델-차로변경-깜빡이.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CanfdBlinkerKickModelMode",
-          "factsHash": "ebd2e626a34e2a359d75eba68f366dafe468cc106a18fd5d1f65784c29fe5260",
+          "factsHash": "8d36bd1e1fac3fecb25a636500d620767ad4ab28ae5cee7272696d7eb5c1c39d",
           "page": "ZH-模型变道转向灯.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5"
+      "reviewStatus": "needs_review",
+      "semanticHash": "b02b0ff91272180088cdde30f5960dea6b61b5650f6266f80020dd1250448f3a"
     },
     "CanfdBlinkerTest": {
       "group": "VEH_CANFD",
