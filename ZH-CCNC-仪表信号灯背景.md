@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CcncTrafficBackground -->
 
 <!-- CARROT:MANUAL:BEGIN CcncTrafficBackground -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="a384d27d552cb1006f160c4f53c1c2198356bc1f61e0b307e0a7710e03354404" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启后检测到红灯时显示红色仪表背景, 转绿后显示绿色2秒。关闭后使用原有背景选择。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+适用于摄像头SCC CAN-FD和openpilot纵向控制, 根据当前Carrot信号灯状态显示。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CcncTrafficBackground -->
 
 <!-- CARROT:SETTING:END CcncTrafficBackground -->

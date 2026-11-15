@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+On supported camera-SCC CAN-FD IONIQ 5 PE, IONIQ 9 and Grandeur GN7 vehicles, this lights the indicator for manual lane crossings and selected model lane changes. Enabling it suspends USB2CAN and BT2CAN output on every car, and Kick waits for exclusive ownership and expiration of external commands.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Apply updated Panda firmware and start a new onroad session to enable native output. Switching off applies immediately. Transmission waits for lamp-feedback isolation, which filters same-side lever recognition for at least 12 s and then until both lamps have stayed off for 1 s.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKick -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKick -->

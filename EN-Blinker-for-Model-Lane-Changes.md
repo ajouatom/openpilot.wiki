@@ -28,7 +28,18 @@ Also turns the blinker on toward a model lane change started by the remote, the 
 <!-- CARROT:AUTO:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickModelMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Hold keeps the lamp on through the model lane change until the car centre reaches 60% of the new lane width. Off disables this source, and the 3, 5 and 7 choices use a timed output calculated at 0.7 s per flash.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Lane Change Auto Blinker must be enabled. Cancellation ends the output. Manual lane-crossing output lasts about 1 s.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKickModelMode -->

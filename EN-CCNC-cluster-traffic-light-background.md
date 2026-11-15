@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CcncTrafficBackground -->
 
 <!-- CARROT:MANUAL:BEGIN CcncTrafficBackground -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="a384d27d552cb1006f160c4f53c1c2198356bc1f61e0b307e0a7710e03354404" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Enabling this shows a red cluster background while a red light is detected and green for 2 s after transition to green. Disabling it uses the existing background selection.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+This applies to camera-SCC CAN-FD with openpilot longitudinal control and follows the current Carrot traffic-light state.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CcncTrafficBackground -->
 
 <!-- CARROT:SETTING:END CcncTrafficBackground -->

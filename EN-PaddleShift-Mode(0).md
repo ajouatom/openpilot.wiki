@@ -27,7 +27,7 @@ After Regen paddle, 0:Cruise ON, 1:Cruise Ready, 2: decel & cruise ready, 3: Car
 <!-- CARROT:AUTO:END PaddleMode -->
 
 <!-- CARROT:MANUAL:BEGIN PaddleMode -->
-<!-- CARROT:REVIEW reviewed-for="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" reviewed-at="2026-11-16T08:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,8 @@ The selected value changes behavior as follows.
 - `1` — Cruise Ready
 - `2` — decel & cruise ready
 - `3` — CarrotCruise
+
+In paddle mode 2, handing a paddle stop to a signal stop or nearly stopped lead restores the previous set speed after stopping. It also restores after the stop request has been absent for over 1 s.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

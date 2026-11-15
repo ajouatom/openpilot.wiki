@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="edd05659292aebc71be712906d3faaadf71c30551e5a372287abb2bf65bd60ca" reviewed-at="2026-11-10T10:39:14.890627+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="edd05659292aebc71be712906d3faaadf71c30551e5a372287abb2bf65bd60ca" reviewed-at="2026-11-16T08:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,6 +38,8 @@
 已确认发送及亮灯的TBT保持可在接收端driver_override状态下继续至转弯结束。缺少首次发送确认时无法启用保持。新的下一转弯提示在当前转弯结束后接续。
 
 按巡航 CANCEL 会停止自动转向灯请求并解除自动保持。泊车转动方向盘不会重新触发；用 SET/RES 或 +/− 解除巡航取消状态后，新动作才可触发。原车拨杆和蓝牙转向灯按钮仍可手动使用。
+
+开启CanfdBlinkerKick后暂停USB2CAN和BT2CAN转向灯输出。自动控制设置保留, 关闭Kick并满足连接和输出权条件后可恢复外部输出。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+在支持的摄像头SCC CAN-FD IONIQ 5 PE、IONIQ 9和Grandeur GN7上, 为手动越线和选定的模型变道点亮转向灯。开启后所有车型的USB2CAN、BT2CAN输出暂停, Kick等待独占输出权及外部指令到期。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+需更新Panda固件并开始新的上路会话。关闭立即生效。发送前确认灯光反馈隔离, 同侧拨杆识别隔离至少12秒, 之后等待两侧灯熄灭1秒。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKick -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKick -->

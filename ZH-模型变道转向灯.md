@@ -28,7 +28,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickModelMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+保持模式在模型变道期间亮灯, 车辆中心进入新车道宽度的60%时结束。关闭模式禁用模型变道输出。3、5、7次按每次0.7秒计算输出时长。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+需要开启变道自动转向灯。变道取消时结束输出, 手动越线输出约1秒。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKickModelMode -->

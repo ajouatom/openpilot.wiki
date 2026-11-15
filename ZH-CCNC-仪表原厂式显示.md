@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CcncClusterDisplay -->
 
 <!-- CARROT:MANUAL:BEGIN CcncClusterDisplay -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="51f05ac1b11c155f7bc0190c1fc950a3b08c18761a77b6a68f9ed9e16b394137" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启后在CCNC仪表显示车道可见性、转向状态、目标车距环、接管提示及部分警告。虚线和HDP图标按支持车型列表启用。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+适用于摄像头SCC CAN-FD和openpilot纵向控制, 需接收到原厂仪表报文。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CcncClusterDisplay -->
 
 <!-- CARROT:SETTING:END CcncClusterDisplay -->

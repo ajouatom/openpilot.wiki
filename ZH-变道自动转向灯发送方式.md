@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+等待应答模式需要泊车ECU应答并停止原厂发送。后随发送模式在ECU不应答时, 由Panda收到新的原厂报文后立即发送指令。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+适用于已开启自动转向灯的支持车型。两种方式都检查与USB和BLE共享的独占输出权。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKickMode -->

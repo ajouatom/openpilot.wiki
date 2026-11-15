@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="edd05659292aebc71be712906d3faaadf71c30551e5a372287abb2bf65bd60ca" reviewed-at="2026-11-10T10:39:14.889272+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="edd05659292aebc71be712906d3faaadf71c30551e5a372287abb2bf65bd60ca" reviewed-at="2026-11-16T08:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,6 +38,8 @@ TBT 턴은 실제 회전 진입을 확인한 뒤 이동 중 핸들이 ±15도 �
 전송 승인과 점등을 확인한 TBT 신호는 수신부 driver_override 상태에서도 턴 종료까지 유지합니다. 최초 전송 승인이 없는 경우에는 유지 출력을 시작할 수 없습니다. 새 다음 턴 안내는 현재 턴 완료 후 이어받습니다.
 
 크루즈 CANCEL을 누르면 자동 깜빡이 요청과 유지가 중단됩니다. 주차 중 핸들을 돌려도 새로 켜지지 않으며, SET/RES 또는 +/−로 기존 크루즈 취소 상태를 해제하면 새 동작부터 재개합니다. 직접 쓰는 레버와 블루투스 깜빡이 버튼은 계속 사용할 수 있습니다.
+
+CanfdBlinkerKick이 켜져 있으면 USB2CAN·BT2CAN 깜박이 출력은 중단됩니다. 저장된 자동제어 설정값은 유지되며 Kick을 끈 뒤 정상 연결·소유권 조건을 충족하면 외부 출력이 다시 가능합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

@@ -27,7 +27,18 @@
 <!-- CARROT:AUTO:END StopGoLongAssist -->
 
 <!-- CARROT:MANUAL:BEGIN StopGoLongAssist -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="07bee9db42d08cbb5817328b37e382abb9aee557ad54ff51baf6522df4b94cc8" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Level 1 adds close-lead braking, low-speed stop correction and braking after unconfirmed hold starts rolling. Level 2 adds departure acceleration and CAN-FD departure jerk correction. Level 3 eases braking near the final stop.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Departure boost and brake easing require the first lead to constrain the MPC with no second lead present. Forced deceleration retains existing braking, and departure respects target speed and acceleration limits. Pedal input, soft hold and lane changes suspend the planner stop-go corrections.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END StopGoLongAssist -->
 
 <!-- CARROT:SETTING:END StopGoLongAssist -->

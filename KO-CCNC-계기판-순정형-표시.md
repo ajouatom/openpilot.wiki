@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CcncClusterDisplay -->
 
 <!-- CARROT:MANUAL:BEGIN CcncClusterDisplay -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="51f05ac1b11c155f7bc0190c1fc950a3b08c18761a77b6a68f9ed9e16b394137" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 CCNC 계기판에 차선 가시성, 조향 상태, 목표 차간 링과 연결·해제 안내 및 일부 경고를 표시합니다. 점선과 HDP 아이콘은 확인된 차종 목록을 따릅니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+카메라 SCC CAN-FD와 오픈파일럿 종방향 제어에서 적용됩니다. 순정 계기판 프레임 수신이 필요합니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CcncClusterDisplay -->
 
 <!-- CARROT:SETTING:END CcncClusterDisplay -->

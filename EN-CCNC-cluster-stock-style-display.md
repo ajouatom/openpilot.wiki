@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CcncClusterDisplay -->
 
 <!-- CARROT:MANUAL:BEGIN CcncClusterDisplay -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="51f05ac1b11c155f7bc0190c1fc950a3b08c18761a77b6a68f9ed9e16b394137" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Enabling this shows lane visibility, steering state, target-gap rings, engagement messages and selected alerts on the CCNC cluster. Dashed lines and the HDP icon follow the supported-car lists.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+This applies to camera-SCC CAN-FD with openpilot longitudinal control and requires received stock cluster frames.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CcncClusterDisplay -->
 
 <!-- CARROT:SETTING:END CcncClusterDisplay -->

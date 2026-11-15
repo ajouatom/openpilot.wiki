@@ -27,7 +27,13 @@
 <!-- CARROT:AUTO:END PaddleMode -->
 
 <!-- CARROT:MANUAL:BEGIN PaddleMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" reviewed-at="2026-11-16T08:00:00+09:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+拨片模式2将停车交给信号灯停车或接近静止前车后, 停车时恢复原设定速度。停车请求消失超过1秒时也恢复。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END PaddleMode -->
 
 <!-- CARROT:SETTING:END PaddleMode -->

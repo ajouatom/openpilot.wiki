@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END PaddleMode -->
 
 <!-- CARROT:MANUAL:BEGIN PaddleMode -->
-<!-- CARROT:REVIEW reviewed-for="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" reviewed-at="2026-11-16T08:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,8 @@
 - `1` — 크루즈대기
 - `2` — 자동감속
 - `3` — CarrotCruise
+
+패들 모드 2에서 정지 신호나 거의 정지한 앞차로 제어를 넘기면, 정지 후 기존 설정속도를 복원합니다. 정지 요청이 1초 넘게 해제된 경우에도 복원합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

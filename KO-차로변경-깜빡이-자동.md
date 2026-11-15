@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+아이오닉5 PE·아이오닉9·그랜저 GN7의 카메라 SCC CAN-FD 구성에서 수동 차선 넘기와 선택한 모델 차로변경에 깜박이를 켭니다. 켜면 모든 차종에서 USB2CAN·BT2CAN 출력이 중단되고, Kick은 외부 명령 만료와 독점 소유권을 확인한 뒤 송신합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+갱신된 Panda 펌웨어와 다음 OnRoad 시작이 필요합니다. 끄기는 즉시 적용됩니다. 램프 피드백 차단 확인 후 송신하며 같은 쪽 레버 인식은 최소 12초, 이후 양쪽 램프가 1초간 꺼질 때까지 격리됩니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKick -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKick -->

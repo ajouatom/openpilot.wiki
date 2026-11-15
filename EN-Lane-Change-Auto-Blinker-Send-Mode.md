@@ -26,7 +26,18 @@ How Lane Change Auto Blinker sends its blinker command. Default 1. 0: only after
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+The acknowledgement mode requires the parking ECU to reply and its stock stream to become quiet. The fallback mode sends immediately after a fresh stock frame through Panda when the ECU does not reply.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+This applies to supported vehicles with Lane Change Auto Blinker enabled. Both modes require exclusive ownership shared with USB and BLE output.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKickMode -->

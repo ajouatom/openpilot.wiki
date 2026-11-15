@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+응답 대기 방식은 자동주차 ECU의 응답과 순정 송신 중단을 확인해야 출력합니다. 순정 프레임 후 송신 방식은 ECU가 응답하지 않으면 Panda가 새 순정 프레임을 받은 직후에 명령을 보냅니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+차로변경 깜빡이 자동을 켠 지원 차량에 적용됩니다. USB·BLE 출력과 공유하는 소유권 확인이 두 방식에 모두 적용됩니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKickMode -->

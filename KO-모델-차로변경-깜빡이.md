@@ -28,7 +28,18 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickModelMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+유지는 모델 차로변경 동안 램프를 유지하고 차 중심이 새 차로 폭의 60%에 도달하면 종료합니다. 끔은 모델 차로변경 출력을 끄며, 3·5·7번 선택은 1회당 0.7초로 계산한 시간 동안 출력합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+차로변경 깜빡이 자동이 켜져 있어야 합니다. 차로변경 취소 시 출력이 끝나며, 수동 차선 넘기 출력은 약 1초입니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:SETTING:END CanfdBlinkerKickModelMode -->

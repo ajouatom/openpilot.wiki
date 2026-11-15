@@ -27,7 +27,18 @@
 <!-- CARROT:AUTO:END StopGoLongAssist -->
 
 <!-- CARROT:MANUAL:BEGIN StopGoLongAssist -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="07bee9db42d08cbb5817328b37e382abb9aee557ad54ff51baf6522df4b94cc8" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+단계 1은 앞차 접근 감속·저속 정지·미확인 홀드 후 굴림 제동을 적용합니다. 단계 2는 출발 가속과 CAN-FD 출발 jerk 보정을 더하고, 단계 3은 마지막 정지 구간의 제동을 완화합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+출발 가속과 제동 완화는 첫 번째 앞차가 MPC를 제한하고 두 번째 앞차가 없을 때 적용됩니다. 강제 감속은 기존 제동을 유지하며 출발 가속은 목표 속도와 가속 상한을 따릅니다. 가속·브레이크 입력, 소프트 홀드, 차로변경 중에는 정지·출발 보정이 쉽니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END StopGoLongAssist -->
 
 <!-- CARROT:SETTING:END StopGoLongAssist -->

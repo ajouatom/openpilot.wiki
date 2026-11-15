@@ -26,7 +26,18 @@
 <!-- CARROT:AUTO:END CcncTrafficBackground -->
 
 <!-- CARROT:MANUAL:BEGIN CcncTrafficBackground -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="a384d27d552cb1006f160c4f53c1c2198356bc1f61e0b307e0a7710e03354404" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 적색 신호가 감지되는 동안 계기판 배경을 빨간색으로, 녹색으로 전환된 뒤 2초간 초록색으로 표시합니다. 끄면 기존 배경 선택을 사용합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+카메라 SCC CAN-FD와 오픈파일럿 종방향 제어에서 적용됩니다. 신호 판단은 현재 Carrot 신호 상태를 따릅니다.
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CcncTrafficBackground -->
 
 <!-- CARROT:SETTING:END CcncTrafficBackground -->

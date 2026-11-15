@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="edd05659292aebc71be712906d3faaadf71c30551e5a372287abb2bf65bd60ca" reviewed-at="2026-11-10T10:39:14.890627+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="edd05659292aebc71be712906d3faaadf71c30551e5a372287abb2bf65bd60ca" reviewed-at="2026-11-16T08:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,6 +38,8 @@ After confirmed turn entry, wheel return within ±15 degrees while moving comple
 A TBT hold with confirmed transmission and illumination continues through receiver driver_override until completion. A missing initial transmission acknowledgement prevents hold activation. A fresh next-turn cue is handed over at completion.
 
 Cruise CANCEL stops automatic indicator requests and releases an automatic hold. Parking maneuvers no longer trigger an indication until SET/RES or +/− clears the cruise cancel state. The stock lever and explicit Bluetooth indicator buttons remain available.
+
+Enabling CanfdBlinkerKick suspends USB2CAN and BT2CAN indicator output. The saved automatic-control preference is retained, and external output becomes available after Kick is disabled and normal connection and ownership checks pass.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

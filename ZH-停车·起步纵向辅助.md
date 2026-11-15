@@ -27,7 +27,18 @@
 <!-- CARROT:AUTO:END StopGoLongAssist -->
 
 <!-- CARROT:MANUAL:BEGIN StopGoLongAssist -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="07bee9db42d08cbb5817328b37e382abb9aee557ad54ff51baf6522df4b94cc8" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+第1级增加接近前车减速、低速停车修正和未确认保持后溜车制动。第2级增加起步加速和CAN-FD起步jerk修正。第3级缓和最终停车阶段的制动。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+起步加速和制动缓和要求MPC受第一前车约束且无第二前车。强制减速保持原制动, 起步遵守目标速度和加速度上限。踏板输入、软保持和变道期间暂停规划器停车起步修正。
+<!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END StopGoLongAssist -->
 
 <!-- CARROT:SETTING:END StopGoLongAssist -->
