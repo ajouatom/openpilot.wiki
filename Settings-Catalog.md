@@ -216,6 +216,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [StopDistance(600)cm](https://github.com/ajouatom/openpilot/wiki/KO-StopDistance%28600%29cm) — `StopDistanceCarrot`
 - [AChangeCostStarting](https://github.com/ajouatom/openpilot/wiki/KO-AChangeCostStarting) — `AChangeCostStarting`
+- [정차·출발 롱컨 보정](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%B0%A8%C2%B7%EC%B6%9C%EB%B0%9C-%EB%A1%B1%EC%BB%A8-%EB%B3%B4%EC%A0%95) — `StopGoLongAssist`
 - [정지출발민감도(50)x0.01](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%A7%80%EC%B6%9C%EB%B0%9C%EB%AF%BC%EA%B0%90%EB%8F%84%2850%29x0.01) — `VEgoStopping`
 - [정지시작가속도x0.01(-50)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%A7%80%EC%8B%9C%EC%9E%91%EA%B0%80%EC%86%8D%EB%8F%84x0.01%28-50%29) — `StoppingAccel`
 
@@ -261,7 +262,12 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [정차 SPAS 깜박이 시험](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%B0%A8-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%8B%9C%ED%97%98) — `CanfdBlinkerTest`
 - [CAN-FD SPAS 깜박이 사용(시험)](https://github.com/ajouatom/openpilot/wiki/KO-CAN-FD-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%82%AC%EC%9A%A9%28%EC%8B%9C%ED%97%98%29) — `CanfdBlinkerControl`
+- [차로변경 깜빡이 자동](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%A1%9C%EB%B3%80%EA%B2%BD-%EA%B9%9C%EB%B9%A1%EC%9D%B4-%EC%9E%90%EB%8F%99) — `CanfdBlinkerKick`
+- [차로변경 깜빡이 송신 방식](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%A1%9C%EB%B3%80%EA%B2%BD-%EA%B9%9C%EB%B9%A1%EC%9D%B4-%EC%86%A1%EC%8B%A0-%EB%B0%A9%EC%8B%9D) — `CanfdBlinkerKickMode`
+- [모델 차로변경 깜빡이](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8-%EC%B0%A8%EB%A1%9C%EB%B3%80%EA%B2%BD-%EA%B9%9C%EB%B9%A1%EC%9D%B4) — `CanfdBlinkerKickModelMode`
 - [HDP 사용(CCNC)](https://github.com/ajouatom/openpilot/wiki/KO-HDP-%EC%82%AC%EC%9A%A9%28CCNC%29) — `HDPuse`
+- [CCNC 계기판 순정형 표시](https://github.com/ajouatom/openpilot/wiki/KO-CCNC-%EA%B3%84%EA%B8%B0%ED%8C%90-%EC%88%9C%EC%A0%95%ED%98%95-%ED%91%9C%EC%8B%9C) — `CcncClusterDisplay`
+- [CCNC 계기판 신호등 배경](https://github.com/ajouatom/openpilot/wiki/KO-CCNC-%EA%B3%84%EA%B8%B0%ED%8C%90-%EC%8B%A0%ED%98%B8%EB%93%B1-%EB%B0%B0%EA%B2%BD) — `CcncTrafficBackground`
 - [CANFD HDA2지원(0)](https://github.com/ajouatom/openpilot/wiki/KO-CANFD-HDA2%EC%A7%80%EC%9B%90%280%29) — `CanfdHDA2`
 - [계기판 CAN 직접 송신](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%84%EA%B8%B0%ED%8C%90-CAN-%EC%A7%81%EC%A0%91-%EC%86%A1%EC%8B%A0) — `HyundaiCanfdClusterDirectTx`
 - [CANFD Debug(0)](https://github.com/ajouatom/openpilot/wiki/KO-CANFD-Debug%280%29) — `CanfdDebug`
@@ -590,6 +596,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [StopDistance(600)cm](https://github.com/ajouatom/openpilot/wiki/EN-StopDistance%28600%29cm) — `StopDistanceCarrot`
 - [AChangeCostStarting](https://github.com/ajouatom/openpilot/wiki/EN-AChangeCostStarting) — `AChangeCostStarting`
+- [Stop & go longitudinal assist](https://github.com/ajouatom/openpilot/wiki/EN-Stop-%26-go-longitudinal-assist) — `StopGoLongAssist`
 - [VEgoStopping(50)x0.01](https://github.com/ajouatom/openpilot/wiki/EN-VEgoStopping%2850%29x0.01) — `VEgoStopping`
 - [StoppingStartAccelx0.01(-50)](https://github.com/ajouatom/openpilot/wiki/EN-StoppingStartAccelx0.01%28-50%29) — `StoppingAccel`
 
@@ -635,7 +642,12 @@ Per-setting pages generated from the current settings catalog.
 
 - [Parked SPAS indicator test](https://github.com/ajouatom/openpilot/wiki/EN-Parked-SPAS-indicator-test) — `CanfdBlinkerTest`
 - [CAN-FD SPAS indicators (trial)](https://github.com/ajouatom/openpilot/wiki/EN-CAN-FD-SPAS-indicators-%28trial%29) — `CanfdBlinkerControl`
+- [Lane Change Auto Blinker](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Change-Auto-Blinker) — `CanfdBlinkerKick`
+- [Lane Change Auto Blinker Send Mode](https://github.com/ajouatom/openpilot/wiki/EN-Lane-Change-Auto-Blinker-Send-Mode) — `CanfdBlinkerKickMode`
+- [Blinker for Model Lane Changes](https://github.com/ajouatom/openpilot/wiki/EN-Blinker-for-Model-Lane-Changes) — `CanfdBlinkerKickModelMode`
 - [Use HDP(CCNC)](https://github.com/ajouatom/openpilot/wiki/EN-Use-HDP%28CCNC%29) — `HDPuse`
+- [CCNC cluster stock-style display](https://github.com/ajouatom/openpilot/wiki/EN-CCNC-cluster-stock-style-display) — `CcncClusterDisplay`
+- [CCNC cluster traffic-light background](https://github.com/ajouatom/openpilot/wiki/EN-CCNC-cluster-traffic-light-background) — `CcncTrafficBackground`
 - [CANFD HDA2(0)](https://github.com/ajouatom/openpilot/wiki/EN-CANFD-HDA2%280%29) — `CanfdHDA2`
 - [Cluster CAN Direct Send](https://github.com/ajouatom/openpilot/wiki/EN-Cluster-CAN-Direct-Send) — `HyundaiCanfdClusterDirectTx`
 - [CANFD Debug(0)](https://github.com/ajouatom/openpilot/wiki/EN-CANFD-Debug%280%29) — `CanfdDebug`
@@ -964,6 +976,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [停止距离(600)cm](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E6%AD%A2%E8%B7%9D%E7%A6%BB%28600%29cm) — `StopDistanceCarrot`
 - [启动加速度限制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%90%AF%E5%8A%A8%E5%8A%A0%E9%80%9F%E5%BA%A6%E9%99%90%E5%88%B6) — `AChangeCostStarting`
+- [停车·起步纵向辅助](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E8%BD%A6%C2%B7%E8%B5%B7%E6%AD%A5%E7%BA%B5%E5%90%91%E8%BE%85%E5%8A%A9) — `StopGoLongAssist`
 - [停止/启动灵敏度(50)x0.01](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E6%AD%A2-%E5%90%AF%E5%8A%A8%E7%81%B5%E6%95%8F%E5%BA%A6%2850%29x0.01) — `VEgoStopping`
 - [停止起步加速度 x0.01(-50)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%81%9C%E6%AD%A2%E8%B5%B7%E6%AD%A5%E5%8A%A0%E9%80%9F%E5%BA%A6-x0.01%28-50%29) — `StoppingAccel`
 
@@ -1009,7 +1022,12 @@ Per-setting pages generated from the current settings catalog.
 
 - [Parked SPAS indicator test](https://github.com/ajouatom/openpilot/wiki/ZH-Parked-SPAS-indicator-test) — `CanfdBlinkerTest`
 - [CAN-FD SPAS indicators (trial)](https://github.com/ajouatom/openpilot/wiki/ZH-CAN-FD-SPAS-indicators-%28trial%29) — `CanfdBlinkerControl`
+- [变道自动转向灯](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E7%81%AF) — `CanfdBlinkerKick`
+- [变道自动转向灯发送方式](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E7%81%AF%E5%8F%91%E9%80%81%E6%96%B9%E5%BC%8F) — `CanfdBlinkerKickMode`
+- [模型变道转向灯](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E5%8F%98%E9%81%93%E8%BD%AC%E5%90%91%E7%81%AF) — `CanfdBlinkerKickModelMode`
 - [使用 HDP (CCNC)](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-HDP-%28CCNC%29) — `HDPuse`
+- [CCNC 仪表原厂式显示](https://github.com/ajouatom/openpilot/wiki/ZH-CCNC-%E4%BB%AA%E8%A1%A8%E5%8E%9F%E5%8E%82%E5%BC%8F%E6%98%BE%E7%A4%BA) — `CcncClusterDisplay`
+- [CCNC 仪表信号灯背景](https://github.com/ajouatom/openpilot/wiki/ZH-CCNC-%E4%BB%AA%E8%A1%A8%E4%BF%A1%E5%8F%B7%E7%81%AF%E8%83%8C%E6%99%AF) — `CcncTrafficBackground`
 - [CANFD HDA2 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-CANFD-HDA2-%280%29) — `CanfdHDA2`
 - [仪表 CAN 直接发送](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BB%AA%E8%A1%A8-CAN-%E7%9B%B4%E6%8E%A5%E5%8F%91%E9%80%81) — `HyundaiCanfdClusterDirectTx`
 - [CANFD 调试 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-CANFD-%E8%B0%83%E8%AF%95-%280%29) — `CanfdDebug`

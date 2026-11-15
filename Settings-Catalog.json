@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "569f3191ea732f5b87f8791b2c8f9266eafd1fc5",
-  "contentHash": "e40d978f9f9a7ce7f852cba7e5ee2bf0fc5df3a3b147c30546ff617ab92de926",
-  "generatedAt": "2026-11-14T23:40:11Z",
+  "catalogCommit": "00d9cae3b05fb83fede3da481eaace34b4aaccf7",
+  "contentHash": "3a92e5be77416fff9cebc50c1574e00a51fbfba63737e9d4733412498ebada72",
+  "generatedAt": "2026-11-15T22:51:14Z",
   "locales": [
     "ko",
     "en",
@@ -116,6 +116,10 @@
       "bytes": 1238,
       "hash": "2163d278297ea2ae570ec27aabbf6cbc22275285c2def159181f0042af522e64"
     },
+    "EN-Blinker-for-Model-Lane-Changes.md": {
+      "bytes": 2413,
+      "hash": "d580f89d38d62241d132d4df27eb290b209df3ef08c071b687ab8f3667b1abfe"
+    },
     "EN-C3X-Lite-Hardware.md": {
       "bytes": 2162,
       "hash": "d41fddb82939d80ec9fae05721005fb503c81d8ffb322224ed220bc348220fbf"
@@ -131,6 +135,14 @@
     "EN-CANFD-HDA2(0).md": {
       "bytes": 1815,
       "hash": "83e391027c59e592b5a7250f2a83198fdf7ce6a6b984694818e47ef3f00045b6"
+    },
+    "EN-CCNC-cluster-stock-style-display.md": {
+      "bytes": 2782,
+      "hash": "adf48a04847db2ebc1daab3ff4d89a0b74f5fd2f49fa314859f7f195fa401fcd"
+    },
+    "EN-CCNC-cluster-traffic-light-background.md": {
+      "bytes": 2012,
+      "hash": "f599e1a852de839ea91cdad0e0a9db714cd4b6be19709ec45410c8a02e57a2a5"
     },
     "EN-Camera-YAW-Correction(0).md": {
       "bytes": 1701,
@@ -411,6 +423,14 @@
     "EN-LFA-Button-Mode(0).md": {
       "bytes": 1868,
       "hash": "275a7bf3823c4f4ddeae647d4c4fbbee1ef1d32f10edc984ff52bcce2d7a479b"
+    },
+    "EN-Lane-Change-Auto-Blinker-Send-Mode.md": {
+      "bytes": 1627,
+      "hash": "0959cd195dc89efb28012eb80e6afdd4a2ca7852df64bd6173b5c875c0ff2621"
+    },
+    "EN-Lane-Change-Auto-Blinker.md": {
+      "bytes": 2677,
+      "hash": "cbc79ee6b3a4b23ed2062e543364737a66dacc5a48b554eb9ca38d738d53fdba"
     },
     "EN-Lane-Change-Response-(100-).md": {
       "bytes": 2636,
@@ -704,6 +724,10 @@
       "bytes": 2840,
       "hash": "d4ce78cf9b15b8f314c3bb621ff09d66092c2fc02efbdea6bc731ab2c6b2d72f"
     },
+    "EN-Stop-&-go-longitudinal-assist.md": {
+      "bytes": 3337,
+      "hash": "e6a196b2786d9cef45695b47864ddff83e9667f8c9683e5d42a1114947d6f424"
+    },
     "EN-StopDistance(600)cm.md": {
       "bytes": 2237,
       "hash": "2dd0ebde055a448586b8d7dc11d06db90efa93517c0c220486d567e97f79c6e7"
@@ -907,6 +931,14 @@
     "KO-CANFD-HDA2지원(0).md": {
       "bytes": 1882,
       "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
+    },
+    "KO-CCNC-계기판-순정형-표시.md": {
+      "bytes": 3035,
+      "hash": "cc633f0f336a46b9acbba9460907e66958b44b06057cad1d1444b6ec29bbb804"
+    },
+    "KO-CCNC-계기판-신호등-배경.md": {
+      "bytes": 2080,
+      "hash": "3776d77f9577e5e10de5c3e7962af158041e75dedf1262ea81fec97a21f34808"
     },
     "KO-Carrot-Vision-사용.md": {
       "bytes": 2279,
@@ -1312,6 +1344,10 @@
       "bytes": 2556,
       "hash": "d6d3e32250804d8ce7348b58e352909f5a1c29e9b8683e307a05e19bcc01ae83"
     },
+    "KO-모델-차로변경-깜빡이.md": {
+      "bytes": 2625,
+      "hash": "60f350c76aeb3371f5592cf0d663fd28b46a27c30a93e69fd0c6cff0fa606f8a"
+    },
     "KO-무게중심-비율.md": {
       "bytes": 1686,
       "hash": "71aa57058375adcaeac7034c3d415c403b86081a4b1b46237c3a54271f8de4fa"
@@ -1500,6 +1536,10 @@
       "bytes": 2256,
       "hash": "1e2cad201b93cd8de7180ec62ac825d510831444265083bc962de09534205da9"
     },
+    "KO-정차·출발-롱컨-보정.md": {
+      "bytes": 3693,
+      "hash": "7df6f05392f7470487b5b580dab202f8ac33ad9718c0aa60facda65b69257f56"
+    },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
       "hash": "9056779c58faa90ebd2c227583f14cd7a4ae681db202338271ada2dffaa0fb88"
@@ -1531,6 +1571,14 @@
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 4007,
       "hash": "c3ef36016b848438355d807772588a268a1f414b9ce90ee40f8330e2a126a99f"
+    },
+    "KO-차로변경-깜빡이-송신-방식.md": {
+      "bytes": 1791,
+      "hash": "6d4fca43cff158ddaedacf3e16ccb9f0a3082da043ada0664be670f7ef421693"
+    },
+    "KO-차로변경-깜빡이-자동.md": {
+      "bytes": 2920,
+      "hash": "1c88f3dcb02e701f94e6fe96f55461f50a2bb7e5594f9b15c1a32b73f86cfb10"
     },
     "KO-차선-계산-간격.md": {
       "bytes": 1311,
@@ -1713,8 +1761,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 105093,
-      "hash": "39bb63237383ad1f4dd4a351cbcc13719f9067b14d0a9bb60be37ba62595b3de"
+      "bytes": 108177,
+      "hash": "a9aade751ed64a8c80cd85ad0412bfa9386c6f02b030800fca7fdbad4d7dde1b"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1751,6 +1799,14 @@
     "ZH-CANFD-调试-(0).md": {
       "bytes": 1073,
       "hash": "dc5e4f352fdaf8411519c8862cc913dda2b13e051a8f4b6522586ca306d91574"
+    },
+    "ZH-CCNC-仪表信号灯背景.md": {
+      "bytes": 1883,
+      "hash": "acbb08ff323671b2547cbb61811ec3e8cc92abc59e15fb34efe3240b6b89c883"
+    },
+    "ZH-CCNC-仪表原厂式显示.md": {
+      "bytes": 2707,
+      "hash": "caa25da425ec466d02c3fdf579c1be2144932205053e3160fa0365fafb4763e3"
     },
     "ZH-Comma-Pedal纵向控制.md": {
       "bytes": 2240,
@@ -1843,6 +1899,10 @@
     "ZH-停止距离(600)cm.md": {
       "bytes": 1242,
       "hash": "bf05c09a1e0bc63672b3362989f4761cde7269ea1aea959635262300c334c2bc"
+    },
+    "ZH-停车·起步纵向辅助.md": {
+      "bytes": 3100,
+      "hash": "71ab78084723790f88af6d03fbffd68489e4a4a0039ee046e5d982c5b984d1c8"
     },
     "ZH-全时横向控制.md": {
       "bytes": 2905,
@@ -1959,6 +2019,14 @@
     "ZH-变道盲点监测-(BSD).md": {
       "bytes": 1220,
       "hash": "5ffa987f071cbc56f1faaa8ba85d3f634589dafcb847787f1b96ad3b12cbd3d2"
+    },
+    "ZH-变道自动转向灯.md": {
+      "bytes": 2468,
+      "hash": "38e98b563ecbfca6f74e2fc29f80dd9d37d482e29d691216c0035300383d9dc1"
+    },
+    "ZH-变道自动转向灯发送方式.md": {
+      "bytes": 1567,
+      "hash": "9a7fb25158b5330440442e830f075127f8c564c012c5f128193ff6fcaba2e135"
     },
     "ZH-变道自定义转向减小斜率(0).md": {
       "bytes": 1327,
@@ -2235,6 +2303,10 @@
     "ZH-来自-PCM-的速度-(原厂-SCC).md": {
       "bytes": 1836,
       "hash": "efec0671ab9988d8c2369bb9503604c92a27f55fa1d4502b1ec1d500f9157a4c"
+    },
+    "ZH-模型变道转向灯.md": {
+      "bytes": 2274,
+      "hash": "14d311b35a34b677fd5a5771a314c6160cdd09581d21d443623caf0350e5ea9d"
     },
     "ZH-模型意图转向灯(试验).md": {
       "bytes": 3990,
@@ -2571,7 +2643,7 @@
   },
   "review": {
     "current": 47,
-    "needs_review": 166
+    "needs_review": 172
   },
   "schemaVersion": 1,
   "settings": {
@@ -3400,6 +3472,81 @@
       "reviewStatus": "needs_review",
       "semanticHash": "b9c8da21ba0961eca86e2eeeedd9232360297164deac532d95f215a0433ae12c"
     },
+    "CanfdBlinkerKick": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CanfdBlinkerKick",
+          "factsHash": "d54b4d9968519b671f41345466215885db8422d6872dd640d33db47320b8f6bf",
+          "page": "EN-Lane-Change-Auto-Blinker.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CanfdBlinkerKick",
+          "factsHash": "c4dc4ef29d4d2e4a59494265e347110412e0a593d045262e68794ae7e841a5f8",
+          "page": "KO-차로변경-깜빡이-자동.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CanfdBlinkerKick",
+          "factsHash": "5207c80f9775d53b51a3bdb9f8429ea740ba613ea462a010eb5b1001d403844d",
+          "page": "ZH-变道自动转向灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671"
+    },
+    "CanfdBlinkerKickMode": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CanfdBlinkerKickMode",
+          "factsHash": "ba21836eadd77ae266baa342efec4c65491d5fdd5952629adf28c6de4fe7a508",
+          "page": "EN-Lane-Change-Auto-Blinker-Send-Mode.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CanfdBlinkerKickMode",
+          "factsHash": "9fb9e4ee6c9448cf68d75be0b6c446883da5b6b0014ab2d5f16e4d1f896af7bb",
+          "page": "KO-차로변경-깜빡이-송신-방식.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CanfdBlinkerKickMode",
+          "factsHash": "a093a482e091fb462929184b11cb3c5cc460fca50cd1fde3067d130f28c4e83b",
+          "page": "ZH-变道自动转向灯发送方式.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee"
+    },
+    "CanfdBlinkerKickModelMode": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CanfdBlinkerKickModelMode",
+          "factsHash": "77d5562605ada5f066290d925de814e7ed84eba1e7271dd56679e121db432fc1",
+          "page": "EN-Blinker-for-Model-Lane-Changes.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CanfdBlinkerKickModelMode",
+          "factsHash": "6f0bfef656344e57775b5830e59528a90e4e755b3aaa719fc561c42dcba6b812",
+          "page": "KO-모델-차로변경-깜빡이.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CanfdBlinkerKickModelMode",
+          "factsHash": "ebd2e626a34e2a359d75eba68f366dafe468cc106a18fd5d1f65784c29fe5260",
+          "page": "ZH-模型变道转向灯.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5"
+    },
     "CanfdBlinkerTest": {
       "group": "VEH_CANFD",
       "locales": {
@@ -3574,6 +3721,56 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1"
+    },
+    "CcncClusterDisplay": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CcncClusterDisplay",
+          "factsHash": "df9036aa30f1dce780b3a805bea9534d3335ba8bcc0ac9d98d3e4fb60ec77268",
+          "page": "EN-CCNC-cluster-stock-style-display.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CcncClusterDisplay",
+          "factsHash": "ebd20d28e36207d4809fadf4fbb6aa20cf94b8b715ca6835999d6c0ad894d616",
+          "page": "KO-CCNC-계기판-순정형-표시.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CcncClusterDisplay",
+          "factsHash": "9aa20264a3d8343173252951a694838809ec73c6a3a888033be201954578e0e0",
+          "page": "ZH-CCNC-仪表原厂式显示.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "51f05ac1b11c155f7bc0190c1fc950a3b08c18761a77b6a68f9ed9e16b394137"
+    },
+    "CcncTrafficBackground": {
+      "group": "VEH_CANFD",
+      "locales": {
+        "en": {
+          "anchor": "CcncTrafficBackground",
+          "factsHash": "49d22ec245a4d4ee543d757934a4fadb9513a7a8bd0f69579453911fb9ad7c8e",
+          "page": "EN-CCNC-cluster-traffic-light-background.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CcncTrafficBackground",
+          "factsHash": "f0ffb1916a72dc7447be8f4bb652a50110326330a8215d4fcdc425ec75865f93",
+          "page": "KO-CCNC-계기판-신호등-배경.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CcncTrafficBackground",
+          "factsHash": "168138aaf1eee20041e9eb9b7b17bee6b2d1792647d449afdd15ef25dc80995c",
+          "page": "ZH-CCNC-仪表信号灯背景.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "a384d27d552cb1006f160c4f53c1c2198356bc1f61e0b307e0a7710e03354404"
     },
     "CenterToFrontRatio": {
       "group": "STEER_FEEL",
@@ -7149,6 +7346,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "828f04295b09ba58b2345b32de89023747b2e835cd5f40e45378caea5d4fc7d8"
+    },
+    "StopGoLongAssist": {
+      "group": "CRUISE_STOPGO",
+      "locales": {
+        "en": {
+          "anchor": "StopGoLongAssist",
+          "factsHash": "2da6f0d9077a3b24e13cca0edd4f8181e3bb6144c058bc9d28bf6452937ac530",
+          "page": "EN-Stop-&-go-longitudinal-assist.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "StopGoLongAssist",
+          "factsHash": "cfffc5614e8441ac249b8e9143bcc6acc6f7d83e84a5dc831e8d3f1986e69c9e",
+          "page": "KO-정차·출발-롱컨-보정.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "StopGoLongAssist",
+          "factsHash": "3aa11b34965d86d299800e915833a83d29b6ddaea075f782f45efa0cc6336097",
+          "page": "ZH-停车·起步纵向辅助.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "07bee9db42d08cbb5817328b37e382abb9aee557ad54ff51baf6522df4b94cc8"
     },
     "StoppingAccel": {
       "group": "CRUISE_STOPGO",

@@ -172,6 +172,7 @@
           - 정차·재출발
             - [[StopDistance(600)cm|KO-StopDistance(600)cm]]
             - [[AChangeCostStarting|KO-AChangeCostStarting]]
+            - [[정차·출발 롱컨 보정|KO-정차·출발-롱컨-보정]]
             - [[정지출발민감도(50)x0.01|KO-정지출발민감도(50)x0.01]]
             - [[정지시작가속도x0.01(-50)|KO-정지시작가속도x0.01(-50)]]
           - 가감속 튜닝
@@ -206,7 +207,12 @@
         - CANFD·HDA
           - [[정차 SPAS 깜박이 시험|KO-정차-SPAS-깜박이-시험]]
           - [[CAN-FD SPAS 깜박이 사용(시험)|KO-CAN-FD-SPAS-깜박이-사용(시험)]]
+          - [[차로변경 깜빡이 자동|KO-차로변경-깜빡이-자동]]
+          - [[차로변경 깜빡이 송신 방식|KO-차로변경-깜빡이-송신-방식]]
+          - [[모델 차로변경 깜빡이|KO-모델-차로변경-깜빡이]]
           - [[HDP 사용(CCNC)|KO-HDP-사용(CCNC)]]
+          - [[CCNC 계기판 순정형 표시|KO-CCNC-계기판-순정형-표시]]
+          - [[CCNC 계기판 신호등 배경|KO-CCNC-계기판-신호등-배경]]
           - [[CANFD HDA2지원(0)|KO-CANFD-HDA2지원(0)]]
           - [[계기판 CAN 직접 송신|KO-계기판-CAN-직접-송신]]
           - [[CANFD Debug(0)|KO-CANFD-Debug(0)]]
