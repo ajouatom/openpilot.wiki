@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="c70ceaa518d79284ca71d10831390b0121cafb55162d59b5490e3b78a11a2ef5" reviewed-at="2026-11-16T08:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -36,7 +36,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-갱신된 Panda 펌웨어와 다음 OnRoad 시작이 필요합니다. 끄기는 즉시 적용됩니다. 램프 피드백 차단 확인 후 송신하며 같은 쪽 레버 인식은 최소 12초, 이후 양쪽 램프가 1초간 꺼질 때까지 격리됩니다.
+갱신된 Panda 펌웨어와 다음 OnRoad 시작이 필요합니다. 끄기는 즉시 적용됩니다. 자동 점등 피드백은 마지막 기록 후 최소 12초가 지나고 양쪽 램프가 1초간 꺼질 때까지 격리합니다. 외부 장치의 출력이 끝나고 Kick이 독점 소유권을 확보한 상태에서 유효한 새 물리 레버 조작을 확인하면, 이 시간 안에도 정상 차로변경 판단에 즉시 전달하고 Kick 출력을 중단합니다. 차로·사각지대·속도·조향 확인 조건은 적용됩니다. 레버 데이터가 없거나 오래되면 이 시간 동안 램프 상태만으로는 운전자 요청을 인정하지 않습니다.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKick -->
 

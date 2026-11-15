@@ -28,7 +28,7 @@ Also turns the blinker on toward a model lane change started by the remote, the 
 <!-- CARROT:AUTO:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickModelMode -->
-<!-- CARROT:REVIEW reviewed-for="9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="b02b0ff91272180088cdde30f5960dea6b61b5650f6266f80020dd1250448f3a" reviewed-at="2026-11-16T08:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,7 +38,7 @@ Hold keeps the lamp on through the model lane change until the car centre reache
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Lane Change Auto Blinker must be enabled. Cancellation ends the output. Manual lane-crossing output lasts about 1 s.
+Lane Change Auto Blinker must be enabled. Cancellation ends the output. Manual lane-crossing output lasts about 1 s. After external output ends and Kick holds exclusive ownership, a verified new physical lever operation reaches normal lane-change admission even during automatic lamp-feedback isolation and stops Kick output. Missing or stale lever data retains that isolation.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickModelMode -->
 

@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickModelMode -->
-<!-- CARROT:REVIEW reviewed-for="9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="b02b0ff91272180088cdde30f5960dea6b61b5650f6266f80020dd1250448f3a" reviewed-at="2026-11-16T08:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-需要开启变道自动转向灯。变道取消时结束输出, 手动越线输出约1秒。
+需要开启变道自动转向灯。变道取消时结束输出，手动越线输出约1秒。外部设备输出结束且Kick获得独占控制权后，确认有效的新物理拨杆操作即可在自动灯光反馈隔离期间进入正常变道判断，并停止Kick输出。拨杆数据缺失或过期时保持该隔离。
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickModelMode -->
 

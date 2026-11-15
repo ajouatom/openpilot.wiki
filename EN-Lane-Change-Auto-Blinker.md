@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="c70ceaa518d79284ca71d10831390b0121cafb55162d59b5490e3b78a11a2ef5" reviewed-at="2026-11-16T08:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,7 +36,7 @@ On supported camera-SCC CAN-FD IONIQ 5 PE, IONIQ 9 and Grandeur GN7 vehicles, th
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Apply updated Panda firmware and start a new onroad session to enable native output. Switching off applies immediately. Transmission waits for lamp-feedback isolation, which filters same-side lever recognition for at least 12 s and then until both lamps have stayed off for 1 s.
+Apply updated Panda firmware and start a new onroad session to enable native output. Switching off applies immediately. Automatic lamp feedback remains isolated for at least 12 s after its last record and until both lamps stay off for 1 s. After external output ends and Kick holds exclusive ownership, a verified new physical lever operation immediately reaches normal lane-change admission during this interval and stops Kick output. Lane, blind-spot, speed and steering-confirmation checks still apply. Missing or stale lever data keeps lamp-only feedback isolated during this interval.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKick -->
 

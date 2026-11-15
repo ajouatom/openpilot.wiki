@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="307970df68930f5f2ba50c01f7ef2e39c48f2bc01b3105cd7a777585d8854671" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="c70ceaa518d79284ca71d10831390b0121cafb55162d59b5490e3b78a11a2ef5" reviewed-at="2026-11-16T08:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -36,7 +36,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-需更新Panda固件并开始新的上路会话。关闭立即生效。发送前确认灯光反馈隔离, 同侧拨杆识别隔离至少12秒, 之后等待两侧灯熄灭1秒。
+需更新Panda固件并开始新的上路会话。关闭立即生效。自动亮灯反馈在最后一次记录后至少隔离12秒，并等待两侧灯熄灭1秒。外部设备输出结束且Kick获得独占控制权后，确认有效的新物理拨杆操作即可在此期间立即进入正常变道判断，并停止Kick输出。车道、盲区、速度和转向确认条件仍然适用。拨杆数据缺失或过期时，此期间仅有灯光状态不能确认驾驶员请求。
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKick -->
 

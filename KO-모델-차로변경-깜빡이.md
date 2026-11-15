@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickModelMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickModelMode -->
-<!-- CARROT:REVIEW reviewed-for="9416678354c5db90eff517ad3aee9d977422528c363324cd631fe783805396c5" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="b02b0ff91272180088cdde30f5960dea6b61b5650f6266f80020dd1250448f3a" reviewed-at="2026-11-16T08:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-차로변경 깜빡이 자동이 켜져 있어야 합니다. 차로변경 취소 시 출력이 끝나며, 수동 차선 넘기 출력은 약 1초입니다.
+차로변경 깜빡이 자동이 켜져 있어야 합니다. 차로변경 취소 시 출력이 끝나며, 수동 차선 넘기 출력은 약 1초입니다. 외부 장치 출력 종료와 Kick 독점 소유권을 확인한 상태에서 유효한 새 물리 레버 조작이 들어오면, 자동 점등 피드백 격리 중에도 정상 차로변경 판단에 전달하고 Kick 출력을 중단합니다. 레버 데이터가 없거나 오래되면 해당 격리를 유지합니다.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickModelMode -->
 
