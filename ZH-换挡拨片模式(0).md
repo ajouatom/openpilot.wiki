@@ -16,7 +16,7 @@
 动能回收拨片后, 0: 巡航开启, 1: 巡航就绪, 2: 减速并巡航就绪, 3: 胡萝卜巡航
 
 <!-- CARROT:AUTO:BEGIN PaddleMode -->
-<!-- CARROT:AUTO:SOURCE facts="b31ed84fc8b3b57ee25e2f804a8192fc676c03d9f81a210f69c68bb48999d657" semantic="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b31ed84fc8b3b57ee25e2f804a8192fc676c03d9f81a210f69c68bb48999d657" semantic="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `1`

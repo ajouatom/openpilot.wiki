@@ -16,7 +16,7 @@
 「차로변경 깜빡이 자동」이 깜빡이 명령을 보내는 방식입니다. 기본 1. 0: 자동주차 ECU가 멈춤 요청에 답하고 순정 SPAS 송신이 멈춘 뒤에만 보냅니다. 답이 없으면 켜지 않습니다(아이오닉5 PE는 답하지 않았습니다). 1: 피기백. ECU가 답하지 않으면 panda가 우리 SPAS 프레임을 순정 SPAS 프레임 바로 뒤에 붙여 보냅니다. 같은 ID가 동시에 송신을 시작하지 않아 충돌 오류를 막습니다. ECU가 답하면 0과 같습니다. - 대상 차량·배선은 「차로변경 깜빡이 자동」과 같습니다.
 
 <!-- CARROT:AUTO:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:AUTO:SOURCE facts="9fb9e4ee6c9448cf68d75be0b6c446883da5b6b0014ab2d5f16e4d1f896af7bb" semantic="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9fb9e4ee6c9448cf68d75be0b6c446883da5b6b0014ab2d5f16e4d1f896af7bb" semantic="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`
