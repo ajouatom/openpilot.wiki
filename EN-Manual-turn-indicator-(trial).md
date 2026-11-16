@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="ManualTurnIndicator" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="INDICATOR_AUTO" param="ManualTurnIndicator" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # Manual turn indicator (trial)
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** Vehicle & Hardware \> Indicator Control \> Automatic Indication
 
 ---
 
@@ -13,15 +13,15 @@
 
 `ManualTurnIndicator`
 
-Detects driver turns using steering torque, wheel movement and measured vehicle rotation. Operates independently of ATC, including intersections with faint lane markings. Starts at 5–60km/h after 0.15s same-direction driver torque, at least 42 degrees steering with a 22-degree increase and consistent vehicle rotation. Ends after wheel return within ±15 degrees and settled rotation, opposite driver steering, or 30 seconds. Default OFF. Requires Ioniq 5 PE, a supported indicator adapter and AutoBlinkerControl 1 or 2. Parking-aisle turns can also trigger. Curves and evasive maneuvers can cause false indications. Physical lamp validation remains pending. When same-direction manual-turn conditions are met during a manual lane indication, the existing request continues under turn completion tracking. Lane-position jumps at junctions do not reset manual turns established through driver torque, increasing steering angle and measured rotation. An owned indication survives small negative speed-estimator noise around zero while standstill is confirmed in Drive.
+Detects driver turns using steering torque, wheel movement and measured vehicle rotation. Operates independently of ATC, including intersections with faint lane markings. Starts at 5–60km/h after 0.15s same-direction driver torque, at least 42 degrees steering with a 22-degree increase and consistent vehicle rotation. Ends after wheel return within ±15 degrees and settled rotation, opposite driver steering, or 30 seconds. Default OFF. Requires Ioniq 5 PE, a supported indicator adapter and AutoBlinkerControl 1 or 2. Parking-aisle turns can also trigger. Curves and evasive maneuvers can cause false indications. Physical lamp validation remains pending. When same-direction manual-turn conditions are met during a manual lane indication, the existing request continues under turn completion tracking. Lane-position jumps at junctions do not reset manual turns established through driver torque, increasing steering angle and measured rotation. An owned indication survives small negative speed-estimator noise around zero while standstill is confirmed in Drive. The supported Panda/SPAS output uses these same settings and decisions. It is available on IONIQ 5 PE, IONIQ 9 and Azera / Grandeur GN7 with camera-SCC CAN-FD.
 
 <!-- CARROT:AUTO:BEGIN ManualTurnIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="fbf28a4913c073622c82ca099acce3ea4c4d7a56b4f44b698eaac350502ffff0" semantic="053e768a41e190ee58a310baa798ea10010dbd18f01b7fa8ece7dece78074edb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0766e7b1843f68a82910ca715260df5d183e8e931e9483bbbed55eca77d1e01b" semantic="4e41e222dfb6e05bdf22d6bdc89cd93b4a7ed8c42b5f5feebea217e642b9abee" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** Vehicle & Hardware \> Indicator Control \> Automatic Indication
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END ManualTurnIndicator -->
 

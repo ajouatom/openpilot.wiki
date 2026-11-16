@@ -1,27 +1,27 @@
-<!-- CARROT:GENERATED schema="1" locale="zh" group="VEH_CANFD" param="CanfdBlinkerKickMode" -->
+<!-- CARROT:GENERATED schema="1" locale="zh" group="INDICATOR_OUTPUT" param="CanfdBlinkerKickMode" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 变道自动转向灯发送方式
+# Panda/SPAS 发送方式
 
-**菜单:** 车辆与硬件 \> CANFD·HDA
+**菜单:** 车辆与硬件 \> 转向灯控制 \> 输出设备
 
 ---
 
 <!-- CARROT:SETTING:BEGIN CanfdBlinkerKickMode -->
 <a id="CanfdBlinkerKickMode"></a>
 
-## 变道自动转向灯发送方式
+## Panda/SPAS 发送方式
 
 `CanfdBlinkerKickMode`
 
-「变道自动转向灯」发送转向灯指令的方式。默认1。 0: 仅在泊车ECU应答暂停请求且原厂SPAS帧停止后发送; 无应答则不点亮(IONIQ 5 PE 未应答)。 1: 搭载。ECU无应答时, panda把我们的SPAS帧紧跟在原厂SPAS帧之后发送, 同一ID不会同时起始, 避免冲突。ECU应答时与0相同。 - 适用车型与接线与「变道自动转向灯」相同。
+「Panda/SPAS 转向灯输出」发送转向灯指令的方式。默认1。 0: 仅在泊车ECU应答暂停请求且原厂SPAS帧停止后发送; 无应答则不点亮(IONIQ 5 PE 未应答)。 1: 搭载。ECU无应答时, panda把我们的SPAS帧紧跟在原厂SPAS帧之后发送, 同一ID不会同时起始, 避免冲突。ECU应答时与0相同。 - 适用车型与接线与「Panda/SPAS 转向灯输出」相同。
 
 <!-- CARROT:AUTO:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:AUTO:SOURCE facts="a093a482e091fb462929184b11cb3c5cc460fca50cd1fde3067d130f28c4e83b" semantic="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="259e783979e755d472e7faa71bbcee96990ccb13ed858c6ea853b8e12bb89f52" semantic="50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`
 - **范围:** `0` ~ `1`
-- **菜单:** 车辆与硬件 \> CANFD·HDA
+- **菜单:** 车辆与硬件 \> 转向灯控制 \> 输出设备
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
