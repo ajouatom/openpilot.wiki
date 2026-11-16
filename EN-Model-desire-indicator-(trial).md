@@ -16,7 +16,7 @@
 Indicates repeated dominant model turn/lane-change predictions of at least 50%. Starts with lateral control active, at 10km/h for turns or 30km/h for lane changes. Does not add an automatic steering request. Default OFF; Ioniq 5 PE with Jetson USB2CAN and AutoBlinkerControl 1 or 2. Physical lamp and road validation remain separate. At 30 km/h or above, the two nearest model forecasts can also trigger an indication when both predict the same lane change with at least 65% probability and both measured lane boundaries show the vehicle approaching that side. A forecast alone does not light the indicator or request steering. After forecast-based initiation, widening lane lines at a fork do not end the hold while the model and measured motion still indicate the same direction. Fading or opposite intent ends the fork hold; cruise CANCEL releases it immediately. Model-turn indication also requires at least 15 degrees of same-direction steering and 3 degrees/s of measured rotation. While moving, a turn probability below 30% and wheel return within ±10 degrees for 0.4s end the hold. Initiation from current lane-change probability also requires both measured boundaries to move at least 0.15m toward that crossing over 0.30–0.55s, with the target boundary within 1.5m. This suppresses indications from small line fluctuations and lingering model probability. The supported Panda/SPAS output uses these same settings and decisions. It is available on IONIQ 5 PE, IONIQ 9 and Azera / Grandeur GN7 with camera-SCC CAN-FD.
 
 <!-- CARROT:AUTO:BEGIN ModelDesireIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="c1d819baf5e327fea71a7c5d1060442bc413ff800f6d38b9eea8e3ffc2c8ec0f" semantic="ab969a9e72c9e1eb4c50b88e607952db68cad18841043a225bdbc10218d27b33" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c1d819baf5e327fea71a7c5d1060442bc413ff800f6d38b9eea8e3ffc2c8ec0f" semantic="ab969a9e72c9e1eb4c50b88e607952db68cad18841043a225bdbc10218d27b33" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Indicates repeated dominant model turn/lane-change predictions of at least 50%. 
 <!-- CARROT:AUTO:END ModelDesireIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelDesireIndicator -->
-<!-- CARROT:REVIEW reviewed-for="53e48f3d1fe3f04bc418932dfc4a05299060797d5e058208602919671698cc5d" reviewed-at="2026-11-15T00:00:00+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ab969a9e72c9e1eb4c50b88e607952db68cad18841043a225bdbc10218d27b33" reviewed-at="2026-11-16T21:50:11+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -42,6 +42,7 @@ After forecast-based initiation, widening lane lines at a fork do not end the ho
 Model-turn indication also requires at least 15 degrees of same-direction steering and 3 degrees/s of measured rotation. While moving, a turn probability below 30% and wheel return within ±10 degrees for 0.4s end the hold.
 
 Initiation from current lane-change probability also requires both measured boundaries to move at least 0.15m toward that crossing over 0.30–0.55s, with the target boundary within 1.5m. This suppresses indications from small line fluctuations and lingering model probability.
+Supported Panda/SPAS output uses this common setting for indication start, hold and completion. Select the output under Vehicle & Hardware > Indicator Control. A verified physical lever operation on Panda/SPAS ends automatic holds.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelDesireIndicator -->
 

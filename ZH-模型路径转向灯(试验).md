@@ -16,7 +16,7 @@
 车速至少30km/h，模型未来1至3秒路径持续越过弯曲车道边界，且控制曲率方向一致时显示转向灯。要求目标线置信度至少10%、连续边界及重复观测。排除左侧中央线及右侧道路边缘，不新增自动转向请求。 默认关闭，仅支持Ioniq 5 PE、Jetson USB2CAN及自动转向灯模式1或2；实车验证另行进行。 支持的Panda/SPAS输出使用相同设置和判断，适用于摄像头SCC CAN-FD配置的IONIQ 5 PE、IONIQ 9和Grandeur GN7。
 
 <!-- CARROT:AUTO:BEGIN ModelPathIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="e5fe2c7b1cff86ceb8dcd86b2f6d20b45febb081bea33cc5981b314a819613d1" semantic="ac3fae83b3cbd966f679df5a0c47e4a7a5df7ccf39e463eb4b75ab2e23521a73" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e5fe2c7b1cff86ceb8dcd86b2f6d20b45febb081bea33cc5981b314a819613d1" semantic="ac3fae83b3cbd966f679df5a0c47e4a7a5df7ccf39e463eb4b75ab2e23521a73" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ModelPathIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelPathIndicator -->
-<!-- CARROT:REVIEW reviewed-for="09c4851f68312e9070186bb23698703b51d5b7dce50dbeca5e9cb4cf5626b6c8" reviewed-at="2026-11-01T04:38:46.048274+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="ac3fae83b3cbd966f679df5a0c47e4a7a5df7ccf39e463eb4b75ab2e23521a73" reviewed-at="2026-11-16T21:50:12+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -34,6 +34,7 @@
 
 仅重新识别车道线不会产生新请求，生成的信号不会请求转向。宽路肩及路口仍存在边界估计局限。
 手动及模型显示仅在请求时间、方向和拨杆计数一致时有限识别自身轻触反馈。反向输入、拨杆锁定或接收端检测到驾驶员介入时取消。先于发送完成应答的点灯反馈会短暂记忆，但保持仍须匹配应答；短暂发送期间同方向人工操作无法仅凭这些信息完全区分。
+支持的Panda/SPAS输出使用此共用设置判断点亮、保持和结束。在车辆与硬件 > 转向灯控制选择输出。Panda/SPAS确认真实拨杆操作后结束自动保持。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelPathIndicator -->
 

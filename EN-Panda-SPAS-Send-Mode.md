@@ -16,7 +16,7 @@
 How Panda/SPAS Indicator Output sends its blinker command. Default 1. 0: only after the parking ECU answers the pause request and its stock SPAS frames stop; no answer, no lamp (the IONIQ 5 PE did not answer). 1: piggyback. If the ECU does not answer, panda sends our SPAS frame right behind each stock SPAS frame, so the same id never starts at the same moment and does not collide. If the ECU answers, same as 0. - Cars and wiring: the same as Panda/SPAS Indicator Output.
 
 <!-- CARROT:AUTO:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:AUTO:SOURCE facts="13a97cf907746b6810ff06bda16f6edbf052337b5444700daf795351eab63289" semantic="50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="13a97cf907746b6810ff06bda16f6edbf052337b5444700daf795351eab63289" semantic="50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`
@@ -26,7 +26,7 @@ How Panda/SPAS Indicator Output sends its blinker command. Default 1. 0: only af
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="86c469aee1255e5a221903e97dd43c6c84c5598caef63322ccc212f17d37daee" reviewed-at="2026-11-16T08:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935" reviewed-at="2026-11-16T21:50:11+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,7 +36,7 @@ The acknowledgement mode requires the parking ECU to reply and its stock stream 
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-This applies to supported vehicles with Lane Change Auto Blinker enabled. Both modes require exclusive ownership shared with USB and BLE output.
+This applies to supported vehicles with Panda/SPAS Indicator Output enabled. Both modes require exclusive ownership shared with USB and BLE output.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 

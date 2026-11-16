@@ -16,7 +16,7 @@
 结合驾驶员转向力、方向盘转动及车辆实际旋转识别左右转弯，独立于ATC，支持车道线不清晰的路口。起始速度5–60km/h，同向转向力持续0.15秒，转角至少42度且增加22度，并确认同向车身旋转。方向盘回到±15度且旋转稳定、驾驶员反向转向或持续30秒后结束。默认关闭，适用于Ioniq 5 PE、支持的转向灯设备及自动转向灯模式1或2。停车场转弯也可能触发，弯道及避让动作可能误触发，实车灯光验证待完成。 手动变道指示期间满足同向手动转弯条件时，延续原请求并按转弯完成条件跟踪。 路口边界位置跳变不会重置通过驾驶员转向力、转角增加和实际旋转确认的手动转弯。D挡确认静止时，零附近的微小负速度估计不会终止已建立的指示。 支持的Panda/SPAS输出使用相同设置和判断，适用于摄像头SCC CAN-FD配置的IONIQ 5 PE、IONIQ 9和Grandeur GN7。
 
 <!-- CARROT:AUTO:BEGIN ManualTurnIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="16dcd2c4cff9c0b7eff435bd6f8874a5567101e28cfce075f83356a877b75a0a" semantic="4e41e222dfb6e05bdf22d6bdc89cd93b4a7ed8c42b5f5feebea217e642b9abee" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="16dcd2c4cff9c0b7eff435bd6f8874a5567101e28cfce075f83356a877b75a0a" semantic="4e41e222dfb6e05bdf22d6bdc89cd93b4a7ed8c42b5f5feebea217e642b9abee" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualTurnIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualTurnIndicator -->
-<!-- CARROT:REVIEW reviewed-for="053e768a41e190ee58a310baa798ea10010dbd18f01b7fa8ece7dece78074edb" reviewed-at="2026-11-15T00:00:00+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="4e41e222dfb6e05bdf22d6bdc89cd93b4a7ed8c42b5f5feebea217e642b9abee" reviewed-at="2026-11-16T21:50:12+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 动作
 
@@ -38,6 +38,7 @@
 手动变道指示期间满足同向手动转弯条件时，延续原请求并按转弯完成条件跟踪。
 
 路口边界位置跳变不会重置通过驾驶员转向力、转角增加和实际旋转确认的手动转弯。D挡确认静止时，零附近的微小负速度估计不会终止已建立的指示。
+支持的Panda/SPAS输出使用此共用设置判断点亮、保持和结束。在车辆与硬件 > 转向灯控制选择输出。Panda/SPAS确认真实拨杆操作后结束自动保持。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
