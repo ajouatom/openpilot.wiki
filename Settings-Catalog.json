@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "2accb1fa30b7d79894c73ce33456eb1602e9ef3c",
-  "contentHash": "a4c5c7c7be39f83c8e694e5a67b19ed03280ac7681fd988ca7f88947da2db2a3",
-  "generatedAt": "2026-11-16T12:43:37Z",
+  "catalogCommit": "f883508d713e39dcaf3356066799472243b61bad",
+  "contentHash": "3d537ce5345982df5a7d33577feaad4f5974164a9249ec26c5f5ea54e9b788ac",
+  "generatedAt": "2026-11-16T12:48:48Z",
   "locales": [
     "ko",
     "en",
@@ -101,8 +101,8 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-Automatic-turn-signals.md": {
-      "bytes": 4254,
-      "hash": "a3839dfcab14af8830cb04707fb24f27965e6a8a643aed0e4855b05a9c907e9a"
+      "bytes": 4414,
+      "hash": "bc23b64eefe14421f1188de670294fe4260010e9cd37b45ff01a1cfed3945887"
     },
     "EN-BSD-Confidence-Threshold.md": {
       "bytes": 1632,
@@ -577,8 +577,8 @@
       "hash": "3cfd86ce343c41668ed7add01c5957720724d7bde1086e0df2c4d4be93c8436e"
     },
     "EN-Panda-SPAS-Indicator-Output.md": {
-      "bytes": 3545,
-      "hash": "188504d34e4a20a3c3ae31b2974526cd9ffaa92601a4beddbf628d63f056fe97"
+      "bytes": 3560,
+      "hash": "593e2eddb589b28e9d399916bce49d962b142c75a102767266a2ab5a794b8282"
     },
     "EN-Panda-SPAS-Send-Mode.md": {
       "bytes": 2283,
@@ -1029,8 +1029,8 @@
       "hash": "7e0d7e205dba85a3fb419a67cd8007569079d4d58cc8034da5f673e5896b48dc"
     },
     "KO-Panda-SPAS-깜박이-출력.md": {
-      "bytes": 3876,
-      "hash": "cb9fe9a123c97378583ce2af1880461b54a1132a2d2542f0ad7bbc9039b4b141"
+      "bytes": 3893,
+      "hash": "bf6ae6e5fba4d923eb69b14d1f9f815948f8b28105c9a2009972bbd3d4b0448a"
     },
     "KO-Panda-SPAS-송신-방식.md": {
       "bytes": 2502,
@@ -1253,8 +1253,8 @@
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
     "KO-깜박이-자동제어.md": {
-      "bytes": 4710,
-      "hash": "1c8196f922d658bf098d3ce70befa1080960c32c1a548313f44bb73f0ecd71c4"
+      "bytes": 4899,
+      "hash": "f836d33ededd255fc7641fd458db562f3423f240b4d47a9c27a4b29b7d56ca0a"
     },
     "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
       "bytes": 2556,
@@ -1834,7 +1834,7 @@
     },
     "ZH-Panda-SPAS-转向灯输出.md": {
       "bytes": 3048,
-      "hash": "5ba638fe69e2d461b711ce7c087e2d0efc198339931f8f31dcf6b24e9c198315"
+      "hash": "b50bb1285b241c4dd922f2b6d000fc9cd078331aaef92cbf1d86f3c587997760"
     },
     "ZH-Parked-SPAS-indicator-test.md": {
       "bytes": 2302,
@@ -2413,8 +2413,8 @@
       "hash": "10bbc50eac8276ffe051d54ff94e1e9fde1b5f249008847a29be926510e8228e"
     },
     "ZH-自动转向灯.md": {
-      "bytes": 3729,
-      "hash": "6372106e23b76acb9c8fb8e833437934ebb3dafcccb67fe849e1802a14724c50"
+      "bytes": 3860,
+      "hash": "e7c4f067ce2cb37b6ebd806c64fde095be2078bcc24e8bbb928246fdb84b04d9"
     },
     "ZH-自动道路限速调整-(50).md": {
       "bytes": 1290,
@@ -2728,25 +2728,25 @@
       "locales": {
         "en": {
           "anchor": "AutoBlinkerControl",
-          "factsHash": "e3aee0e3fff09134e7019c598b45067b30fb2f71b73893ecd38265150a293817",
+          "factsHash": "51f581d6a2ed4620b66ad140c7aff9b16abe5e1b3a6c4314f2e936ce574e0f27",
           "page": "EN-Automatic-turn-signals.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoBlinkerControl",
-          "factsHash": "abbd079e55c4aac24432bdb9f9f8414f5d81b9bdf992d28b03181f20ae8ef977",
+          "factsHash": "90e2593d829cb867bfdcbbc7f52800bcb5d3396dba55c66d5075d6ea6d8e6be5",
           "page": "KO-깜박이-자동제어.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoBlinkerControl",
-          "factsHash": "88c4cb397e97c039d5ffed134234180b079b05e2e6593a6614c7a856e77a6b5c",
+          "factsHash": "692a879f13621e80deb4648cfe0e2ce791ea65f6344923ec2f0d4af78f9f84eb",
           "page": "ZH-自动转向灯.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "23d847ed6924b6363585440a50727367da374645ce2879665b00a59518e193fa"
+      "semanticHash": "f201e7abb802048e9cfb08de91f28ef854b93e6bf418d3ce82001bb17b91dafc"
     },
     "AutoCruiseControl": {
       "group": "BASIC_AUTOCRUISE",
@@ -3453,25 +3453,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "043796f30e114f0da2b56b959b049d39cece0b85bbf5c5844cb8ed23f4d88d01",
+          "factsHash": "76acbf0b3c5a5978439a6e06229cf7f1a393c9e704e0f5438a1550a7fcf5de35",
           "page": "EN-Panda-SPAS-Indicator-Output.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "80a2f15c3c48033e362056da7f601b6a0260444fb9dba76e95d43603f5f4bb95",
+          "factsHash": "aeb8f847005708a6ab7984553b8cf8929241f2c033be5d90fc59b349853ab9e7",
           "page": "KO-Panda-SPAS-깜박이-출력.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "d2e57d320248726e563af0e4d344596ae204836eb55b8c4b7e3818ae1c72bd6c",
+          "factsHash": "cdfc6d02b89c036883ea2d6d024cc77eecea5e095e4a96bab0988caec6bacf13",
           "page": "ZH-Panda-SPAS-转向灯输出.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "9dacf2a17297fe230f358a8618e1edca39e45c26ee9fe2a379f353270ce60559"
+      "semanticHash": "ed7e95feae665e409cfd5c7a3f0063916a94420be1b03125d4272613290ecf20"
     },
     "CanfdBlinkerKickMode": {
       "group": "INDICATOR_OUTPUT",
