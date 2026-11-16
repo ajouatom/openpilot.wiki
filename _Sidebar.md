@@ -172,7 +172,6 @@
           - 정차·재출발
             - [[StopDistance(600)cm|KO-StopDistance(600)cm]]
             - [[AChangeCostStarting|KO-AChangeCostStarting]]
-            - [[정차·출발 롱컨 보정|KO-정차·출발-롱컨-보정]]
             - [[정지출발민감도(50)x0.01|KO-정지출발민감도(50)x0.01]]
             - [[정지시작가속도x0.01(-50)|KO-정지시작가속도x0.01(-50)]]
           - 가감속 튜닝

@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "6393f9518dc7da12bdd9ae06a9df728f556d9d45",
-  "contentHash": "ac31ef50029611171d85e4ab10e7b6d0330438e301dcb7d88505719940a131e0",
-  "generatedAt": "2026-11-15T23:37:42Z",
+  "catalogCommit": "8fa46a5a21ccd38b60bd83597581ff8f8ff14604",
+  "contentHash": "ed1a8b8f8d587bdc7f9064a4832fde151dcfdfae5d9e6ac14cb9d4603ad80b37",
+  "generatedAt": "2026-11-16T01:04:25Z",
   "locales": [
     "ko",
     "en",
@@ -723,10 +723,6 @@
     "EN-Stock-Navigation-Section-Average-speed-Control.md": {
       "bytes": 2840,
       "hash": "d4ce78cf9b15b8f314c3bb621ff09d66092c2fc02efbdea6bc731ab2c6b2d72f"
-    },
-    "EN-Stop-&-go-longitudinal-assist.md": {
-      "bytes": 4129,
-      "hash": "8f2ca22b2525db6b026b5bda7f6d075ee0ba899db67c78a5b60ab04f20330927"
     },
     "EN-StopDistance(600)cm.md": {
       "bytes": 2237,
@@ -1536,10 +1532,6 @@
       "bytes": 2256,
       "hash": "1e2cad201b93cd8de7180ec62ac825d510831444265083bc962de09534205da9"
     },
-    "KO-정차·출발-롱컨-보정.md": {
-      "bytes": 4544,
-      "hash": "e1d51440188e75bd94b26c4759f941abb0f24c047f8dd86578af6f79c0c1990a"
-    },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
       "hash": "9056779c58faa90ebd2c227583f14cd7a4ae681db202338271ada2dffaa0fb88"
@@ -1761,8 +1753,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 108177,
-      "hash": "a9aade751ed64a8c80cd85ad0412bfa9386c6f02b030800fca7fdbad4d7dde1b"
+      "bytes": 107677,
+      "hash": "b5072ae1c9a7e06188001d58f57cc55368ffe8574a5b14ad859f3d479d5c0b4f"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1899,10 +1891,6 @@
     "ZH-停止距离(600)cm.md": {
       "bytes": 1242,
       "hash": "bf05c09a1e0bc63672b3362989f4761cde7269ea1aea959635262300c334c2bc"
-    },
-    "ZH-停车·起步纵向辅助.md": {
-      "bytes": 3783,
-      "hash": "2c755d53b8045911837fe5c0324bc1302215377a0ff84affc1fb567ebe34b8b1"
     },
     "ZH-全时横向控制.md": {
       "bytes": 2905,
@@ -2642,7 +2630,7 @@
     }
   },
   "review": {
-    "current": 54,
+    "current": 53,
     "needs_review": 165
   },
   "schemaVersion": 1,
@@ -7346,31 +7334,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "828f04295b09ba58b2345b32de89023747b2e835cd5f40e45378caea5d4fc7d8"
-    },
-    "StopGoLongAssist": {
-      "group": "CRUISE_STOPGO",
-      "locales": {
-        "en": {
-          "anchor": "StopGoLongAssist",
-          "factsHash": "2da6f0d9077a3b24e13cca0edd4f8181e3bb6144c058bc9d28bf6452937ac530",
-          "page": "EN-Stop-&-go-longitudinal-assist.md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "StopGoLongAssist",
-          "factsHash": "cfffc5614e8441ac249b8e9143bcc6acc6f7d83e84a5dc831e8d3f1986e69c9e",
-          "page": "KO-정차·출발-롱컨-보정.md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "StopGoLongAssist",
-          "factsHash": "3aa11b34965d86d299800e915833a83d29b6ddaea075f782f45efa0cc6336097",
-          "page": "ZH-停车·起步纵向辅助.md",
-          "reviewStatus": "current"
-        }
-      },
-      "reviewStatus": "current",
-      "semanticHash": "07bee9db42d08cbb5817328b37e382abb9aee557ad54ff51baf6522df4b94cc8"
     },
     "StoppingAccel": {
       "group": "CRUISE_STOPGO",
