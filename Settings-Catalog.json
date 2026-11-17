@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "e3a04bc8985c9444494cebbec0fa7f122a03de69",
-  "contentHash": "795b169661c652434bd0612cf852d64039f001444775049887c878a31caaaa29",
-  "generatedAt": "2026-11-17T22:07:51Z",
+  "catalogCommit": "e48fff204616d15843f31fb41bb604bed288ccab",
+  "contentHash": "f4c66dd214d94cc773a72597d709b8c22d249ee2726f3f3adb3736aa9ace2354",
+  "generatedAt": "2026-11-17T22:13:01Z",
   "locales": [
     "ko",
     "en",
@@ -817,8 +817,8 @@
       "hash": "d96c4d3b74f4f5ef1ff39102ad5595c83a45b216113e422618ca565c3aab99f8"
     },
     "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md": {
-      "bytes": 3575,
-      "hash": "d7c2be0d2438f566f2ef3d6e788170fb3c945a96cf705672a8c7e4f596fb960c"
+      "bytes": 3681,
+      "hash": "1610b6d90881b15f67ae7fccd7f2425878d219d50c4cd10d6c264af4c0b40df6"
     },
     "EN-Vehicle-Speed-Camera-Virtual-Distance-Time-(6.0-s).md": {
       "bytes": 3310,
@@ -1545,8 +1545,8 @@
       "hash": "1f3c6fa1f641a8f7b44c6794fd7aa887e1191b7cd8a9c3a53a914d305049e6fb"
     },
     "KO-차량-내비-CAN-감속-적용-모드.md": {
-      "bytes": 3918,
-      "hash": "57c2364b9d2a25cf2c28fe634f381095e62159c47f8d3ac304e93dd325b7ed12"
+      "bytes": 4017,
+      "hash": "30108bcd451ca9cb988fb6eb94c5df97d7c8a7efc056ecf8e500ed052b96461d"
     },
     "KO-차량-내비-감속-중지-요청.md": {
       "bytes": 2711,
@@ -2489,8 +2489,8 @@
       "hash": "a425135eed9f904a6ea17a2e97c4819cba6dbd2061fe20e3ee3f3f34325dcb26"
     },
     "ZH-车辆导航-CAN-减速应用模式.md": {
-      "bytes": 3427,
-      "hash": "dd256d546dfb92862b3e4486d1a8915c6208b4618e9363c7311d2c598b2c6fda"
+      "bytes": 3512,
+      "hash": "e159807a3201ff644873d1dde4d82815bd099d96f94e6c4e885f0e78ebb4b531"
     },
     "ZH-车辆接收测速摄像头减速(始终应用).md": {
       "bytes": 2809,
@@ -7778,25 +7778,25 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "f93b8b35ee0fa5352969c14aa3edfdc27902030e1ae09408166c9b2e56abbc8a",
+          "factsHash": "fb4993d892d6efd38ea1ee9c5504fa369fbb7fd41602921deb67dd4c126bd30e",
           "page": "EN-Vehicle-Navigation-CAN-Deceleration-Mode.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "b6bb6c5ccf5c1fa44ad96abd9f5461237f89563797ea5131e14053b740b754ec",
+          "factsHash": "f519c43ad169fe8f56e34a15e5c7255a882236854361efab314da5c220b15987",
           "page": "KO-차량-내비-CAN-감속-적용-모드.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "VehicleNaviCanControl",
-          "factsHash": "95828b9a655f3a28135da1c8225fcc284b8684dead9ee776b2cceb852edbcbc2",
+          "factsHash": "b797ad97bd9ed65cc2cebc7069a5eee636c547b775a918032c744bb427b0da69",
           "page": "ZH-车辆导航-CAN-减速应用模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "3ba67237ae1f81b75a7d3b054677ed0b82fec484a5e37cfccd9f2ed6527393f8"
+      "semanticHash": "6b27998a2950f07804ed890f38b89e95ca729ef063d011903108b4a1d13bec71"
     },
     "VehicleNaviDecelCancel": {
       "group": "SPEED_CAMERA",
