@@ -26,7 +26,7 @@ Detects driver turns using steering torque, wheel movement and measured vehicle 
 <!-- CARROT:AUTO:END ManualTurnIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualTurnIndicator -->
-<!-- CARROT:REVIEW reviewed-for="1028d984733cd77c91b8b8aab1c85e61c77c9392984d9d2646512a1534c5bd80" reviewed-at="2026-11-17T22:19:50.768041+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f0ef06b901de4a75df1b35995bb04f0d67939b657e3530220224caffc30917a9" reviewed-at="2026-11-17T22:43:07.624505+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -43,6 +43,8 @@ Supported Panda/SPAS output uses this common setting for indication start, hold 
 Panda/SPAS manual lane changes and turns delay normal completion until two seconds after the first transmission request. While transmission is preparing, normal completion can wait up to two seconds from observation start. Lever input, cancellation, disabling the feature, opposite lamps and input or lane errors end the request immediately. Actual flash count requires vehicle verification.
 
 There is no model-name allowlist: USB, BLE and Panda/SPAS use the common policy when their protocol and fresh reception are verified. Matching IDs alone is insufficient; CANCEL and existing speed, lane and driver-priority conditions remain.
+
+After opposite steering ends a manual turn, the next opposite turn can retain recent steering evidence at 10km/h or above. Only the last 0.25s before rearm bridges the angle reference; the existing two-second wait, one continuous dark second and current same-direction steering remain required. Retained intent expires after three seconds without resetting ordinary fresh-steering detection.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

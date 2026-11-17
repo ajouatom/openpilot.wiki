@@ -26,7 +26,7 @@ At 5km/h or above, same-direction steering is confirmed for 0.15s. Release or br
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="1be72c9f354224c98618b9e8770815e4b23bf09e53423609a21b14816710a3fc" reviewed-at="2026-11-17T22:19:50.768041+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="87663f0fd71b7763b1afef4ae1a265398514452020efb838aefdf0659a109fea" reviewed-at="2026-11-17T22:43:07.613984+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -48,6 +48,8 @@ Panda/SPAS manual lane changes and turns delay normal completion until two secon
 An invalid lane width pauses new approach admission. An established approach can continue when valid geometry returns within 0.15s of its last valid sample. Lane admission for a manual crossing is decided by the detector. The output stage checks request freshness, vehicle state and driver cancellation.
 
 There is no model-name allowlist: USB, BLE and Panda/SPAS use the common policy when their protocol and fresh reception are verified. Matching IDs alone is insufficient; CANCEL and existing speed, lane and driver-priority conditions remain.
+
+An early boundary fluctuation is checked only within an existing request. Near-edge paired lane reassignment can wait 0.15s. When an uncertain target boundary retreats but the opposite boundary and driver steering support continued approach, stable lane geometry must return within three seconds. Opposite driver steering and invalid inputs still cancel.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 

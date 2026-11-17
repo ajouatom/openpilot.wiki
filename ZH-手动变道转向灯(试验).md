@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="1be72c9f354224c98618b9e8770815e4b23bf09e53423609a21b14816710a3fc" reviewed-at="2026-11-17T22:19:50.775057+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="87663f0fd71b7763b1afef4ae1a265398514452020efb838aefdf0659a109fea" reviewed-at="2026-11-17T22:43:07.649064+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -48,6 +48,8 @@ Panda/SPAS手动变道和转弯在正常提前完成时，从首次发送请求�
 车道宽度暂时无效时暂停新的接近判断。已建立的接近过程可在最后一次有效观测后的0.15秒内恢复有效几何时继续。手动变道请求的车道判断由检测器完成，输出阶段检查请求时效、车辆状态和驾驶员取消。
 
 不按车型名称限制；USB、BLE及Panda/SPAS在确认协议及新鲜接收后使用共同判断。仅地址相同不足以兼容，保留CANCEL、速度、车道及驾驶员优先条件。
+
+点灯后的短暂边界波动仅在已有请求内确认。靠近边界时，双侧车道线重新分配可等待0.15秒。目标边界可信度低且后退，但另一侧边界与驾驶员转向仍支持接近时，最多等待3秒恢复稳定车道。反向转向及输入异常仍取消。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 

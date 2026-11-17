@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="1be72c9f354224c98618b9e8770815e4b23bf09e53423609a21b14816710a3fc" reviewed-at="2026-11-17T22:19:50.772549+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="87663f0fd71b7763b1afef4ae1a265398514452020efb838aefdf0659a109fea" reviewed-at="2026-11-17T22:43:07.634019+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -48,6 +48,8 @@ Panda/SPAS 수동 차로변경·회전은 정상 완료가 빨라도 첫 송신 
 차로 폭이 잠깐 유효 범위를 벗어나면 새 접근 판단을 멈추고, 이미 추적 중인 접근은 마지막 유효 관측부터 0.15초 안에 정상 관측이 돌아올 때 이어갑니다. 수동 차로변경 요청의 차선 판단은 감지 단계에서 확정하고, 송신 단계는 요청의 유효기간·차량 상태·운전자 취소를 검사합니다.
 
 차종 이름으로 제한하지 않으며, 규격과 최신 수신이 확인된 USB·BLE·Panda/SPAS 출력에서 공통 판단을 사용합니다. 주소 숫자만 같아서는 충분하지 않으며 CANCEL과 기존 속도·차선·운전자 우선 조건은 유지합니다.
+
+점등 직후의 경계 흔들림은 기존 요청 안에서만 제한적으로 확인합니다. 경계 가까이에서 양쪽 차선이 다시 배정되는 짧은 변화는 0.15초 기다립니다. 신뢰도가 낮은 대상 경계가 멀어져도 반대편 경계와 운전자 조향이 접근을 뒷받침하면 최대 3초 안에 안정된 차로를 확인하며, 반대 조향·입력 오류는 유지하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
 
