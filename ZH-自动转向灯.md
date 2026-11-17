@@ -13,10 +13,10 @@
 
 `AutoBlinkerControl`
 
-0：关闭（保留蓝牙轻触）。1：低于5km/h蓝牙保持至转弯结束，从ATC audioTurn提示开始保持，路口停车时不熄灭，实际转弯后方向盘回正时解除。2：另含实际开始的ATC变道，等待时不亮。同方向取消保持，反方向切换。原车拨杆优先。需要支持的Jetson USB-CAN/B1车辆。 ATC在确认发送完成但未亮灯时最多重试一次。有效TBT坐标与车辆GPS确认直行通过后自动取消；位置不可靠时不使用该位置取消判断。 TBT按audioTurn距离及行驶距离跟踪至转弯点后30米。确认对应方向转角超过30度且车身方向变化至少20度后，车速至少1km/h时方向盘回到±15度以内立即结束保持。进入转弯前的信号灯停车仍保持。新的下一转弯提示在当前转弯结束后接续；对应方向转角达到30度后，驾驶员反向施力使转角越过零点进入反方向时取消。已确认发送及亮灯的TBT保持不因接收端driver\_override状态单独解除。不能保证原车灯立即熄灭。 按巡航 CANCEL 会停止自动转向灯请求并解除自动保持。泊车转动方向盘不会重新触发；用 SET/RES 或 +/− 解除巡航取消状态后，新动作才可触发。原车拨杆和蓝牙转向灯按钮仍可手动使用。 支持的Panda/SPAS输出使用相同设置和判断，适用于摄像头SCC CAN-FD配置的IONIQ 5 PE、IONIQ 9和Grandeur GN7。 USB2CAN/BT2CAN已确认的TBT保持沿用接收器driver\_override处理。Panda/SPAS确认真实拨杆操作后结束TBT保持。
+0：关闭（保留蓝牙轻触）。1：低于5km/h蓝牙保持至转弯结束，从ATC audioTurn提示开始保持，路口停车时不熄灭，实际转弯后方向盘回正时解除。2：另含实际开始的ATC变道，等待时不亮。同方向取消保持，反方向切换。原车拨杆优先。需要支持的Jetson USB-CAN/B1车辆。 ATC在确认发送完成但未亮灯时最多重试一次。有效TBT坐标与车辆GPS确认直行通过后自动取消；位置不可靠时不使用该位置取消判断。 TBT按audioTurn距离及行驶距离跟踪至转弯点后30米。确认对应方向转角超过30度且车身方向变化至少20度后，车速至少1km/h时方向盘回到±15度以内立即结束保持。进入转弯前的信号灯停车仍保持。新的下一转弯提示在当前转弯结束后接续；对应方向转角达到30度后，驾驶员反向施力使转角越过零点进入反方向时取消。已确认发送及亮灯的TBT保持不因接收端driver\_override状态单独解除。不能保证原车灯立即熄灭。 按巡航 CANCEL 会停止自动转向灯请求并解除自动保持。泊车转动方向盘不会重新触发；用 SET/RES 或 +/− 解除巡航取消状态后，新动作才可触发。原车拨杆和蓝牙转向灯按钮仍可手动使用。 支持的Panda/SPAS输出使用相同设置和判断，适用于ECAN上确认SPAS 0x165（24字节）、0x16A（32字节）及拨杆0x3C1（8字节）的摄像头SCC CAN-FD配置，不按车型名称限制。 USB2CAN/BT2CAN已确认的TBT保持沿用接收器driver\_override处理。Panda/SPAS确认真实拨杆操作后结束TBT保持。
 
 <!-- CARROT:AUTO:BEGIN AutoBlinkerControl -->
-<!-- CARROT:AUTO:SOURCE facts="692a879f13621e80deb4648cfe0e2ce791ea65f6344923ec2f0d4af78f9f84eb" semantic="f201e7abb802048e9cfb08de91f28ef854b93e6bf418d3ce82001bb17b91dafc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0da13fb53bf319297e6f81b4920fbc59cfe2f95d34c81424214e353d3ae69e3b" semantic="bec8c1e7a73c7c63379074f9c07dc8771b558a21feef757c841b15a77a5172ac" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="f201e7abb802048e9cfb08de91f28ef854b93e6bf418d3ce82001bb17b91dafc" reviewed-at="2026-11-16T21:50:12+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="bec8c1e7a73c7c63379074f9c07dc8771b558a21feef757c841b15a77a5172ac" reviewed-at="2026-11-17T22:19:50.777066+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -41,6 +41,8 @@
 
 开启CanfdBlinkerKick后暂停USB2CAN和BT2CAN转向灯输出。自动控制设置保留, 关闭Kick并满足连接和输出权条件后可恢复外部输出。
 支持的Panda/SPAS输出使用此共用设置判断点亮、保持和结束。在车辆与硬件 > 转向灯控制选择输出。Panda/SPAS确认真实拨杆操作后结束自动保持。
+
+不按车型名称限制；USB、BLE及Panda/SPAS在确认协议及新鲜接收后使用共同判断。仅地址相同不足以兼容，保留CANCEL、速度、车道及驾驶员优先条件。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoBlinkerControl -->
 

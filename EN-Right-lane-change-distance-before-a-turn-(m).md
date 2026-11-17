@@ -13,10 +13,10 @@
 
 `AutoTurnControlRightLaneChange`
 
-Zero metres disables the add-on. Set the distance to begin checking conditions. A value of 250m retains the former range, and 300–400m can also be selected. The former ON setting migrates to 250m at startup. Adds to existing ATC modes 1 and 2. At 10km/h or above and within the configured distance of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the Ioniq 5 PE USB2CAN setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Rear admission uses fresh OEM BSD warnings only, without corner distances. Every detected right-lane front target must be at least 5m away now and after a three-second constant-relative-speed projection. Radar errors or stale input block initiation. Steering before a request resets confirmation; driver intervention after a request cancels it. Signals started below 30km/h remain indication-only until they end; only starts at or above 30km/h enter ordinary lane-change handling. Requires at least 2.5m beyond the right boundary to the road edge.
+Zero metres disables the add-on. Set the distance to begin checking conditions. A value of 250m retains the former range, and 300–400m can also be selected. The former ON setting migrates to 250m at startup. Adds to existing ATC modes 1 and 2. At 10km/h or above and within the configured distance of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the protocol-matched USB2CAN, BLE or Panda/SPAS setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Rear admission uses fresh OEM BSD warnings only, without corner distances. Every detected right-lane front target must be at least 5m away now and after a three-second constant-relative-speed projection. Radar errors or stale input block initiation. Steering before a request resets confirmation; driver intervention after a request cancels it. Signals started below 30km/h remain indication-only until they end; only starts at or above 30km/h enter ordinary lane-change handling. Requires at least 2.5m beyond the right boundary to the road edge.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="69f345289c078e233e7e0546de33c7004169918a0234a9843b4b9667bcc7e3ca" semantic="3008498ad9b26c4e6721da72acaa56057939a66d7d15c51954adbc9bb64b1584" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a07c15bd8593acb476aa117cccd5e8bc58366a1c9fe0373198e72ee8730e809d" semantic="7eb68aa23e6c576d77c96daa5b8748f9c5b81963f9e52932d2d46477cb987df5" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`
@@ -27,13 +27,15 @@ Zero metres disables the add-on. Set the distance to begin checking conditions. 
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="3008498ad9b26c4e6721da72acaa56057939a66d7d15c51954adbc9bb64b1584" reviewed-at="2026-11-02T22:15:29.514979+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="7eb68aa23e6c576d77c96daa5b8748f9c5b81963f9e52932d2d46477cb987df5" reviewed-at="2026-11-17T22:19:50.770545+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Zero metres disables the add-on. Higher values check conditions farther before a right turn or fork. A value of 250m uses the former range, and the former ON setting migrates to 250m at restart.
 
 At 10km/h or above, checks the right lane/edge, valid BSD and current/projected three-second front gaps. Signals started below 30km/h remain indication-only, while starts at or above 30km/h enter ordinary lane-change handling.
+
+There is no model-name allowlist: USB, BLE and Panda/SPAS use the common policy when their protocol and fresh reception are verified. Matching IDs alone is insufficient; CANCEL and existing speed, lane and driver-priority conditions remain.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 

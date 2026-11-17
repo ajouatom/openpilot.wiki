@@ -13,10 +13,10 @@
 
 `ModelPathIndicator`
 
-30km/h 이상에서 모델의 1~3초 경로가 차선 곡선을 넘어 이어지고 실제 제어 곡률도 같은 방향이면 깜박이를 표시합니다. 대상 차선 신뢰도 10% 이상, 연속적인 경계와 반복 관측이 필요합니다. 좌측 중앙선·우측 로드에지 제외 조건을 적용하며 자동 조향 요청은 추가하지 않습니다. 기본 꺼짐. 아이오닉5 PE·Jetson USB2CAN 및 자동 깜박이 1·2번에서 지원합니다. 실제 램프와 주행 검증은 별도로 필요합니다. 지원되는 Panda/SPAS 출력에서도 같은 설정과 판단을 사용합니다. Panda/SPAS 출력은 아이오닉5 PE·아이오닉9·그랜저 GN7의 카메라 SCC CAN-FD 구성에서 선택할 수 있습니다.
+30km/h 이상에서 모델의 1~3초 경로가 차선 곡선을 넘어 이어지고 실제 제어 곡률도 같은 방향이면 깜박이를 표시합니다. 대상 차선 신뢰도 10% 이상, 연속적인 경계와 반복 관측이 필요합니다. 좌측 중앙선·우측 로드에지 제외 조건을 적용하며 자동 조향 요청은 추가하지 않습니다. 기본 꺼짐. 규격이 확인된 USB2CAN·BLE·Panda/SPAS 출력 및 자동 깜박이 1·2번에서 지원합니다. 실제 램프와 주행 검증은 별도로 필요합니다. 지원되는 Panda/SPAS 출력에서도 같은 설정과 판단을 사용합니다. Panda/SPAS 출력은 차종명 제한 없이 ECAN의 SPAS 0x165(24바이트)·0x16A(32바이트)와 레버 0x3C1(8바이트)가 확인된 카메라 SCC CAN-FD 구성에서 선택할 수 있습니다.
 
 <!-- CARROT:AUTO:BEGIN ModelPathIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="95fe249da0c78043cb0d3c27d805663838d205e708f62fe25451743e1ffcf340" semantic="ac3fae83b3cbd966f679df5a0c47e4a7a5df7ccf39e463eb4b75ab2e23521a73" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="73d9ef710e067485c4fc17b80a1f1779312ce37b755a8d1c6c13368ad15f6980" semantic="105411b81dff89e278f6afa169b10277120a014e25f7acdff01a72283332cd68" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ModelPathIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ModelPathIndicator -->
-<!-- CARROT:REVIEW reviewed-for="ac3fae83b3cbd966f679df5a0c47e4a7a5df7ccf39e463eb4b75ab2e23521a73" reviewed-at="2026-11-16T21:50:12+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="105411b81dff89e278f6afa169b10277120a014e25f7acdff01a72283332cd68" reviewed-at="2026-11-17T22:19:50.771546+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -35,6 +35,8 @@
 차선 재인식만으로 새 요청을 만들지 않으며 자동 조향 요청은 차단합니다. 넓은 갓길과 교차로 등에서는 경계 추정의 한계가 있습니다.
 수동·모델 표시 요청이 보낸 짧은 원터치 피드백은 요청 시각·방향·레버 카운터가 일치할 때만 제한적으로 구분합니다. 반대 방향·레버 고정 조작·수신기의 운전자 개입 판정은 취소하며, 점등이 전송 완료 응답보다 먼저 보이면 짧게 기억한 뒤 일치하는 응답을 받아 유지합니다. 같은 방향을 아주 짧은 송신 구간에 직접 누른 경우에는 이 정보만으로 완전히 구별할 수 없습니다.
 지원되는 Panda/SPAS 출력도 이 공통 설정으로 점등 시작·유지·종료를 판단합니다. 차량·하드웨어 > 깜박이 제어에서 출력 장치를 선택하며, Panda/SPAS에서 확인한 실제 레버 조작은 자동 유지 요청을 종료합니다.
+
+차종 이름으로 제한하지 않으며, 규격과 최신 수신이 확인된 USB·BLE·Panda/SPAS 출력에서 공통 판단을 사용합니다. 주소 숫자만 같아서는 충분하지 않으며 CANCEL과 기존 속도·차선·운전자 우선 조건은 유지합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ModelPathIndicator -->
 

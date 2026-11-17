@@ -13,10 +13,10 @@
 
 `CanfdBlinkerKick`
 
-通过Panda使用车辆SPAS报文发送共用转向灯请求。默认关闭。支持摄像头SCC CAN-FD配置的IONIQ 5 PE、IONIQ 9和Grandeur GN7。 自动点亮使用自动转向灯、手动变道转向灯、手动转弯转向灯及模型观察设置，与USB2CAN和BT2CAN共用启动、保持和结束判断。自动转向灯0关闭自动请求，保留蓝牙按钮的单次请求。 开启在下次OnRoad启动生效，关闭立即生效，需要更新后的Panda固件。开启会停止USB2CAN和BT2CAN输出，等待旧请求到期及独占输出权，并在下次OnRoad关闭CanfdBlinkerControl。 真实拨杆优先并终止自动输出。自动灯光反馈与转向请求隔离。共用请求结束后停止SPAS输出并恢复ECU默认会话，剩余闪烁时间取决于车辆。 保留已有输出和共用设置值。旧模型变道闪烁次数设置已移除，请使用共用设置。 手动变道和转弯正常提前完成时，Panda/SPAS从首次发送请求起至少保持2秒。实际拨杆操作、取消、输入或车道错误会立即结束请求。实际闪烁次数取决于车辆。
+通过Panda使用车辆SPAS报文发送共用转向灯请求。默认关闭。支持ECAN上确认SPAS 0x165（24字节）、0x16A（32字节）及拨杆0x3C1（8字节）的摄像头SCC CAN-FD配置，不按车型名称限制。 自动点亮使用自动转向灯、手动变道转向灯、手动转弯转向灯及模型观察设置，与USB2CAN和BT2CAN共用启动、保持和结束判断。自动转向灯0关闭自动请求，保留蓝牙按钮的单次请求。 开启在下次OnRoad启动生效，关闭立即生效，需要更新后的Panda固件。开启会停止USB2CAN和BT2CAN输出，等待旧请求到期及独占输出权，并在下次OnRoad关闭CanfdBlinkerControl。 真实拨杆优先并终止自动输出。自动灯光反馈与转向请求隔离。共用请求结束后停止SPAS输出并恢复ECU默认会话，剩余闪烁时间取决于车辆。 保留已有输出和共用设置值。旧模型变道闪烁次数设置已移除，请使用共用设置。 手动变道和转弯正常提前完成时，Panda/SPAS从首次发送请求起至少保持2秒。实际拨杆操作、取消、输入或车道错误会立即结束请求。实际闪烁次数取决于车辆。 每次新请求前需确认10帧CRC正确且计数器连续的原车SPAS报文及新鲜中立拨杆；ECU暂停通信时仍需持续接收拨杆。仅CAN地址相同不代表兼容。
 
 <!-- CARROT:AUTO:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:AUTO:SOURCE facts="2a53b1e7155f4ac6fdbeb390ab4a6774ebb75147b83a9307d46d9b8a8fc39ced" semantic="e3d01ebf21844e839abfc47d5fc08878416a9261d5535df9497959b72b96c157" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="24f7844997742a3f4de7d0de048c80a67aef3d9b86fd4390368d4b1067939b4a" semantic="4258b15380b0ddee8b6c5ee745b8d2c5e8af4aff0cae1bcbea9b5ae26b087c43" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,13 +26,15 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="e3d01ebf21844e839abfc47d5fc08878416a9261d5535df9497959b72b96c157" reviewed-at="2026-11-16T22:24:27+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="4258b15380b0ddee8b6c5ee745b8d2c5e8af4aff0cae1bcbea9b5ae26b087c43" reviewed-at="2026-11-17T22:19:50.773550+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-在摄像头SCC CAN-FD配置的IONIQ 5 PE、IONIQ 9和Grandeur GN7上，通过Panda/SPAS发送共用转向灯请求。自动点亮、手动变道、手动转弯和模型观察使用已有共用设置，并共用保持及结束判断。
+在已确认SPAS及拨杆协议的摄像头SCC CAN-FD配置上，通过Panda/SPAS发送共用转向灯请求。自动点亮、手动变道、手动转弯和模型观察使用已有共用设置，并共用保持及结束判断。
 
 Panda/SPAS手动变道和转弯在正常提前完成时，从首次发送请求起至少保持2秒。发送准备期间，正常完成最多可从观察开始延迟2秒。拨杆操作、取消、关闭功能、对侧灯亮起以及输入或车道错误会立即结束请求。实际闪烁次数需要在车辆上确认。
+
+不按车型名称限制；USB、BLE及Panda/SPAS在确认协议及新鲜接收后使用共同判断。仅地址相同不足以兼容，保留CANCEL、速度、车道及驾驶员优先条件。 需要ECAN 0x165（24字节）、0x16A（32字节）及0x3C1（8字节）。每次新请求前确认10帧CRC正确、计数连续的原车SPAS及新鲜中立拨杆；ECU暂停时仍需接收拨杆。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
