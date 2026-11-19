@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualTurnIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualTurnIndicator -->
-<!-- CARROT:REVIEW reviewed-for="f0ef06b901de4a75df1b35995bb04f0d67939b657e3530220224caffc30917a9" reviewed-at="2026-11-17T22:43:07.641560+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="57893c6c69595e0bf46b5715fb856522032d8e3b2e4b4cbacdf099a8b817c254" reviewed-at="2026-11-19T22:26:28.942258+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -45,6 +45,7 @@ Panda/SPAS 수동 차로변경·회전은 정상 완료가 빨라도 첫 송신 
 차종 이름으로 제한하지 않으며, 규격과 최신 수신이 확인된 USB·BLE·Panda/SPAS 출력에서 공통 판단을 사용합니다. 주소 숫자만 같아서는 충분하지 않으며 CANCEL과 기존 속도·차선·운전자 우선 조건은 유지합니다.
 
 이전 수동 턴이 반대 조향으로 끝나면 10km/h 이상에서 다음 반대 턴의 최근 조향을 제한적으로 이어받습니다. 재점등 직전 0.25초의 각도 변화만 이어받고, 기존 2초 대기·연속 1초 소등 및 현재 같은 방향 조향 조건을 확인합니다. 3초 안에 이어지지 않으면 버리며 기존 새 조향 감지는 별도로 유지합니다.
+수동 차선 접근 신호가 2초 이내 복귀·차선 재배정으로 끝났어도, 같은 방향의 수동 턴은 별도로 확인할 수 있습니다. 종료 당시 같은 방향 조향 중이고 3초 안에 10km/h 이상에서 새 턴의 조향각 증가·차체 회전 조건을 만족해야 합니다. 운전자 레버·취소·입력 오류는 이 복구를 막습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

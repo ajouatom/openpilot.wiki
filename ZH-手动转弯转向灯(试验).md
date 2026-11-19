@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ManualTurnIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualTurnIndicator -->
-<!-- CARROT:REVIEW reviewed-for="f0ef06b901de4a75df1b35995bb04f0d67939b657e3530220224caffc30917a9" reviewed-at="2026-11-17T22:43:07.655072+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="57893c6c69595e0bf46b5715fb856522032d8e3b2e4b4cbacdf099a8b817c254" reviewed-at="2026-11-19T22:26:28.982090+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 动作
 
@@ -45,6 +45,7 @@ Panda/SPAS手动变道和转弯在正常提前完成时，从首次发送请求�
 不按车型名称限制；USB、BLE及Panda/SPAS在确认协议及新鲜接收后使用共同判断。仅地址相同不足以兼容，保留CANCEL、速度、车道及驾驶员优先条件。
 
 手动转弯因反向转向结束后，速度不低于10km/h时可保留下一次反向转弯的近期转向证据。仅衔接重新允许点灯前0.25秒的角度变化，仍需等待2秒、双灯连续熄灭1秒及当前同向转向。保留意图3秒后失效，不重置普通的新转向检测。
+边界接近指示在两秒内因回退或车道重新分配结束后，可独立确认同向手动转弯。结束时须仍向同侧转向，并在三秒内以至少10km/h满足新的角度增长和车身旋转条件。拨杆、取消和无效输入阻止此恢复。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
