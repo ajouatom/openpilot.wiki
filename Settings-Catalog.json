@@ -1,7 +1,7 @@
 {
   "catalogCommit": "3d43de5ca60e99ea5d328c9f2008f135c79c8473",
-  "contentHash": "3539a7e9a2621a736378db26d98ae92ea4dc9102aa8d2fd60a3ccad9213443c0",
-  "generatedAt": "2026-11-20T13:52:52Z",
+  "contentHash": "0c589987465e40f559203fc43b8fb7e95d777f63946f8e384f0a53a973b4d545",
+  "generatedAt": "2026-11-20T13:53:37Z",
   "locales": [
     "ko",
     "en",
@@ -129,8 +129,8 @@
       "hash": "72a086d5cceba8d6cedabaa3398d71063ad5be4f08fa68b2cdde647a1bde3477"
     },
     "EN-CANFD-HDA2(0).md": {
-      "bytes": 1993,
-      "hash": "fb3b45e9390f6de939a9bec5e7e5ed92136af339794526258bb2955da12398b3"
+      "bytes": 2186,
+      "hash": "798bce721b9dd4b0c92e2c5f5fa96c2301f3fa6646078f3588833b229b1e787e"
     },
     "EN-CCNC-cluster-stock-style-display.md": {
       "bytes": 3361,
@@ -921,8 +921,8 @@
       "hash": "725543807c850b1f2a52ba2517f0c95191f08935e29ec66c2cd83857747aa7c1"
     },
     "KO-CANFD-HDA2지원(0).md": {
-      "bytes": 2091,
-      "hash": "fc9f42a61d0649c6598e525da9a8cceecbb236bc69df5abe22510ac69981860e"
+      "bytes": 2308,
+      "hash": "649b7155abfeaa56a0ce079ea030c7742e14faaea83d0a22ee4c04967ece7940"
     },
     "KO-CCNC-계기판-순정형-표시.md": {
       "bytes": 3646,
@@ -3555,13 +3555,13 @@
           "anchor": "CanfdHDA2",
           "factsHash": "23f0cbfbeeae634664af7d5269c688a9f2def7d20d274b54eb4e15a6b16748d1",
           "page": "EN-CANFD-HDA2(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CanfdHDA2",
           "factsHash": "175c0a3c6560fbe90786017bbad6af5ae7327ab543d596ddbb5c2929269980aa",
           "page": "KO-CANFD-HDA2지원(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CanfdHDA2",
