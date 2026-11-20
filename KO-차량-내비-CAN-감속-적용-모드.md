@@ -16,7 +16,7 @@
 외부 내비가 연결되지 않았을 때만 적용합니다. 외부 내비 연결 중에는 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 차량 순정 내비 CAN의 카메라·방지턱 실제 거리를 자동 감속에 사용하는 범위를 선택합니다. 경로 일치는 vNAVI의 현재 계산 경로와 미래 이벤트 경로가 같다는 뜻입니다. 0: 사용 안 함 1: 카메라·방지턱 항상 적용 2: 카메라는 항상, 방지턱은 경로 일치 시 적용 3: 카메라·방지턱 모두 경로 일치 시 적용 경로 정보가 2초 넘게 갱신되지 않으면 경로 없음으로 처리합니다. 차량이 현재 카메라 상태를 직접 확인한 감속은 VehicleSpeedCameraControlMode가 별도로 제어합니다. PV5의 직접 확인된 구간단속 상태는 1~3에서 유지됩니다. 실험 기능이므로 검증된 차량에서만 사용하세요. 현재 카메라 경고에는 같은 제한속도의 가까운 거리 후보만 연결하며, 같은 속도의 먼 카메라만 있으면 현재 경고의 가상거리를 사용합니다. Kia EV4의 카메라·방지턱 거리와 경로 정보를 지원합니다. 구간 평균속도 연동은 검증 중입니다. 경로 조건이 필요한 모드에서는 유효한 현재 경로 정보가 필요합니다. 같은 형식의 순정 내비 거리 정보를 수신하는 Hyundai/Kia/Genesis CAN-FD 차량에는 차종 이름과 관계없이 적용됩니다. GV80에서 확인된 대체 수신 주소도 기존 판단을 함께 사용하며, 기존 경로 조건과 PV5의 현재 단속 확인 조건은 유지합니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="ef70acd0bb1d0d84b48ac1f333ecacce09a3ad98e42da788b717da773fe0be59" semantic="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ef70acd0bb1d0d84b48ac1f333ecacce09a3ad98e42da788b717da773fe0be59" semantic="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 사용 안 함 (`0`)
@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END VehicleNaviCanControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:REVIEW reviewed-for="6b27998a2950f07804ed890f38b89e95ca729ef063d011903108b4a1d13bec71" reviewed-at="2026-11-17T22:12:39.533974+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" reviewed-at="2026-11-20T03:56:49.998611+00:00" -->
 
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
@@ -38,6 +38,8 @@
 외부 내비 미연결 시 0은 사용 안 함, 1은 경로 안내와 관계없이 카메라·방지턱 적용, 2는 카메라 항상·방지턱 경로 일치 시 적용, 3은 둘 다 경로 일치 시 적용입니다. 현재 차량이 직접 확인한 카메라 상태는 차량 수신 과속카메라 감속 설정을 따릅니다.
 현재 카메라 경고에는 같은 제한속도의 가까운 거리만 연결합니다. 같은 속도의 먼 카메라만 있으면 현재 경고의 가상거리를 사용하고, 먼 카메라는 이후 접근을 위한 후보로 보존합니다.
 Kia EV4는 순정 내비의 카메라·방지턱 거리와 경로 정보를 연동합니다. 구간 평균속도 연동은 검증 중입니다. 경로 조건이 필요한 모드에서는 유효한 현재 경로 정보가 있어야 하며, 빈 경로 메시지는 경로 유효 시간을 연장하지 않습니다.
+
+같은 형식의 순정 내비 거리 정보를 수신하는 Hyundai/Kia/Genesis CAN-FD 차량에는 차종 이름과 관계없이 적용됩니다. GV80에서 확인된 대체 수신 주소도 기존 판단을 함께 사용하며, 기존 경로 조건과 PV5의 현재 단속 확인 조건은 유지합니다.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 

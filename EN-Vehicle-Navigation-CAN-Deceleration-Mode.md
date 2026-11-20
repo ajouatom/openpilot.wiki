@@ -16,7 +16,7 @@
 Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Select when exact stock-navigation CAN camera and bump distances are used for deceleration. Route match means the vNAVI future event matches the currently calculated route and path. 0: Disabled 1: Always use cameras and bumps 2: Always use cameras; use bumps only on the calculated route 3: Use cameras and bumps only on the calculated route Route data older than two seconds is treated as no route. Current camera states confirmed directly by the vehicle are controlled separately by VehicleSpeedCameraControlMode. A directly confirmed PV5 section remains active in modes 1–3. Experimental; use only on a validated vehicle. A current camera warning uses only a nearby distance candidate with the same limit; if only a distant same-speed camera exists, it uses the current warning's own virtual distance. Kia EV4 camera and speed-bump distances and route information are supported. Section average-speed integration is undergoing validation. Route-dependent modes require valid current-route information. Hyundai/Kia/Genesis CAN-FD vehicles receiving the same stock-navigation distance format use this support regardless of model name. The alternate address confirmed on the GV80 shares the existing policy, including route requirements and the PV5 current-warning requirement.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="1efc9b8e832325da56e52b47d2802cd2918be4ddbd92f25c17c7e7b9d19ed17a" semantic="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1efc9b8e832325da56e52b47d2802cd2918be4ddbd92f25c17c7e7b9d19ed17a" semantic="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)
@@ -28,7 +28,7 @@ Applies only when external navigation is disconnected. While external navigation
 <!-- CARROT:AUTO:END VehicleNaviCanControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:REVIEW reviewed-for="6b27998a2950f07804ed890f38b89e95ca729ef063d011903108b4a1d13bec71" reviewed-at="2026-11-17T22:12:39.507712+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" reviewed-at="2026-11-20T03:56:50.846096+00:00" -->
 
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
@@ -38,6 +38,8 @@ While external navigation is connected, it is used exclusively even without a cu
 Without external navigation, 0 disables this control; 1 uses cameras and bumps regardless of route guidance; 2 always uses cameras and requires a route match for bumps; 3 requires a route match for both. Directly confirmed current camera states follow the vehicle-received camera control setting.
 A current camera warning is associated only with a nearby distance with the same limit. If only a distant same-speed camera exists, the current warning uses its own virtual distance while the distant camera remains queued for a later approach.
 The Kia EV4 uses stock-navigation camera and speed-bump distances and route information. Section average-speed integration is undergoing validation. Route-dependent modes require valid current-route information, and empty route messages do not extend its freshness period.
+
+Hyundai/Kia/Genesis CAN-FD vehicles receiving the same stock-navigation distance format use this support regardless of model name. The alternate address confirmed on the GV80 shares the existing policy, including route requirements and the PV5 current-warning requirement.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
