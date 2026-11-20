@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "ad0943c0fdfdd7a08762f73f5b88f30090e129b8",
-  "contentHash": "da3c7a0fb62519a8d69d1eefe56e80969b5046890a4da77486108f89f8f480d1",
-  "generatedAt": "2026-11-20T03:56:52Z",
+  "catalogCommit": "3d43de5ca60e99ea5d328c9f2008f135c79c8473",
+  "contentHash": "3539a7e9a2621a736378db26d98ae92ea4dc9102aa8d2fd60a3ccad9213443c0",
+  "generatedAt": "2026-11-20T13:52:52Z",
   "locales": [
     "ko",
     "en",
@@ -129,8 +129,8 @@
       "hash": "72a086d5cceba8d6cedabaa3398d71063ad5be4f08fa68b2cdde647a1bde3477"
     },
     "EN-CANFD-HDA2(0).md": {
-      "bytes": 1815,
-      "hash": "83e391027c59e592b5a7250f2a83198fdf7ce6a6b984694818e47ef3f00045b6"
+      "bytes": 1993,
+      "hash": "fb3b45e9390f6de939a9bec5e7e5ed92136af339794526258bb2955da12398b3"
     },
     "EN-CCNC-cluster-stock-style-display.md": {
       "bytes": 3361,
@@ -921,8 +921,8 @@
       "hash": "725543807c850b1f2a52ba2517f0c95191f08935e29ec66c2cd83857747aa7c1"
     },
     "KO-CANFD-HDA2지원(0).md": {
-      "bytes": 1882,
-      "hash": "a1d22640f773f137dac231b3f634e7a087ac429b89af4026017b0ab434a19e95"
+      "bytes": 2091,
+      "hash": "fc9f42a61d0649c6598e525da9a8cceecbb236bc69df5abe22510ac69981860e"
     },
     "KO-CCNC-계기판-순정형-표시.md": {
       "bytes": 3646,
@@ -1777,8 +1777,8 @@
       "hash": "5f283d0738aaefddcba87b5b714fd30f9bd87cfae447ce0d191dcf47a0496918"
     },
     "ZH-CANFD-HDA2-(0).md": {
-      "bytes": 1039,
-      "hash": "2cc3cfac10a4996639f9a078deb812eb0d46186004f1ffb75cc003f5fce5de06"
+      "bytes": 1186,
+      "hash": "90fa22be920b8148b6dacfe19f5b4e4b787eae7d0afb6532d5a450e83e9b4601"
     },
     "ZH-CANFD-调试-(0).md": {
       "bytes": 1073,
@@ -3553,25 +3553,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdHDA2",
-          "factsHash": "08166219b234cafad7198d267cd8e0b21a8f3ab693a042a74a3c098e95244eed",
+          "factsHash": "23f0cbfbeeae634664af7d5269c688a9f2def7d20d274b54eb4e15a6b16748d1",
           "page": "EN-CANFD-HDA2(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CanfdHDA2",
-          "factsHash": "6e988b9fca3ef97df35f9a3ed25521e0f877cf391c10b6d6c932a016a6c8413c",
+          "factsHash": "175c0a3c6560fbe90786017bbad6af5ae7327ab543d596ddbb5c2929269980aa",
           "page": "KO-CANFD-HDA2지원(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CanfdHDA2",
-          "factsHash": "d9a33aa2b46f29b95b6c3915c4c59967a4045534ca2b50e366af6bae18a37d34",
+          "factsHash": "356fb558e683c174f89566d0557b265917185666898c41d49562727c635da552",
           "page": "ZH-CANFD-HDA2-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "2cd10469d96bc08a71fdfa257929f6cf6790a84cd48e7d2bcc55c07355d65caa"
+      "semanticHash": "6b24754cbac58c945701508b8f8fc96985d82ba760a595087dd33c95e6210b76"
     },
     "CarrotCruiseAtcDecel": {
       "group": "CRUISE_CARROT",
