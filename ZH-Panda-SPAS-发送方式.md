@@ -26,11 +26,12 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935" reviewed-at="2026-11-16T21:50:12+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="70568faca97452808ebd34cfcdcab63fc7b42577cc2420a1aeaf4adf8e066b41" reviewed-at="2026-11-21T07:00:44.085009+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 等待应答模式需要泊车ECU应答并停止原厂发送。后随发送模式在ECU不应答时, 由Panda收到新的原厂报文后立即发送指令。
+模式1确认ECU无应答后，只要原厂SPAS接收与输出所有权持续正常，可从确认时刻起60秒内复用该结果，避免下一请求再次等待0.4秒。接收中断、新ECU应答、所有权丢失、设置变化或到期后重新确认。模式0仍须ECU应答，原厂帧同步与驾驶员取消条件不变。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

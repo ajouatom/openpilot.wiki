@@ -26,11 +26,12 @@ How Panda/SPAS Indicator Output sends its blinker command. Default 1. 0: only af
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935" reviewed-at="2026-11-16T21:50:11+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="70568faca97452808ebd34cfcdcab63fc7b42577cc2420a1aeaf4adf8e066b41" reviewed-at="2026-11-21T07:00:41.897170+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 The acknowledgement mode requires the parking ECU to reply and its stock stream to become quiet. The fallback mode sends immediately after a fresh stock frame through Panda when the ECU does not reply.
+In mode 1, a confirmed unanswered probe can be reused for 60 seconds from that probe while stock SPAS reception and output ownership remain healthy, avoiding another 0.4s reply wait on the next request. Interrupted reception, a new ECU reply, lost ownership, changed settings or expiry require another probe. Mode 0 still requires an ECU reply; stock-frame synchronization and driver cancellation remain.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
