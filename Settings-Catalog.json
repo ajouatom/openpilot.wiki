@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "3d43de5ca60e99ea5d328c9f2008f135c79c8473",
-  "contentHash": "0c589987465e40f559203fc43b8fb7e95d777f63946f8e384f0a53a973b4d545",
-  "generatedAt": "2026-11-20T13:53:37Z",
+  "catalogCommit": "bf11c13889c916c4b69e507726c81949e48a03b2",
+  "contentHash": "03400e1878315f50c142270dad411dcf9433cb86ab74ec45d40d5d3a903781e2",
+  "generatedAt": "2026-11-21T07:04:52Z",
   "locales": [
     "ko",
     "en",
@@ -493,8 +493,8 @@
       "hash": "711becada6c6f9bc5b0bb2ed9127db72a8dbb7210b45f5c77090e999156fbb00"
     },
     "EN-Manual-turn-indicator-(trial).md": {
-      "bytes": 6873,
-      "hash": "eb5cf8796095f78793b386a82c32d377cc4cfbe4003d542d3250686164c14943"
+      "bytes": 7617,
+      "hash": "430f7df928da0e547bfbf2ff013fe908dbc3795f1260ebff0bb01158342cdfda"
     },
     "EN-MapTurnSpeedFactor.md": {
       "bytes": 2177,
@@ -581,8 +581,8 @@
       "hash": "9cb6a50c76616d98e18144c6e5f5a09af391a57dee295b01a56fae71a0c78573"
     },
     "EN-Panda-SPAS-Send-Mode.md": {
-      "bytes": 2281,
-      "hash": "0f41336690b7c0ed5f3105b2e110c6e6e1f8db34cd066156201394ded2efaea2"
+      "bytes": 3098,
+      "hash": "6395197901a7273f076310919d87c42432b26cce8ef99e27733966b2311ebfa1"
     },
     "EN-Parked-SPAS-indicator-test.md": {
       "bytes": 2303,
@@ -1033,8 +1033,8 @@
       "hash": "4ecf070eb2914998dc4bc22aaab3586f90a597e8a4469e8040ec2e7c80197ae9"
     },
     "KO-Panda-SPAS-송신-방식.md": {
-      "bytes": 2495,
-      "hash": "19b434e44271cea6a93374521f779ccb21f374f22b1491dfdd92cb0f73a3f619"
+      "bytes": 3378,
+      "hash": "cf6a1ed47886d03aae59317d48805eb024b02beb999b27d678574efa44c9d00a"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2045,
@@ -1389,8 +1389,8 @@
       "hash": "cab84d1d0eb0cb12148c58e64b93e4ad67db0c2e7fa8ad04b52188a11c99e71a"
     },
     "KO-수동-턴-자동깜박이(시험).md": {
-      "bytes": 7387,
-      "hash": "75667263923c6720211759e634f361865a88a93e7ec0639be7bb0c2f12a741e6"
+      "bytes": 8309,
+      "hash": "a0c4bf20645828d3abfd77ff788ac0c5cb2ac1d170e4810e0b2eaf0209175a89"
     },
     "KO-시간정보표시.md": {
       "bytes": 1668,
@@ -1829,8 +1829,8 @@
       "hash": "f1d161b3d2325aa53f4b4398a4574859a76456116562c626f9c631099df6b5fd"
     },
     "ZH-Panda-SPAS-发送方式.md": {
-      "bytes": 2146,
-      "hash": "15690a0608e94058348a05b19612759ebb3117d0b7d0300ad2762dc8d62540d8"
+      "bytes": 2819,
+      "hash": "136935ab053e08ad2fac36367306c9a36baf95f06ff3560a0278c8514dbdb338"
     },
     "ZH-Panda-SPAS-转向灯输出.md": {
       "bytes": 4237,
@@ -2209,8 +2209,8 @@
       "hash": "aee637da415ecb9139b48c5230dc548b507edd9d60cc03e065016350c80b9fb2"
     },
     "ZH-手动转弯转向灯(试验).md": {
-      "bytes": 5725,
-      "hash": "b9366731c5fc0d8c149b08d8d9a33cda6fda0357e7c0f9e90d5515a318eadd33"
+      "bytes": 6443,
+      "hash": "789b05e290f379bbba2e4d3043075fad76d35285496cf9d2e853640fed2fc362"
     },
     "ZH-换挡拨片模式(0).md": {
       "bytes": 1541,
@@ -3478,25 +3478,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdBlinkerKickMode",
-          "factsHash": "13a97cf907746b6810ff06bda16f6edbf052337b5444700daf795351eab63289",
+          "factsHash": "fd5bac59a604845a5efd8ad40109d167bae831e3cb4164b4b457ec78b98352e2",
           "page": "EN-Panda-SPAS-Send-Mode.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CanfdBlinkerKickMode",
-          "factsHash": "fbcec1e05361dcfd63ba9da9213c5c4b3e89ca7bd3a9d0f90206ca0a1025e3db",
+          "factsHash": "a4819ecb4316ef3d9ed80ef587f3adc218a073f0b8a51dd86de83cfc10635300",
           "page": "KO-Panda-SPAS-송신-방식.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CanfdBlinkerKickMode",
-          "factsHash": "259e783979e755d472e7faa71bbcee96990ccb13ed858c6ea853b8e12bb89f52",
+          "factsHash": "c2ab9d217d8b36b546dade7893adff61fa296aa5d06046f579ccd22545f35a81",
           "page": "ZH-Panda-SPAS-发送方式.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "50e1f21152cd48de144012c02d1efe05b4cc7b29ef1a56a4eaec16e1fb980935"
+      "semanticHash": "70568faca97452808ebd34cfcdcab63fc7b42577cc2420a1aeaf4adf8e066b41"
     },
     "CanfdBlinkerTest": {
       "group": "INDICATOR_OUTPUT",
@@ -6028,25 +6028,25 @@
       "locales": {
         "en": {
           "anchor": "ManualTurnIndicator",
-          "factsHash": "0e9c3792165ad09571aad2e831483b39a6c0889a107b48be5384ea519cdc236f",
+          "factsHash": "a9510a4a73705d61b8ca320be3217398b97d07faff55bc258f538da4572cb82b",
           "page": "EN-Manual-turn-indicator-(trial).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ManualTurnIndicator",
-          "factsHash": "212bcc959dd83e788adc7ddd9fa5597d6fe5e58615bdf066a00b41bf5d1d0ba5",
+          "factsHash": "c5be7541ea6be10f0869f8fa173ca059c49e37ccbe42f8bebb748e9378da7102",
           "page": "KO-수동-턴-자동깜박이(시험).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ManualTurnIndicator",
-          "factsHash": "4eaa937105b558b0ae3620fe2ef335312e812b9b026a8cf879f87cc078176b07",
+          "factsHash": "d0f2af1bae10d8620463125b80fb564b8557a0ed2cbddc09fe5862dc311c0a04",
           "page": "ZH-手动转弯转向灯(试验).md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "57893c6c69595e0bf46b5715fb856522032d8e3b2e4b4cbacdf099a8b817c254"
+      "semanticHash": "d97a40a90b8c179facde86b6376a8ee85dbad1ab6c1ba3c99c7b0b44f5a208f2"
     },
     "MapTurnSpeedFactor": {
       "group": "SPEED_CURVE",
