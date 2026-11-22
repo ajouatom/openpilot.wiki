@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "bf11c13889c916c4b69e507726c81949e48a03b2",
-  "contentHash": "03400e1878315f50c142270dad411dcf9433cb86ab74ec45d40d5d3a903781e2",
-  "generatedAt": "2026-11-21T07:04:52Z",
+  "catalogCommit": "bd6e5374502f2ef53c2d08ad36d5157fbe59d6d2",
+  "contentHash": "283045de304e3941ae642478f70a32682d6e7e3e6b21504747e86f37d863afe6",
+  "generatedAt": "2026-11-22T05:38:46Z",
   "locales": [
     "ko",
     "en",
@@ -605,8 +605,8 @@
       "hash": "17dfdfbd24de8c71f975450f198ba7db6bbcd9a5b152a8ca70c673d877eab8dd"
     },
     "EN-Right-lane-change-distance-before-a-turn-(m).md": {
-      "bytes": 3231,
-      "hash": "8d140c117e845ab182af9c3a19c70f078b1429c009f888b579ef547f2a6fc03f"
+      "bytes": 4550,
+      "hash": "105af7a3826741fbbf723a64d7f6d213441426ce9c2c43d15909c50ea96e6aa1"
     },
     "EN-RoadSpeedLimitOffset(-1).md": {
       "bytes": 2138,
@@ -1481,8 +1481,8 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-자동-차선변경-거리(m).md": {
-      "bytes": 3540,
-      "hash": "9585622701b2a6caa10a65cf2954ae11730738be21030fcd95eca53527ad49e9"
+      "bytes": 5060,
+      "hash": "beea850b7f78bcd01bd8ed0040429f06da2cc467f444a8fb50c35ad4354ba3ff"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -2021,8 +2021,8 @@
       "hash": "e5d5262ec38e12c9a7afff3547cd7cbf1dc84c685b082e805b9d8ae3bb0166bb"
     },
     "ZH-右转前自动变道距离(米).md": {
-      "bytes": 2892,
-      "hash": "d9413cbc9461ab21a9b82806d836d630b38d91489839ee59a0ecbac995c1a6aa"
+      "bytes": 4143,
+      "hash": "584936c1c38685222bfd126f02eb3ce49b8a0eea24cf6a38e3216bcfadb435b5"
     },
     "ZH-后向摄像头通过后保持距离(m).md": {
       "bytes": 2966,
@@ -3253,25 +3253,25 @@
       "locales": {
         "en": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "a07c15bd8593acb476aa117cccd5e8bc58366a1c9fe0373198e72ee8730e809d",
+          "factsHash": "ce3f2ae3b8def12c28ede29068cd600c06c36739c6a300c342fc05019a7c79cc",
           "page": "EN-Right-lane-change-distance-before-a-turn-(m).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "cfee56e61b6db50720aadcb39f0b7a1ca02112a7afc3074f9be968ab724fa5d1",
+          "factsHash": "925cf60141de277885476dad87b99c73d1bfeae1da36da4cc1d1c66c54ede573",
           "page": "KO-우회전-전-자동-차선변경-거리(m).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "6b809a67b52a705dd86dee07cb99999798f90820c0069ffed413d50d506b4f25",
+          "factsHash": "d177a23445eaed246406a432ca63b4fa86ece42cbf1f9630f35949812f8a8e4a",
           "page": "ZH-右转前自动变道距离(米).md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "7eb68aa23e6c576d77c96daa5b8748f9c5b81963f9e52932d2d46477cb987df5"
+      "semanticHash": "c7837f43c48a0b5200b4346241f2335323cffcce3eff5cbf9e02db29380b7032"
     },
     "AutoTurnControlSpeedTurn": {
       "group": "STEER_LANECHANGE",
