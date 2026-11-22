@@ -27,16 +27,26 @@
 <!-- CARROT:AUTO:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:REVIEW reviewed-for="7eb68aa23e6c576d77c96daa5b8748f9c5b81963f9e52932d2d46477cb987df5" reviewed-at="2026-11-17T22:19:50.773550+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="c7837f43c48a0b5200b4346241f2335323cffcce3eff5cbf9e02db29380b7032" reviewed-at="2026-11-22T05:36:23.284079+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
-### 行为
+### 运行方式
 
-0米关闭附加功能，增大数值会在右转或右侧分岔前更远处检查条件。250米对应原有范围，原开启设置在重启时转换为250米。
+0米关闭附加功能。提高数值可在右转或右侧分岔前更远处开始检查条件。最新导航明确确认为高速公路或汽车专用道路时使用设定距离；普通道路、道路类型未知或信息过期时使用设定值与500米中的较小值。
 
-车速至少10km/h时检查右侧车道、道路边缘、有效BSD及当前和3秒预测前车距离。低于30km/h开始的信号仅作显示，达到30km/h时开始的信号进入既有变道判断。
-
-不按车型名称限制；USB、BLE及Panda/SPAS在确认协议及新鲜接收后使用共同判断。仅地址相同不足以兼容，保留CANCEL、速度、车道及驾驶员优先条件。
+车速至少10km/h时，检查右侧车道及道路边缘、有效BSD与当前及3秒后预计前方间距。低于30km/h开始的信号始终仅作显示。至少30km/h启动且通过条件检查的ATC请求，在原生Kick中也将实际灯光反馈交给既有变道判断。仅显示的信号和取消后的剩余闪烁不会启动自动转向。
 <!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+希望普通道路500米、高速公路2000米时，选择2000米。保留原有设置，因此400米设置在两类道路上仍为400米。原开启值在重启时转换为250米。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+不会仅凭车道数量判断高速公路。保留既有4秒开始等待；驾驶员干预或前方间距、BSD等条件不满足时取消等待，因此不保证最少闪烁次数。需要AutoBlinkerControl=2、LaneChangeNeedTorque=0，以及协议和实时接收已确认的USB2CAN、BLE或Panda/SPAS配置。
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 
 <!-- CARROT:SETTING:END AutoTurnControlRightLaneChange -->
