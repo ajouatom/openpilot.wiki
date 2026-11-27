@@ -1,7 +1,7 @@
 {
   "catalogCommit": "befd9965645cd86682f801e350a85a1c74e2d3e9",
-  "contentHash": "13a07deafc34293523f2524a0642c67f86b15f2dba0857c95c5a9bb68f083f1f",
-  "generatedAt": "2026-11-27T03:39:14Z",
+  "contentHash": "08f76601036dc83dc38f34de7acfb52fce493acfb53826fb6dc630f5640237a9",
+  "generatedAt": "2026-11-27T03:42:02Z",
   "locales": [
     "ko",
     "en",
@@ -58,7 +58,7 @@
     },
     "EN-Allow-Curve-Control-on-Most-Probable-Path-(MPP).md": {
       "bytes": 2124,
-      "hash": "a5116ef877d7856f7e3cc5128022c044a4347db29deebc7590568a4d09e416ac"
+      "hash": "9227ba6b8be26588c763f433ec42e6fcfc928d956b87c1f3bded93ec02b6af61"
     },
     "EN-Allow-Soft-Hold-After-Cancel(0).md": {
       "bytes": 1245,
@@ -186,7 +186,7 @@
     },
     "EN-Conditional-Exit-Ramp-Curve-Pre-Deceleration.md": {
       "bytes": 2144,
-      "hash": "72e69babd7a48fbd7ce5df1c931b16abc702707003214f9d7352b85fd89443bb"
+      "hash": "e4be86148bf40db6b389c9c2b7bb4a0401535da47fbdb1344db983079a11f752"
     },
     "EN-Cruise-Button-Long-Delay-(40).md": {
       "bytes": 2123,
@@ -718,11 +718,11 @@
     },
     "EN-Stock-Navi-Curve-Decel-Lead-Time-(3-s).md": {
       "bytes": 2053,
-      "hash": "b3ce50e9f18a38e75a57380a47864d5c3875d20117c0fa4c6fc5c52d5ee24c4d"
+      "hash": "21401d4ad730f5df23d454328e2a1d2c9f5f5c96e251317d356888afd1a9efd9"
     },
     "EN-Stock-Navi-Curve-Speed-Factor-(100-).md": {
       "bytes": 2075,
-      "hash": "2cc4161a2ab26e5148d5210048accbae00787ac4d76a31a7984c0c6f45243672"
+      "hash": "90ef6389bacac7054d77cac44438899b5152e868e7a57c60b7583dc67c89d064"
     },
     "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
       "bytes": 2434,
@@ -730,7 +730,7 @@
     },
     "EN-Stock-Navigation-Curve-Deceleration.md": {
       "bytes": 2150,
-      "hash": "de43bb2f915ecf1d7c821bcd6075dd119a775150007b1f97aea3a0efe2420c53"
+      "hash": "811ca959feeca1be27b84256a27f59ba07f4ae8e697a667289b8741d94108e35"
     },
     "EN-Stock-Navigation-Deceleration-Cancel-Request.md": {
       "bytes": 2456,
@@ -738,7 +738,7 @@
     },
     "EN-Stock-Navigation-Merge-&-Diverge-Assist.md": {
       "bytes": 2156,
-      "hash": "2b1baed3de7fcc142e0879a50911ff4f73b8d18e9347163d2cb9e36ad69af82b"
+      "hash": "c79a53443caa753701fde725ed158588661c5cecb2db4d79308d69eff390d1a0"
     },
     "EN-Stock-Navigation-Section-Average-speed-Control.md": {
       "bytes": 2840,
@@ -1370,7 +1370,7 @@
     },
     "KO-목적지-없는-예상-경로(MPP)-커브-감속.md": {
       "bytes": 2282,
-      "hash": "f77ea636669b0778877535fb87b04d0b4f5e9c91d42f89e2b7faa35769f10c5d"
+      "hash": "d3abba37225bc608fbcb6059847feb1bc7ec8ae10c084ea3a055f1c4440a0a2c"
     },
     "KO-무게중심-비율.md": {
       "bytes": 1686,
@@ -1570,7 +1570,7 @@
     },
     "KO-진출-램프-사전-커브-감속(조건부).md": {
       "bytes": 2358,
-      "hash": "f88e93f993fa91292b1bf5a09979a9d086d3bf1b907b06f5763acac0f11cec70"
+      "hash": "0a5c11dea1fe60477cb9fbda234c55b08faa0a0a7543614987ca41bb660a3422"
     },
     "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
       "bytes": 3529,
@@ -1590,7 +1590,7 @@
     },
     "KO-차량-내비-분기·합류부-주행-보조.md": {
       "bytes": 2361,
-      "hash": "21382dbcd22ac356acfbcc0624402e258c66268ea871e7533164bfb7dc1488cc"
+      "hash": "d82a8a65c03fd071ade8bd857ffcecf356df42003fe1a295e2737681e1d45684"
     },
     "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
       "bytes": 2666,
@@ -1598,15 +1598,15 @@
     },
     "KO-차량-내비-커브-감속-완료-여유시간(3초).md": {
       "bytes": 2247,
-      "hash": "ba3e82a3a6bff4ded7adba118ea58784df388d758e66e2bbe20c86e9012c0370"
+      "hash": "d0717305037f39e5cb329ad8439638e02aab8e4926a5ccf05709b31dec3dcaea"
     },
     "KO-차량-내비-커브-감속-제어.md": {
       "bytes": 2350,
-      "hash": "2b38f71db0669cd27a4a89f72419306efdbc1534a030404b22d920747c256128"
+      "hash": "87f75633e331bce05b16e38311408e7af71be39b951c9010e68cbb34e5f3cd5f"
     },
     "KO-차량-내비-커브-목표속도-배율(100-).md": {
       "bytes": 2224,
-      "hash": "9a6b5d0a867eba878232a07fa21683ec69d7f3dd080ac487ebbc403602b15f2b"
+      "hash": "3040d11056a3c992ce94832fd94da7b10d7600da664418b68ed0bddabd22abd8"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 4007,
@@ -1942,7 +1942,7 @@
     },
     "ZH-允许在预测路径(MPP)上弯道减速.md": {
       "bytes": 2087,
-      "hash": "b1dd3f0652072bc4f3861057c04792d13dea48ec28c6ea0a613d3ba9839d2fa4"
+      "hash": "50d89bf194fce4f755297df8b04592b852c480cc818138bce76b13ab231b7ad9"
     },
     "ZH-全时横向控制.md": {
       "bytes": 2905,
@@ -1990,7 +1990,7 @@
     },
     "ZH-出口匝道弯道预减速(条件触发).md": {
       "bytes": 2134,
-      "hash": "6614f4b7862bed3191045e7998e6aeb63605efd0d2ba5cd4217686c4566e4f88"
+      "hash": "afa1e6c8c0c65ed1816b5b7539bb5e2b3ae878094be548380dcefbed48082cfc"
     },
     "ZH-前车制动灯观察(试验).md": {
       "bytes": 1351,
@@ -2042,19 +2042,19 @@
     },
     "ZH-原车导航合流与分流驾驶辅助.md": {
       "bytes": 2113,
-      "hash": "5d05307d6ad3a50565946feebfd7b72a32c6ba7db1d6e096999b3ec0f107279d"
+      "hash": "763afc00e6c1dc8ac65740b77f143e33c6a893999ec0027234896757aefbbbec"
     },
     "ZH-原车导航弯道减速控制.md": {
       "bytes": 2101,
-      "hash": "7655797f586a1a6e85a2e8481bcba256521ea91e8f30349c960468913a520c6e"
+      "hash": "23071dc90c99c33246ce142adea302057f917c59931d33d45fdb2869fc5b327a"
     },
     "ZH-原车导航弯道减速提前完成时间-(3秒).md": {
       "bytes": 2042,
-      "hash": "4764bf3bc2b01fcbf50188eb2c62a41abb1db0fb71776bfaafb878f4ade5e52f"
+      "hash": "10537da186ffea6fa36f3e4cb03b70bb82858ce7f4104fe2cc9683dde1e76e61"
     },
     "ZH-原车导航弯道目标速度倍率-(100-).md": {
       "bytes": 2075,
-      "hash": "22912cc85c73d2ff4794caf3e608c7c78b66fc642ed8b89f1c53158cb6b362c9"
+      "hash": "dc687abe3b62ca4d697836c0f5fb3aa2cde140c96c4d9f3980c67a81b95ec4c3"
     },
     "ZH-取消后允许软驻车(0).md": {
       "bytes": 1239,
