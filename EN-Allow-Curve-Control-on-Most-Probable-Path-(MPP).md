@@ -26,7 +26,7 @@ With stock-navigation curve control enabled, also allows the predicted path with
 <!-- CARROT:AUTO:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:REVIEW reviewed-for="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:REVIEW reviewed-for="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" reviewed-at="2026-11-27T03:38:19Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 

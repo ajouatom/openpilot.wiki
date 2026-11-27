@@ -26,7 +26,7 @@ With external navigation disconnected, caps acceleration at 0.8 m/s² above 36 k
 <!-- CARROT:AUTO:END VehicleNaviJunctionAssist -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:REVIEW reviewed-for="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:REVIEW reviewed-for="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" reviewed-at="2026-11-27T03:38:19Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 

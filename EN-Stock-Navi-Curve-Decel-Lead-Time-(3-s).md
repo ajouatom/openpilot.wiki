@@ -27,7 +27,7 @@ Lead time for reaching the target speed before the curve point. Higher values fi
 <!-- CARROT:AUTO:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:REVIEW reviewed-for="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:REVIEW reviewed-for="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" reviewed-at="2026-11-27T03:38:19Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 

@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:REVIEW reviewed-for="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" reviewed-at="2026-11-27T03:38:19Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
