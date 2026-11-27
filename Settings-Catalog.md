@@ -176,6 +176,12 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [커브속도 조절비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%A1%B0%EC%A0%88%EB%B9%84%EC%9C%A8%28100-%29) — `AutoCurveSpeedFactor`
 - [모델 주행속도 적용 비율](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8-%EC%A3%BC%ED%96%89%EC%86%8D%EB%8F%84-%EC%A0%81%EC%9A%A9-%EB%B9%84%EC%9C%A8) — `ApplyModelSpeed`
 - [커브속도 최저속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%B5%9C%EC%A0%80%EC%86%8D%EB%8F%84%2830%29) — `AutoCurveSpeedLowerLimit`
+- [차량 내비 커브 감속 제어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%A0%9C%EC%96%B4) — `VehicleNaviCurveControl`
+- [목적지 없는 예상 경로(MPP) 커브 감속](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A9%EC%A0%81%EC%A7%80-%EC%97%86%EB%8A%94-%EC%98%88%EC%83%81-%EA%B2%BD%EB%A1%9C%28MPP%29-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D) — `VehicleNaviCurveMppControl`
+- [진출 램프 사전 커브 감속(조건부)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A7%84%EC%B6%9C-%EB%9E%A8%ED%94%84-%EC%82%AC%EC%A0%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D%28%EC%A1%B0%EA%B1%B4%EB%B6%80%29) — `VehicleNaviRampCurveControl`
+- [차량 내비 커브 목표속도 배율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EB%AA%A9%ED%91%9C%EC%86%8D%EB%8F%84-%EB%B0%B0%EC%9C%A8%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [차량 내비 커브 감속 완료 여유시간(3초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%97%AC%EC%9C%A0%EC%8B%9C%EA%B0%84%283%EC%B4%88%29) — `VehicleNaviCurveCtrlEnd`
+- [차량 내비 분기·합류부 주행 보조](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EB%B6%84%EA%B8%B0%C2%B7%ED%95%A9%EB%A5%98%EB%B6%80-%EC%A3%BC%ED%96%89-%EB%B3%B4%EC%A1%B0) — `VehicleNaviJunctionAssist`
 - [턴속도제어방법](https://github.com/ajouatom/openpilot/wiki/KO-%ED%84%B4%EC%86%8D%EB%8F%84%EC%A0%9C%EC%96%B4%EB%B0%A9%EB%B2%95) — `TurnSpeedControlMode`
 - [경로턴속도반영비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9C%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EB%B9%84%EC%9C%A8%28100-%29) — `MapTurnSpeedFactor`
 
@@ -565,6 +571,12 @@ Per-setting pages generated from the current settings catalog.
 - [CurveSpeedFactor(100%)](https://github.com/ajouatom/openpilot/wiki/EN-CurveSpeedFactor%28100-%29) — `AutoCurveSpeedFactor`
 - [Model Speed Apply Ratio](https://github.com/ajouatom/openpilot/wiki/EN-Model-Speed-Apply-Ratio) — `ApplyModelSpeed`
 - [AutoCurveSpeed LowerLimit(30)](https://github.com/ajouatom/openpilot/wiki/EN-AutoCurveSpeed-LowerLimit%2830%29) — `AutoCurveSpeedLowerLimit`
+- [Stock Navigation Curve Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Curve-Deceleration) — `VehicleNaviCurveControl`
+- [Allow Curve Control on Most Probable Path (MPP)](https://github.com/ajouatom/openpilot/wiki/EN-Allow-Curve-Control-on-Most-Probable-Path-%28MPP%29) — `VehicleNaviCurveMppControl`
+- [Conditional Exit Ramp Curve Pre-Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Conditional-Exit-Ramp-Curve-Pre-Deceleration) — `VehicleNaviRampCurveControl`
+- [Stock Navi Curve Speed Factor (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Speed-Factor-%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [Stock Navi Curve Decel Lead Time (3 s)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Decel-Lead-Time-%283-s%29) — `VehicleNaviCurveCtrlEnd`
+- [Stock Navigation Merge & Diverge Assist](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Merge-%26-Diverge-Assist) — `VehicleNaviJunctionAssist`
 - [TurnSpeedControlMode](https://github.com/ajouatom/openpilot/wiki/EN-TurnSpeedControlMode) — `TurnSpeedControlMode`
 - [MapTurnSpeedFactor](https://github.com/ajouatom/openpilot/wiki/EN-MapTurnSpeedFactor) — `MapTurnSpeedFactor`
 
@@ -954,6 +966,12 @@ Per-setting pages generated from the current settings catalog.
 - [弯道速度调节比例(100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E9%80%9F%E5%BA%A6%E8%B0%83%E8%8A%82%E6%AF%94%E4%BE%8B%28100-%29) — `AutoCurveSpeedFactor`
 - [模型车速应用比例](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E8%BD%A6%E9%80%9F%E5%BA%94%E7%94%A8%E6%AF%94%E4%BE%8B) — `ApplyModelSpeed`
 - [弯道自动减速下限 (30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E8%87%AA%E5%8A%A8%E5%87%8F%E9%80%9F%E4%B8%8B%E9%99%90-%2830%29) — `AutoCurveSpeedLowerLimit`
+- [原车导航弯道减速控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8E%A7%E5%88%B6) — `VehicleNaviCurveControl`
+- [允许在预测路径(MPP)上弯道减速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%81%E8%AE%B8%E5%9C%A8%E9%A2%84%E6%B5%8B%E8%B7%AF%E5%BE%84%28MPP%29%E4%B8%8A%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F) — `VehicleNaviCurveMppControl`
+- [出口匝道弯道预减速（条件触发）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%BA%E5%8F%A3%E5%8C%9D%E9%81%93%E5%BC%AF%E9%81%93%E9%A2%84%E5%87%8F%E9%80%9F%28%E6%9D%A1%E4%BB%B6%E8%A7%A6%E5%8F%91%29) — `VehicleNaviRampCurveControl`
+- [原车导航弯道目标速度倍率 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E7%9B%AE%E6%A0%87%E9%80%9F%E5%BA%A6%E5%80%8D%E7%8E%87-%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [原车导航弯道减速提前完成时间 (3秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8F%90%E5%89%8D%E5%AE%8C%E6%88%90%E6%97%B6%E9%97%B4-%283%E7%A7%92%29) — `VehicleNaviCurveCtrlEnd`
+- [原车导航合流与分流驾驶辅助](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%90%88%E6%B5%81%E4%B8%8E%E5%88%86%E6%B5%81%E9%A9%BE%E9%A9%B6%E8%BE%85%E5%8A%A9) — `VehicleNaviJunctionAssist`
 - [转向速度控制模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%BC%8F) — `TurnSpeedControlMode`
 - [地图转向速度因子](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%9C%B0%E5%9B%BE%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E5%9B%A0%E5%AD%90) — `MapTurnSpeedFactor`
 

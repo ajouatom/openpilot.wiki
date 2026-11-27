@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "bd6e5374502f2ef53c2d08ad36d5157fbe59d6d2",
-  "contentHash": "283045de304e3941ae642478f70a32682d6e7e3e6b21504747e86f37d863afe6",
-  "generatedAt": "2026-11-22T05:38:46Z",
+  "catalogCommit": "befd9965645cd86682f801e350a85a1c74e2d3e9",
+  "contentHash": "ff54f1b747b5ac5fd654c4a4d889fb0e522c434ccf34229ff20de1729bd7df2e",
+  "generatedAt": "2026-11-27T03:36:39Z",
   "locales": [
     "ko",
     "en",
@@ -55,6 +55,10 @@
     "EN-AccelSet6-140km-h(60).md": {
       "bytes": 1929,
       "hash": "d4efe54f95872f65c8b8b69dd8ad14ecb22a6b3b2479f5519df8b1f11a73b8ed"
+    },
+    "EN-Allow-Curve-Control-on-Most-Probable-Path-(MPP).md": {
+      "bytes": 1453,
+      "hash": "a0b02cf6aa3c0df89fe4f101ec6dd62e7a2b9b5a18b2243f440daecb4f3aff62"
     },
     "EN-Allow-Soft-Hold-After-Cancel(0).md": {
       "bytes": 1245,
@@ -179,6 +183,10 @@
     "EN-Comma-Pedal-longitudinal-control.md": {
       "bytes": 2384,
       "hash": "961c64cd621289da0db5416306b11db8ccf6043b01a413374f052d71736e4c4e"
+    },
+    "EN-Conditional-Exit-Ramp-Curve-Pre-Deceleration.md": {
+      "bytes": 1460,
+      "hash": "1b0d4de85a9cdd0908fd523e8dd12e1fd5fe66bc809ee9b434bb37b47d81c77e"
     },
     "EN-Cruise-Button-Long-Delay-(40).md": {
       "bytes": 2123,
@@ -708,13 +716,29 @@
       "bytes": 2188,
       "hash": "d2ec1f6d7598e1f9b676b35fe1b3cc622ffee2f450bc0d089f3b3e548be7e419"
     },
+    "EN-Stock-Navi-Curve-Decel-Lead-Time-(3-s).md": {
+      "bytes": 1385,
+      "hash": "90847c9134109c45776590c21a16d7bcb02342a4bac4bad3f42daa417013d7d7"
+    },
+    "EN-Stock-Navi-Curve-Speed-Factor-(100-).md": {
+      "bytes": 1444,
+      "hash": "bec3c0be74f6f0cd6e83a8449129db76104c26a59af3589bc6fe67d93122e75c"
+    },
     "EN-Stock-Navigation-30-km-h-Zone-Limit.md": {
       "bytes": 2434,
       "hash": "fec4698f35b77cd183692b2557308b3cd4320a3d8fe41c907ceaea6884d1167e"
     },
+    "EN-Stock-Navigation-Curve-Deceleration.md": {
+      "bytes": 1411,
+      "hash": "18fcf0ed29f3fdc1e2bcf7b28ca43ff1a53daf5f44b4ba9b20c46e2f7d596984"
+    },
     "EN-Stock-Navigation-Deceleration-Cancel-Request.md": {
       "bytes": 2456,
       "hash": "c1a50283f141de06c60275466f7076068314548c7454c6fb895e75c5dd9218c9"
+    },
+    "EN-Stock-Navigation-Merge-&-Diverge-Assist.md": {
+      "bytes": 1463,
+      "hash": "e41b971d0dbcd1d6bf53b7fdba058065e77e8cbc2273220621546f9a1dc9bd7c"
     },
     "EN-Stock-Navigation-Section-Average-speed-Control.md": {
       "bytes": 2840,
@@ -1344,6 +1368,10 @@
       "bytes": 2556,
       "hash": "d6d3e32250804d8ce7348b58e352909f5a1c29e9b8683e307a05e19bcc01ae83"
     },
+    "KO-목적지-없는-예상-경로(MPP)-커브-감속.md": {
+      "bytes": 1523,
+      "hash": "95380b81d62e28a6b3e052b41f135a2e3d5a6123d2af6b261e388eac4ba2f609"
+    },
     "KO-무게중심-비율.md": {
       "bytes": 1686,
       "hash": "71aa57058375adcaeac7034c3d415c403b86081a4b1b46237c3a54271f8de4fa"
@@ -1540,6 +1568,10 @@
       "bytes": 2941,
       "hash": "e0a5ae537f99f7907de12cc41e82eeaaf64a84bfc70ed37abffc96156711f225"
     },
+    "KO-진출-램프-사전-커브-감속(조건부).md": {
+      "bytes": 1547,
+      "hash": "d2f90ca9ec59ed501395c467635d8a23a42a513e153176ce88aabe05f08f08bd"
+    },
     "KO-차량-과속카메라-가상거리-시간(6.0초).md": {
       "bytes": 3529,
       "hash": "1f3c6fa1f641a8f7b44c6794fd7aa887e1191b7cd8a9c3a53a914d305049e6fb"
@@ -1556,9 +1588,25 @@
       "bytes": 3124,
       "hash": "37800e109ee37817aa9642205a809fed769bae3f61f1f0655401a3720aab7e74"
     },
+    "KO-차량-내비-분기·합류부-주행-보조.md": {
+      "bytes": 1553,
+      "hash": "aa4bf80eeca6718a155e6a806a4243a8ea5815a53e7e3e8d2965030e37400f3a"
+    },
     "KO-차량-내비-어린이보호구역-30km-h-제한.md": {
       "bytes": 2666,
       "hash": "e023a02eb28786cc34f745a5b0c70afcd6c348584d4b1e297a476101e76deb18"
+    },
+    "KO-차량-내비-커브-감속-완료-여유시간(3초).md": {
+      "bytes": 1480,
+      "hash": "189e934be0db88e44dd3399459a303a87fcb459b5afb71ff862f99786e6a653c"
+    },
+    "KO-차량-내비-커브-감속-제어.md": {
+      "bytes": 1493,
+      "hash": "a56549871ebabed630f99bf0f3670ef3b93696140567ec7009818f60090178f0"
+    },
+    "KO-차량-내비-커브-목표속도-배율(100-).md": {
+      "bytes": 1529,
+      "hash": "1a246e54f5277a2b85b5c37960ed3e9233500f82f16e5dc487d4454736ae933f"
     },
     "KO-차량-수신-과속카메라-감속(항상-적용).md": {
       "bytes": 4007,
@@ -1745,8 +1793,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 107258,
-      "hash": "8ecce64922129db3581ed34e4861eb7ac86930e0ff854d251340190e2dc73d1d"
+      "bytes": 111259,
+      "hash": "f2e784e4554b350d4d1a0b03539a23133f8f904a4ae7065f37e732f2e24b6ae5"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1892,6 +1940,10 @@
       "bytes": 1242,
       "hash": "bf05c09a1e0bc63672b3362989f4761cde7269ea1aea959635262300c334c2bc"
     },
+    "ZH-允许在预测路径(MPP)上弯道减速.md": {
+      "bytes": 1460,
+      "hash": "e1148defd7701c3b0a28f85e419e6c9fe7b3153128d169e3e565495b23004ca3"
+    },
     "ZH-全时横向控制.md": {
       "bytes": 2905,
       "hash": "af86a95d5efc02b047f631112fcbf903fb7679c100f1f1ab3912bbe724945d73"
@@ -1935,6 +1987,10 @@
     "ZH-减速时车距余量-(0-).md": {
       "bytes": 2154,
       "hash": "74697d8c8c3b34134f282f4b03f4ea3ee59dc71438114c8f5db5b5e4443f2328"
+    },
+    "ZH-出口匝道弯道预减速(条件触发).md": {
+      "bytes": 1471,
+      "hash": "91afade80e094fa9956c085edf0be7c1b26657e69772161e0061350f60e6fb4b"
     },
     "ZH-前车制动灯观察(试验).md": {
       "bytes": 1351,
@@ -1983,6 +2039,22 @@
     "ZH-原车导航区间测速平均速度控制.md": {
       "bytes": 2005,
       "hash": "ff4af1b90d6f1c1798f408769b15693bf79fe96eccf206efb1a0cb3f09337777"
+    },
+    "ZH-原车导航合流与分流驾驶辅助.md": {
+      "bytes": 1480,
+      "hash": "a74c7d81035a53c8f80a8f4ef8e9b8c9ab5e0f5843bb65e51794a50df6badf41"
+    },
+    "ZH-原车导航弯道减速控制.md": {
+      "bytes": 1423,
+      "hash": "554d2eff86c7075f3f795499a2b241a44809924bbe601440bb79c5a1606deac1"
+    },
+    "ZH-原车导航弯道减速提前完成时间-(3秒).md": {
+      "bytes": 1414,
+      "hash": "3312524652a7e5e12c8d6dba4a87d9015d264b3432402b62d401f049c126353c"
+    },
+    "ZH-原车导航弯道目标速度倍率-(100-).md": {
+      "bytes": 1472,
+      "hash": "17a3cedc14848329f1537fccc849f23c6e8c6a52e15bba00b863c8f5e6c7779e"
     },
     "ZH-取消后允许软驻车(0).md": {
       "bytes": 1239,
@@ -2619,7 +2691,7 @@
   },
   "review": {
     "current": 52,
-    "needs_review": 165
+    "needs_review": 171
   },
   "schemaVersion": 1,
   "settings": {
@@ -7798,6 +7870,106 @@
       "reviewStatus": "current",
       "semanticHash": "46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a"
     },
+    "VehicleNaviCurveControl": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviCurveControl",
+          "factsHash": "f688a3d4b29946964de9adacffc8d73042c69d81b0e852d5ed236774c8ec347d",
+          "page": "EN-Stock-Navigation-Curve-Deceleration.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviCurveControl",
+          "factsHash": "87d084ff9ff61803074e8525cf984dc8dcafb972d44a9b26739e7aa6ad8364f8",
+          "page": "KO-차량-내비-커브-감속-제어.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviCurveControl",
+          "factsHash": "a88343798b77cf9b30e9edfdeab59849525ea7cbd0ceaddde21a16bc4ea043e8",
+          "page": "ZH-原车导航弯道减速控制.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd"
+    },
+    "VehicleNaviCurveCtrlEnd": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviCurveCtrlEnd",
+          "factsHash": "dd57165a6e06ffe1da1ba0bbb8f4d72ffa2827b3b10de5ea3cdc2cb7054adcbc",
+          "page": "EN-Stock-Navi-Curve-Decel-Lead-Time-(3-s).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviCurveCtrlEnd",
+          "factsHash": "897e38e619cba9222d928f941daf5e72418d785a58bf2429800f6cbbf12d2200",
+          "page": "KO-차량-내비-커브-감속-완료-여유시간(3초).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviCurveCtrlEnd",
+          "factsHash": "0c93cf325474d8f19b3a39c48eb8e9e0e7aa072cc9496c07fa61b6177387af08",
+          "page": "ZH-原车导航弯道减速提前完成时间-(3秒).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8"
+    },
+    "VehicleNaviCurveMppControl": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviCurveMppControl",
+          "factsHash": "2c8608a020eee99b9365e8598c5354d8bb83620d5b25f726d329477bf382327e",
+          "page": "EN-Allow-Curve-Control-on-Most-Probable-Path-(MPP).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviCurveMppControl",
+          "factsHash": "a6e9030adaed6073f9d0c1d2d52bb0e98e8d171d47ebee740d4cfb37f37a4192",
+          "page": "KO-목적지-없는-예상-경로(MPP)-커브-감속.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviCurveMppControl",
+          "factsHash": "0f5cbfe5697413a8e1ff468203282076976cb29af2064b52343ca1ad8308e605",
+          "page": "ZH-允许在预测路径(MPP)上弯道减速.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8"
+    },
+    "VehicleNaviCurveSpeedFactor": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviCurveSpeedFactor",
+          "factsHash": "d7d7c0cb16318975764073a9d7bc6419a2c445c563593453c286d9773bbb4aeb",
+          "page": "EN-Stock-Navi-Curve-Speed-Factor-(100-).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviCurveSpeedFactor",
+          "factsHash": "12160975c57ccac6a1d38cdaa3ff0e80b7c9df96375a33cd3dbb11bfd1c0f898",
+          "page": "KO-차량-내비-커브-목표속도-배율(100-).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviCurveSpeedFactor",
+          "factsHash": "a0b2b8c22d13aad0b0ce3e825dbe837b6a1d20ec85472650357a80e9f49d59cd",
+          "page": "ZH-原车导航弯道目标速度倍率-(100-).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "f3dffbdf6da55bcf82d808f63277a4b3b715bd7cffaad723d754a4d09841efc5"
+    },
     "VehicleNaviDecelCancel": {
       "group": "SPEED_CAMERA",
       "locales": {
@@ -7947,6 +8119,56 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "bc790dfd91a22232bbc47f0077d136baa937beae69d660870e3b370ffa0052a7"
+    },
+    "VehicleNaviJunctionAssist": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviJunctionAssist",
+          "factsHash": "bd9bfdfa8590e86043de109d05faaa0d8e521fa7b927dc9a59743bd453ecb545",
+          "page": "EN-Stock-Navigation-Merge-&-Diverge-Assist.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviJunctionAssist",
+          "factsHash": "468166cd89e8fb7e092455e186414d6072a437e3ee6bc45b01b572bf22faebb4",
+          "page": "KO-차량-내비-분기·합류부-주행-보조.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviJunctionAssist",
+          "factsHash": "3e10ebb83b60fb93558c1dd394d22e832bacd03840f2a437cf6e1aec4ff5c35c",
+          "page": "ZH-原车导航合流与分流驾驶辅助.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5"
+    },
+    "VehicleNaviRampCurveControl": {
+      "group": "SPEED_CURVE",
+      "locales": {
+        "en": {
+          "anchor": "VehicleNaviRampCurveControl",
+          "factsHash": "5e72a008727ce23382c805026711435c318451e2039669dfe5202a5deb0e788c",
+          "page": "EN-Conditional-Exit-Ramp-Curve-Pre-Deceleration.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "VehicleNaviRampCurveControl",
+          "factsHash": "7e81d4a90d9922928849df5f5fcf47fa516e63323ce1e532a4c24d81ad82f6cb",
+          "page": "KO-진출-램프-사전-커브-감속(조건부).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "VehicleNaviRampCurveControl",
+          "factsHash": "3c5392e7dd9359da8c36f328e1208755bc5a4190ad4db7b42e3720b498789236",
+          "page": "ZH-出口匝道弯道预减速(条件触发).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a"
     },
     "VehicleNaviSchoolZoneControl": {
       "group": "SPEED_CAMERA",
