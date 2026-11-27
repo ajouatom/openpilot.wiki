@@ -16,7 +16,7 @@
 开启原车导航弯道减速后，也允许对未设目的地的预测路径减速。关闭则仅用于目的地引导路径，仍需满足高速公路、匝道和路径有效条件。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:AUTO:SOURCE facts="0f5cbfe5697413a8e1ff468203282076976cb29af2064b52343ca1ad8308e605" semantic="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0f5cbfe5697413a8e1ff468203282076976cb29af2064b52343ca1ad8308e605" semantic="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

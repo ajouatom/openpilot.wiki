@@ -16,7 +16,7 @@
 커브 지점 도달 전에 목표속도까지 감속을 마칠 여유시간입니다. 높이면 더 일찍 감속을 완료하며 카메라 감속 완료 시간과 별도로 적용됩니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="897e38e619cba9222d928f941daf5e72418d785a58bf2429800f6cbbf12d2200" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="897e38e619cba9222d928f941daf5e72418d785a58bf2429800f6cbbf12d2200" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `3`

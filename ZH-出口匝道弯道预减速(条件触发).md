@@ -16,7 +16,7 @@
 开启原车导航弯道减速后，仅在确认附近出口及方向且只开启对应转向灯时允许出口匝道减速。方向不明、双闪或无关分支路径不使用。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="3c5392e7dd9359da8c36f328e1208755bc5a4190ad4db7b42e3720b498789236" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3c5392e7dd9359da8c36f328e1208755bc5a4190ad4db7b42e3720b498789236" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

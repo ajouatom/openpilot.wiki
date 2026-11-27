@@ -16,7 +16,7 @@
 With external navigation disconnected, caps acceleration at 0.8 m/s² above 36 km/h within 300 m of a stock-navigation merge or diverge. Pressing the accelerator releases the cap. Does not add lane changing or automatic overtaking.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:AUTO:SOURCE facts="bd9bfdfa8590e86043de109d05faaa0d8e521fa7b927dc9a59743bd453ecb545" semantic="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="bd9bfdfa8590e86043de109d05faaa0d8e521fa7b927dc9a59743bd453ecb545" semantic="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

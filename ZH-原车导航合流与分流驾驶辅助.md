@@ -16,7 +16,7 @@
 外部导航未连接且原车导航确认的分流或合流点在300米以内时，车速超过36公里/小时则将最大加速度限制为0.8米/秒²。踩加速踏板解除，不增加换道或自动超车功能。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:AUTO:SOURCE facts="3e10ebb83b60fb93558c1dd394d22e832bacd03840f2a437cf6e1aec4ff5c35c" semantic="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3e10ebb83b60fb93558c1dd394d22e832bacd03840f2a437cf6e1aec4ff5c35c" semantic="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

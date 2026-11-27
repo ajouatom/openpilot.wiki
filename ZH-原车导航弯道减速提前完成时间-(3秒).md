@@ -16,7 +16,7 @@
 在到达弯道点前完成减速至目标速度的提前时间。数值越高越早完成，与摄像头减速提前时间独立。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="0c93cf325474d8f19b3a39c48eb8e9e0e7aa072cc9496c07fa61b6177387af08" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0c93cf325474d8f19b3a39c48eb8e9e0e7aa072cc9496c07fa61b6177387af08" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `3`

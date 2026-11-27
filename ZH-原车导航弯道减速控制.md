@@ -16,7 +16,7 @@
 外部导航未连接时，使用支持的现代、起亚、捷尼赛思原车导航弯道信息，在高速公路和匝道弯道前减速。需要有效路径和最新道路信息，默认关闭。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="a88343798b77cf9b30e9edfdeab59849525ea7cbd0ceaddde21a16bc4ea043e8" semantic="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a88343798b77cf9b30e9edfdeab59849525ea7cbd0ceaddde21a16bc4ea043e8" semantic="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

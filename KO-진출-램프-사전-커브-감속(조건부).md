@@ -16,7 +16,7 @@
 차량 내비 커브 감속을 켠 상태에서, 가까운 진출 지점과 방향이 확인되고 그 방향의 깜빡이 하나만 켜졌을 때 램프 커브 감속을 허용합니다. 방향 불명·비상등·다른 분기 경로는 사용하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="7e81d4a90d9922928849df5f5fcf47fa516e63323ce1e532a4c24d81ad82f6cb" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7e81d4a90d9922928849df5f5fcf47fa516e63323ce1e532a4c24d81ad82f6cb" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

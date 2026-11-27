@@ -16,7 +16,7 @@
 Uses supported Hyundai/Kia/Genesis stock-navigation curves to slow before highway and ramp curves when external navigation is disconnected. Requires a valid path and fresh road information; off by default.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="f688a3d4b29946964de9adacffc8d73042c69d81b0e852d5ed236774c8ec347d" semantic="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f688a3d4b29946964de9adacffc8d73042c69d81b0e852d5ed236774c8ec347d" semantic="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

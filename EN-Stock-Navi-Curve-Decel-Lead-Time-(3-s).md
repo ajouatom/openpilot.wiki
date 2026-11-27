@@ -16,7 +16,7 @@
 Lead time for reaching the target speed before the curve point. Higher values finish deceleration earlier. Independent of the camera deceleration lead time.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="dd57165a6e06ffe1da1ba0bbb8f4d72ffa2827b3b10de5ea3cdc2cb7054adcbc" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="dd57165a6e06ffe1da1ba0bbb8f4d72ffa2827b3b10de5ea3cdc2cb7054adcbc" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `3`

@@ -16,7 +16,7 @@
 With stock-navigation curve control enabled, allows exit-ramp curves only with a confirmed nearby exit and one matching turn signal. Unknown direction, hazards and unrelated branch paths are excluded.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="5e72a008727ce23382c805026711435c318451e2039669dfe5202a5deb0e788c" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5e72a008727ce23382c805026711435c318451e2039669dfe5202a5deb0e788c" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

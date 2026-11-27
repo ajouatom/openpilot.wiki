@@ -16,7 +16,7 @@
 Scales the stock-navigation curve target speed. Lower values reduce the target; higher values increase it. The curve minimum-speed setting also applies.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="d7d7c0cb16318975764073a9d7bc6419a2c445c563593453c286d9773bbb4aeb" semantic="f3dffbdf6da55bcf82d808f63277a4b3b715bd7cffaad723d754a4d09841efc5" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d7d7c0cb16318975764073a9d7bc6419a2c445c563593453c286d9773bbb4aeb" semantic="f3dffbdf6da55bcf82d808f63277a4b3b715bd7cffaad723d754a4d09841efc5" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`
