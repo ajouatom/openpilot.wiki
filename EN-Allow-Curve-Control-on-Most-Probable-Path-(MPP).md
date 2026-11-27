@@ -26,7 +26,25 @@ With stock-navigation curve control enabled, also allows the predicted path with
 <!-- CARROT:AUTO:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+On also permits the predicted path without a destination. Off uses curves on destination-guidance paths only.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Enable stock-navigation curve control first. An unknown path never authorizes deceleration.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+A predicted path does not establish exit intent. Ramp control still requires its separate direction checks.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveMppControl -->

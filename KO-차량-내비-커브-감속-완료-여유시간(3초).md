@@ -27,7 +27,25 @@
 <!-- CARROT:AUTO:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+높이면 커브 지점보다 더 일찍 목표속도에 도달하도록 계산합니다. 낮추면 완료 지점이 커브에 가까워지며, 0은 추가 시간 여유를 두지 않습니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+커브 감속이 완료되는 시점을 조정할 때 사용합니다. 실제 감속은 현재 속도와 내비 감속률의 영향도 받습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+과속카메라 감속 완료 시간과 독립된 설정입니다.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveCtrlEnd -->

@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 유효한 순정 내비 커브를 감속 후보로 사용합니다. 끄면 커브에 의한 감속은 해제되지만 참고 속도 표시는 남을 수 있습니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+지원되는 순정 내비 정보가 들어오는 차량에서 사용합니다. 외부 내비 연결, 경로 만료 또는 최신 도로 정보 유실 시에는 적용하지 않습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+계산속도는 도로에서 보장되는 안전속도가 아닙니다. 다른 감속 후보가 더 낮으면 그 속도를 따릅니다.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveControl -->

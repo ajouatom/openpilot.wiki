@@ -26,7 +26,25 @@ With stock-navigation curve control enabled, allows exit-ramp curves only with a
 <!-- CARROT:AUTO:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+On uses a supported ramp curve when a nearby exit direction matches a single turn signal. Off excludes ramp-branch curves.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Requires stock-navigation curve control. Unknown exit direction and hazard lights prevent application.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+Unrelated branch paths are excluded. A turn signal alone cannot supply missing ramp information.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviRampCurveControl -->

@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启时，在附近出口方向与单侧转向灯一致的情况下使用支持的匝道弯道。关闭时排除匝道分支弯道。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+须先开启原车导航弯道减速控制。方向不明或开启双闪时不应用。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+不使用无关分支路径；仅有转向灯不能补足缺失的匝道信息。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviRampCurveControl -->

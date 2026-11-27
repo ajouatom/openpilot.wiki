@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviJunctionAssist -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启时，在原车导航确认的附近合流或分流点降低加速度上限。关闭或踩加速踏板时解除限制。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+与弯道控制开关独立。外部导航连接或导航、道路信息无效时不应用。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+此设置不会发起或取消换道和自动超车。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviJunctionAssist -->
 
 <!-- CARROT:SETTING:END VehicleNaviJunctionAssist -->

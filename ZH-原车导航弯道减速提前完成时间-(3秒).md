@@ -27,7 +27,25 @@
 <!-- CARROT:AUTO:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+数值越高，计划在弯道前越早达到目标速度；越低则越靠近弯道。0表示不增加时间余量。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+用于调整弯道减速完成时点；实际减速也受当前速度和导航减速率影响。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+此设置与测速摄像头减速完成时间独立。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveCtrlEnd -->

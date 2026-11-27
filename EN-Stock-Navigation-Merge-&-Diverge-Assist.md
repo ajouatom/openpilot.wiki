@@ -26,7 +26,25 @@ With external navigation disconnected, caps acceleration at 0.8 m/s² above 36 k
 <!-- CARROT:AUTO:END VehicleNaviJunctionAssist -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+On lowers the acceleration ceiling near a stock-navigation merge or diverge. Off or an accelerator press releases this cap.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Independent of the curve-control switch. External navigation or invalid navigation/road information prevents application.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+This setting does not start or cancel a lane change or automatic overtaking maneuver.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviJunctionAssist -->
 
 <!-- CARROT:SETTING:END VehicleNaviJunctionAssist -->

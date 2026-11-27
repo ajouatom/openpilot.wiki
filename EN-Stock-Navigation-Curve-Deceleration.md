@@ -26,7 +26,25 @@ Uses supported Hyundai/Kia/Genesis stock-navigation curves to slow before highwa
 <!-- CARROT:AUTO:END VehicleNaviCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+On uses valid stock-navigation curves as a deceleration candidate. Off releases curve control; the reference-speed display may remain.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Use with a supported stock-navigation data stream. External navigation, an expired path or lost road information prevents application.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+The calculated speed is not a guaranteed safe road speed. Other lower speed candidates still take priority.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveControl -->

@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启时也允许未设目的地的预测路径。关闭时仅使用目的地引导路径的弯道。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+须先开启原车导航弯道减速控制；无法确认路径时均不减速。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+预测路径不代表驶出意图；匝道仍需满足独立的方向确认条件。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveMppControl -->

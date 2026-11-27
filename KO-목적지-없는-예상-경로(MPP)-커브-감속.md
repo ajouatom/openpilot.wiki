@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 목적지가 없는 예상 경로도 허용합니다. 끄면 목적지 안내 경로의 커브만 사용합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+차량 내비 커브 감속 제어를 먼저 켜야 합니다. 경로를 확인할 수 없으면 어느 상태에서도 감속하지 않습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+예상 경로는 실제 진출 의사를 뜻하지 않습니다. 램프는 별도의 방향 확인 조건을 만족해야 합니다.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveMppControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveMppControl -->

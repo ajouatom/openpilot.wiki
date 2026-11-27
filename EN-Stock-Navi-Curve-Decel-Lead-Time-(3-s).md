@@ -27,7 +27,25 @@ Lead time for reaching the target speed before the curve point. Higher values fi
 <!-- CARROT:AUTO:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### Behavior
+
+Higher values plan to reach the target earlier before the curve. Lower values finish closer to it; zero adds no time margin.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### Usage
+
+Use to adjust when curve deceleration finishes. Current speed and the navigation deceleration rate also affect braking.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+Independent of the speed-camera deceleration completion time.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveCtrlEnd -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveCtrlEnd -->

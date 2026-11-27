@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 가까운 진출 지점의 방향과 단일 깜빡이가 일치할 때 지원되는 램프 커브를 사용합니다. 끄면 램프 분기의 커브는 제외합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+차량 내비 커브 감속 제어가 필요합니다. 방향을 알 수 없거나 비상등이 켜져 있으면 적용하지 않습니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+본선과 무관한 다른 분기 경로는 사용하지 않습니다. 깜빡이만으로 램프 정보를 만들어 내지 않습니다.
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviRampCurveControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviRampCurveControl -->

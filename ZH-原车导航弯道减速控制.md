@@ -26,7 +26,25 @@
 <!-- CARROT:AUTO:END VehicleNaviCurveControl -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" reviewed-at="2026-11-27T04:00:00Z" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+开启时将有效的原车导航弯道作为减速依据。关闭则解除弯道控制，但可能保留参考速度显示。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+仅适用于支持的原车导航数据。外部导航连接、路径过期或道路信息丢失时不应用。
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+计算速度并不保证道路安全；其他更低的目标速度仍然优先。
+<!-- CARROT:SECTION:END REFERENCE -->
+
 <!-- CARROT:MANUAL:END VehicleNaviCurveControl -->
 
 <!-- CARROT:SETTING:END VehicleNaviCurveControl -->
