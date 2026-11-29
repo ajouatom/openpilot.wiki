@@ -16,13 +16,13 @@
 SET/DECEL up/down speed unit(Basic unit)
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:AUTO:SOURCE facts="75dec721e9ec758e5b5fe382040a2ff03c9ca8a24d67fd877d6ae774b067b03a" semantic="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="df3f8aac6a5548902e78c1e0ae02de266915e34dec8643fa00e04f16f54e0b35" semantic="35a68519a9ccc12a45ae170f34a5b8fb630ba7ea4adf6ed13f0f56d871249075" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `10km/h`
-- **Range:** `1km/h` ~ `100km/h`
+- **Default:** `10km/h / mph (IsMetric)`
+- **Range:** `1km/h / mph (IsMetric)` ~ `100km/h / mph (IsMetric)`
 - **Step:** `1`
-- **Display unit:** `km/h`
+- **Display unit:** `km/h / mph (IsMetric)`
 - **Menu:** Driving \> Buttons & Presets \> Speed Units
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END CruiseSpeedUnitBasic -->

@@ -16,13 +16,13 @@
 Uses lane mode above the set speed. Temporarily switches to laneless if model speed starts below 70% of measured speed or ends below 70% of its starting value; recovery requires about one second of acceptable conditions.
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="3917490bdc292cc494f232eed809a06a3b5a471107ad2d8927beea3144565cf2" semantic="9482c046d017df996fafb1a43bed6362e51c89952cf90e9d08991f354560e6f3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7ece8e60774cf9721404bd40d3b928f3417f05995b0c90ada212bc0165c3b706" semantic="99c296c031c61df53b18bbfcef0c5db0bb95fafb95720e93c5f828e70748c267" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `0km/h`
-- **Range:** `0km/h` ~ `200km/h`
+- **Default:** `0km/h / mph (IsMetric)`
+- **Range:** `0km/h / mph (IsMetric)` ~ `200km/h / mph (IsMetric)`
 - **Step:** `1`
-- **Display unit:** `km/h`
+- **Display unit:** `km/h / mph (IsMetric)`
 - **Menu:** Driving \> Steering \> Lane Mode
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END UseLaneLineSpeed -->

@@ -16,13 +16,13 @@
 엑셀톡기능:가속페달을 톡 밟았다가 뗌 설정속도 이상에서 작동
 
 <!-- CARROT:AUTO:BEGIN AutoGasTokSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="0a3f82d1945559fb8ae14904db0a3eda4eeedbd0cb0a66e1d6ad62cda30f013c" semantic="566c9988c19eba63fd6ef647f6a0e4a6d6ba01d071de04c633eb540cc2cf4441" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e5e479e5fa4dd05172f1aaf73beb1ea6270acad094c7aa69adc86fb85dae4e53" semantic="ae769754e777b27a749c1e0be9cdeff0c0eca782acf3e7e945a1d27b023e3bd7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
-- **기본값:** `0km/h`
-- **범위:** `0km/h` ~ `200km/h`
+- **기본값:** `0km/h / mph (IsMetric)`
+- **범위:** `0km/h / mph (IsMetric)` ~ `200km/h / mph (IsMetric)`
 - **변경 단위:** `5`
-- **표시 단위:** `km/h`
+- **표시 단위:** `km/h / mph (IsMetric)`
 - **메뉴:** 주행 제어 \> 시작·오토 \> 오토크루즈
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoGasTokSpeed -->

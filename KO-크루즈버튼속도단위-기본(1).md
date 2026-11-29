@@ -16,13 +16,13 @@
 크루즈버튼 속도조절 단위(기본단위)
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:AUTO:SOURCE facts="f2a058ce8c5f8eb7ee98e2d54eedaae1e0947b2123c6c2f429c641b5f81f38a3" semantic="7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="bc9468f84d586ed2d95b58ab710e45f6876cae3346c2b4437c3dc2cb8ae75d0a" semantic="35a68519a9ccc12a45ae170f34a5b8fb630ba7ea4adf6ed13f0f56d871249075" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
-- **기본값:** `10km/h`
-- **범위:** `1km/h` ~ `100km/h`
+- **기본값:** `10km/h / mph (IsMetric)`
+- **범위:** `1km/h / mph (IsMetric)` ~ `100km/h / mph (IsMetric)`
 - **변경 단위:** `1`
-- **표시 단위:** `km/h`
+- **표시 단위:** `km/h / mph (IsMetric)`
 - **메뉴:** 주행 제어 \> 버튼·프리셋 \> 속도 단위
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END CruiseSpeedUnitBasic -->

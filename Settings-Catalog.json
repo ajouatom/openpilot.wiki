@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "d1a4be183f142d2103f8cc707b5f60ef73c12628",
-  "contentHash": "16a4c57427a7cc354734923674ad15d6ce42e9b04a3971e214689d67e92657e6",
-  "generatedAt": "2026-11-29T08:10:36Z",
+  "catalogCommit": "80844a266eb1d77527edff0cc2285b2c4a292d4a",
+  "contentHash": "94eb06e12c6607a4c77edc9c887fa8c05f99519dc8bb7256a63fa5d8a7f5c6fb",
+  "generatedAt": "2026-11-29T08:59:03Z",
   "locales": [
     "ko",
     "en",
@@ -69,12 +69,12 @@
       "hash": "b13e44e6bbbe665981e2ccf9f5d7801457eb4efb8de1cb3a6effac37cf255e6d"
     },
     "EN-Auto-Cruise-Accelerator-Tap-Start-Speed.md": {
-      "bytes": 1902,
-      "hash": "f2da306c31e5c6bb556caad742eb02a576734fb68753726742fb648a4e5f9092"
+      "bytes": 1975,
+      "hash": "d194db206b88ab965350f60671e950bff5cbac8f054b1a9e0db0d2c5d9f0a16a"
     },
     "EN-Auto-Cruise-Gas-Release-Cancel-Speed.md": {
-      "bytes": 1895,
-      "hash": "61989ad69ad644056632b4149a860b9e9930417878b5b38637429dd813780820"
+      "bytes": 1968,
+      "hash": "22c0c354071b57dfe39cd5a13fc90c49ab6d99d1a4c4359473684580e2599bec"
     },
     "EN-Auto-Cruise-control(HKG-only).md": {
       "bytes": 2852,
@@ -189,8 +189,8 @@
       "hash": "e4be86148bf40db6b389c9c2b7bb4a0401535da47fbdb1344db983079a11f752"
     },
     "EN-Cruise-Button-Long-Delay-(40).md": {
-      "bytes": 2123,
-      "hash": "7b446a51b723c33419b103b175ad61f6470d01c5fe6960a2e3827123fd32368f"
+      "bytes": 2238,
+      "hash": "24804e5cadebcb08fede69c24a69f86691c6c5113cbcc5abfdb7859dff0f4c6f"
     },
     "EN-Cruise-Button-Mode(0).md": {
       "bytes": 2187,
@@ -213,32 +213,32 @@
       "hash": "dec1747532118d9e655a94ba2f2e510603c2072e3206c28636dff769f15af237"
     },
     "EN-Cruise-Speed-Unit-Baic(10).md": {
-      "bytes": 2139,
-      "hash": "9387fad0133dad9beaeeb56f848657da0adcb248fc7369834581217acd19ae0f"
+      "bytes": 2212,
+      "hash": "612f4257a299863d47a257fff88e6b2cb0389cc387af1ab8cfd8d9962b192412"
     },
     "EN-Cruise-Speed-Unit-Extra(10).md": {
-      "bytes": 2205,
-      "hash": "ffaa9a2580498f4417fa8677ea76ec013db5d6a749bcac7ee0b29aab91b36572"
+      "bytes": 2278,
+      "hash": "0943f6bb6377d89016ef467405f24d58a1e79b2d0fa89aec968d048875900401"
     },
     "EN-Cruise-Speed1(30).md": {
-      "bytes": 1924,
-      "hash": "b511b6e182511684ce3c61ab059381f65d9f99a72628917d160ca99c0981d474"
+      "bytes": 1997,
+      "hash": "5baec1ba28d61e7be2c373da6ee7b8a59694900348f0f51edeef9a9aa764e1b0"
     },
     "EN-Cruise-Speed2(50).md": {
-      "bytes": 1870,
-      "hash": "cb8373d54286cf6cd9477c594e44575693100227f579816a14a518be786edf14"
+      "bytes": 1943,
+      "hash": "6bf680bebf613bb3f543cf3055f8fbb1aa50067398ad328d2e0dc10ce83522e0"
     },
     "EN-Cruise-Speed3(80).md": {
-      "bytes": 1868,
-      "hash": "9629bfcb7cbea1346e3baecb736435b676fddb5b15cc168d0836a18aae985ae0"
+      "bytes": 1941,
+      "hash": "3072675309f025bb760a3e7e734f989ec2be84020366149b52cd3d2e43b600cc"
     },
     "EN-Cruise-Speed4(110).md": {
-      "bytes": 1872,
-      "hash": "c51d806a3a6091dcae3f7d3ad35fbfe93f3cfc92531b79dd5205354372de23a7"
+      "bytes": 1945,
+      "hash": "06c88e151d4c0b97d9661f8241886f105a70e87edb77c75779c33d3048576807"
     },
     "EN-Cruise-Speed5(130).md": {
-      "bytes": 1870,
-      "hash": "2f16743de1974f0d2935d51ac0f3426456367a91b38ad776ac1eb106a99d528e"
+      "bytes": 1943,
+      "hash": "509bb5a56a2ed37eea34f77cf9772e80bb29ff5273b41509e45634ee0f0430cd"
     },
     "EN-CruiseEcoControl(2km-h).md": {
       "bytes": 2029,
@@ -469,8 +469,8 @@
       "hash": "9a7ab0ff468edf0ee04c43d24ccb914d725c0a370d1543f9d5e408d39e8f3660"
     },
     "EN-Laneline-Speed(0).md": {
-      "bytes": 2237,
-      "hash": "99b0118f0e875140586746316fb1628006713baa55a4d833b87c38a91dc1280d"
+      "bytes": 2305,
+      "hash": "ce831b5a0f8514b273d6f18359f6d2bce6042282cb3929bffec8638b13ed21c7"
     },
     "EN-LatSmoothSec(13).md": {
       "bytes": 2029,
@@ -605,16 +605,16 @@
       "hash": "7dee8aaae466e47e56099a89d05c61e754e1ebab1eccb35a0b1d2e2af716a481"
     },
     "EN-Rear-Camera-Post-pass-Hold-Distance-(m).md": {
-      "bytes": 3281,
-      "hash": "ddac50fd7363bbeb3a5478dad43e0020d491232f531b0cbc9f15f3587cb2446f"
+      "bytes": 3313,
+      "hash": "e36b7edaa245f9fe6ca4cf0af851ed6cffcf878780d53b243ae0967ca9f8e51a"
     },
     "EN-Record-RoadCam.md": {
       "bytes": 1905,
       "hash": "17dfdfbd24de8c71f975450f198ba7db6bbcd9a5b152a8ca70c673d877eab8dd"
     },
     "EN-Right-lane-change-distance-before-a-turn-(m).md": {
-      "bytes": 4550,
-      "hash": "105af7a3826741fbbf723a64d7f6d213441426ce9c2c43d15909c50ea96e6aa1"
+      "bytes": 4582,
+      "hash": "d1db1a587b5467826b05d06d1ccaec4bc048f60743d2ea3b95ea7e0e1d88d432"
     },
     "EN-RoadSpeedLimitOffset(-1).md": {
       "bytes": 2138,
@@ -693,8 +693,8 @@
       "hash": "09544d60c7e79b016234bd653b21ead4aace192b8c266012749fd73593ddefa3"
     },
     "EN-Speed-Bump-Early-Release-Distance-(200-cm).md": {
-      "bytes": 2737,
-      "hash": "ab22912c73754328d6d80c5124fe4fea65230c1e43ec5428cafd5d8c05358699"
+      "bytes": 2756,
+      "hash": "def37fcc6183b7902f883b12ca654abda8b756e46595730f8654951a2902bef4"
     },
     "EN-Speed-TF-multiplier.md": {
       "bytes": 2197,
@@ -1213,8 +1213,8 @@
       "hash": "19a13f46170437d1d1f84d4053fbc7a3e1e238f7a89898b9855a8f0c118a51cd"
     },
     "KO-가속페달-해제-시-크루즈-해제-속도(30).md": {
-      "bytes": 2081,
-      "hash": "8d09c360825eeff404bfa780b4720062c87ddd57bb1b5d1a97d8c71f5a3df09a"
+      "bytes": 2154,
+      "hash": "2725140dff28a0c1d9d3007553e66d63d32b33a1be53bcc485696e505948905e"
     },
     "KO-감속-시-차간-여유(0-).md": {
       "bytes": 2519,
@@ -1341,8 +1341,8 @@
       "hash": "2cf2941f258a54dc26a671cb34ca9a1cfc29a3c98cc2e3d1f61ec6ef05298ab6"
     },
     "KO-레인모드-속도(0).md": {
-      "bytes": 2431,
-      "hash": "88678d610a1301d522ca32ddcf449d8034c1ecbb1551d27607b81e1d59b26055"
+      "bytes": 2499,
+      "hash": "18106a894e4b5870029523ec4dde7895ef078265cbe493650ebb2570de4450a1"
     },
     "KO-레인모드-차선조절옵셋-(0)cm.md": {
       "bytes": 2270,
@@ -1377,8 +1377,8 @@
       "hash": "71aa57058375adcaeac7034c3d415c403b86081a4b1b46237c3a54271f8de4fa"
     },
     "KO-방지턱-감속-조기-종료-거리(200cm).md": {
-      "bytes": 2946,
-      "hash": "02c54347ae5abcc7e9937d4e1b0d29d39219c4210df8c662cfdc96bc93c6aaeb"
+      "bytes": 2991,
+      "hash": "0798ee0075dbe540e09a30931518d4b09d0d2b1eecf5556f727152796c33711a"
     },
     "KO-부팅시-핫스팟켜기.md": {
       "bytes": 2020,
@@ -1445,8 +1445,8 @@
       "hash": "b10423ab7d019fc37d8adafc68858a5a2a35b634a8db03c1b69f2fd3c56eb14e"
     },
     "KO-오토크루즈-엑셀톡-시작속도.md": {
-      "bytes": 1990,
-      "hash": "0e71fa5c858b5d584165824b6a4aa5749427def59cbf443b92df034ba5095f04"
+      "bytes": 2063,
+      "hash": "88425cbf36ee497fd7891aee69fbad0e38e9b6e6ae823efb2b69f5c985b59226"
     },
     "KO-오토크루즈제어(HKG-only).md": {
       "bytes": 3163,
@@ -1509,8 +1509,8 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-자동-차선변경-거리(m).md": {
-      "bytes": 5060,
-      "hash": "beea850b7f78bcd01bd8ed0040429f06da2cc467f444a8fb50c35ad4354ba3ff"
+      "bytes": 5093,
+      "hash": "36e2f64ab3c70187cde34555e5737a9e9cca22665e7a9a125db4eb6addaa4289"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1685,16 +1685,16 @@
       "hash": "64b6ff96caf847f17d309f7881a26a1e0829155358fbe0bd4aaf4f1731368f7f"
     },
     "KO-크루즈버튼롱딜레이(40).md": {
-      "bytes": 2346,
-      "hash": "7b2b3231789360cf2692d5698f0ef5fee0ebfb15f482862f01822e31b9687cb2"
+      "bytes": 2462,
+      "hash": "59a8694f793918bfc3623025c588f5fc7e257ff6495c5cf45f57aa32492daa4c"
     },
     "KO-크루즈버튼속도단위-기본(1).md": {
-      "bytes": 2318,
-      "hash": "ce2d378270f0b18f501feda18eca27bf4e03942e8a14021409afc1b6ad36e71b"
+      "bytes": 2391,
+      "hash": "ea786c484955304b09b48e8a17919f6c0b7c169b6c9e705e47606a249982f017"
     },
     "KO-크루즈버튼속도단위-확장(10).md": {
-      "bytes": 2423,
-      "hash": "f879240f72c55327e6ea3c6428f6899b95715a6dc35825c139e32482f0f17696"
+      "bytes": 2496,
+      "hash": "a6f3f19180ebefcded365b7ce4147174ba46b881fa8800d86a3f1c437cba1488"
     },
     "KO-크루즈버튼스팸쉬기(30).md": {
       "bytes": 2342,
@@ -1713,24 +1713,24 @@
       "hash": "cd5fa7db62d6afdf60d05487e17303087e1029b3ee2d620edc3e7bf9c7b16cff"
     },
     "KO-크루즈속도1(30).md": {
-      "bytes": 2073,
-      "hash": "6e5a720e62f4ef25862bec301544beb6f9c8229d34261cf9ef3f61500de8d63b"
+      "bytes": 2146,
+      "hash": "6efc61651adb14f5c0c0a1b7f5a5e76a4baca7276f76835ca82118ece1654b3a"
     },
     "KO-크루즈속도2(50).md": {
-      "bytes": 2037,
-      "hash": "45b3639a8548a3c7c1ed21b534fde0260f12eac1adab05cefd3f74e78678e785"
+      "bytes": 2110,
+      "hash": "ca622419273599a075fa2e1f4fb8794a62016f88bfadafa79e9cc549d00c114e"
     },
     "KO-크루즈속도3(80).md": {
-      "bytes": 2037,
-      "hash": "41d3d5cf6e9c4cda1350d1882de0443373b4cf914f3633580a9522d9514f66be"
+      "bytes": 2110,
+      "hash": "dd40826bc058ff5b5c96a415c7b7d3aabefc1c8dbbcd787df9268355f3dc4a7f"
     },
     "KO-크루즈속도4(110).md": {
-      "bytes": 2039,
-      "hash": "dc66c38ea07d52a4f757cbca2ba0dde0d05aae2900f2129f861524c32d9c3a3a"
+      "bytes": 2112,
+      "hash": "743e00c9c577875073456e086827eed2ed2876f3b801fd7b2bd6630769cf1d26"
     },
     "KO-크루즈속도5(130).md": {
-      "bytes": 2039,
-      "hash": "de8d3786fa0052e40e92d477c72d8a90e95aedc4217e762100f77775cf78961e"
+      "bytes": 2112,
+      "hash": "0c6d901e2fd7be438283df884eb206ba92145c3b2585644a54845751a5e6f296"
     },
     "KO-크루즈연비제어(2km-h).md": {
       "bytes": 2204,
@@ -1789,8 +1789,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "KO-후면단속-통과-후-유지-거리(m).md": {
-      "bytes": 3477,
-      "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
+      "bytes": 3510,
+      "hash": "c7e12196d2cbf60b0aa6e0590c76313039920d40a39ad9de3af5a20fb1a1c880"
     },
     "Settings-Catalog.md": {
       "bytes": 111259,
@@ -1973,8 +1973,8 @@
       "hash": "ff5d70be03b17aece7182068a02b0efaacab22b27a656e9b67a3c5a9894a3e5e"
     },
     "ZH-减速带减速提前解除距离(200厘米).md": {
-      "bytes": 2583,
-      "hash": "0ed76adafd8990789ee12662928bd6575053ffebe028ff3ab67bf0ae3072ecff"
+      "bytes": 2588,
+      "hash": "cac2dcddf1044745e9f67e0d021176a9c48b304cc6e662ff3df431cd95e00d95"
     },
     "ZH-减速带结束点-(1秒).md": {
       "bytes": 1255,
@@ -2093,12 +2093,12 @@
       "hash": "e5d5262ec38e12c9a7afff3547cd7cbf1dc84c685b082e805b9d8ae3bb0166bb"
     },
     "ZH-右转前自动变道距离(米).md": {
-      "bytes": 4143,
-      "hash": "584936c1c38685222bfd126f02eb3ce49b8a0eea24cf6a38e3216bcfadb435b5"
+      "bytes": 4175,
+      "hash": "32710218a89528eeba2f6be83161f320c79079f8277df48cafbab6a09db74aca"
     },
     "ZH-后向摄像头通过后保持距离(m).md": {
-      "bytes": 2966,
-      "hash": "0e2647dfdccde5ea64151d7916dcc3938efcd69955168b07517f8993b0c918c1"
+      "bytes": 2998,
+      "hash": "05be90e8fd95b9222b1e0a6857905e43f5b5126dc15daf25e109cb26fbe8076b"
     },
     "ZH-启动加速度限制.md": {
       "bytes": 1237,
@@ -2213,8 +2213,8 @@
       "hash": "51496b22c7aa0f891e220eb6ad07662646f2b8cf56caa93b44085e8c207ec313"
     },
     "ZH-巡航按键长按延迟(40).md": {
-      "bytes": 1269,
-      "hash": "cd399236bbe93cac15daac1ad39175de115de4846562ccdc950f759f71272507"
+      "bytes": 1366,
+      "hash": "1f1acb161f62be49f3e87a0d4cee1743a5f32d3bd46a5dfcc49a400b9af5c3ea"
     },
     "ZH-巡航滑行余量.md": {
       "bytes": 3040,
@@ -2225,32 +2225,32 @@
       "hash": "9c6dfd7a5e53ddc9e3882d34c573d4620e8a1ffbbddfa3fbc8eeeecd5ca984ad"
     },
     "ZH-巡航速度1(30).md": {
-      "bytes": 1230,
-      "hash": "e50b1e7276690b72edbd966bb4c07f98a824116b0f663fd039a68f0aea4e49fb"
+      "bytes": 1298,
+      "hash": "d03f5b4fe9d2cef67b49501cc505548671f54fa95a80ab6d3875f4bc1f4b90f3"
     },
     "ZH-巡航速度2(50).md": {
-      "bytes": 1195,
-      "hash": "0764a40e8e8bcd61e69d3e60bc13e7952b52bc3216b1a1b5b96d8db93fbd2687"
+      "bytes": 1263,
+      "hash": "35d1c766655e2ca26439021dd7ef505a0d1ffca372eabf7ebfced7ef92ce8d19"
     },
     "ZH-巡航速度3(80).md": {
-      "bytes": 1195,
-      "hash": "58a714d11f7fb98558290d479dd46135711d2aab10068eb493beeb4024dad45f"
+      "bytes": 1263,
+      "hash": "b638784c9a3262fc2e9b5139008f844627d08857c08c07c8b30ab14526809976"
     },
     "ZH-巡航速度4(110).md": {
-      "bytes": 1197,
-      "hash": "cd28ba2d3e36301a2228954c11bb6b7f67a6a76a54e2fa637069a726c6d41a7c"
+      "bytes": 1265,
+      "hash": "ae1b6c7a5f8bc37bcae6c378900a29677f53129ae828f1682eec6daed5e659de"
     },
     "ZH-巡航速度5(130).md": {
-      "bytes": 1197,
-      "hash": "ed8f8439fbb2d40d1e3e9c2301fb0b77ecc7dc0c29f7ae9125a2add0f33608b0"
+      "bytes": 1265,
+      "hash": "17304d567f294495210ba09945dcbb6bae8ee4a6d8b18a627b20a2d70a07d2c1"
     },
     "ZH-巡航速度单位基础(10).md": {
-      "bytes": 1286,
-      "hash": "86ab62c2ba22b7098fa0d85c08469b2ea6270913df934419b204ea8375d98181"
+      "bytes": 1354,
+      "hash": "22b7762f3af16c3513ab4560caafd40d2f2c07819ac1545a954f7ca97b54c319"
     },
     "ZH-巡航速度单位扩展(10).md": {
-      "bytes": 1249,
-      "hash": "cf5046d47aee5daa383d23149fbb13f8451682a401273da629db855db8e47ee4"
+      "bytes": 1317,
+      "hash": "37238be2dafc80a3e83599f48d54b95390527149778ef95abb3026d8e65c58c8"
     },
     "ZH-开启热点-(0).md": {
       "bytes": 1111,
@@ -2469,12 +2469,12 @@
       "hash": "d210fcbad6246d66d0091d925323a40e83422a4d31c05cf17d8b497911bea326"
     },
     "ZH-自动巡航-松开油门取消速度.md": {
-      "bytes": 1322,
-      "hash": "f80f9df23d934306f351b327e32455ef26ab0e7c3345cee232abd9d9477a8ce8"
+      "bytes": 1390,
+      "hash": "d316aeb44e3a06f564d14a243e0fbeca54d225d3967d2d8a332bbfe20ce6e4a2"
     },
     "ZH-自动巡航-踩油门起步速度.md": {
-      "bytes": 1279,
-      "hash": "2fc0b7bc2dbccc122eb777d0660ac58c1ce428adabf05526f479f72331a4fdc9"
+      "bytes": 1347,
+      "hash": "a8dfdca52af1a9f6d0c593ecd5c215768b4660a7dd0027a171d65d5ad8dbfffa"
     },
     "ZH-自动巡航控制-(仅限现代-起亚).md": {
       "bytes": 1265,
@@ -2585,8 +2585,8 @@
       "hash": "998138fb88baf5311418d0d1b2c51ee96404a18808609eef09580440c11d1d5c"
     },
     "ZH-车道线-速度-(0).md": {
-      "bytes": 1390,
-      "hash": "4fd6c2b443ff5d59d155dbb9b10008523d9838db042e3d545f6a4c6eda61eee2"
+      "bytes": 1458,
+      "hash": "a70a52013a64279cb3af3d43c9537005f910aae0b288dd79aaccee92a76b5179"
     },
     "ZH-车道置信度阈值.md": {
       "bytes": 1546,
@@ -2690,8 +2690,8 @@
     }
   },
   "review": {
-    "current": 58,
-    "needs_review": 165
+    "current": 55,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -2925,25 +2925,25 @@
       "locales": {
         "en": {
           "anchor": "AutoGasCancelSpeed",
-          "factsHash": "7f2e37ad7463b42b773ae3e130f4e0c6572d5f36367ecbd6eec30ea847abb267",
+          "factsHash": "fa733019845d0c385d76a521cec764c6c3ed3231dddbb7c41424e2cc974cc573",
           "page": "EN-Auto-Cruise-Gas-Release-Cancel-Speed.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoGasCancelSpeed",
-          "factsHash": "0ae3b7303cc2ea4790ee050b17db3ccbd736539c96d0d758a3f12d8eb647a6c5",
+          "factsHash": "9f285b424bebc65f5b56e82169ca15409e371236c88a95f30b693c5b751b08d2",
           "page": "KO-가속페달-해제-시-크루즈-해제-속도(30).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoGasCancelSpeed",
-          "factsHash": "17bdc32c1f2bdb6ed599bf46ed4960bf434eb62843fb38483a6398e9fd25e536",
+          "factsHash": "068961b579ca4eb58319f02aaf5d40f1890aff762acc2a10ec31284d3487f6c0",
           "page": "ZH-自动巡航-松开油门取消速度.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "93fa59e0c6761db851d9a73b8ceb501e211a24304f3b3f35a030a37bb4e5df3f"
+      "semanticHash": "aab994319d3da1bd0b7c5e38cf40bbb3ef3f80f31d5b4b82ed25fedd8629bc6c"
     },
     "AutoGasSyncSpeed": {
       "group": "BASIC_AUTOCRUISE",
@@ -2975,25 +2975,25 @@
       "locales": {
         "en": {
           "anchor": "AutoGasTokSpeed",
-          "factsHash": "0190e0082c146f84306bb56095497f75f89a22893d56c4db369eeffb222c746a",
+          "factsHash": "e46dac74d00d24cc5c243852d7f2bb81ab43426ba63f916aed474a6c63a4f955",
           "page": "EN-Auto-Cruise-Accelerator-Tap-Start-Speed.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoGasTokSpeed",
-          "factsHash": "0a3f82d1945559fb8ae14904db0a3eda4eeedbd0cb0a66e1d6ad62cda30f013c",
+          "factsHash": "e5e479e5fa4dd05172f1aaf73beb1ea6270acad094c7aa69adc86fb85dae4e53",
           "page": "KO-오토크루즈-엑셀톡-시작속도.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoGasTokSpeed",
-          "factsHash": "9a1f1950f58a2ae3342e145acf00d7ad6b9c3ba648136b1a5a7895748c3956f3",
+          "factsHash": "4faec0c6131c798403313269e0972b92e5ded141bfa16642e6a99e2312c008ab",
           "page": "ZH-自动巡航-踩油门起步速度.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "566c9988c19eba63fd6ef647f6a0e4a6d6ba01d071de04c633eb540cc2cf4441"
+      "semanticHash": "ae769754e777b27a749c1e0be9cdeff0c0eca782acf3e7e945a1d27b023e3bd7"
     },
     "AutoNaviCountDownMode": {
       "group": "SPEED_CAMERA",
@@ -3025,50 +3025,50 @@
       "locales": {
         "en": {
           "anchor": "AutoNaviRearCameraHoldDistance",
-          "factsHash": "76318c5367973ebc5f1d96176a24349c92622aa5443bcc8662969f7332c7ddd4",
+          "factsHash": "dfc62aca573d29dff3bb5875df8af56778460e82e723a8b271f61b3136ab69af",
           "page": "EN-Rear-Camera-Post-pass-Hold-Distance-(m).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoNaviRearCameraHoldDistance",
-          "factsHash": "b5c83e2282eb74e5fd4dcba9a8accb5aecfb7982e2191e82217a241c382819e1",
+          "factsHash": "ae859cd6cca9864184fb8c27543b592c6684cdc76e460d51313dcdde0e128434",
           "page": "KO-후면단속-통과-후-유지-거리(m).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoNaviRearCameraHoldDistance",
-          "factsHash": "d3e82bb4fcb9e00276325e16a3004084c841a80e45b3172572f2e2278b23000a",
+          "factsHash": "7b4ef3bbe740e1c5b9e25fa5449038825f5b1ae4b278037014237d4e789f9e8b",
           "page": "ZH-后向摄像头通过后保持距离(m).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "8b904f46c8e8a1e5c6c381366357034716287800c77b9036e8dc99eac2ec8689"
+      "reviewStatus": "needs_review",
+      "semanticHash": "dd3bce6a935a476d8b4677157550799b48abb73be3d7dfed2188ceed509fde7f"
     },
     "AutoNaviSpeedBumpEndDistance": {
       "group": "SPEED_BUMP",
       "locales": {
         "en": {
           "anchor": "AutoNaviSpeedBumpEndDistance",
-          "factsHash": "f99635c40ccfffe7b0bbeeccfc73214a4b17c4e42c22225668dce7bf039ee76f",
+          "factsHash": "25b0323cce69e06caf4984222c493c637ee81e9208f45fbff9ba5d6f66b7a74a",
           "page": "EN-Speed-Bump-Early-Release-Distance-(200-cm).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoNaviSpeedBumpEndDistance",
-          "factsHash": "2c45b9ce1af7914380e7bba802dce08bb208de460867f2da7bb0e69b93f7e7b8",
+          "factsHash": "fcc918b5c9737b1baa8405824e2c9069fc635dda9a6ca0fe56d3fef37e3b49a0",
           "page": "KO-방지턱-감속-조기-종료-거리(200cm).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoNaviSpeedBumpEndDistance",
-          "factsHash": "de8cbc3d45819a1d19f8f924654a76516959395b16d4ff0576736058a6153182",
+          "factsHash": "a38befc31727497bd847c4d494bb1d50d1231a7ee1b1595b7aeab0311313512e",
           "page": "ZH-减速带减速提前解除距离(200厘米).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "1d2c29dce19e2a3851161d46ce76db89eb7be23e3f9b3b3c1be663a3e2b402c9"
+      "reviewStatus": "needs_review",
+      "semanticHash": "edad75a8d7ae3f8ba8ba96ba86a1737317f442e168cc8df3e7e5978353daa2ce"
     },
     "AutoNaviSpeedBumpSpeed": {
       "group": "SPEED_BUMP",
@@ -3325,25 +3325,25 @@
       "locales": {
         "en": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "ce3f2ae3b8def12c28ede29068cd600c06c36739c6a300c342fc05019a7c79cc",
+          "factsHash": "7c55da943c2a495bf7fe1a95309777c0207c8733e0fb58842c40404703220ce4",
           "page": "EN-Right-lane-change-distance-before-a-turn-(m).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "925cf60141de277885476dad87b99c73d1bfeae1da36da4cc1d1c66c54ede573",
+          "factsHash": "bfe0da907d0ccbdd4e16aefd91440787168904949697cd10eb0e8faebafb6c70",
           "page": "KO-우회전-전-자동-차선변경-거리(m).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "d177a23445eaed246406a432ca63b4fa86ece42cbf1f9630f35949812f8a8e4a",
+          "factsHash": "aa5272290cdc154027ff2286b0474502d8b84e09d6d3f19ddf4582d36ee6645c",
           "page": "ZH-右转前自动变道距离(米).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "c7837f43c48a0b5200b4346241f2335323cffcce3eff5cbf9e02db29380b7032"
+      "reviewStatus": "needs_review",
+      "semanticHash": "8f6ea81a2e1d5cb313724bec122b94e8c060249fe1c4b7163989ef304bb0fb96"
     },
     "AutoTurnControlSpeedTurn": {
       "group": "STEER_LANECHANGE",
@@ -4250,25 +4250,25 @@
       "locales": {
         "en": {
           "anchor": "CruiseButtonLongDelay",
-          "factsHash": "89834728d8a0e5d3f4e36c314b76bcc56b32301bbcc5f0ec63470c56dd50045e",
+          "factsHash": "87f7f9074a51a448211cf64bb759a50a48b30c7255d2afde66f02639c6f34aff",
           "page": "EN-Cruise-Button-Long-Delay-(40).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseButtonLongDelay",
-          "factsHash": "8bb8fded43a3b026d6629e7236979e008755e473bef1fb59d8436e13ab507fe9",
+          "factsHash": "f6e161929968a13df21dd2ccef9858f85a5085c4384c40b3a3a2ac58478a86ee",
           "page": "KO-크루즈버튼롱딜레이(40).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseButtonLongDelay",
-          "factsHash": "cc993859dd411ba9193759e0ecaf383085395f5ccacf7635543d98a3ece03ef8",
+          "factsHash": "7552a076c2487d38e3476e37636a80677a72c69f0226aefd06c87c2a569f52ca",
           "page": "ZH-巡航按键长按延迟(40).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "7156b031dff48c8b2a99b76175c1620036d0ffbe8df7af1cc39a39690ddb9f59"
+      "semanticHash": "a264787cac5bdae5c73df0fa4b8ce0a8446c93037fe7da51035ca2b01afe62f3"
     },
     "CruiseButtonMode": {
       "group": "BUTTON_MODE",
@@ -4650,175 +4650,175 @@
       "locales": {
         "en": {
           "anchor": "CruiseSpeed1",
-          "factsHash": "1ec99cb82823b49c24f695a9dae50073f8e512975de2f314c160cd955ceae143",
+          "factsHash": "938762a38604b9c8b9a28bcefa91b67c45b62c392d30eab731162ded9771d3fe",
           "page": "EN-Cruise-Speed1(30).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeed1",
-          "factsHash": "0be32fe25fc7bff8a01001dfca46735f6571cf7e674bce19029ada17fde0371d",
+          "factsHash": "9c8687894e13ebac90c7f72d881a71bcd6c9f910ea7b3b7df72f804a8cd7c1a5",
           "page": "KO-크루즈속도1(30).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeed1",
-          "factsHash": "3fdeaff60150ec9b0bc908bcd6f0af33b9ac6aab37e33d8512f9bb229b5b731e",
+          "factsHash": "6c676112f18066bf2851df3e950def9376175fa1045d3e70e6f0c38acee11a6b",
           "page": "ZH-巡航速度1(30).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "7611e310ebea11fb8197231b9306cfd038c77d147da7f08f6315d1dfbaea2300"
+      "semanticHash": "2db6cc2656983ead4fe84283c8259d8661b044d20ef840b63c3fe2ac020e3f7d"
     },
     "CruiseSpeed2": {
       "group": "BASIC_SPEEDTABLE",
       "locales": {
         "en": {
           "anchor": "CruiseSpeed2",
-          "factsHash": "c2c07b8a9e7aea4fba7110d2de9e73d150272d3965011346e212c6e6cb277589",
+          "factsHash": "856be113f2254f4685dfd528a0928b080bc3a49284ca8b895c52bcaae37b2315",
           "page": "EN-Cruise-Speed2(50).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeed2",
-          "factsHash": "165f4aef1f8118283eaa06309cf3c41f2dd4206bb1c48dadea3b160325f9217a",
+          "factsHash": "b7ce1451cdf91e4bd115bb3cbe1dcd32f62e06fe370270d5433e53a47314a070",
           "page": "KO-크루즈속도2(50).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeed2",
-          "factsHash": "9f7f22d0ce9ff0fa14dea13ef1984c6603cc8518482077031856081429f89404",
+          "factsHash": "ac56d71bb6ab3759a5caa92482c0f78d630c4bbf4f516b7529df2e653b6c865f",
           "page": "ZH-巡航速度2(50).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "8b508856d6c01bda61c834207abffd8c82c22e9c8a9a684d3caa995ac20ab18e"
+      "semanticHash": "1880f53dc07417527b99f5acc75cd27d137d12ab8f9499ee88274dc1aa81036b"
     },
     "CruiseSpeed3": {
       "group": "BASIC_SPEEDTABLE",
       "locales": {
         "en": {
           "anchor": "CruiseSpeed3",
-          "factsHash": "f8e628330bcfdd1d9a5abbdb6fe1235ffee516b0d36fb13bcc3d7a3f07080557",
+          "factsHash": "f79b04a9423f7041f8a2f59cfabd02d59b3f5ef9aefd9f930dae626c86f916e5",
           "page": "EN-Cruise-Speed3(80).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeed3",
-          "factsHash": "dc1fb1c12eb0ec1ff58f5971a20c721d2d4ae19f750f156bd00b9b6c337b4991",
+          "factsHash": "62e226387b9f155835749a46a4ccda54195c2984c82c1d80cb9438634fbffda5",
           "page": "KO-크루즈속도3(80).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeed3",
-          "factsHash": "5c9ec3417e4c7302866c3cb305336c59327f7f8e5d5e06957b0764189e12651e",
+          "factsHash": "1321ca0e26775859a8256e52f93aa5f3912d7bc95a49c595050f9b7388607bd9",
           "page": "ZH-巡航速度3(80).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "59051302f1a4e45af52a36bacb341eb71ae06202643894d201bc92fa4a66ec35"
+      "semanticHash": "882c0fe5863398954ee0cfc5ab84867d8f1461073a2be62f95cf791489501e6f"
     },
     "CruiseSpeed4": {
       "group": "BASIC_SPEEDTABLE",
       "locales": {
         "en": {
           "anchor": "CruiseSpeed4",
-          "factsHash": "c3e0a5582f7ae098a0445397ded8bb4feec434e7d31da863c9cff6a0c85f4a5e",
+          "factsHash": "756756e57418173f78b8f4fb2764fc2abe599d53945b05359d89cf96f1f4f3a4",
           "page": "EN-Cruise-Speed4(110).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeed4",
-          "factsHash": "3ee913504a9c8738a5fcf08c74cb19df3378c8a62dc5dfcef92e926194fb4dff",
+          "factsHash": "26dbcee8a4806aa4244aa0906a591d6bc1c0b1c5712823642ed52014aebb269a",
           "page": "KO-크루즈속도4(110).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeed4",
-          "factsHash": "9a3975daf6e03688385f30ebc5501572ce04d67fff8b6a086ddd05f7a6bacf0b",
+          "factsHash": "72b029a4415a008949c77f46789e8e69eb57de77d842f0deb5d1215286cbce7a",
           "page": "ZH-巡航速度4(110).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "ac7086297ada60f91fd3617a42cb2194770993f83985e5f58a244a55983378a3"
+      "semanticHash": "891c17d78cb52e6352b8111f5c3b31dee9faa81724578e0a166784ac6e9dc885"
     },
     "CruiseSpeed5": {
       "group": "BASIC_SPEEDTABLE",
       "locales": {
         "en": {
           "anchor": "CruiseSpeed5",
-          "factsHash": "a9e098fa5c45bb331cc6f838c6d649de0cca6e572dfc9affbe9059f91cc7c304",
+          "factsHash": "a7e4a2828845c7c589bd4c4829105d723b44de0d104757b0ab7ff6e01bf6b384",
           "page": "EN-Cruise-Speed5(130).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeed5",
-          "factsHash": "cc7073361f29e926c502bdc823d47b09d7d014b908eb9b9b4c05cf130c8c30ea",
+          "factsHash": "c5d417ef9a71df68d4567db551ea4e01da7a5ee01c1c67a70a40884f88a222f3",
           "page": "KO-크루즈속도5(130).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeed5",
-          "factsHash": "f0d5d0eebd9afe8a333f22f9e8c2940fde1e0a04e5f8e0644425666a1dc86c63",
+          "factsHash": "e70764e747d079e2083e42582e4e99bf986e7d95abd7266bf2dee813862d1b9f",
           "page": "ZH-巡航速度5(130).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "4f5399da811d8c57562e2c8901d3e1981b91ac7eb5fc00f5166aedd4855f3b28"
+      "semanticHash": "ecfe90e444278c59f6a0702c6c631c832eb8ebbd13b713854c08678d95f34c97"
     },
     "CruiseSpeedUnit": {
       "group": "BUTTON_UNIT",
       "locales": {
         "en": {
           "anchor": "CruiseSpeedUnit",
-          "factsHash": "0d9f215f78c75732f52e835b5be42cf6868a82887edef00786f8fb7fd5d78677",
+          "factsHash": "502d95ca34bb724a4f5db00810ec732cdc8d280f6d74bf8155a65ce2e1fad225",
           "page": "EN-Cruise-Speed-Unit-Extra(10).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeedUnit",
-          "factsHash": "0155d629ff4828e77b4afb3941a9f68e5de6b5e37dd1aab55080394dc561ba6c",
+          "factsHash": "9e34df6a42a5fc680ca6a77669a278525d539ca5e2703a5a6904153d6949b5eb",
           "page": "KO-크루즈버튼속도단위-확장(10).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeedUnit",
-          "factsHash": "786548f112da11c7c8731add02c24e9b7d8e6b73d9d00f5682faaa13e69331e2",
+          "factsHash": "d574ac288bd3475ce448dbd4119a4edc04834aa7497937814171519d4d631857",
           "page": "ZH-巡航速度单位扩展(10).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "a5e07bb426bb832d07d78bd6f304a09aae259509b726f72c8de9fb610763a878"
+      "semanticHash": "8da0c6b85bebcba9dae1c8bf3dd0e9aef9d3d9a2bc865b3414fd3ac3a6eb0453"
     },
     "CruiseSpeedUnitBasic": {
       "group": "BUTTON_UNIT",
       "locales": {
         "en": {
           "anchor": "CruiseSpeedUnitBasic",
-          "factsHash": "75dec721e9ec758e5b5fe382040a2ff03c9ca8a24d67fd877d6ae774b067b03a",
+          "factsHash": "df3f8aac6a5548902e78c1e0ae02de266915e34dec8643fa00e04f16f54e0b35",
           "page": "EN-Cruise-Speed-Unit-Baic(10).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CruiseSpeedUnitBasic",
-          "factsHash": "f2a058ce8c5f8eb7ee98e2d54eedaae1e0947b2123c6c2f429c641b5f81f38a3",
+          "factsHash": "bc9468f84d586ed2d95b58ab710e45f6876cae3346c2b4437c3dc2cb8ae75d0a",
           "page": "KO-크루즈버튼속도단위-기본(1).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CruiseSpeedUnitBasic",
-          "factsHash": "7f1ee34451b89d168aed0c542fb91b8ab60c6620e420416d50834b7e9e56d28f",
+          "factsHash": "9da23daea1faaf415fa8801d0dae155a1a458946551b0ebf9266dea6706027d7",
           "page": "ZH-巡航速度单位基础(10).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "7b48bb82f966475975d3c3d2c777ca567eb1ed3846b4d9fa5f3ec085600de7a0"
+      "semanticHash": "35a68519a9ccc12a45ae170f34a5b8fb630ba7ea4adf6ed13f0f56d871249075"
     },
     "CustomSR": {
       "group": "STEER_FEEL",
@@ -7775,25 +7775,25 @@
       "locales": {
         "en": {
           "anchor": "UseLaneLineSpeed",
-          "factsHash": "3917490bdc292cc494f232eed809a06a3b5a471107ad2d8927beea3144565cf2",
+          "factsHash": "7ece8e60774cf9721404bd40d3b928f3417f05995b0c90ada212bc0165c3b706",
           "page": "EN-Laneline-Speed(0).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "UseLaneLineSpeed",
-          "factsHash": "fe7250db3dcfeafe1f3a501238d683e757ff2e0c7d2d7b81e32ba2e1325362ba",
+          "factsHash": "f40e95e9f9c85ebed97748ebb0488ecc83d73f3dce2a01bf5f4352659061abd9",
           "page": "KO-레인모드-속도(0).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "UseLaneLineSpeed",
-          "factsHash": "bf8af05c694a90f7cc72381d17e39bd5363dfc9a4a6f5d6f005f133f647134db",
+          "factsHash": "7f249586fc5abc674bb9daa8ba53f87bbbb7e6d94cc0950de86f511769125622",
           "page": "ZH-车道线-速度-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "9482c046d017df996fafb1a43bed6362e51c89952cf90e9d08991f354560e6f3"
+      "semanticHash": "99c296c031c61df53b18bbfcef0c5db0bb95fafb95720e93c5f828e70748c267"
     },
     "UseWideCamera": {
       "group": "SYS_CAMERA",

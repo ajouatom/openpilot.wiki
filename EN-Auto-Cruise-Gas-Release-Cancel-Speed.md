@@ -16,13 +16,13 @@
 When releasing the accelerator pedal, cruise is canceled below this speed.
 
 <!-- CARROT:AUTO:BEGIN AutoGasCancelSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="7f2e37ad7463b42b773ae3e130f4e0c6572d5f36367ecbd6eec30ea847abb267" semantic="93fa59e0c6761db851d9a73b8ceb501e211a24304f3b3f35a030a37bb4e5df3f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fa733019845d0c385d76a521cec764c6c3ed3231dddbb7c41424e2cc974cc573" semantic="aab994319d3da1bd0b7c5e38cf40bbb3ef3f80f31d5b4b82ed25fedd8629bc6c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `30km/h`
-- **Range:** `0km/h` ~ `200km/h`
+- **Default:** `30km/h / mph (IsMetric)`
+- **Range:** `0km/h / mph (IsMetric)` ~ `200km/h / mph (IsMetric)`
 - **Step:** `5`
-- **Display unit:** `km/h`
+- **Display unit:** `km/h / mph (IsMetric)`
 - **Menu:** Driving \> Start & Auto \> Auto Cruise
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoGasCancelSpeed -->

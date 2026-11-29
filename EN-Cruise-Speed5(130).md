@@ -16,13 +16,13 @@
 Button Mode User 3, Fifth Speed
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeed5 -->
-<!-- CARROT:AUTO:SOURCE facts="a9e098fa5c45bb331cc6f838c6d649de0cca6e572dfc9affbe9059f91cc7c304" semantic="4f5399da811d8c57562e2c8901d3e1981b91ac7eb5fc00f5166aedd4855f3b28" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a7e4a2828845c7c589bd4c4829105d723b44de0d104757b0ab7ff6e01bf6b384" semantic="ecfe90e444278c59f6a0702c6c631c832eb8ebbd13b713854c08678d95f34c97" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `10km/h`
-- **Range:** `1km/h` ~ `160km/h`
+- **Default:** `10km/h / mph (IsMetric)`
+- **Range:** `1km/h / mph (IsMetric)` ~ `160km/h / mph (IsMetric)`
 - **Step:** `10`
-- **Display unit:** `km/h`
+- **Display unit:** `km/h / mph (IsMetric)`
 - **Menu:** Driving \> Buttons & Presets \> Speed Presets
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END CruiseSpeed5 -->

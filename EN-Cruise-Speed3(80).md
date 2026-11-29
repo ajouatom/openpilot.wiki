@@ -16,13 +16,13 @@
 Button Mode User 3, Third Speed
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeed3 -->
-<!-- CARROT:AUTO:SOURCE facts="f8e628330bcfdd1d9a5abbdb6fe1235ffee516b0d36fb13bcc3d7a3f07080557" semantic="59051302f1a4e45af52a36bacb341eb71ae06202643894d201bc92fa4a66ec35" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f79b04a9423f7041f8a2f59cfabd02d59b3f5ef9aefd9f930dae626c86f916e5" semantic="882c0fe5863398954ee0cfc5ab84867d8f1461073a2be62f95cf791489501e6f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
-- **Default:** `10km/h`
-- **Range:** `1km/h` ~ `160km/h`
+- **Default:** `10km/h / mph (IsMetric)`
+- **Range:** `1km/h / mph (IsMetric)` ~ `160km/h / mph (IsMetric)`
 - **Step:** `10`
-- **Display unit:** `km/h`
+- **Display unit:** `km/h / mph (IsMetric)`
 - **Menu:** Driving \> Buttons & Presets \> Speed Presets
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END CruiseSpeed3 -->
