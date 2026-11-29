@@ -48,6 +48,8 @@ Adjust this separately from the curve factor when a target-speed floor is needed
 ### Reference
 
 This value does not guarantee a safe speed for the road. A high floor can prevent necessary slowing.
+
+With metric mode off, web display, numeric entry and +/− use mph. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoCurveSpeedLowerLimit -->
 

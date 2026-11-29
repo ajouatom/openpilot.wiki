@@ -43,6 +43,12 @@ Increasing a positive value releases the bump cap with more distance remaining; 
 
 Check the external-navigation connection together with the displayed event type and remaining distance.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+With metric mode off, web display, numeric entry and +/− use ft. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoNaviSpeedBumpEndDistance -->
 
 <!-- CARROT:SETTING:END AutoNaviSpeedBumpEndDistance -->

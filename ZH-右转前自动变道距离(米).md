@@ -47,6 +47,8 @@
 ### 参考
 
 不会仅凭车道数量判断高速公路。保留既有4秒开始等待；驾驶员干预或前方间距、BSD等条件不满足时取消等待，因此不保证最少闪烁次数。需要AutoBlinkerControl=2、LaneChangeNeedTorque=0，以及协议和实时接收已确认的USB2CAN、BLE或Panda/SPAS配置。
+
+关闭公制后，网页显示、数字输入和+/−使用mi。输入按原有存储精度取整后重新显示；说明中的示例仍按其明确标出的单位理解，不迁移现有保存值或配置文件。
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 

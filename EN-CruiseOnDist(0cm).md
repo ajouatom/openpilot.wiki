@@ -43,6 +43,12 @@ Cruise ON when releasing the pedal and the front car gets close.
 
 Change one item at a time and compare the cruise activation point and set speed under the same start, accelerator, and lead-vehicle conditions.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+With metric mode off, web display, numeric entry and +/− use ft. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseOnDist -->
 
 <!-- CARROT:SETTING:END CruiseOnDist -->

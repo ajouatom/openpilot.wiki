@@ -29,6 +29,12 @@
 
 <!-- CARROT:MANUAL:BEGIN CruiseEcoControl -->
 <!-- CARROT:REVIEW reviewed-for="" -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+关闭公制后，网页显示、数字输入和+/−使用mph。输入按原有存储精度取整后重新显示；说明中的示例仍按其明确标出的单位理解，不迁移现有保存值或配置文件。
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseEcoControl -->
 
 <!-- CARROT:SETTING:END CruiseEcoControl -->

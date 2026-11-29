@@ -50,6 +50,8 @@ Verify the set-speed change amount and timing for both a single press and a long
 ### Reference
 
 [Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/buttons-presets.md)
+
+This setting is interpreted in km/h or mph according to the device metric preference. Web display and entry use that same unit; existing saved values and profile numbers are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseSpeedUnit -->
 

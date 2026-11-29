@@ -43,6 +43,12 @@ When releasing the accelerator pedal, cruise is canceled below this speed.
 
 Change one item at a time and compare the cruise activation point and set speed under the same start, accelerator, and lead-vehicle conditions.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+This setting is interpreted in km/h or mph according to the device metric preference. Web display and entry use that same unit; existing saved values and profile numbers are not migrated.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoGasCancelSpeed -->
 
 <!-- CARROT:SETTING:END AutoGasCancelSpeed -->

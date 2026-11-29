@@ -48,6 +48,8 @@
 ### 参考
 
 原车CAN无法识别后向类型，因此不应用此额外距离。设置距离并不保证实际设备已经结束测量。
+
+关闭公制后，网页显示、数字输入和+/−使用ft。输入按原有存储精度取整后重新显示；说明中的示例仍按其明确标出的单位理解，不迁移现有保存值或配置文件。
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoNaviRearCameraHoldDistance -->
 

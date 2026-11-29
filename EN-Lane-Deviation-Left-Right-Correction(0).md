@@ -43,6 +43,12 @@ LaneMode only — (-)Left / (+)Right.
 
 Evaluate on a flat, straight road at a steady speed, changing one step at a time and comparing whether left/right bias is reduced.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+With metric mode off, web display, numeric entry and +/− use ft. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END PathOffset -->
 
 <!-- CARROT:SETTING:END PathOffset -->

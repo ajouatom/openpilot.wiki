@@ -53,6 +53,8 @@ Check the new target speed and transition timing on the same section where the r
 <!-- CARROT:NOTICE:END -->
 
 [Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/speed-deceleration.md)
+
+With metric mode off, web display, numeric entry and +/− use mph. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoRoadSpeedLimitOffset -->
 

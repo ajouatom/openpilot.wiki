@@ -43,6 +43,12 @@
 
 평평하고 직선인 도로에서 일정한 속도로 확인하며, 한 단계씩 바꿔 좌우 편향이 줄어드는지 비교합니다.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+미터법을 끄면 웹 표시·숫자 입력·+/− 조정에 ft를 사용합니다. 입력은 기존 저장 정밀도로 반올림하여 다시 표시하며, 설명의 명시된 단위 예시는 그대로 읽습니다. 기존 저장값과 프로필은 자동 변환하지 않습니다.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END PathOffset -->
 
 <!-- CARROT:SETTING:END PathOffset -->

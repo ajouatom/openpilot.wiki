@@ -48,6 +48,8 @@ HEV 차량의 EV모드 개입을 위해 일시적으로 목표 속도를 증가�
 ### 참고
 
 [관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/cruise-gap.md)
+
+미터법을 끄면 웹 표시·숫자 입력·+/− 조정에 mph를 사용합니다. 입력은 기존 저장 정밀도로 반올림하여 다시 표시하며, 설명의 명시된 단위 예시는 그대로 읽습니다. 기존 저장값과 프로필은 자동 변환하지 않습니다.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseEcoControl -->
 

@@ -51,6 +51,8 @@ Repeat the same lane and curve while adjusting one item at a time, comparing pat
 > [!NOTE]
 > `0` disables speed-based automatic switching. A lane-mode state selected by a button can still be maintained separately.
 <!-- CARROT:NOTICE:END -->
+
+This setting is interpreted in km/h or mph according to the device metric preference. Web display and entry use that same unit; existing saved values and profile numbers are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END UseLaneLineSpeed -->
 

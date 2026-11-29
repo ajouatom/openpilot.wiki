@@ -51,6 +51,8 @@
 > [!NOTE]
 > `0`이면 속도 기준 자동 전환을 사용하지 않습니다. 버튼으로 선택한 레인모드 상태는 별도로 유지될 수 있습니다.
 <!-- CARROT:NOTICE:END -->
+
+이 항목은 기기의 미터법 선택에 따라 km/h 또는 mph로 해석합니다. 웹에서도 같은 단위로 표시·입력하며 기존 저장값과 프로필 숫자는 바꾸지 않습니다.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END UseLaneLineSpeed -->
 

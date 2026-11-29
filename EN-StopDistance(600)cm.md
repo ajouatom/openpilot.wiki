@@ -53,6 +53,8 @@ Adjust one item at a time under the same lead-vehicle stop-and-go condition, che
 <!-- CARROT:NOTICE:END -->
 
 [Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/cruise-gap.md)
+
+With metric mode off, web display, numeric entry and +/− use ft. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END StopDistanceCarrot -->
 

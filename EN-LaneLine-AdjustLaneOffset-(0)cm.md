@@ -51,6 +51,8 @@ Repeat the same lane and curve while adjusting one item at a time, comparing pat
 > [!CAUTION]
 > Incorrect values can reduce steering or longitudinal stability and comfort. Change one item in small steps and restore the default if behavior becomes abnormal.
 <!-- CARROT:NOTICE:END -->
+
+With metric mode off, web display, numeric entry and +/− use ft. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AdjustLaneOffset -->
 

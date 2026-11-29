@@ -47,6 +47,8 @@ Select 2000m for 500m on local roads and 2000m on highways. Existing stored valu
 ### Reference
 
 Lane count alone does not identify a highway. The existing four-second start wait remains; driver intervention or failed front-gap/BSD conditions cancel waiting, so no minimum flash count is guaranteed. Requires AutoBlinkerControl=2, LaneChangeNeedTorque=0 and a USB2CAN, BLE or Panda/SPAS setup with verified protocol and fresh reception.
+
+With metric mode off, web display, numeric entry and +/− use mi. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 

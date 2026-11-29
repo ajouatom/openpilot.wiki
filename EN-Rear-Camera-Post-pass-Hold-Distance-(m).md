@@ -48,6 +48,8 @@ Displayed and stored values are in meters. The countdown ends at the camera; rea
 ### Reference
 
 Stock CAN does not identify rear-camera types, so this extra distance does not apply to it. The configured distance does not guarantee that measurement by the actual camera has ended.
+
+With metric mode off, web display, numeric entry and +/− use ft. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoNaviRearCameraHoldDistance -->
 

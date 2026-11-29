@@ -49,6 +49,8 @@ Verify the set-speed change amount and timing for both a single press and a long
 ### Reference
 
 [Related user guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/buttons-presets.md)
+
+Speed +/− holds move to 10 km/h boundaries in metric mode or 10 mph boundaries in imperial mode. This setting changes only the hold delay.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CruiseButtonLongDelay -->
 

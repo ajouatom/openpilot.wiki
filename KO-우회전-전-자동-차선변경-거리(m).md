@@ -47,6 +47,8 @@
 ### 참고
 
 차선 수만으로 고속도로를 추정하지 않습니다. 차선변경 시작 대기는 기존 4초이며, 운전자 개입이나 전방 간격·BSD 등 조건이 나빠지면 대기를 취소하므로 최소 점멸 횟수를 보장하지 않습니다. AutoBlinkerControl=2, LaneChangeNeedTorque=0 및 정상 수신이 확인된 USB2CAN·BLE·Panda/SPAS 구성이 필요합니다.
+
+미터법을 끄면 웹 표시·숫자 입력·+/− 조정에 mi를 사용합니다. 입력은 기존 저장 정밀도로 반올림하여 다시 표시하며, 설명의 명시된 단위 예시는 그대로 읽습니다. 기존 저장값과 프로필은 자동 변환하지 않습니다.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoTurnControlRightLaneChange -->
 

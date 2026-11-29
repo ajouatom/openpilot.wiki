@@ -43,6 +43,12 @@
 
 외부 내비 연결 상태와 화면의 이벤트 종류·남은 거리를 함께 확인합니다.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+미터법을 끄면 웹 표시·숫자 입력·+/− 조정에 ft를 사용합니다. 입력은 기존 저장 정밀도로 반올림하여 다시 표시하며, 설명의 명시된 단위 예시는 그대로 읽습니다. 기존 저장값과 프로필은 자동 변환하지 않습니다.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoNaviSpeedBumpEndDistance -->
 
 <!-- CARROT:SETTING:END AutoNaviSpeedBumpEndDistance -->

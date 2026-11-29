@@ -40,6 +40,12 @@ At or below the selected speed, one-touch followed by two lamp lightings and the
 
 Requires supported Hyundai CAN-FD lever signals. Above the selected speed, the same gesture requests a lane change.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### Reference
+
+With metric mode off, web display, numeric entry and +/− use mph. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END BlinkerLatchedTurn -->
 
 <!-- CARROT:SETTING:END BlinkerLatchedTurn -->

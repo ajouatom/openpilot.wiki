@@ -40,6 +40,12 @@
 
 현대 CAN-FD 레버 신호 지원 차량에서 사용합니다. 설정 속도를 넘으면 같은 조작도 차선변경으로 처리합니다.
 <!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+미터법을 끄면 웹 표시·숫자 입력·+/− 조정에 mph를 사용합니다. 입력은 기존 저장 정밀도로 반올림하여 다시 표시하며, 설명의 명시된 단위 예시는 그대로 읽습니다. 기존 저장값과 프로필은 자동 변환하지 않습니다.
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END BlinkerLatchedTurn -->
 
 <!-- CARROT:SETTING:END BlinkerLatchedTurn -->

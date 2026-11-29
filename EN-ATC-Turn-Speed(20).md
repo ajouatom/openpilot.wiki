@@ -51,6 +51,8 @@ Test where lane markings are clear and nearby traffic is absent, checking the wa
 > [!NOTE]
 > `0` disables the ATC turn target speed.
 <!-- CARROT:NOTICE:END -->
+
+With metric mode off, web display, numeric entry and +/− use mph. Entries are rounded to existing storage precision and redisplayed. Description examples retain their explicitly stated units. Existing saved values and profiles are not migrated.
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END AutoTurnControlSpeedTurn -->
 
