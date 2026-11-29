@@ -32,6 +32,8 @@
 ### Behavior
 
 Mode 0 disables ATC, 1 controls lane changes and turns, 2 also controls speed, and 3 controls speed only. The right-turn distance add-on requests a right indicator within its selected distance in modes 1 and 2.
+
+ATC can use Mapbox routes and turn instructions together with Waze speed limits and camera alerts. A connected Carrot navigator takes priority for speed and route guidance, even when its route is empty. If Mapbox instructions become unavailable, their ATC turn guidance is cleared while Waze speed information remains available.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -32,6 +32,8 @@
 ### 行为
 
 0关闭ATC，1控制变道和转弯，2同时控制速度，3仅控制速度。右转距离附加功能在模式1或2下于设定距离内请求右转向灯。
+
+ATC 可以同时使用 Mapbox 路线和转向指引，以及 Waze 限速和测速提醒。连接 Carrot 导航后，其速度和路线指引优先，即使路线为空也不会混用 Mapbox 路线。Mapbox 指引失效时会清除相应的 ATC 转向指引，同时保留 Waze 速度信息。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
