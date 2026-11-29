@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="bec8c1e7a73c7c63379074f9c07dc8771b558a21feef757c841b15a77a5172ac" reviewed-at="2026-11-17T22:19:50.777066+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="e0ecb85fea532699add33a42e471543aa382c66610e9e449e5e3a74c0de08b3e" reviewed-at="2026-11-29T08:09:01.651333+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 在支持的车辆上管理BT和ATC实际转向灯请求及保持。
 
-确认进入转弯后，行驶中方向盘回到±15度以内即正常结束，也使用转弯点后的行驶距离判断结束。对应方向转角达到30度后，驾驶员反向施力使转角越过零点进入反方向时取消。
+确认进入转弯后，行驶中方向盘回到±20度以内即正常结束，也使用转弯点后的行驶距离判断结束。对应方向转角达到30度后，驾驶员反向施力使转角越过零点进入反方向时取消。
 
 已确认发送及亮灯的TBT保持可在接收端driver_override状态下继续至转弯结束。缺少首次发送确认时无法启用保持。新的下一转弯提示在当前转弯结束后接续。
 

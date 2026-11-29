@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END AutoBlinkerControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoBlinkerControl -->
-<!-- CARROT:REVIEW reviewed-for="bec8c1e7a73c7c63379074f9c07dc8771b558a21feef757c841b15a77a5172ac" reviewed-at="2026-11-17T22:19:50.771546+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="e0ecb85fea532699add33a42e471543aa382c66610e9e449e5e3a74c0de08b3e" reviewed-at="2026-11-29T08:09:01.591568+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 지원 차량에서 BT·ATC의 실제 깜박이 요청과 유지 상태를 관리합니다.
 
-TBT 턴은 실제 회전 진입을 확인한 뒤 이동 중 핸들이 ±15도 이내로 돌아오면 정상 종료합니다. 턴 지점 이후 이동 거리도 종료 판단에 사용합니다. 해당 방향으로 30도 이상 조향한 뒤 운전자가 반대 토크로 0도를 넘어 반대 방향으로 꺾으면 취소합니다.
+TBT 턴은 실제 회전 진입을 확인한 뒤 이동 중 핸들이 ±20도 이내로 돌아오면 정상 종료합니다. 턴 지점 이후 이동 거리도 종료 판단에 사용합니다. 해당 방향으로 30도 이상 조향한 뒤 운전자가 반대 토크로 0도를 넘어 반대 방향으로 꺾으면 취소합니다.
 
 USB2CAN·BT2CAN에서 전송 승인과 점등을 확인한 TBT 신호는 수신부 driver_override 상태에서도 턴 종료까지 유지합니다. 최초 전송 승인이 없는 경우에는 유지 출력을 시작할 수 없습니다. 새 다음 턴 안내는 현재 턴 완료 후 이어받습니다.
 
