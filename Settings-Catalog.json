@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "80844a266eb1d77527edff0cc2285b2c4a292d4a",
-  "contentHash": "94eb06e12c6607a4c77edc9c887fa8c05f99519dc8bb7256a63fa5d8a7f5c6fb",
-  "generatedAt": "2026-11-29T08:59:03Z",
+  "catalogCommit": "34932eba99985556bbed2d2c773431d0ee0d05a1",
+  "contentHash": "e15f5ee14db4350c6ae4b8493bd9ec81f7040319e26a5ba8fd29233c4fb7af74",
+  "generatedAt": "2026-11-29T09:07:44Z",
   "locales": [
     "ko",
     "en",
@@ -25,8 +25,8 @@
       "hash": "f62785433ae6d63c82657f2cbb0cece2b7995f902625f103eee0f774cc2ee45d"
     },
     "EN-ATC-Turn-Speed(20).md": {
-      "bytes": 2041,
-      "hash": "20362728ab13e0a3f7020ae62907867363e229db1930038689e542fd4d0f0864"
+      "bytes": 2289,
+      "hash": "1658a7bd5f17c481a4413381f88397fe7d38fa738fd1f074a9e0598d0ea8b1d8"
     },
     "EN-AccelSet0-0km-h(160).md": {
       "bytes": 1946,
@@ -69,12 +69,12 @@
       "hash": "b13e44e6bbbe665981e2ccf9f5d7801457eb4efb8de1cb3a6effac37cf255e6d"
     },
     "EN-Auto-Cruise-Accelerator-Tap-Start-Speed.md": {
-      "bytes": 1975,
-      "hash": "d194db206b88ab965350f60671e950bff5cbac8f054b1a9e0db0d2c5d9f0a16a"
+      "bytes": 2257,
+      "hash": "a17327cec7f5a26c6673315e8864c8fb4c97b9c76ea8a96acdf19639eabba0aa"
     },
     "EN-Auto-Cruise-Gas-Release-Cancel-Speed.md": {
-      "bytes": 1968,
-      "hash": "22c0c354071b57dfe39cd5a13fc90c49ab6d99d1a4c4359473684580e2599bec"
+      "bytes": 2250,
+      "hash": "2ec63afd806d7e1dfdb892ea52a537ff80d9525ee00d8c336bb3bef9ef7faecf"
     },
     "EN-Auto-Cruise-control(HKG-only).md": {
       "bytes": 2852,
@@ -89,8 +89,8 @@
       "hash": "81bf6ccf325bfdd2a122b05ba9ba07d5e2ea2b6e485331b887e2d09159e029eb"
     },
     "EN-AutoCurveSpeed-LowerLimit(30).md": {
-      "bytes": 2168,
-      "hash": "e4c0c140008e9362366331626bc82a4953dff782f479c8e0b710ab520f1168d9"
+      "bytes": 2416,
+      "hash": "cb22c523f4a9b4344e1e19e3aec93cd8bee3d4393327d593644b0e841ea1583e"
     },
     "EN-AutoRoadLimitSpeedAdjust-(50).md": {
       "bytes": 2184,
@@ -189,8 +189,8 @@
       "hash": "e4be86148bf40db6b389c9c2b7bb4a0401535da47fbdb1344db983079a11f752"
     },
     "EN-Cruise-Button-Long-Delay-(40).md": {
-      "bytes": 2238,
-      "hash": "24804e5cadebcb08fede69c24a69f86691c6c5113cbcc5abfdb7859dff0f4c6f"
+      "bytes": 2380,
+      "hash": "36e095247801b5774ab2ea0bc72f1b8f8b7075fd1c442906e03f9e2abb87c1f4"
     },
     "EN-Cruise-Button-Mode(0).md": {
       "bytes": 2187,
@@ -213,40 +213,40 @@
       "hash": "dec1747532118d9e655a94ba2f2e510603c2072e3206c28636dff769f15af237"
     },
     "EN-Cruise-Speed-Unit-Baic(10).md": {
-      "bytes": 2212,
-      "hash": "612f4257a299863d47a257fff88e6b2cb0389cc387af1ab8cfd8d9962b192412"
+      "bytes": 2401,
+      "hash": "a950bd7a711b31817a4b96feaca66f9e1a80cb070b7eb1c29992be1bb7b6c918"
     },
     "EN-Cruise-Speed-Unit-Extra(10).md": {
-      "bytes": 2278,
-      "hash": "0943f6bb6377d89016ef467405f24d58a1e79b2d0fa89aec968d048875900401"
+      "bytes": 2467,
+      "hash": "2f3997d966069058482b875e6c71db1d6051fa9b49de7336d335c1ae0c9c126c"
     },
     "EN-Cruise-Speed1(30).md": {
-      "bytes": 1997,
-      "hash": "5baec1ba28d61e7be2c373da6ee7b8a59694900348f0f51edeef9a9aa764e1b0"
+      "bytes": 2186,
+      "hash": "a6c65f9102fa12fe517451bcaef51b2070bf849c60df528ed246332683107ce2"
     },
     "EN-Cruise-Speed2(50).md": {
-      "bytes": 1943,
-      "hash": "6bf680bebf613bb3f543cf3055f8fbb1aa50067398ad328d2e0dc10ce83522e0"
+      "bytes": 2132,
+      "hash": "17307f7467ca2a8a16939e77ff424ac065592b1fbc0b82887e68f0e8e89d0e88"
     },
     "EN-Cruise-Speed3(80).md": {
-      "bytes": 1941,
-      "hash": "3072675309f025bb760a3e7e734f989ec2be84020366149b52cd3d2e43b600cc"
+      "bytes": 2130,
+      "hash": "a42c87ef5d63a1f525e4634e8b9719f6f70246e4af630fb07e23b4171e718e0b"
     },
     "EN-Cruise-Speed4(110).md": {
-      "bytes": 1945,
-      "hash": "06c88e151d4c0b97d9661f8241886f105a70e87edb77c75779c33d3048576807"
+      "bytes": 2134,
+      "hash": "99eeb62ee878d4992d0300bacdc779e541f7d6f47e97a8d1d1b175133acdbfbd"
     },
     "EN-Cruise-Speed5(130).md": {
-      "bytes": 1943,
-      "hash": "509bb5a56a2ed37eea34f77cf9772e80bb29ff5273b41509e45634ee0f0430cd"
+      "bytes": 2132,
+      "hash": "f3ee71f17152b6c72d46ee7f3bf19081b4b4bfc9ec6dff388c8eb8477e3f447e"
     },
     "EN-CruiseEcoControl(2km-h).md": {
-      "bytes": 2029,
-      "hash": "d02d0be6e7038833aa8c076b5bbb576bfb6858cb1725630c25fbb591eb3ea7c2"
+      "bytes": 2277,
+      "hash": "f52db303975fc8072c1b892026666c17e461cc5336772bfb600d8bb43385529b"
     },
     "EN-CruiseOnDist(0cm).md": {
-      "bytes": 1767,
-      "hash": "aec2e2862458d7a6315faa2c34d8ccfb64793592115901cda19ee430fb521dc0"
+      "bytes": 2107,
+      "hash": "d9e952b41cf36913c5b1c7a22f304b46dfed031f4356229bfa2d3983cf764141"
     },
     "EN-CurveSpeedFactor(100-).md": {
       "bytes": 2613,
@@ -437,8 +437,8 @@
       "hash": "241d2cf193a75d673d5b7205acd42030de162aaea93ce9a819345ee852d5c28a"
     },
     "EN-Lane-Deviation-Left-Right-Correction(0).md": {
-      "bytes": 1700,
-      "hash": "9cf6bca1b6fdcadea633303a6cf774b3389bb19dee6a331d1f2ca24a5e3f100a"
+      "bytes": 2040,
+      "hash": "637a7d990960dd12908316f01de1f7653a072545ee1da9d8e7d473f5fb56faab"
     },
     "EN-Lane-Inference-Interval.md": {
       "bytes": 1253,
@@ -461,16 +461,16 @@
       "hash": "bc6d73d2dbe0489aac3745e4bc9581e9a050619daf3cc438aacd14fd9f2ecef0"
     },
     "EN-LaneLine-AdjustLaneOffset-(0)cm.md": {
-      "bytes": 2129,
-      "hash": "742195c08f2a1d6ba4d1b0070c7841ad28ae9f69aa763bfc58c80d5c88e22b0a"
+      "bytes": 2376,
+      "hash": "4828d81b268d9593d4c15e628434b029e0504523d3ffb3c74c0cc5a1e6d8b9d7"
     },
     "EN-Laneline-Curve-Speed(0).md": {
-      "bytes": 2143,
-      "hash": "9a7ab0ff468edf0ee04c43d24ccb914d725c0a370d1543f9d5e408d39e8f3660"
+      "bytes": 2391,
+      "hash": "4bfe4e6750769df533cd70ae2149185ff5417e7e62d751a11462ccc269dce42b"
     },
     "EN-Laneline-Speed(0).md": {
-      "bytes": 2305,
-      "hash": "ce831b5a0f8514b273d6f18359f6d2bce6042282cb3929bffec8638b13ed21c7"
+      "bytes": 2494,
+      "hash": "9937f5bb836bc6e21a012c09acedfbc4f653c9f78f9cb028f8d2c133a18fa53a"
     },
     "EN-LatSmoothSec(13).md": {
       "bytes": 2029,
@@ -605,20 +605,20 @@
       "hash": "7dee8aaae466e47e56099a89d05c61e754e1ebab1eccb35a0b1d2e2af716a481"
     },
     "EN-Rear-Camera-Post-pass-Hold-Distance-(m).md": {
-      "bytes": 3313,
-      "hash": "e36b7edaa245f9fe6ca4cf0af851ed6cffcf878780d53b243ae0967ca9f8e51a"
+      "bytes": 3560,
+      "hash": "d0bf4a58d667681461de7c2c02485003260e003ae44f8718f0f8182dcf71f2b6"
     },
     "EN-Record-RoadCam.md": {
       "bytes": 1905,
       "hash": "17dfdfbd24de8c71f975450f198ba7db6bbcd9a5b152a8ca70c673d877eab8dd"
     },
     "EN-Right-lane-change-distance-before-a-turn-(m).md": {
-      "bytes": 4582,
-      "hash": "d1db1a587b5467826b05d06d1ccaec4bc048f60743d2ea3b95ea7e0e1d88d432"
+      "bytes": 4829,
+      "hash": "f227650fbbf39add2aaaaa3911b387421dff2a9273729d189e163b30e3c5fa9f"
     },
     "EN-RoadSpeedLimitOffset(-1).md": {
-      "bytes": 2138,
-      "hash": "a63c9b0eac0801c1dc8ad7a4968733fb362efc6386cf70c74b055ef3ae8551ea"
+      "bytes": 2386,
+      "hash": "30b3a9feeb0ba4bb2251964e334b3bb7660fa4bfc666268200458a7e063f81f6"
     },
     "EN-Show-Debug-Info.md": {
       "bytes": 1570,
@@ -693,8 +693,8 @@
       "hash": "09544d60c7e79b016234bd653b21ead4aace192b8c266012749fd73593ddefa3"
     },
     "EN-Speed-Bump-Early-Release-Distance-(200-cm).md": {
-      "bytes": 2756,
-      "hash": "def37fcc6183b7902f883b12ca654abda8b756e46595730f8654951a2902bef4"
+      "bytes": 3096,
+      "hash": "37a350858def07fdc83d4312c96c0ac4d197b21e4c4351e1400dee68f2051426"
     },
     "EN-Speed-TF-multiplier.md": {
       "bytes": 2197,
@@ -709,8 +709,8 @@
       "hash": "08df78dcd28c643a403ec1d325390e3fc4a3c4608d988270456b32de84e31a6a"
     },
     "EN-SpeedBumpSpeed(35km-h).md": {
-      "bytes": 1971,
-      "hash": "a9b519a33b46426c162173d9282ead7b1e1766b870513d34bc9258fd27cb2d7f"
+      "bytes": 2219,
+      "hash": "8887fdce2553fad7b0c5b08707139b3544641d9b6647ff8732f189dedbd8a48e"
     },
     "EN-SteerActuatorDelay(30).md": {
       "bytes": 2188,
@@ -745,8 +745,8 @@
       "hash": "d4ce78cf9b15b8f314c3bb621ff09d66092c2fc02efbdea6bc731ab2c6b2d72f"
     },
     "EN-StopDistance(600)cm.md": {
-      "bytes": 2237,
-      "hash": "2dd0ebde055a448586b8d7dc11d06db90efa93517c0c220486d567e97f79c6e7"
+      "bytes": 2484,
+      "hash": "cff50dc63cf044d84a47e4a3faabe10a172edc0729526bc304ce52b024737ed6"
     },
     "EN-StoppingStartAccelx0.01(-50).md": {
       "bytes": 3114,
@@ -817,12 +817,12 @@
       "hash": "06b17eb12417ec7de41581d382067b51af57f896d8bb8809337f018a14ac3994"
     },
     "EN-TrafficStopDistanceAdjust.md": {
-      "bytes": 2296,
-      "hash": "adea2dc0f79c9d088a0c626c023b8363eaf3830a208135616b851225e552119f"
+      "bytes": 2543,
+      "hash": "873e79435846fced4cf72ff96264081bc3f90933add7c53c752e249c07df46e1"
     },
     "EN-Turn-signal-lever-selects-turn-lane-change-(km-h,-0=off).md": {
-      "bytes": 2402,
-      "hash": "4fc2e09f22c8be79524a2199826de4dd1dfaa348efee999e8ffbb8f04b506a46"
+      "bytes": 2743,
+      "hash": "b5c0f344b240211811c29f868278d30dac43014614258555bb6ae1500a855f23"
     },
     "EN-TurnSpeedControlMode.md": {
       "bytes": 1975,
@@ -917,8 +917,8 @@
       "hash": "bad1d9b7424a207574e10368f5e2c4d7ddab06bf73efb55fb940c5ee72f7357b"
     },
     "KO-ATC-턴속도(20).md": {
-      "bytes": 2163,
-      "hash": "934e339fb5a4866b52a764b0fc06300f43ccb2625dc2edb211fcfa5f8c55e6c5"
+      "bytes": 2453,
+      "hash": "d45b233ac70df19eaef33585515d6bca2c3eb398468d207836322e41d2c3f5fa"
     },
     "KO-BSD-계산-간격.md": {
       "bytes": 1296,
@@ -1069,8 +1069,8 @@
       "hash": "24890868e5d3b5be9aafd749e36f2ce6c21cdc738dbdd32d3e1ea5a873ef29f9"
     },
     "KO-StopDistance(600)cm.md": {
-      "bytes": 2370,
-      "hash": "73954ab870bd01ca87c49e02c5628257eefd3c5d0472b114793d8c03955427f0"
+      "bytes": 2659,
+      "hash": "01a0f1d7ea4c74d8316e873fcfa50ea59246a680677f9d4e0e874541e5c3a4be"
     },
     "KO-TF(1)-차량간격시간1x0.01s(110).md": {
       "bytes": 2000,
@@ -1133,8 +1133,8 @@
       "hash": "be94c1a2efde1cb8a409816d00d6ad872e15b1589e322c5590086570733a24b8"
     },
     "KO-TrafficStopDistanceAdjust(-150).md": {
-      "bytes": 2355,
-      "hash": "883e56d19a52ed9076c41fa8d418d00f6510cf815960b1725eb7086549c24fb7"
+      "bytes": 2644,
+      "hash": "8535100cc6f373992a62342ed0456c507365a6d2dae6db32e6bf4689d6b30ce8"
     },
     "KO-_CustomSteerDeltaDown(0).md": {
       "bytes": 2316,
@@ -1213,8 +1213,8 @@
       "hash": "19a13f46170437d1d1f84d4053fbc7a3e1e238f7a89898b9855a8f0c118a51cd"
     },
     "KO-가속페달-해제-시-크루즈-해제-속도(30).md": {
-      "bytes": 2154,
-      "hash": "2725140dff28a0c1d9d3007553e66d63d32b33a1be53bcc485696e505948905e"
+      "bytes": 2447,
+      "hash": "5eb3f5b0393ef6e9793dcc714fdb45eed2ef7f8dea30d3f3df1e2dfcf55f8994"
     },
     "KO-감속-시-차간-여유(0-).md": {
       "bytes": 2519,
@@ -1257,8 +1257,8 @@
       "hash": "11301155745ec639ebed2705553c0b8c0514b42858f39cd692a5d21d22296422"
     },
     "KO-과속방지턱-속도(35Km-h).md": {
-      "bytes": 2099,
-      "hash": "9855a7e571071846b2f003b10c14532606e3b5848dcf937bed6a2cc06479b547"
+      "bytes": 2389,
+      "hash": "b201db5fe5e2ea5ab657e50ddd289741e4e1a85132dad41a5515e99cab974aa4"
     },
     "KO-과속카메라-감속율-x0.01m-s^2(120).md": {
       "bytes": 2415,
@@ -1281,8 +1281,8 @@
       "hash": "9ac44a488a1bb632a3b74fb1a74f9562f1f00f49ac5cb51c62641ac399868546"
     },
     "KO-깜빡이-레버로-회전-차선변경-구분-(km-h,-0=끔).md": {
-      "bytes": 2556,
-      "hash": "a27b260efb153896d967e216450be6b931331dc99aca89d37e5566cd6a1196ea"
+      "bytes": 2936,
+      "hash": "11604d68f3817adbef896cae3dfe578271172e7d3830354f20551c8d258ebcd9"
     },
     "KO-네비게이션감속모드(2).md": {
       "bytes": 2952,
@@ -1301,8 +1301,8 @@
       "hash": "eab310561d27d9e73cc57374545b7f2652e3dfce7b0c9195105652f0926b71f7"
     },
     "KO-도로제한속도맞춤(-1).md": {
-      "bytes": 2269,
-      "hash": "81fedc0010683861ad69392f54320fa661a088bde54c0841ab4a06c3bbd09436"
+      "bytes": 2559,
+      "hash": "ecf1336ceb9aee88de0d1da690aa38eb6ea2a3097213da38c445b580abf3b77f"
     },
     "KO-도어감지안함.md": {
       "bytes": 1945,
@@ -1341,16 +1341,16 @@
       "hash": "2cf2941f258a54dc26a671cb34ca9a1cfc29a3c98cc2e3d1f61ec6ef05298ab6"
     },
     "KO-레인모드-속도(0).md": {
-      "bytes": 2499,
-      "hash": "18106a894e4b5870029523ec4dde7895ef078265cbe493650ebb2570de4450a1"
+      "bytes": 2702,
+      "hash": "db8d9ee9737524e5b887a3b80a5f3ce82e2b57012e89891d298afc5170b94c2e"
     },
     "KO-레인모드-차선조절옵셋-(0)cm.md": {
-      "bytes": 2270,
-      "hash": "96999757ac7305664db187f60a2380cd63e6d9f622a492a98e5b03562f638dd6"
+      "bytes": 2559,
+      "hash": "113abcbcc1baf822e938735b32df8cc8cb1eb406b1306c0f59856a6794206e6a"
     },
     "KO-레인모드-커브속도(0).md": {
-      "bytes": 2354,
-      "hash": "98268d5d061c436e6b17e1103cff790fab75ecd8581234922781927fe0b07012"
+      "bytes": 2644,
+      "hash": "c9562ee1114a8729590cc15a16e4b831e38d8828b2645644e393c196d3d9a0b1"
     },
     "KO-맵박스-스타일.md": {
       "bytes": 1664,
@@ -1377,8 +1377,8 @@
       "hash": "71aa57058375adcaeac7034c3d415c403b86081a4b1b46237c3a54271f8de4fa"
     },
     "KO-방지턱-감속-조기-종료-거리(200cm).md": {
-      "bytes": 2991,
-      "hash": "0798ee0075dbe540e09a30931518d4b09d0d2b1eecf5556f727152796c33711a"
+      "bytes": 3370,
+      "hash": "97e1cfba3d1e9ff7308490085e35e713120c4db60d8bc3d3437683638bda434d"
     },
     "KO-부팅시-핫스팟켜기.md": {
       "bytes": 2020,
@@ -1445,8 +1445,8 @@
       "hash": "b10423ab7d019fc37d8adafc68858a5a2a35b634a8db03c1b69f2fd3c56eb14e"
     },
     "KO-오토크루즈-엑셀톡-시작속도.md": {
-      "bytes": 2063,
-      "hash": "88425cbf36ee497fd7891aee69fbad0e38e9b6e6ae823efb2b69f5c985b59226"
+      "bytes": 2356,
+      "hash": "838118e3ee8521a26970ec439bd81068dcf195a42789e5b8db9659ee3576cd53"
     },
     "KO-오토크루즈제어(HKG-only).md": {
       "bytes": 3163,
@@ -1509,8 +1509,8 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-자동-차선변경-거리(m).md": {
-      "bytes": 5093,
-      "hash": "36e2f64ab3c70187cde34555e5737a9e9cca22665e7a9a125db4eb6addaa4289"
+      "bytes": 5382,
+      "hash": "52c3d5a0dc3830814ca3bb69a07038ed6f8959a013ee827801790b53e8e6a311"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1645,8 +1645,8 @@
       "hash": "a795d25a6d817c64bcecbc3a942c166731ae1bf5ff3607f22296882b56c7236a"
     },
     "KO-차선치우침-좌우보정(0).md": {
-      "bytes": 1788,
-      "hash": "6748b4037ecdffeacc0315d10f7ea55a95fbd40dab7639951848b92121873adb"
+      "bytes": 2167,
+      "hash": "7d83fbde03fbd12c7b1cb3d7b67c689f980af9cfc1c5c3cabb215b2d694d9ee6"
     },
     "KO-추종응답성-·-공통.md": {
       "bytes": 4416,
@@ -1669,8 +1669,8 @@
       "hash": "e3abff2a9889a85c5ca2ac8e107f5a19eb89c1e36cc32418b72b82d8a052b45f"
     },
     "KO-커브속도-최저속도(30).md": {
-      "bytes": 2292,
-      "hash": "ed3a4b55343cbca05e6e878a9cafa90d08aa80ce70e7b9fcea6925bf646a0aeb"
+      "bytes": 2582,
+      "hash": "46091c54dd15f42a911bfd09608146a40387ffb63423257666df47f0bb1dc7a4"
     },
     "KO-코너레이더-사용(0).md": {
       "bytes": 2283,
@@ -1681,20 +1681,20 @@
       "hash": "f183f8c27d74c651fb3b4def45e17d85a120bde33113eb78778962359fdd49bd"
     },
     "KO-크루즈ON거리(0cm).md": {
-      "bytes": 1846,
-      "hash": "64b6ff96caf847f17d309f7881a26a1e0829155358fbe0bd4aaf4f1731368f7f"
+      "bytes": 2225,
+      "hash": "dc320cd2b0a2cc20716e050271986d021a18bc681ab6811df0e9e297a88a8b78"
     },
     "KO-크루즈버튼롱딜레이(40).md": {
-      "bytes": 2462,
-      "hash": "59a8694f793918bfc3623025c588f5fc7e257ff6495c5cf45f57aa32492daa4c"
+      "bytes": 2628,
+      "hash": "e19b99e6af16a36b80e2a23eb9f042ab17f6d5528f360c4e18c8b680e248e90a"
     },
     "KO-크루즈버튼속도단위-기본(1).md": {
-      "bytes": 2391,
-      "hash": "ea786c484955304b09b48e8a17919f6c0b7c169b6c9e705e47606a249982f017"
+      "bytes": 2594,
+      "hash": "40f5b45259b2f005af629aef5c66744cb1b53d71f2905113febeccc9ab5e694f"
     },
     "KO-크루즈버튼속도단위-확장(10).md": {
-      "bytes": 2496,
-      "hash": "a6f3f19180ebefcded365b7ce4147174ba46b881fa8800d86a3f1c437cba1488"
+      "bytes": 2699,
+      "hash": "527d1f9ae62337f7b03f310ddfee09628eeebd929dbb1dec8d48f81e62ff3a5d"
     },
     "KO-크루즈버튼스팸쉬기(30).md": {
       "bytes": 2342,
@@ -1713,28 +1713,28 @@
       "hash": "cd5fa7db62d6afdf60d05487e17303087e1029b3ee2d620edc3e7bf9c7b16cff"
     },
     "KO-크루즈속도1(30).md": {
-      "bytes": 2146,
-      "hash": "6efc61651adb14f5c0c0a1b7f5a5e76a4baca7276f76835ca82118ece1654b3a"
+      "bytes": 2349,
+      "hash": "b4275b2ac819fa5d20c89f6d5236368d7122bc22a870b5b82ae8701d04048d03"
     },
     "KO-크루즈속도2(50).md": {
-      "bytes": 2110,
-      "hash": "ca622419273599a075fa2e1f4fb8794a62016f88bfadafa79e9cc549d00c114e"
+      "bytes": 2313,
+      "hash": "adbbdec40f96d2852d41015184fd3495d112c7a3d40aea4a31afe8cfef93f58b"
     },
     "KO-크루즈속도3(80).md": {
-      "bytes": 2110,
-      "hash": "dd40826bc058ff5b5c96a415c7b7d3aabefc1c8dbbcd787df9268355f3dc4a7f"
+      "bytes": 2313,
+      "hash": "54c783ce97022cb616bafa975f7076745d6f251bfb241c27c1bc9e1d4ad19f93"
     },
     "KO-크루즈속도4(110).md": {
-      "bytes": 2112,
-      "hash": "743e00c9c577875073456e086827eed2ed2876f3b801fd7b2bd6630769cf1d26"
+      "bytes": 2315,
+      "hash": "c9d348bd99b33d0512efca4ac902e915e69947433b577c13c11559a4779f4c11"
     },
     "KO-크루즈속도5(130).md": {
-      "bytes": 2112,
-      "hash": "0c6d901e2fd7be438283df884eb206ba92145c3b2585644a54845751a5e6f296"
+      "bytes": 2315,
+      "hash": "99d946de90a3e03d7b72ef9f8bfc719cd1d2348ab6927cdcb7318149af824d9b"
     },
     "KO-크루즈연비제어(2km-h).md": {
-      "bytes": 2204,
-      "hash": "1e07acc4e2efe77f4030244ad67e57a9ec4c8a38152cd85cf22d31ca6d3d5b9a"
+      "bytes": 2494,
+      "hash": "2aaa4ca7e5ff3439c24908d9e74a8d9cf484452dc5a15e8d2ac3d134129817da"
     },
     "KO-클러스터-내비-지도-FPS(1).md": {
       "bytes": 2472,
@@ -1789,8 +1789,8 @@
       "hash": "218029d27f32811bdf611ebd37608ab9c8908c960eb55ceea70092e1cccdefff"
     },
     "KO-후면단속-통과-후-유지-거리(m).md": {
-      "bytes": 3510,
-      "hash": "c7e12196d2cbf60b0aa6e0590c76313039920d40a39ad9de3af5a20fb1a1c880"
+      "bytes": 3799,
+      "hash": "8039520473db8d60dff8f8d073d0a1cf3fc973ff60a5db3f96ab68f0d9425445"
     },
     "Settings-Catalog.md": {
       "bytes": 111259,
@@ -1801,8 +1801,8 @@
       "hash": "f2777594d4d76fde13acee6ac6b834ad2acb9ccd12d5764d5735965c975d913b"
     },
     "ZH-ATC-转向速度(20).md": {
-      "bytes": 1307,
-      "hash": "d27ab4500916030361713b77405695d30aeb8d2107e436c47e421b56b9e69663"
+      "bytes": 1614,
+      "hash": "c2ca03fa669a71089910d6c8cbab910ab7634ccb9274730ef9f5f7bfbc1c32d6"
     },
     "ZH-ATC-辅助地图显示(0).md": {
       "bytes": 1191,
@@ -1909,8 +1909,8 @@
       "hash": "7b189ca157ced5f00c5fa07d4c2cf50673fac786d74009d6bf04755cf7690e7f"
     },
     "ZH-交通信号停止距离调整.md": {
-      "bytes": 1322,
-      "hash": "21d8a2ca72b2eb0c00d98ca561e113e5c6ad043fe2921da232fb750dbd219332"
+      "bytes": 1628,
+      "hash": "6ef949ab45fc64e0fd183f7b3243eba1600828715b367ecf97b8bee0d75486a4"
     },
     "ZH-仪表-CAN-直接发送.md": {
       "bytes": 1410,
@@ -1937,8 +1937,8 @@
       "hash": "cafcfbc86ab8278d64c1c854079e5c8536e57aed0aa070256c06a2c0a2a45e2d"
     },
     "ZH-停止距离(600)cm.md": {
-      "bytes": 1242,
-      "hash": "bf05c09a1e0bc63672b3362989f4761cde7269ea1aea959635262300c334c2bc"
+      "bytes": 1548,
+      "hash": "bc075e782c6e2494fcdb19ec3b61083dc72a00da7e1bf12996c5718f5d2c62ef"
     },
     "ZH-允许在预测路径(MPP)上弯道减速.md": {
       "bytes": 2087,
@@ -1973,16 +1973,16 @@
       "hash": "ff5d70be03b17aece7182068a02b0efaacab22b27a656e9b67a3c5a9894a3e5e"
     },
     "ZH-减速带减速提前解除距离(200厘米).md": {
-      "bytes": 2588,
-      "hash": "cac2dcddf1044745e9f67e0d021176a9c48b304cc6e662ff3df431cd95e00d95"
+      "bytes": 2894,
+      "hash": "8c166a8275c063ac45e5eab7ea242cd41994a93a7d790429ccbbc28584f71c83"
     },
     "ZH-减速带结束点-(1秒).md": {
       "bytes": 1255,
       "hash": "49930e98e56faf2bddd089ef474f7e7b30088a6e56e1984219814b11084c176a"
     },
     "ZH-减速带速度-(35km-h).md": {
-      "bytes": 1276,
-      "hash": "09b2efec65b8206f7861548c34ae22df190eb9e4cc2eaf10207af2cf4e71ec11"
+      "bytes": 1583,
+      "hash": "bd7f64ad4db624d21dddfbe5ef295a54dd99b8d26515f92cdfd266788ddc22e9"
     },
     "ZH-减速时车距余量-(0-).md": {
       "bytes": 2154,
@@ -2093,12 +2093,12 @@
       "hash": "e5d5262ec38e12c9a7afff3547cd7cbf1dc84c685b082e805b9d8ae3bb0166bb"
     },
     "ZH-右转前自动变道距离(米).md": {
-      "bytes": 4175,
-      "hash": "32710218a89528eeba2f6be83161f320c79079f8277df48cafbab6a09db74aca"
+      "bytes": 4391,
+      "hash": "19e5fb0089e963d0ad6b4b40e5905529d55829363c52205fe68333b379ac844d"
     },
     "ZH-后向摄像头通过后保持距离(m).md": {
-      "bytes": 2998,
-      "hash": "05be90e8fd95b9222b1e0a6857905e43f5b5126dc15daf25e109cb26fbe8076b"
+      "bytes": 3214,
+      "hash": "56496a09338bc621cf1af7f08ae4f4ff80f3f64cc488760f27cac14ede5af9fe"
     },
     "ZH-启动加速度限制.md": {
       "bytes": 1237,
@@ -2193,8 +2193,8 @@
       "hash": "ff08a1cb9464ad5ebb5239435a0fc59ecbb2ab15c59fd6105855777889fee267"
     },
     "ZH-巡航开启距离(0cm).md": {
-      "bytes": 1204,
-      "hash": "ee18f6f4a4d93749d846e3401f2f8bec87f68ddb65f23341ccfc3d1ffdd695e0"
+      "bytes": 1510,
+      "hash": "52ca391e2c748f75b9881a04a036124ae996e6e0de586af65356fc52e22dcd5f"
     },
     "ZH-巡航按钮模式(0).md": {
       "bytes": 1223,
@@ -2213,44 +2213,44 @@
       "hash": "51496b22c7aa0f891e220eb6ad07662646f2b8cf56caa93b44085e8c207ec313"
     },
     "ZH-巡航按键长按延迟(40).md": {
-      "bytes": 1366,
-      "hash": "1f1acb161f62be49f3e87a0d4cee1743a5f32d3bd46a5dfcc49a400b9af5c3ea"
+      "bytes": 1592,
+      "hash": "f6197f1a5ff4be9775cacd61097a6ba68eaafe9eec3bd3308e8cb38801c3f15c"
     },
     "ZH-巡航滑行余量.md": {
       "bytes": 3040,
       "hash": "9a0951ea4510d0b4845b97c03ecdcf79bbe5ad4ab2c640742b2b9542b0f005b7"
     },
     "ZH-巡航节能控制(2km-h).md": {
-      "bytes": 1251,
-      "hash": "9c6dfd7a5e53ddc9e3882d34c573d4620e8a1ffbbddfa3fbc8eeeecd5ca984ad"
+      "bytes": 1558,
+      "hash": "04f24b40a9f036e6e7623f146676bfb7d9d260192e0d06e43691b722930cbcf4"
     },
     "ZH-巡航速度1(30).md": {
-      "bytes": 1298,
-      "hash": "d03f5b4fe9d2cef67b49501cc505548671f54fa95a80ab6d3875f4bc1f4b90f3"
+      "bytes": 1551,
+      "hash": "360f987a7bf8794134b2b6e7e46113d06f41c7666b1eb3e1390d81658c9dbb0b"
     },
     "ZH-巡航速度2(50).md": {
-      "bytes": 1263,
-      "hash": "35d1c766655e2ca26439021dd7ef505a0d1ffca372eabf7ebfced7ef92ce8d19"
+      "bytes": 1516,
+      "hash": "691d208ada24e8b0de4bf7c286960c710940ad15ab5c2bc5d2400af5fd1d4a95"
     },
     "ZH-巡航速度3(80).md": {
-      "bytes": 1263,
-      "hash": "b638784c9a3262fc2e9b5139008f844627d08857c08c07c8b30ab14526809976"
+      "bytes": 1516,
+      "hash": "e546fc0a18bf72dc726688264def628df038a1a481b2f1bfbc8bdf95c7090a05"
     },
     "ZH-巡航速度4(110).md": {
-      "bytes": 1265,
-      "hash": "ae1b6c7a5f8bc37bcae6c378900a29677f53129ae828f1682eec6daed5e659de"
+      "bytes": 1518,
+      "hash": "db3bd3d65932620869002d380c7b74ac5ebf14e65c63311f6603139222dbfbd2"
     },
     "ZH-巡航速度5(130).md": {
-      "bytes": 1265,
-      "hash": "17304d567f294495210ba09945dcbb6bae8ee4a6d8b18a627b20a2d70a07d2c1"
+      "bytes": 1518,
+      "hash": "e343f94fb789e2e4d6c45449f7c6b829174b828bb75688b734cd926df1e5e4a5"
     },
     "ZH-巡航速度单位基础(10).md": {
-      "bytes": 1354,
-      "hash": "22b7762f3af16c3513ab4560caafd40d2f2c07819ac1545a954f7ca97b54c319"
+      "bytes": 1607,
+      "hash": "093af4a174c14eb1123fd377ba807230a149d24b2a94f2bcf4f2140328ba9a21"
     },
     "ZH-巡航速度单位扩展(10).md": {
-      "bytes": 1317,
-      "hash": "37238be2dafc80a3e83599f48d54b95390527149778ef95abb3026d8e65c58c8"
+      "bytes": 1570,
+      "hash": "a0d8a714cc6e772fe246a6948e29d9a01c92b16371ba4c25e9cd167bd480c277"
     },
     "ZH-开启热点-(0).md": {
       "bytes": 1111,
@@ -2269,8 +2269,8 @@
       "hash": "75656b48d5d9c68dbb14510387b96deeb9eb0e8d130da6eb57ce9d4ddc482be6"
     },
     "ZH-弯道自动减速下限-(30).md": {
-      "bytes": 2115,
-      "hash": "040021422beaf3269fe9c75c39bf03af87cc9bfc00e79b7d6d9e60a1219f090c"
+      "bytes": 2332,
+      "hash": "b82ae70c30e074afcb47d51d06dce565a1c8d7d41e3d006f642cde078e167902"
     },
     "ZH-弯道速度调节比例(100-).md": {
       "bytes": 2462,
@@ -2469,12 +2469,12 @@
       "hash": "d210fcbad6246d66d0091d925323a40e83422a4d31c05cf17d8b497911bea326"
     },
     "ZH-自动巡航-松开油门取消速度.md": {
-      "bytes": 1390,
-      "hash": "d316aeb44e3a06f564d14a243e0fbeca54d225d3967d2d8a332bbfe20ce6e4a2"
+      "bytes": 1643,
+      "hash": "9a7e1884339570109c5253516072e35a8635165561bc8afd92e3163f19952dce"
     },
     "ZH-自动巡航-踩油门起步速度.md": {
-      "bytes": 1347,
-      "hash": "a8dfdca52af1a9f6d0c593ecd5c215768b4660a7dd0027a171d65d5ad8dbfffa"
+      "bytes": 1600,
+      "hash": "b6a5b76bcd8b2588452ebdc7b3f80ed9fb3964faf66f148849b17fde5419b412"
     },
     "ZH-自动巡航控制-(仅限现代-起亚).md": {
       "bytes": 1265,
@@ -2573,20 +2573,20 @@
       "hash": "4ef297ece1456fdd5bae95765ece7ab767ac2ad877b00b7a3860dba35ce3a7cf"
     },
     "ZH-车道偏移左右修正(0).md": {
-      "bytes": 1177,
-      "hash": "8f9e226ffffd1aec6d88d1cd0b7cf2f5a715978cdbbfa8bfa163bf261a008858"
+      "bytes": 1483,
+      "hash": "293d43605d78374aa9f47aa0c68e0e333fc391bd26b260684ef4b3e0cd6fb6da"
     },
     "ZH-车道线-弯道速度-(0).md": {
-      "bytes": 1282,
-      "hash": "7498215428dff11f1b7a4f994eaac08151605188588c39e158f6d8b933c94a21"
+      "bytes": 1589,
+      "hash": "42e18908d9d7aec43fe8230d7ef9d4c7251e046b3428a312265269a59bee1942"
     },
     "ZH-车道线-车道偏移调整-(0)cm.md": {
-      "bytes": 1231,
-      "hash": "998138fb88baf5311418d0d1b2c51ee96404a18808609eef09580440c11d1d5c"
+      "bytes": 1537,
+      "hash": "b92a962996c53d4cbdeb9b86810350e5db9a20c6b0a0871394c0234c2c6c343e"
     },
     "ZH-车道线-速度-(0).md": {
-      "bytes": 1458,
-      "hash": "a70a52013a64279cb3af3d43c9537005f910aae0b288dd79aaccee92a76b5179"
+      "bytes": 1711,
+      "hash": "a9c01f2e077c8870edef5d875405d4a4b95d8e862c14df36e5116f5ca73cdb24"
     },
     "ZH-车道置信度阈值.md": {
       "bytes": 1546,
@@ -2629,8 +2629,8 @@
       "hash": "809aca3a6f9822a4a242d11de0556e092424ccc6a4b9a19b829bd5f2280efe6b"
     },
     "ZH-转向灯拨杆区分转弯-变道-(km-h,-0=关).md": {
-      "bytes": 1643,
-      "hash": "98a4b8bec3a74bbfe6cbde579c92fb7aa8efaed8201ec38fbd4d2034762a9170"
+      "bytes": 1950,
+      "hash": "5d1ec346c06b74b9a303cbde3fcf4648f81bbe696f3667b3985edcb4b4420bcb"
     },
     "ZH-转向速度控制模式.md": {
       "bytes": 1273,
@@ -2645,8 +2645,8 @@
       "hash": "f08de28f79f57919d21f82430b08fe82c5b2da37f7b2dedefcf442097e0c689a"
     },
     "ZH-道路限速偏移-(-1).md": {
-      "bytes": 1302,
-      "hash": "d501a1a6c970ac2470c6645fd89a7b4be5d388468448cae6694a2e00a0f056f0"
+      "bytes": 1609,
+      "hash": "98ed489e5024c69a7589ba676667704f9102ded8ce7854da110fa3c7aabeef43"
     },
     "ZH-重心位置比例.md": {
       "bytes": 1566,
