@@ -34,6 +34,10 @@
 Mode 0 disables ATC, 1 controls lane changes and turns, 2 also controls speed, and 3 controls speed only. The right-turn distance add-on requests a right indicator within its selected distance in modes 1 and 2.
 
 ATC can use Mapbox routes and turn instructions together with Waze speed limits and camera alerts. A connected Carrot navigator takes priority for speed and route guidance, even when its route is empty. If Mapbox instructions become unavailable, their ATC turn guidance is cleared while Waze speed information remains available.
+
+While a right ATC lane change is waiting, white/blue dashed markings, available space, nearby vehicles and BSD are continuously rechecked. With valid lane-type, vehicle, navigation and radar inputs, conditions held for about 0.2 seconds allow entry without steering torque when `LaneChangeNeedTorque=0`. This includes yellow-dashed to white-dashed transitions and clearance after an obstruction. Each subsequent lane requires the previous boundary crossing and maneuver end to be observed, followed by a fresh condition check. An unconfirmed crossing does not permit another automatic lane change.
+
+The lane-change announcement plays once when an ATC lane change actually starts, including each subsequent lane, instead of at the navigation preparation transition. Navigation countdown waits for the sentence to finish once; vehicle alerts, including urgent warnings, can still interrupt immediately.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
