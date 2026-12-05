@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "563bcf440950b82e850e968018f65f17a454c940",
-  "contentHash": "586d8979001047414fba2762b1ae6f5241eeddccf6c90dbb1fc5c6a73858024d",
-  "generatedAt": "2026-12-02T07:40:28Z",
+  "catalogCommit": "66a728aee7393cac5cf8188ecb82279dfb8aa0ae",
+  "contentHash": "48afadb9a850f750896bfeeffa1b86914bcde3d08de08b82a3b9c142f4d270d3",
+  "generatedAt": "2026-12-05T00:16:37Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 3424,
-      "hash": "fb0fdc6fde4958f6916b9051cec530328af07d615dae26211e5d4302eeb7e637"
+      "bytes": 3483,
+      "hash": "e86d39d3ed22fc7cf5ddc744e362f5ac409e3000d56f30d4ca20d80dc0ae123b"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2027,
@@ -905,8 +905,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 3708,
-      "hash": "2d71570618cc36978de8a93538e01bff6a30370159aa4a4317805aec226b940a"
+      "bytes": 3789,
+      "hash": "7a7801ea772f70dea5681bf750b6bf0a0b1b3abe5ffdb245b6610b1f1e61052a"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2121,
@@ -1797,8 +1797,8 @@
       "hash": "f2e784e4554b350d4d1a0b03539a23133f8f904a4ae7065f37e732f2e24b6ae5"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 3126,
-      "hash": "59108501775cf42e238170e68feeb7293c6586c7d4a05e12eb334464d551b792"
+      "bytes": 3180,
+      "hash": "0cf352c114a306c3f6adfe4fe44f2db610b131a727905d6e7c60878d53a07744"
     },
     "ZH-ATC-转向速度(20).md": {
       "bytes": 1614,
