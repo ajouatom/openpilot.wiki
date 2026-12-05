@@ -268,8 +268,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 ##### 출력 장치
 
-- [정차 SPAS 깜박이 시험](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A0%95%EC%B0%A8-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%8B%9C%ED%97%98) — `CanfdBlinkerTest`
-- [CAN-FD SPAS 깜박이 사용(시험)](https://github.com/ajouatom/openpilot/wiki/KO-CAN-FD-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%82%AC%EC%9A%A9%28%EC%8B%9C%ED%97%98%29) — `CanfdBlinkerControl`
 - [Panda/SPAS 깜박이 출력](https://github.com/ajouatom/openpilot/wiki/KO-Panda-SPAS-%EA%B9%9C%EB%B0%95%EC%9D%B4-%EC%B6%9C%EB%A0%A5) — `CanfdBlinkerKick`
 - [Panda/SPAS 송신 방식](https://github.com/ajouatom/openpilot/wiki/KO-Panda-SPAS-%EC%86%A1%EC%8B%A0-%EB%B0%A9%EC%8B%9D) — `CanfdBlinkerKickMode`
 
@@ -663,8 +661,6 @@ Per-setting pages generated from the current settings catalog.
 
 ##### Output Device
 
-- [Parked SPAS indicator test](https://github.com/ajouatom/openpilot/wiki/EN-Parked-SPAS-indicator-test) — `CanfdBlinkerTest`
-- [CAN-FD SPAS indicators (trial)](https://github.com/ajouatom/openpilot/wiki/EN-CAN-FD-SPAS-indicators-%28trial%29) — `CanfdBlinkerControl`
 - [Panda/SPAS Indicator Output](https://github.com/ajouatom/openpilot/wiki/EN-Panda-SPAS-Indicator-Output) — `CanfdBlinkerKick`
 - [Panda/SPAS Send Mode](https://github.com/ajouatom/openpilot/wiki/EN-Panda-SPAS-Send-Mode) — `CanfdBlinkerKickMode`
 
@@ -1058,8 +1054,6 @@ Per-setting pages generated from the current settings catalog.
 
 ##### 输出设备
 
-- [Parked SPAS indicator test](https://github.com/ajouatom/openpilot/wiki/ZH-Parked-SPAS-indicator-test) — `CanfdBlinkerTest`
-- [CAN-FD SPAS indicators (trial)](https://github.com/ajouatom/openpilot/wiki/ZH-CAN-FD-SPAS-indicators-%28trial%29) — `CanfdBlinkerControl`
 - [Panda/SPAS 转向灯输出](https://github.com/ajouatom/openpilot/wiki/ZH-Panda-SPAS-%E8%BD%AC%E5%90%91%E7%81%AF%E8%BE%93%E5%87%BA) — `CanfdBlinkerKick`
 - [Panda/SPAS 发送方式](https://github.com/ajouatom/openpilot/wiki/ZH-Panda-SPAS-%E5%8F%91%E9%80%81%E6%96%B9%E5%BC%8F) — `CanfdBlinkerKickMode`
 
