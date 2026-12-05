@@ -1,7 +1,7 @@
 {
   "catalogCommit": "b32b2dc476ab33a1e9eb5dc2a514ab5e173a4f1a",
-  "contentHash": "37abac8a07d83ae695a6753f3eb15fb79796e232c3006611b9f87d8d13ce5b31",
-  "generatedAt": "2026-12-05T02:04:15Z",
+  "contentHash": "43aceed686c1905b661c8ea0c17f510c5f7998857d67c052a709823cd5c763dc",
+  "generatedAt": "2026-12-05T02:05:41Z",
   "locales": [
     "ko",
     "en",
@@ -581,12 +581,12 @@
       "hash": "3cfd86ce343c41668ed7add01c5957720724d7bde1086e0df2c4d4be93c8436e"
     },
     "EN-Panda-SPAS-Indicator-Output.md": {
-      "bytes": 5136,
-      "hash": "d6f8abe230641ca7aa37fdf9ba4a828db520fbe36076ec9124d9f05a3af7f2ce"
+      "bytes": 5462,
+      "hash": "5d45411934e0cd1c338a3e40b9b7bb5f728f35c9c32a7ee9789584966bd1eaa2"
     },
     "EN-Panda-SPAS-Send-Mode.md": {
-      "bytes": 3235,
-      "hash": "0fea6e003091ae35d1768d088f89aae1e2f19075c39d356e638c5f27fbc5deec"
+      "bytes": 3367,
+      "hash": "3b5e886ebdcb0230b522e3333402c342fe91e58485853d20f83ff70f4a09182f"
     },
     "EN-PowerOffTime(min).md": {
       "bytes": 1842,
@@ -1041,12 +1041,12 @@
       "hash": "7e0d7e205dba85a3fb419a67cd8007569079d4d58cc8034da5f673e5896b48dc"
     },
     "KO-Panda-SPAS-깜박이-출력.md": {
-      "bytes": 5599,
-      "hash": "272b9da9a78f0be1f0c0baa866931422287d9da1ac5a54b2d8b34a3555bf52bb"
+      "bytes": 5966,
+      "hash": "215e123679c584b16710f6ac64fb6e4cfcaf1cb3886ea47ecb6d7e11f9acc348"
     },
     "KO-Panda-SPAS-송신-방식.md": {
-      "bytes": 3527,
-      "hash": "b3f790b25522ea224ff59d9248a7b2b51cb670998bf7b03b832100490b911058"
+      "bytes": 3659,
+      "hash": "6ce46e3552fb2bf2947cd573d879534eea9aab3f5bac4d4764de3a10da64726a"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2045,
@@ -1857,12 +1857,12 @@
       "hash": "f1d161b3d2325aa53f4b4398a4574859a76456116562c626f9c631099df6b5fd"
     },
     "ZH-Panda-SPAS-发送方式.md": {
-      "bytes": 2966,
-      "hash": "c7ff7ae4d5d602d47f040f8b26d7f49373f54fae1ecd74e63e1e019556d4cba8"
+      "bytes": 3081,
+      "hash": "ec2cacb29736fe0ab97219c641481b596219edf8b74f1163115935bee53fba98"
     },
     "ZH-Panda-SPAS-转向灯输出.md": {
-      "bytes": 4385,
-      "hash": "7b09272714f19d009c68226f6471e3f0d1e075f39a1a48868036d96a92c00cde"
+      "bytes": 4645,
+      "hash": "c0fd01d1bf1024fabd6175f1cee800b1f6425e99844bf1d8a0eb7adee16c379c"
     },
     "ZH-TF1-跟车响应性.md": {
       "bytes": 3220,
@@ -2666,8 +2666,8 @@
     }
   },
   "review": {
-    "current": 53,
-    "needs_review": 168
+    "current": 55,
+    "needs_review": 166
   },
   "schemaVersion": 1,
   "settings": {
@@ -3478,22 +3478,22 @@
           "anchor": "CanfdBlinkerKick",
           "factsHash": "927918b0a0a47427b3a0bb44e711ccd561445e63f70740ce13106aee542b4054",
           "page": "EN-Panda-SPAS-Indicator-Output.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CanfdBlinkerKick",
           "factsHash": "377b810dba42e14721d8285b21f85b5d9961c9ca3de91de92e35c8e57e52c8ad",
           "page": "KO-Panda-SPAS-깜박이-출력.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CanfdBlinkerKick",
           "factsHash": "f0a825929870d3326699cecc3d062374f191d9a2e5212506619ffaee21ca8e83",
           "page": "ZH-Panda-SPAS-转向灯输出.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "9b03562136de21a8f63c8df6942299b787675d81d64c8c36524d35c8e11ab88c"
     },
     "CanfdBlinkerKickMode": {
@@ -3503,22 +3503,22 @@
           "anchor": "CanfdBlinkerKickMode",
           "factsHash": "dd16e946087dd51224e3210de5820b07915e361c650352e9bfb6cbd2df9f9c8e",
           "page": "EN-Panda-SPAS-Send-Mode.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CanfdBlinkerKickMode",
           "factsHash": "f1ef5d45c9a1280327a90184138abd9a33151bd6b177229e2032378539232c97",
           "page": "KO-Panda-SPAS-송신-방식.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CanfdBlinkerKickMode",
           "factsHash": "2275d9b0e8093564db3ef5af3ee1485f0417b087082b5fc691873256f7d7094c",
           "page": "ZH-Panda-SPAS-发送方式.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "39b365938614d9898789f1946499b9ea5fc7dc95d148705e3075f0890fc617d6"
     },
     "CanfdDebug": {
