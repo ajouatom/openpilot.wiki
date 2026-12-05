@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="70568faca97452808ebd34cfcdcab63fc7b42577cc2420a1aeaf4adf8e066b41" reviewed-at="2026-11-21T07:00:42.714848+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="39b365938614d9898789f1946499b9ea5fc7dc95d148705e3075f0890fc617d6" reviewed-at="2026-12-05T02:00:46.772366+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -40,6 +40,7 @@
 ### 사용
 
 Panda/SPAS 깜박이 출력을 켠 지원 차량에 적용됩니다. USB·BLE 출력과 공유하는 소유권 확인이 두 방식에 모두 적용됩니다.
+ON/OFF가 아닌 송신 방식 선택입니다. ECU 응답 필수는 0, 피기백 허용은 1이며 기존 저장값을 유지합니다.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 

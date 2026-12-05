@@ -26,7 +26,7 @@ Sends common indicator requests through Panda using vehicle SPAS messages. Defau
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="4258b15380b0ddee8b6c5ee745b8d2c5e8af4aff0cae1bcbea9b5ae26b087c43" reviewed-at="2026-11-17T22:19:50.769543+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9b03562136de21a8f63c8df6942299b787675d81d64c8c36524d35c8e11ab88c" reviewed-at="2026-12-05T02:00:46.722720+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -41,6 +41,7 @@ There is no model-name allowlist: USB, BLE and Panda/SPAS use the common policy 
 ### Usage
 
 Select Automatic turn signals and the required observation features, then restart onroad. Saved settings are retained. Automatic indication stays off at mode 0. The independent model flash-count setting is retired.
+The legacy SPAS output and parked-test menus are removed. A legacy-only selection does not automatically enable Panda/SPAS or fall back to USB2CAN/BT2CAN. On a supported vehicle, explicitly enable Panda/SPAS Indicator Output and restart to clear the retired selection. Existing Panda/SPAS output and send-mode values are retained.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

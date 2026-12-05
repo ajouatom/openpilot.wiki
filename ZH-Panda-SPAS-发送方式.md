@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="70568faca97452808ebd34cfcdcab63fc7b42577cc2420a1aeaf4adf8e066b41" reviewed-at="2026-11-21T07:00:44.085009+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="39b365938614d9898789f1946499b9ea5fc7dc95d148705e3075f0890fc617d6" reviewed-at="2026-12-05T02:00:46.804480+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -40,6 +40,7 @@
 ### 使用
 
 适用于已开启自动转向灯的支持车型。两种方式都检查与USB和BLE共享的独占输出权。
+这是发送方式选择，而不是开关：必须有ECU应答为0，允许搭载发送为1。保留已有设置值。
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 

@@ -28,7 +28,7 @@ How Panda/SPAS Indicator Output sends its blinker command. Default 1. 0: only af
 <!-- CARROT:AUTO:END CanfdBlinkerKickMode -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:REVIEW reviewed-for="70568faca97452808ebd34cfcdcab63fc7b42577cc2420a1aeaf4adf8e066b41" reviewed-at="2026-11-21T07:00:41.897170+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="39b365938614d9898789f1946499b9ea5fc7dc95d148705e3075f0890fc617d6" reviewed-at="2026-12-05T02:00:46.730235+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -40,6 +40,7 @@ In mode 1, a confirmed unanswered probe can be reused for 60 seconds from that p
 ### Usage
 
 This applies to supported vehicles with Panda/SPAS Indicator Output enabled. Both modes require exclusive ownership shared with USB and BLE output.
+This is a send-mode choice rather than an on/off switch: ECU reply required is 0 and Allow piggyback is 1. Existing values are retained.
 <!-- CARROT:SECTION:END USAGE -->
 <!-- CARROT:MANUAL:END CanfdBlinkerKickMode -->
 

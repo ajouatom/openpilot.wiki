@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="4258b15380b0ddee8b6c5ee745b8d2c5e8af4aff0cae1bcbea9b5ae26b087c43" reviewed-at="2026-11-17T22:19:50.773550+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9b03562136de21a8f63c8df6942299b787675d81d64c8c36524d35c8e11ab88c" reviewed-at="2026-12-05T02:00:46.813498+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -41,6 +41,7 @@ Panda/SPAS手动变道和转弯在正常提前完成时，从首次发送请求�
 ### 使用
 
 选择自动转向灯及所需观察功能，下次OnRoad启动后生效。保留已有设置，模式0关闭自动点亮。独立的模型闪烁次数设置已移除。
+旧SPAS输出及驻车试验菜单已删除。仅启用旧输出时，不会自动开启Panda/SPAS或切换至USB2CAN/BT2CAN。在支持的车辆上手动开启Panda/SPAS输出并重启后清除旧选择。现有Panda/SPAS输出及发送方式的值保持不变。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

@@ -26,7 +26,7 @@ Panda를 통해 차량 SPAS 메시지로 공통 깜박이 요청을 송신합니
 <!-- CARROT:AUTO:END CanfdBlinkerKick -->
 
 <!-- CARROT:MANUAL:BEGIN CanfdBlinkerKick -->
-<!-- CARROT:REVIEW reviewed-for="4258b15380b0ddee8b6c5ee745b8d2c5e8af4aff0cae1bcbea9b5ae26b087c43" reviewed-at="2026-11-17T22:19:50.770545+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="9b03562136de21a8f63c8df6942299b787675d81d64c8c36524d35c8e11ab88c" reviewed-at="2026-12-05T02:00:46.766356+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -41,6 +41,7 @@ Panda/SPAS 수동 차로변경·회전은 정상 완료가 빨라도 첫 송신 
 ### 사용
 
 깜박이 자동제어와 필요한 관찰 기능을 선택하고 다음 OnRoad 시작부터 사용합니다. 기존 저장값을 사용하며 자동제어 0에서는 자동 점등이 꺼집니다. 독립적인 모델 점멸 횟수 설정은 제거했습니다.
+이전 SPAS 출력과 정차 시험 메뉴는 삭제되었습니다. 이전 출력만 켜져 있었다면 새 출력이나 USB2CAN·BT2CAN으로 자동 전환하지 않습니다. 지원 차량에서 `Panda/SPAS 깜박이 출력`을 직접 켜고 재시작하면 이전 선택을 정리합니다. 현재 Panda/SPAS 출력 및 송신 방식의 저장값은 유지됩니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
