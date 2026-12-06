@@ -13,10 +13,10 @@
 
 `TeslaAutoSpeedLimit`
 
-기본 꺼짐, 변경 후 전체 재시작. 추가 차량 CAN과 alpha 종제어가 있는 지원 Tesla에서 크루즈·carrotpilot 작동 중 차량 DAS 제한속도에 맞춰 설정속도를 1km/h 또는 1mph씩 조절합니다. 끄면 자동 휠 송신과 해당 Panda 권한을 설정하지 않으며 수동 휠은 유지됩니다. 기존 자동 활성화도 이제 이 설정을 켜야 합니다. 내비·Carrot 속도 제어 중에는 일시 중지합니다. 수동 휠은 자동 조절을 중지하고 1초 안에 반대 방향까지 돌리거나 해제·재진입하면 재개합니다. 브레이크·오래된 입력·응답 없음 보호는 유지하며 실차·도로 검증을 뜻하지 않습니다.
+기본 꺼짐, 변경 후 전체 재시작. 추가 차량 CAN과 alpha 종제어가 있는 지원 Tesla에서 크루즈·carrotpilot 작동 중 차량 DAS 제한속도에 맞춰 설정속도를 1km/h 또는 1mph씩 조절합니다. 끄면 자동 휠 송신과 해당 Panda 권한을 설정하지 않으며 수동 휠은 유지됩니다. 기존 자동 활성화도 이제 이 설정을 켜야 합니다. 내비·Carrot 속도 제어 중에도 설정속도를 조절하며 실제 주행 목표에는 기존 내비 감속 제한을 유지합니다. 수동 휠은 자동 조절을 중지하고 1초 안에 반대 방향까지 돌리거나 해제·재진입하면 재개합니다. 브레이크·오래된 입력·응답 없음 보호는 유지하며 실차·도로 검증을 뜻하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN TeslaAutoSpeedLimit -->
-<!-- CARROT:AUTO:SOURCE facts="21990d6e31ba76522bbc4473851f2d11e118849e1dfeb8eedee1dabbf6b02b9a" semantic="911d5260e6889f09c0ae7b64773f4b55f394fc435d0c6b998249abe3deeb2be0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="915f46aeed0acce727ae4bfbb6b923fb7bc2bf976ca45c8d03d8f34c45ba780d" semantic="7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,10 @@
 <!-- CARROT:AUTO:END TeslaAutoSpeedLimit -->
 
 <!-- CARROT:MANUAL:BEGIN TeslaAutoSpeedLimit -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef" -->
+내비 감속 중에도 차량 DAS 제한속도를 따라 크루즈 설정속도를 조절합니다. 계기판 설정속도가 내비 감속 목표보다 높게 표시될 수 있지만 실제 주행 목표에는 기존 내비 제한을 계속 적용합니다. 내비가 시작되거나 끝나도 수동 휠 조작에 따른 중지를 해제하지 않으며, 차량의 속도 변경 응답을 기다리는 상태도 유지합니다.
+
+기본 꺼짐과 추가 차량 CAN·alpha 종제어 조건은 그대로입니다. 설정 변경 후 전체 재시작해야 합니다.
 <!-- CARROT:MANUAL:END TeslaAutoSpeedLimit -->
 
 <!-- CARROT:SETTING:END TeslaAutoSpeedLimit -->

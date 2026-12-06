@@ -13,10 +13,10 @@
 
 `TeslaAutoSpeedLimit`
 
-Default OFF; full restart required. On supported Tesla with additional vehicle CAN and alpha longitudinal control, follows the vehicle DAS speed limit while cruise and carrotpilot are engaged, adjusting set speed by 1 km/h or 1 mph per step. OFF omits automatic wheel output and its Panda permission; manual scrolling remains. Previously automatic activation now also requires this switch. Active navigation/Carrot speed control pauses it. Manual scrolling pauses it; scroll in opposite directions within one second or disengage/re-engage to resume. Existing braking, stale-input and missing-feedback protections remain. Not vehicle or road acceptance.
+Default OFF; full restart required. On supported Tesla with additional vehicle CAN and alpha longitudinal control, follows the vehicle DAS speed limit while cruise and carrotpilot are engaged, adjusting set speed by 1 km/h or 1 mph per step. OFF omits automatic wheel output and its Panda permission; manual scrolling remains. Previously automatic activation now also requires this switch. Set-speed adjustment continues during navigation/Carrot speed control; existing navigation slowdown limits still constrain the actual driving target. Manual scrolling pauses it; scroll in opposite directions within one second or disengage/re-engage to resume. Existing braking, stale-input and missing-feedback protections remain. Not vehicle or road acceptance.
 
 <!-- CARROT:AUTO:BEGIN TeslaAutoSpeedLimit -->
-<!-- CARROT:AUTO:SOURCE facts="caf5cff5f9b44ac3eb03975026e2657aa897c598cbddbdecc6b7a984e2656508" semantic="911d5260e6889f09c0ae7b64773f4b55f394fc435d0c6b998249abe3deeb2be0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1e6cb2e58b6fd205490f9ec79fc287367fc6ed21a33740959e8b9a06bbdcc370" semantic="7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,10 @@ Default OFF; full restart required. On supported Tesla with additional vehicle C
 <!-- CARROT:AUTO:END TeslaAutoSpeedLimit -->
 
 <!-- CARROT:MANUAL:BEGIN TeslaAutoSpeedLimit -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef" -->
+The cruise set speed continues to follow the vehicle DAS limit during navigation slowdowns. The displayed set speed may exceed the navigation target, while existing navigation limits still constrain the actual driving target. Starting or ending navigation neither clears a manual wheel pause nor resets the wait for vehicle speed-change feedback.
+
+The default remains OFF. Additional vehicle CAN and alpha longitudinal control are still required; restart the device after changing this setting.
 <!-- CARROT:MANUAL:END TeslaAutoSpeedLimit -->
 
 <!-- CARROT:SETTING:END TeslaAutoSpeedLimit -->
