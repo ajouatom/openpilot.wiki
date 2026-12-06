@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b32b2dc476ab33a1e9eb5dc2a514ab5e173a4f1a",
-  "contentHash": "43aceed686c1905b661c8ea0c17f510c5f7998857d67c052a709823cd5c763dc",
-  "generatedAt": "2026-12-05T02:05:41Z",
+  "catalogCommit": "abbe9fa525cbd420188f91623fd11580698d7dac",
+  "contentHash": "2a7c54a746cf2f462a910a277d6295d7fd02c2d32d1bd9ee9dd56ce63a646236",
+  "generatedAt": "2026-12-06T01:02:05Z",
   "locales": [
     "ko",
     "en",
@@ -777,8 +777,8 @@
       "hash": "d48b7af9cc518b6ad7d8c0264151785a8e77dd877ee23b7b6550b1586539b5d4"
     },
     "EN-Tesla-Automatic-Speed-Wheel.md": {
-      "bytes": 1797,
-      "hash": "73986eb037b0c9bb7e97fc8f8491389238e655b169313db90abf75dac8613697"
+      "bytes": 2451,
+      "hash": "2ee4b41207edddc10d4e8c4fe4931adce17379371eb902def97fca675f6243ca"
     },
     "EN-Tesla-Automatic-Turn-Signals.md": {
       "bytes": 3659,
@@ -1117,8 +1117,8 @@
       "hash": "669531c5fae69c583f778247898a11d43ea7be991f53fced0078034ee4356b41"
     },
     "KO-Tesla-자동-속도-휠.md": {
-      "bytes": 1881,
-      "hash": "be94c1a2efde1cb8a409816d00d6ad872e15b1589e322c5590086570733a24b8"
+      "bytes": 2587,
+      "hash": "21f3877ef68722f39716ce3834e467d5bde2485cba9969bb83275a5a81466230"
     },
     "KO-TrafficStopDistanceAdjust(-150).md": {
       "bytes": 2644,
@@ -2385,8 +2385,8 @@
       "hash": "3e4f6a0e4d07559b091e0e1044c5a6eb100193aa11306e73cd3628ee877ba89f"
     },
     "ZH-特斯拉自动滚轮调速.md": {
-      "bytes": 1769,
-      "hash": "90e98c4af4cdaff1f22c4a5a2ad415aa4973367ec5ac5ca0d93e4f21ba6c86f7"
+      "bytes": 2289,
+      "hash": "d02651d78695a7a221facac9ad300e50cd78992e679b69158208f4d015dc1e01"
     },
     "ZH-特斯拉自动转向灯.md": {
       "bytes": 3494,
@@ -2666,8 +2666,8 @@
     }
   },
   "review": {
-    "current": 55,
-    "needs_review": 166
+    "current": 56,
+    "needs_review": 165
   },
   "schemaVersion": 1,
   "settings": {
@@ -7451,25 +7451,25 @@
       "locales": {
         "en": {
           "anchor": "TeslaAutoSpeedLimit",
-          "factsHash": "caf5cff5f9b44ac3eb03975026e2657aa897c598cbddbdecc6b7a984e2656508",
+          "factsHash": "1e6cb2e58b6fd205490f9ec79fc287367fc6ed21a33740959e8b9a06bbdcc370",
           "page": "EN-Tesla-Automatic-Speed-Wheel.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "TeslaAutoSpeedLimit",
-          "factsHash": "21990d6e31ba76522bbc4473851f2d11e118849e1dfeb8eedee1dabbf6b02b9a",
+          "factsHash": "915f46aeed0acce727ae4bfbb6b923fb7bc2bf976ca45c8d03d8f34c45ba780d",
           "page": "KO-Tesla-자동-속도-휠.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "TeslaAutoSpeedLimit",
-          "factsHash": "fc60933750cb754328e33e03676340a2f82194b50eaf37ee07c8416ee9bcd1dc",
+          "factsHash": "f767073f7c215b60d2c7e8afdeac25df5058a9a88de14e876cfe93190a422258",
           "page": "ZH-特斯拉自动滚轮调速.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "911d5260e6889f09c0ae7b64773f4b55f394fc435d0c6b998249abe3deeb2be0"
+      "reviewStatus": "current",
+      "semanticHash": "7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef"
     },
     "TeslaAutoTurnSignals": {
       "group": "TESLA_FEATURES",
