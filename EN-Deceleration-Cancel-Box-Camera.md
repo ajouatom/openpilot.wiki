@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="SPEED_CAMERA" param="VehicleNaviDecelCancelBox" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="VNAVI_CAMERA" param="VehicleNaviDecelCancelBox" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # Deceleration Cancel: Box Camera
 
-**Menu:** Driving \> Speed & Decel \> Speed Camera
+**Menu:** Driving \> Stock Navi (vNAVI) \> Camera, Section & School Zone
 
 ---
 
@@ -16,12 +16,12 @@
 With the deceleration cancel request on, lets cruise + or a gas tap cancel the deceleration for a box-type (mobile camera housing, preview kind 2) camera.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBox -->
-<!-- CARROT:AUTO:SOURCE facts="cc785b565da1aa899ddaeb0273cf18046ff3a0de72ee5a0f9c98811fccfa2de1" semantic="42f846ee76666e7420105b1833d0fa4ff8f300b9c3d5efc820cd0fdc3d3d1eef" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="30cec6fba8c7435a4bb04b4fc7926145b92c306b6c4b710af5abf585f8b62d12" semantic="42f846ee76666e7420105b1833d0fa4ff8f300b9c3d5efc820cd0fdc3d3d1eef" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Speed & Decel \> Speed Camera
+- **Menu:** Driving \> Stock Navi (vNAVI) \> Camera, Section & School Zone
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviDecelCancelBox -->
 

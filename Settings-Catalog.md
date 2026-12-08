@@ -98,6 +98,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [우회전 전 자동 차선변경 거리(m)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B1%B0%EB%A6%AC%28m%29) — `AutoTurnControlRightLaneChange`
 - [ATC: 턴속도(20)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%84%B4%EC%86%8D%EB%8F%84%2820%29) — `AutoTurnControlSpeedTurn`
 - [ATC: 시간거리(3)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%8B%9C%EA%B0%84%EA%B1%B0%EB%A6%AC%283%29) — `AutoTurnControlTurnEnd`
+- [ATC 분기 사전 차로 이동(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EB%B6%84%EA%B8%B0-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%A1%9C-%EC%9D%B4%EB%8F%99%280%29) — `AtcPreLaneChange`
 - [ATC Helper 맵전환(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-Helper-%EB%A7%B5%EC%A0%84%ED%99%98%280%29) — `AutoTurnMapChange`
 - [차선변경 조향토크 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A1%B0%ED%96%A5%ED%86%A0%ED%81%AC-%EC%82%AC%EC%9A%A9) — `LaneChangeNeedTorque`
 - [차선변경 지연시간x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A7%80%EC%97%B0%EC%8B%9C%EA%B0%84x0.1s%280%29) — `LaneChangeDelay`
@@ -144,17 +145,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [후면단속 통과 후 유지 거리(m)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%9B%84%EB%A9%B4%EB%8B%A8%EC%86%8D-%ED%86%B5%EA%B3%BC-%ED%9B%84-%EC%9C%A0%EC%A7%80-%EA%B1%B0%EB%A6%AC%28m%29) — `AutoNaviRearCameraHoldDistance`
 - [과속카메라감속 완료 시간(6초)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%8B%9C%EA%B0%84%286%EC%B4%88%29) — `AutoNaviSpeedCtrlEnd`
 - [네비게이션감속모드(2)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EA%B2%8C%EC%9D%B4%EC%85%98%EA%B0%90%EC%86%8D%EB%AA%A8%EB%93%9C%282%29) — `AutoNaviSpeedCtrlMode`
-- [차량 내비 CAN 감속 적용 모드](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-CAN-%EA%B0%90%EC%86%8D-%EC%A0%81%EC%9A%A9-%EB%AA%A8%EB%93%9C) — `VehicleNaviCanControl`
-- [차량 내비 어린이보호구역 30km/h 제한](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD-30km-h-%EC%A0%9C%ED%95%9C) — `VehicleNaviSchoolZoneControl`
-- [차량 내비 감속 중지 요청](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EC%9A%94%EC%B2%AD) — `VehicleNaviDecelCancel`
-- [감속 중지: 박스형 카메라](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EB%B0%95%EC%8A%A4%ED%98%95-%EC%B9%B4%EB%A9%94%EB%9D%BC) — `VehicleNaviDecelCancelBox`
-- [감속 중지: 이동식 단속 구간](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EC%9D%B4%EB%8F%99%EC%8B%9D-%EB%8B%A8%EC%86%8D-%EA%B5%AC%EA%B0%84) — `VehicleNaviDecelCancelMobileZone`
-- [감속 중지: 과속방지턱](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EA%B3%BC%EC%86%8D%EB%B0%A9%EC%A7%80%ED%84%B1) — `VehicleNaviDecelCancelBump`
-- [감속 중지: 과속카메라 종류 미탐지 건 \[실험\]](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A2%85%EB%A5%98-%EB%AF%B8%ED%83%90%EC%A7%80-%EA%B1%B4-%EC%8B%A4%ED%97%98) — `VehicleNaviDecelCancelUnknown`
-- [감속 중지: 경고 조기 시작 보정 \[실험\]](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EA%B2%BD%EA%B3%A0-%EC%A1%B0%EA%B8%B0-%EC%8B%9C%EC%9E%91-%EB%B3%B4%EC%A0%95-%EC%8B%A4%ED%97%98) — `VehicleNaviDecelCancelEarlyWarning`
-- [차량 내비 구간단속 평균속도 제어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EA%B5%AC%EA%B0%84%EB%8B%A8%EC%86%8D-%ED%8F%89%EA%B7%A0%EC%86%8D%EB%8F%84-%EC%A0%9C%EC%96%B4) — `VehicleNaviSectionAvgControl`
-- [차량 수신 과속카메라 감속(항상 적용)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EC%88%98%EC%8B%A0-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%28%ED%95%AD%EC%83%81-%EC%A0%81%EC%9A%A9%29) — `VehicleSpeedCameraControlMode`
-- [차량 과속카메라 가상거리 시간(6.0초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%80%EC%83%81%EA%B1%B0%EB%A6%AC-%EC%8B%9C%EA%B0%84%286.0%EC%B4%88%29) — `VehicleSpeedCameraDistanceTime`
 - [과속카메라 감속율 x0.01m/s^2(120)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%EC%9C%A8-x0.01m-s%5E2%28120%29) — `AutoNaviSpeedDecelRate`
 - [네비알림 카운트다운 방법](https://github.com/ajouatom/openpilot/wiki/KO-%EB%84%A4%EB%B9%84%EC%95%8C%EB%A6%BC-%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4-%EB%B0%A9%EB%B2%95) — `AutoNaviCountDownMode`
 - [과속카메라 제한속도적용율(105)%](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A0%9C%ED%95%9C%EC%86%8D%EB%8F%84%EC%A0%81%EC%9A%A9%EC%9C%A8%28105%29) — `AutoNaviSpeedSafetyFactor`
@@ -176,12 +166,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [커브속도 조절비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%A1%B0%EC%A0%88%EB%B9%84%EC%9C%A8%28100-%29) — `AutoCurveSpeedFactor`
 - [모델 주행속도 적용 비율](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8-%EC%A3%BC%ED%96%89%EC%86%8D%EB%8F%84-%EC%A0%81%EC%9A%A9-%EB%B9%84%EC%9C%A8) — `ApplyModelSpeed`
 - [커브속도 최저속도(30)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BB%A4%EB%B8%8C%EC%86%8D%EB%8F%84-%EC%B5%9C%EC%A0%80%EC%86%8D%EB%8F%84%2830%29) — `AutoCurveSpeedLowerLimit`
-- [차량 내비 커브 감속 제어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%A0%9C%EC%96%B4) — `VehicleNaviCurveControl`
-- [목적지 없는 예상 경로(MPP) 커브 감속](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A9%EC%A0%81%EC%A7%80-%EC%97%86%EB%8A%94-%EC%98%88%EC%83%81-%EA%B2%BD%EB%A1%9C%28MPP%29-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D) — `VehicleNaviCurveMppControl`
-- [진출 램프 사전 커브 감속(조건부)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A7%84%EC%B6%9C-%EB%9E%A8%ED%94%84-%EC%82%AC%EC%A0%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D%28%EC%A1%B0%EA%B1%B4%EB%B6%80%29) — `VehicleNaviRampCurveControl`
-- [차량 내비 커브 목표속도 배율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EB%AA%A9%ED%91%9C%EC%86%8D%EB%8F%84-%EB%B0%B0%EC%9C%A8%28100-%29) — `VehicleNaviCurveSpeedFactor`
-- [차량 내비 커브 감속 완료 여유시간(3초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%97%AC%EC%9C%A0%EC%8B%9C%EA%B0%84%283%EC%B4%88%29) — `VehicleNaviCurveCtrlEnd`
-- [차량 내비 분기·합류부 주행 보조](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EB%B6%84%EA%B8%B0%C2%B7%ED%95%A9%EB%A5%98%EB%B6%80-%EC%A3%BC%ED%96%89-%EB%B3%B4%EC%A1%B0) — `VehicleNaviJunctionAssist`
 - [턴속도제어방법](https://github.com/ajouatom/openpilot/wiki/KO-%ED%84%B4%EC%86%8D%EB%8F%84%EC%A0%9C%EC%96%B4%EB%B0%A9%EB%B2%95) — `TurnSpeedControlMode`
 - [경로턴속도반영비율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9C%ED%84%B4%EC%86%8D%EB%8F%84%EB%B0%98%EC%98%81%EB%B9%84%EC%9C%A8%28100-%29) — `MapTurnSpeedFactor`
 
@@ -191,6 +175,47 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [앞차 브레이크등 관찰 (실험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%95%9E%EC%B0%A8-%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC%EB%93%B1-%EA%B4%80%EC%B0%B0-%28%EC%8B%A4%ED%97%98%29) — `LeadBrakeLights`
 - [신호보조 모드 (시험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8B%A0%ED%98%B8%EB%B3%B4%EC%A1%B0-%EB%AA%A8%EB%93%9C-%28%EC%8B%9C%ED%97%98%29) — `SignalAssistMode`
 - [신호감지 기능](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8B%A0%ED%98%B8%EA%B0%90%EC%A7%80-%EA%B8%B0%EB%8A%A5) — `TrafficLightDetectMode`
+
+#### 순정 내비 (vNAVI)
+
+##### ATC 설정 출처
+
+- [vNAVI 전용 ATC 설정 사용](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-%EC%A0%84%EC%9A%A9-ATC-%EC%84%A4%EC%A0%95-%EC%82%AC%EC%9A%A9) — `VehicleNaviAtcSeparateSettings`
+
+##### 카메라·구간·스쿨존
+
+- [차량 내비 CAN 감속 적용 모드](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-CAN-%EA%B0%90%EC%86%8D-%EC%A0%81%EC%9A%A9-%EB%AA%A8%EB%93%9C) — `VehicleNaviCanControl`
+- [차량 내비 어린이보호구역 30km/h 제한](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD-30km-h-%EC%A0%9C%ED%95%9C) — `VehicleNaviSchoolZoneControl`
+- [차량 내비 감속 중지 요청](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EC%9A%94%EC%B2%AD) — `VehicleNaviDecelCancel`
+- [감속 중지: 박스형 카메라](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EB%B0%95%EC%8A%A4%ED%98%95-%EC%B9%B4%EB%A9%94%EB%9D%BC) — `VehicleNaviDecelCancelBox`
+- [감속 중지: 이동식 단속 구간](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EC%9D%B4%EB%8F%99%EC%8B%9D-%EB%8B%A8%EC%86%8D-%EA%B5%AC%EA%B0%84) — `VehicleNaviDecelCancelMobileZone`
+- [감속 중지: 과속방지턱](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EA%B3%BC%EC%86%8D%EB%B0%A9%EC%A7%80%ED%84%B1) — `VehicleNaviDecelCancelBump`
+- [감속 중지: 과속카메라 종류 미탐지 건 \[실험\]](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EC%A2%85%EB%A5%98-%EB%AF%B8%ED%83%90%EC%A7%80-%EA%B1%B4-%EC%8B%A4%ED%97%98) — `VehicleNaviDecelCancelUnknown`
+- [감속 중지: 경고 조기 시작 보정 \[실험\]](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%90%EC%86%8D-%EC%A4%91%EC%A7%80-%EA%B2%BD%EA%B3%A0-%EC%A1%B0%EA%B8%B0-%EC%8B%9C%EC%9E%91-%EB%B3%B4%EC%A0%95-%EC%8B%A4%ED%97%98) — `VehicleNaviDecelCancelEarlyWarning`
+- [차량 내비 구간단속 평균속도 제어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EA%B5%AC%EA%B0%84%EB%8B%A8%EC%86%8D-%ED%8F%89%EA%B7%A0%EC%86%8D%EB%8F%84-%EC%A0%9C%EC%96%B4) — `VehicleNaviSectionAvgControl`
+- [차량 수신 과속카메라 감속(항상 적용)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EC%88%98%EC%8B%A0-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%90%EC%86%8D%28%ED%95%AD%EC%83%81-%EC%A0%81%EC%9A%A9%29) — `VehicleSpeedCameraControlMode`
+- [차량 과속카메라 가상거리 시간(6.0초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EA%B3%BC%EC%86%8D%EC%B9%B4%EB%A9%94%EB%9D%BC-%EA%B0%80%EC%83%81%EA%B1%B0%EB%A6%AC-%EC%8B%9C%EA%B0%84%286.0%EC%B4%88%29) — `VehicleSpeedCameraDistanceTime`
+
+##### 커브·램프·분기
+
+- [차량 내비 커브 감속 제어](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%A0%9C%EC%96%B4) — `VehicleNaviCurveControl`
+- [목적지 없는 예상 경로(MPP) 커브 감속](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A9%EC%A0%81%EC%A7%80-%EC%97%86%EB%8A%94-%EC%98%88%EC%83%81-%EA%B2%BD%EB%A1%9C%28MPP%29-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D) — `VehicleNaviCurveMppControl`
+- [진출 램프 사전 커브 감속(조건부)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A7%84%EC%B6%9C-%EB%9E%A8%ED%94%84-%EC%82%AC%EC%A0%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D%28%EC%A1%B0%EA%B1%B4%EB%B6%80%29) — `VehicleNaviRampCurveControl`
+- [차량 내비 커브 목표속도 배율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EB%AA%A9%ED%91%9C%EC%86%8D%EB%8F%84-%EB%B0%B0%EC%9C%A8%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [차량 내비 커브 감속 완료 여유시간(3초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%97%AC%EC%9C%A0%EC%8B%9C%EA%B0%84%283%EC%B4%88%29) — `VehicleNaviCurveCtrlEnd`
+- [차량 내비 분기·합류부 주행 보조](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EB%B6%84%EA%B8%B0%C2%B7%ED%95%A9%EB%A5%98%EB%B6%80-%EC%A3%BC%ED%96%89-%EB%B3%B4%EC%A1%B0) — `VehicleNaviJunctionAssist`
+
+##### TBT · ATC 연동
+
+- [하이패스 사용](https://github.com/ajouatom/openpilot/wiki/KO-%ED%95%98%EC%9D%B4%ED%8C%A8%EC%8A%A4-%EC%82%AC%EC%9A%A9) — `UseHiPass`
+- [vNAVI 경로주행](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-%EA%B2%BD%EB%A1%9C%EC%A3%BC%ED%96%89) — `VehicleNaviRouteDrive`
+- [ATC 동작 모드](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EB%8F%99%EC%9E%91-%EB%AA%A8%EB%93%9C) — `VehicleNaviAtcMode`
+- [ATC 회전 속도](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%9A%8C%EC%A0%84-%EC%86%8D%EB%8F%84) — `VehicleNaviAtcTurnSpeed`
+- [vNAVI ATC 고속도로·자동차전용도로 속도](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-ATC-%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%C2%B7%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A0%84%EC%9A%A9%EB%8F%84%EB%A1%9C-%EC%86%8D%EB%8F%84) — `VehicleNaviAtcHighwaySpeed`
+- [ATC 감속 유지 시간(초)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EA%B0%90%EC%86%8D-%EC%9C%A0%EC%A7%80-%EC%8B%9C%EA%B0%84%28%EC%B4%88%29) — `VehicleNaviAtcTurnEnd`
+- [ATC 자동 지도 전환](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%9E%90%EB%8F%99-%EC%A7%80%EB%8F%84-%EC%A0%84%ED%99%98) — `VehicleNaviAtcMapChange`
+- [우회전 전 자동 차선변경 거리](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B1%B0%EB%A6%AC) — `VehicleNaviAtcRightLaneChange`
+- [vNAVI ATC 분기 사전 차로 이동](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-ATC-%EB%B6%84%EA%B8%B0-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%A1%9C-%EC%9D%B4%EB%8F%99) — `VehicleNaviAtcPreLaneChange`
 
 #### 크루즈·차간
 
@@ -491,6 +516,7 @@ Per-setting pages generated from the current settings catalog.
 - [Right lane-change distance before a turn (m)](https://github.com/ajouatom/openpilot/wiki/EN-Right-lane-change-distance-before-a-turn-%28m%29) — `AutoTurnControlRightLaneChange`
 - [ATC: Turn Speed(20)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Turn-Speed%2820%29) — `AutoTurnControlSpeedTurn`
 - [ATC: Speed Ctrl left Time(3)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Speed-Ctrl-left-Time%283%29) — `AutoTurnControlTurnEnd`
+- [ATC pre-lane move before forks(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-pre-lane-move-before-forks%280%29) — `AtcPreLaneChange`
 - [ATC Helper Map display(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Helper-Map-display%280%29) — `AutoTurnMapChange`
 - [LaneChange use steering torque](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-use-steering-torque) — `LaneChangeNeedTorque`
 - [LaneChange delayx0.1s(0)](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-delayx0.1s%280%29) — `LaneChangeDelay`
@@ -537,17 +563,6 @@ Per-setting pages generated from the current settings catalog.
 - [Rear Camera Post-pass Hold Distance (m)](https://github.com/ajouatom/openpilot/wiki/EN-Rear-Camera-Post-pass-Hold-Distance-%28m%29) — `AutoNaviRearCameraHoldDistance`
 - [NaviSpeedEndingPoint(6s)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedEndingPoint%286s%29) — `AutoNaviSpeedCtrlEnd`
 - [NaviSpeedControlMode(2)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedControlMode%282%29) — `AutoNaviSpeedCtrlMode`
-- [Vehicle Navigation CAN Deceleration Mode](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Navigation-CAN-Deceleration-Mode) — `VehicleNaviCanControl`
-- [Stock Navigation 30 km/h Zone Limit](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-30-km-h-Zone-Limit) — `VehicleNaviSchoolZoneControl`
-- [Stock Navigation Deceleration Cancel Request](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Deceleration-Cancel-Request) — `VehicleNaviDecelCancel`
-- [Deceleration Cancel: Box Camera](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Box-Camera) — `VehicleNaviDecelCancelBox`
-- [Deceleration Cancel: Mobile Zone](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Mobile-Zone) — `VehicleNaviDecelCancelMobileZone`
-- [Deceleration Cancel: Speed Bump](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Speed-Bump) — `VehicleNaviDecelCancelBump`
-- [Deceleration Cancel: Undetected Camera Kind \[Experimental\]](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Undetected-Camera-Kind-Experimental) — `VehicleNaviDecelCancelUnknown`
-- [Deceleration Cancel: Early Warning Correction \[Experimental\]](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Early-Warning-Correction-Experimental) — `VehicleNaviDecelCancelEarlyWarning`
-- [Stock Navigation Section Average-speed Control](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Section-Average-speed-Control) — `VehicleNaviSectionAvgControl`
-- [Vehicle-received Speed Camera Deceleration(Always apply)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-received-Speed-Camera-Deceleration%28Always-apply%29) — `VehicleSpeedCameraControlMode`
-- [Vehicle Speed Camera Virtual Distance Time (6.0 s)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Speed-Camera-Virtual-Distance-Time-%286.0-s%29) — `VehicleSpeedCameraDistanceTime`
 - [NaviSpeedDecelRate 0.01m/s^2x(120)](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedDecelRate-0.01m-s%5E2x%28120%29) — `AutoNaviSpeedDecelRate`
 - [NaviCountDownMode](https://github.com/ajouatom/openpilot/wiki/EN-NaviCountDownMode) — `AutoNaviCountDownMode`
 - [NaviSpeedLimitRatio(105)%](https://github.com/ajouatom/openpilot/wiki/EN-NaviSpeedLimitRatio%28105%29) — `AutoNaviSpeedSafetyFactor`
@@ -569,12 +584,6 @@ Per-setting pages generated from the current settings catalog.
 - [CurveSpeedFactor(100%)](https://github.com/ajouatom/openpilot/wiki/EN-CurveSpeedFactor%28100-%29) — `AutoCurveSpeedFactor`
 - [Model Speed Apply Ratio](https://github.com/ajouatom/openpilot/wiki/EN-Model-Speed-Apply-Ratio) — `ApplyModelSpeed`
 - [AutoCurveSpeed LowerLimit(30)](https://github.com/ajouatom/openpilot/wiki/EN-AutoCurveSpeed-LowerLimit%2830%29) — `AutoCurveSpeedLowerLimit`
-- [Stock Navigation Curve Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Curve-Deceleration) — `VehicleNaviCurveControl`
-- [Allow Curve Control on Most Probable Path (MPP)](https://github.com/ajouatom/openpilot/wiki/EN-Allow-Curve-Control-on-Most-Probable-Path-%28MPP%29) — `VehicleNaviCurveMppControl`
-- [Conditional Exit Ramp Curve Pre-Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Conditional-Exit-Ramp-Curve-Pre-Deceleration) — `VehicleNaviRampCurveControl`
-- [Stock Navi Curve Speed Factor (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Speed-Factor-%28100-%29) — `VehicleNaviCurveSpeedFactor`
-- [Stock Navi Curve Decel Lead Time (3 s)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Decel-Lead-Time-%283-s%29) — `VehicleNaviCurveCtrlEnd`
-- [Stock Navigation Merge & Diverge Assist](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Merge-%26-Diverge-Assist) — `VehicleNaviJunctionAssist`
 - [TurnSpeedControlMode](https://github.com/ajouatom/openpilot/wiki/EN-TurnSpeedControlMode) — `TurnSpeedControlMode`
 - [MapTurnSpeedFactor](https://github.com/ajouatom/openpilot/wiki/EN-MapTurnSpeedFactor) — `MapTurnSpeedFactor`
 
@@ -584,6 +593,47 @@ Per-setting pages generated from the current settings catalog.
 - [Lead Brake Lamp Observation (Trial)](https://github.com/ajouatom/openpilot/wiki/EN-Lead-Brake-Lamp-Observation-%28Trial%29) — `LeadBrakeLights`
 - [Signal Assistance Mode (Trial)](https://github.com/ajouatom/openpilot/wiki/EN-Signal-Assistance-Mode-%28Trial%29) — `SignalAssistMode`
 - [TrafficLightDetectMode](https://github.com/ajouatom/openpilot/wiki/EN-TrafficLightDetectMode) — `TrafficLightDetectMode`
+
+#### Stock Navi (vNAVI)
+
+##### ATC Settings Source
+
+- [Use vNAVI ATC settings](https://github.com/ajouatom/openpilot/wiki/EN-Use-vNAVI-ATC-settings) — `VehicleNaviAtcSeparateSettings`
+
+##### Camera, Section & School Zone
+
+- [Vehicle Navigation CAN Deceleration Mode](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Navigation-CAN-Deceleration-Mode) — `VehicleNaviCanControl`
+- [Stock Navigation 30 km/h Zone Limit](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-30-km-h-Zone-Limit) — `VehicleNaviSchoolZoneControl`
+- [Stock Navigation Deceleration Cancel Request](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Deceleration-Cancel-Request) — `VehicleNaviDecelCancel`
+- [Deceleration Cancel: Box Camera](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Box-Camera) — `VehicleNaviDecelCancelBox`
+- [Deceleration Cancel: Mobile Zone](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Mobile-Zone) — `VehicleNaviDecelCancelMobileZone`
+- [Deceleration Cancel: Speed Bump](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Speed-Bump) — `VehicleNaviDecelCancelBump`
+- [Deceleration Cancel: Undetected Camera Kind \[Experimental\]](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Undetected-Camera-Kind-Experimental) — `VehicleNaviDecelCancelUnknown`
+- [Deceleration Cancel: Early Warning Correction \[Experimental\]](https://github.com/ajouatom/openpilot/wiki/EN-Deceleration-Cancel-Early-Warning-Correction-Experimental) — `VehicleNaviDecelCancelEarlyWarning`
+- [Stock Navigation Section Average-speed Control](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Section-Average-speed-Control) — `VehicleNaviSectionAvgControl`
+- [Vehicle-received Speed Camera Deceleration(Always apply)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-received-Speed-Camera-Deceleration%28Always-apply%29) — `VehicleSpeedCameraControlMode`
+- [Vehicle Speed Camera Virtual Distance Time (6.0 s)](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Speed-Camera-Virtual-Distance-Time-%286.0-s%29) — `VehicleSpeedCameraDistanceTime`
+
+##### Curve, Ramp & Junction
+
+- [Stock Navigation Curve Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Curve-Deceleration) — `VehicleNaviCurveControl`
+- [Allow Curve Control on Most Probable Path (MPP)](https://github.com/ajouatom/openpilot/wiki/EN-Allow-Curve-Control-on-Most-Probable-Path-%28MPP%29) — `VehicleNaviCurveMppControl`
+- [Conditional Exit Ramp Curve Pre-Deceleration](https://github.com/ajouatom/openpilot/wiki/EN-Conditional-Exit-Ramp-Curve-Pre-Deceleration) — `VehicleNaviRampCurveControl`
+- [Stock Navi Curve Speed Factor (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Speed-Factor-%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [Stock Navi Curve Decel Lead Time (3 s)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Decel-Lead-Time-%283-s%29) — `VehicleNaviCurveCtrlEnd`
+- [Stock Navigation Merge & Diverge Assist](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Merge-%26-Diverge-Assist) — `VehicleNaviJunctionAssist`
+
+##### TBT & ATC
+
+- [Use Hi-Pass (skip tollgate ATC decel)](https://github.com/ajouatom/openpilot/wiki/EN-Use-Hi-Pass-%28skip-tollgate-ATC-decel%29) — `UseHiPass`
+- [vNAVI Route Driving](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-Route-Driving) — `VehicleNaviRouteDrive`
+- [ATC mode](https://github.com/ajouatom/openpilot/wiki/EN-ATC-mode) — `VehicleNaviAtcMode`
+- [ATC turn speed](https://github.com/ajouatom/openpilot/wiki/EN-ATC-turn-speed) — `VehicleNaviAtcTurnSpeed`
+- [vNAVI ATC motorway/expressway speed](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-ATC-motorway-expressway-speed) — `VehicleNaviAtcHighwaySpeed`
+- [ATC speed-control time distance](https://github.com/ajouatom/openpilot/wiki/EN-ATC-speed-control-time-distance) — `VehicleNaviAtcTurnEnd`
+- [ATC automatic map display](https://github.com/ajouatom/openpilot/wiki/EN-ATC-automatic-map-display) — `VehicleNaviAtcMapChange`
+- [Automatic lane-change distance before right turns](https://github.com/ajouatom/openpilot/wiki/EN-Automatic-lane-change-distance-before-right-turns) — `VehicleNaviAtcRightLaneChange`
+- [vNAVI ATC pre-lane move before forks](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-ATC-pre-lane-move-before-forks) — `VehicleNaviAtcPreLaneChange`
 
 #### Cruise & Gap
 
@@ -884,6 +934,7 @@ Per-setting pages generated from the current settings catalog.
 - [右转前自动变道距离(米)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D%E8%87%AA%E5%8A%A8%E5%8F%98%E9%81%93%E8%B7%9D%E7%A6%BB%28%E7%B1%B3%29) — `AutoTurnControlRightLaneChange`
 - [ATC: 转向速度(20)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%2820%29) — `AutoTurnControlSpeedTurn`
 - [ATC: 速度控制剩余时间(3)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E5%89%A9%E4%BD%99%E6%97%B6%E9%97%B4%283%29) — `AutoTurnControlTurnEnd`
+- [ATC 分岔提前变道(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E5%88%86%E5%B2%94%E6%8F%90%E5%89%8D%E5%8F%98%E9%81%93%280%29) — `AtcPreLaneChange`
 - [ATC 辅助地图显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BE%85%E5%8A%A9%E5%9C%B0%E5%9B%BE%E6%98%BE%E7%A4%BA%280%29) — `AutoTurnMapChange`
 - [变道使用转向力矩](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E4%BD%BF%E7%94%A8%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9) — `LaneChangeNeedTorque`
 - [变道延迟 x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%BB%B6%E8%BF%9F-x0.1s%280%29) — `LaneChangeDelay`
@@ -930,17 +981,6 @@ Per-setting pages generated from the current settings catalog.
 - [后向摄像头通过后保持距离(m)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%90%8E%E5%90%91%E6%91%84%E5%83%8F%E5%A4%B4%E9%80%9A%E8%BF%87%E5%90%8E%E4%BF%9D%E6%8C%81%E8%B7%9D%E7%A6%BB%28m%29) — `AutoNaviRearCameraHoldDistance`
 - [导航减速结束点 (6秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E7%BB%93%E6%9D%9F%E7%82%B9-%286%E7%A7%92%29) — `AutoNaviSpeedCtrlEnd`
 - [导航减速模式 (2)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%A8%A1%E5%BC%8F-%282%29) — `AutoNaviSpeedCtrlMode`
-- [车辆导航 CAN 减速应用模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E5%AF%BC%E8%88%AA-CAN-%E5%87%8F%E9%80%9F%E5%BA%94%E7%94%A8%E6%A8%A1%E5%BC%8F) — `VehicleNaviCanControl`
-- [原车导航 30 km/h 区域限速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA-30-km-h-%E5%8C%BA%E5%9F%9F%E9%99%90%E9%80%9F) — `VehicleNaviSchoolZoneControl`
-- [原车导航减速中止请求](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2%E8%AF%B7%E6%B1%82) — `VehicleNaviDecelCancel`
-- [减速中止：箱式摄像头](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E7%AE%B1%E5%BC%8F%E6%91%84%E5%83%8F%E5%A4%B4) — `VehicleNaviDecelCancelBox`
-- [减速中止：移动测速区间](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E7%A7%BB%E5%8A%A8%E6%B5%8B%E9%80%9F%E5%8C%BA%E9%97%B4) — `VehicleNaviDecelCancelMobileZone`
-- [减速中止：减速带](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E5%87%8F%E9%80%9F%E5%B8%A6) — `VehicleNaviDecelCancelBump`
-- [减速中止：未识别类型的测速摄像头 \[实验\]](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E6%9C%AA%E8%AF%86%E5%88%AB%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4-%E5%AE%9E%E9%AA%8C) — `VehicleNaviDecelCancelUnknown`
-- [减速中止：提前警告修正 \[实验\]](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E6%8F%90%E5%89%8D%E8%AD%A6%E5%91%8A%E4%BF%AE%E6%AD%A3-%E5%AE%9E%E9%AA%8C) — `VehicleNaviDecelCancelEarlyWarning`
-- [原车导航区间测速平均速度控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%8C%BA%E9%97%B4%E6%B5%8B%E9%80%9F%E5%B9%B3%E5%9D%87%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6) — `VehicleNaviSectionAvgControl`
-- [车辆接收测速摄像头减速（始终应用）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%8E%A5%E6%94%B6%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E5%87%8F%E9%80%9F%28%E5%A7%8B%E7%BB%88%E5%BA%94%E7%94%A8%29) — `VehicleSpeedCameraControlMode`
-- [车辆测速摄像头虚拟距离时间（6.0秒）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E8%99%9A%E6%8B%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4%286.0%E7%A7%92%29) — `VehicleSpeedCameraDistanceTime`
 - [导航减速效率 0.01m/s^2x(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E6%95%88%E7%8E%87-0.01m-s%5E2x%28120%29) — `AutoNaviSpeedDecelRate`
 - [导航倒计时模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E5%80%92%E8%AE%A1%E6%97%B6%E6%A8%A1%E5%BC%8F) — `AutoNaviCountDownMode`
 - [导航限速比例 (105)%](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%AF%BC%E8%88%AA%E9%99%90%E9%80%9F%E6%AF%94%E4%BE%8B-%28105%29) — `AutoNaviSpeedSafetyFactor`
@@ -962,12 +1002,6 @@ Per-setting pages generated from the current settings catalog.
 - [弯道速度调节比例(100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E9%80%9F%E5%BA%A6%E8%B0%83%E8%8A%82%E6%AF%94%E4%BE%8B%28100-%29) — `AutoCurveSpeedFactor`
 - [模型车速应用比例](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E8%BD%A6%E9%80%9F%E5%BA%94%E7%94%A8%E6%AF%94%E4%BE%8B) — `ApplyModelSpeed`
 - [弯道自动减速下限 (30)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%BC%AF%E9%81%93%E8%87%AA%E5%8A%A8%E5%87%8F%E9%80%9F%E4%B8%8B%E9%99%90-%2830%29) — `AutoCurveSpeedLowerLimit`
-- [原车导航弯道减速控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8E%A7%E5%88%B6) — `VehicleNaviCurveControl`
-- [允许在预测路径(MPP)上弯道减速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%81%E8%AE%B8%E5%9C%A8%E9%A2%84%E6%B5%8B%E8%B7%AF%E5%BE%84%28MPP%29%E4%B8%8A%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F) — `VehicleNaviCurveMppControl`
-- [出口匝道弯道预减速（条件触发）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%BA%E5%8F%A3%E5%8C%9D%E9%81%93%E5%BC%AF%E9%81%93%E9%A2%84%E5%87%8F%E9%80%9F%28%E6%9D%A1%E4%BB%B6%E8%A7%A6%E5%8F%91%29) — `VehicleNaviRampCurveControl`
-- [原车导航弯道目标速度倍率 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E7%9B%AE%E6%A0%87%E9%80%9F%E5%BA%A6%E5%80%8D%E7%8E%87-%28100-%29) — `VehicleNaviCurveSpeedFactor`
-- [原车导航弯道减速提前完成时间 (3秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8F%90%E5%89%8D%E5%AE%8C%E6%88%90%E6%97%B6%E9%97%B4-%283%E7%A7%92%29) — `VehicleNaviCurveCtrlEnd`
-- [原车导航合流与分流驾驶辅助](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%90%88%E6%B5%81%E4%B8%8E%E5%88%86%E6%B5%81%E9%A9%BE%E9%A9%B6%E8%BE%85%E5%8A%A9) — `VehicleNaviJunctionAssist`
 - [转向速度控制模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E6%A8%A1%E5%BC%8F) — `TurnSpeedControlMode`
 - [地图转向速度因子](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%9C%B0%E5%9B%BE%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%E5%9B%A0%E5%AD%90) — `MapTurnSpeedFactor`
 
@@ -977,6 +1011,47 @@ Per-setting pages generated from the current settings catalog.
 - [前车制动灯观察（试验）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%88%B6%E5%8A%A8%E7%81%AF%E8%A7%82%E5%AF%9F%28%E8%AF%95%E9%AA%8C%29) — `LeadBrakeLights`
 - [信号辅助模式（试验）](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BF%A1%E5%8F%B7%E8%BE%85%E5%8A%A9%E6%A8%A1%E5%BC%8F%28%E8%AF%95%E9%AA%8C%29) — `SignalAssistMode`
 - [红绿灯检测模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%A2%E7%BB%BF%E7%81%AF%E6%A3%80%E6%B5%8B%E6%A8%A1%E5%BC%8F) — `TrafficLightDetectMode`
+
+#### 原车导航 (vNAVI)
+
+##### ATC 设置来源
+
+- [使用 vNAVI 专用 ATC 设置](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-vNAVI-%E4%B8%93%E7%94%A8-ATC-%E8%AE%BE%E7%BD%AE) — `VehicleNaviAtcSeparateSettings`
+
+##### 测速·区间·学区
+
+- [车辆导航 CAN 减速应用模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E5%AF%BC%E8%88%AA-CAN-%E5%87%8F%E9%80%9F%E5%BA%94%E7%94%A8%E6%A8%A1%E5%BC%8F) — `VehicleNaviCanControl`
+- [原车导航 30 km/h 区域限速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA-30-km-h-%E5%8C%BA%E5%9F%9F%E9%99%90%E9%80%9F) — `VehicleNaviSchoolZoneControl`
+- [原车导航减速中止请求](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2%E8%AF%B7%E6%B1%82) — `VehicleNaviDecelCancel`
+- [减速中止：箱式摄像头](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E7%AE%B1%E5%BC%8F%E6%91%84%E5%83%8F%E5%A4%B4) — `VehicleNaviDecelCancelBox`
+- [减速中止：移动测速区间](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E7%A7%BB%E5%8A%A8%E6%B5%8B%E9%80%9F%E5%8C%BA%E9%97%B4) — `VehicleNaviDecelCancelMobileZone`
+- [减速中止：减速带](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E5%87%8F%E9%80%9F%E5%B8%A6) — `VehicleNaviDecelCancelBump`
+- [减速中止：未识别类型的测速摄像头 \[实验\]](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E6%9C%AA%E8%AF%86%E5%88%AB%E7%B1%BB%E5%9E%8B%E7%9A%84%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4-%E5%AE%9E%E9%AA%8C) — `VehicleNaviDecelCancelUnknown`
+- [减速中止：提前警告修正 \[实验\]](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%8F%E9%80%9F%E4%B8%AD%E6%AD%A2-%E6%8F%90%E5%89%8D%E8%AD%A6%E5%91%8A%E4%BF%AE%E6%AD%A3-%E5%AE%9E%E9%AA%8C) — `VehicleNaviDecelCancelEarlyWarning`
+- [原车导航区间测速平均速度控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%8C%BA%E9%97%B4%E6%B5%8B%E9%80%9F%E5%B9%B3%E5%9D%87%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6) — `VehicleNaviSectionAvgControl`
+- [车辆接收测速摄像头减速（始终应用）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%8E%A5%E6%94%B6%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E5%87%8F%E9%80%9F%28%E5%A7%8B%E7%BB%88%E5%BA%94%E7%94%A8%29) — `VehicleSpeedCameraControlMode`
+- [车辆测速摄像头虚拟距离时间（6.0秒）](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E6%B5%8B%E9%80%9F%E6%91%84%E5%83%8F%E5%A4%B4%E8%99%9A%E6%8B%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4%286.0%E7%A7%92%29) — `VehicleSpeedCameraDistanceTime`
+
+##### 弯道·匝道·分流
+
+- [原车导航弯道减速控制](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8E%A7%E5%88%B6) — `VehicleNaviCurveControl`
+- [允许在预测路径(MPP)上弯道减速](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%85%81%E8%AE%B8%E5%9C%A8%E9%A2%84%E6%B5%8B%E8%B7%AF%E5%BE%84%28MPP%29%E4%B8%8A%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F) — `VehicleNaviCurveMppControl`
+- [出口匝道弯道预减速（条件触发）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%87%BA%E5%8F%A3%E5%8C%9D%E9%81%93%E5%BC%AF%E9%81%93%E9%A2%84%E5%87%8F%E9%80%9F%28%E6%9D%A1%E4%BB%B6%E8%A7%A6%E5%8F%91%29) — `VehicleNaviRampCurveControl`
+- [原车导航弯道目标速度倍率 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E7%9B%AE%E6%A0%87%E9%80%9F%E5%BA%A6%E5%80%8D%E7%8E%87-%28100-%29) — `VehicleNaviCurveSpeedFactor`
+- [原车导航弯道减速提前完成时间 (3秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8F%90%E5%89%8D%E5%AE%8C%E6%88%90%E6%97%B6%E9%97%B4-%283%E7%A7%92%29) — `VehicleNaviCurveCtrlEnd`
+- [原车导航合流与分流驾驶辅助](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%90%88%E6%B5%81%E4%B8%8E%E5%88%86%E6%B5%81%E9%A9%BE%E9%A9%B6%E8%BE%85%E5%8A%A9) — `VehicleNaviJunctionAssist`
+
+##### TBT · ATC 联动
+
+- [使用 ETC / Hi-Pass（跳过收费站 ATC 减速）](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-ETC-Hi-Pass%28%E8%B7%B3%E8%BF%87%E6%94%B6%E8%B4%B9%E7%AB%99-ATC-%E5%87%8F%E9%80%9F%29) — `UseHiPass`
+- [vNAVI 路线驾驶](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-%E8%B7%AF%E7%BA%BF%E9%A9%BE%E9%A9%B6) — `VehicleNaviRouteDrive`
+- [ATC 模式](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E6%A8%A1%E5%BC%8F) — `VehicleNaviAtcMode`
+- [ATC 转弯速度](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%BC%AF%E9%80%9F%E5%BA%A6) — `VehicleNaviAtcTurnSpeed`
+- [vNAVI ATC 高速公路及快速路速度](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-ATC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E5%8F%8A%E5%BF%AB%E9%80%9F%E8%B7%AF%E9%80%9F%E5%BA%A6) — `VehicleNaviAtcHighwaySpeed`
+- [ATC 减速距离时间](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E5%87%8F%E9%80%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4) — `VehicleNaviAtcTurnEnd`
+- [ATC 自动切换地图](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E5%88%87%E6%8D%A2%E5%9C%B0%E5%9B%BE) — `VehicleNaviAtcMapChange`
+- [右转前自动变道距离](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D%E8%87%AA%E5%8A%A8%E5%8F%98%E9%81%93%E8%B7%9D%E7%A6%BB) — `VehicleNaviAtcRightLaneChange`
+- [vNAVI ATC 分岔提前变道](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-ATC-%E5%88%86%E5%B2%94%E6%8F%90%E5%89%8D%E5%8F%98%E9%81%93) — `VehicleNaviAtcPreLaneChange`
 
 #### 巡航与车距
 

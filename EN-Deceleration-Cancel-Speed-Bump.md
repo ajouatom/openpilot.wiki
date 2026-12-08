@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="SPEED_CAMERA" param="VehicleNaviDecelCancelBump" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="VNAVI_CAMERA" param="VehicleNaviDecelCancelBump" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # Deceleration Cancel: Speed Bump
 
-**Menu:** Driving \> Speed & Decel \> Speed Camera
+**Menu:** Driving \> Stock Navi (vNAVI) \> Camera, Section & School Zone
 
 ---
 
@@ -16,12 +16,12 @@
 With the deceleration cancel request on, lets cruise + or a gas tap cancel a stock-navigation speed-bump deceleration. The input is used only while the bump target (from AutoNaviSpeedBumpSpeed, AutoNaviSpeedBumpTime and AutoNaviSpeedDecelRate) is below the set speed, i.e. actually decelerating. The cancel applies to the nearest bump only.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBump -->
-<!-- CARROT:AUTO:SOURCE facts="8a2df07f8ce2bb4682437752222ff748c16c00f5631ae5a4eddd17e389df7766" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="210c071d5a733289bb40f5fc5ab034b7ae0e6a8ec11ab43e15920d55a495a784" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Speed & Decel \> Speed Camera
+- **Menu:** Driving \> Stock Navi (vNAVI) \> Camera, Section & School Zone
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviDecelCancelBump -->
 

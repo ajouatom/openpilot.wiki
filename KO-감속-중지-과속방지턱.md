@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="ko" group="SPEED_CAMERA" param="VehicleNaviDecelCancelBump" -->
+<!-- CARROT:GENERATED schema="1" locale="ko" group="VNAVI_CAMERA" param="VehicleNaviDecelCancelBump" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 감속 중지: 과속방지턱
 
-**메뉴:** 주행 제어 \> 속도·감속 \> 과속카메라
+**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> 카메라·구간·스쿨존
 
 ---
 
@@ -16,12 +16,12 @@
 감속 중지 요청이 켜져 있을 때, 순정 내비 과속방지턱 감속을 + 버튼·악셀톡으로 중지할 수 있게 합니다. 방지턱 감속 목표(AutoNaviSpeedBumpSpeed·AutoNaviSpeedBumpTime·AutoNaviSpeedDecelRate로 계산)가 설정 속도보다 낮아 실제로 감속 중일 때만 입력을 씁니다. 중지는 가장 가까운 방지턱 하나에만 적용됩니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBump -->
-<!-- CARROT:AUTO:SOURCE facts="df3174107262cf3a6ea62204e2a0ad0ebb5701860f67630a855e069341b70c70" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8ad63400ef311b031a9c4f47bc8938ac428a10436dee626cc97a9925f952a5e3" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`
 - **범위:** `0` ~ `1`
-- **메뉴:** 주행 제어 \> 속도·감속 \> 과속카메라
+- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> 카메라·구간·스쿨존
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviDecelCancelBump -->
 

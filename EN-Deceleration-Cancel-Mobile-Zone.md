@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="SPEED_CAMERA" param="VehicleNaviDecelCancelMobileZone" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="VNAVI_CAMERA" param="VehicleNaviDecelCancelMobileZone" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # Deceleration Cancel: Mobile Zone
 
-**Menu:** Driving \> Speed & Decel \> Speed Camera
+**Menu:** Driving \> Stock Navi (vNAVI) \> Camera, Section & School Zone
 
 ---
 
@@ -16,12 +16,12 @@
 With the deceleration cancel request on, lets cruise + or a gas tap cancel the deceleration for a mobile enforcement zone (blue circle). Mobile zones decelerate only when AutoNaviSpeedCtrlMode is 3, so this is unused at mode 2 or lower.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelMobileZone -->
-<!-- CARROT:AUTO:SOURCE facts="6fee8eb40848bbba31e8a45004e37d4501c35bf42b5b75bf748e0e4ff1612a01" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8a36ce95a470ee4bc112fa1d6d1f1ba17ed8e351e13dad9f1c31e5e3e88d4511" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Speed & Decel \> Speed Camera
+- **Menu:** Driving \> Stock Navi (vNAVI) \> Camera, Section & School Zone
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviDecelCancelMobileZone -->
 

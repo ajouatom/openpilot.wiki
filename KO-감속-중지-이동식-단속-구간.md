@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="ko" group="SPEED_CAMERA" param="VehicleNaviDecelCancelMobileZone" -->
+<!-- CARROT:GENERATED schema="1" locale="ko" group="VNAVI_CAMERA" param="VehicleNaviDecelCancelMobileZone" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 감속 중지: 이동식 단속 구간
 
-**메뉴:** 주행 제어 \> 속도·감속 \> 과속카메라
+**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> 카메라·구간·스쿨존
 
 ---
 
@@ -16,12 +16,12 @@
 감속 중지 요청이 켜져 있을 때, 이동식 단속 구간(내비 파란 원)의 감속을 + 버튼·악셀톡으로 중지할 수 있게 합니다. 네비게이션감속모드(AutoNaviSpeedCtrlMode)가 3일 때만 이동식 구간에서 감속하므로, 모드 2 이하에서는 쓰이지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelMobileZone -->
-<!-- CARROT:AUTO:SOURCE facts="8a2082774198bddf51e858e15535aab29c003e0fd1304061161b8f08eb8bfdcc" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9c72ce1ec3f830515d92350d04f9e4ba7533fa00d99d648c6c948a43c1eea933" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`
 - **범위:** `0` ~ `1`
-- **메뉴:** 주행 제어 \> 속도·감속 \> 과속카메라
+- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> 카메라·구간·스쿨존
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviDecelCancelMobileZone -->
 
