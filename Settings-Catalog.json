@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "3cb7243225c988b164f5a19253d5427dc7eedb16",
-  "contentHash": "c8c497824d6e2a8dd98fc78f6809e8b8a92d86741e720906d773a4044c175d2c",
-  "generatedAt": "2026-12-08T03:00:45Z",
+  "catalogCommit": "40d6e529a8c6352b6ecbf15689f7b13499c74ae0",
+  "contentHash": "7b356be0191b0a7e516c746a523961ccb63157fa8698c0f441c03e3b177db395",
+  "generatedAt": "2026-12-08T11:18:07Z",
   "locales": [
     "ko",
     "en",
@@ -605,8 +605,8 @@
       "hash": "3cfd86ce343c41668ed7add01c5957720724d7bde1086e0df2c4d4be93c8436e"
     },
     "EN-Panda-SPAS-Indicator-Output.md": {
-      "bytes": 5462,
-      "hash": "5d45411934e0cd1c338a3e40b9b7bb5f728f35c9c32a7ee9789584966bd1eaa2"
+      "bytes": 6341,
+      "hash": "d769bfffaf39075d07f3fae3b9693105b4708aaaed9654c3a8021c23dfa10b9a"
     },
     "EN-Panda-SPAS-Send-Mode.md": {
       "bytes": 3367,
@@ -1105,8 +1105,8 @@
       "hash": "7e0d7e205dba85a3fb419a67cd8007569079d4d58cc8034da5f673e5896b48dc"
     },
     "KO-Panda-SPAS-깜박이-출력.md": {
-      "bytes": 5966,
-      "hash": "215e123679c584b16710f6ac64fb6e4cfcaf1cb3886ea47ecb6d7e11f9acc348"
+      "bytes": 6929,
+      "hash": "56504da258354a0d609d134d1ccde4b9a66ebacb8b8394680def0e75d351b1bb"
     },
     "KO-Panda-SPAS-송신-방식.md": {
       "bytes": 3659,
@@ -1969,8 +1969,8 @@
       "hash": "ec2cacb29736fe0ab97219c641481b596219edf8b74f1163115935bee53fba98"
     },
     "ZH-Panda-SPAS-转向灯输出.md": {
-      "bytes": 4645,
-      "hash": "c0fd01d1bf1024fabd6175f1cee800b1f6425e99844bf1d8a0eb7adee16c379c"
+      "bytes": 5338,
+      "hash": "f6fb8dac0cfab47eda183f3cbb99d587f1c26541c2fa0d878488a39943f6099f"
     },
     "ZH-TF1-跟车响应性.md": {
       "bytes": 3220,
@@ -3633,25 +3633,25 @@
       "locales": {
         "en": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "927918b0a0a47427b3a0bb44e711ccd561445e63f70740ce13106aee542b4054",
+          "factsHash": "8dbd04d581fa738f27ba1d21efa584531553a23e6f7612e3a5ca0b45690f9e40",
           "page": "EN-Panda-SPAS-Indicator-Output.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "377b810dba42e14721d8285b21f85b5d9961c9ca3de91de92e35c8e57e52c8ad",
+          "factsHash": "287b7317cf904cad7e6cdd3b366e33858000b5e25c47760068696f77684b1c12",
           "page": "KO-Panda-SPAS-깜박이-출력.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CanfdBlinkerKick",
-          "factsHash": "f0a825929870d3326699cecc3d062374f191d9a2e5212506619ffaee21ca8e83",
+          "factsHash": "7f422af009210458dc5b2bf55356caf8b96d3947ab4d38220cc0721fa513d29a",
           "page": "ZH-Panda-SPAS-转向灯输出.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "9b03562136de21a8f63c8df6942299b787675d81d64c8c36524d35c8e11ab88c"
+      "semanticHash": "696c930554339f1348d5a2aa9204be7206a71e1bd4a49afa00592d46a0745f2b"
     },
     "CanfdBlinkerKickMode": {
       "group": "INDICATOR_OUTPUT",
