@@ -13,10 +13,10 @@
 
 `VehicleNaviRouteDrive`
 
-将兼容的原车转向提示用于ATC及基于地图道路构建的局部路线。默认关闭，外部导航优先。现代/起亚CAN-FD可接收有效24字节提示，不按车型名单限制；数据缺失或不兼容时不启用。这不是原车完整路线。
+将兼容的原车导航提示用于ATC及基于地图道路构建的局部路线。默认关闭，外部导航优先。现代/起亚CAN-FD优先使用有效24字节TBT；没有TBT的车辆也可使用ADASIS已选导航路线中的明确左转或右转。不使用无目的地的预测路线，重新规划、取消导航或接收超时会清除候选。按协议而非车型判断兼容性，不恢复原车完整路线。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRouteDrive -->
-<!-- CARROT:AUTO:SOURCE facts="bc7853620aeef2ac390e04331980b4d245468819480fba7fce8150b4ef3f833b" semantic="89e87d7476b94325502d2c4a58874de5de23cff6022c44197c5b36fec812e9e1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9fffdc4a90ae5512c2447154d3eec1b42da4a0c2d74a6d5eb081658938d03437" semantic="844f395cf7d1e1c335bb192a3648a1fdffe0241a9a5980cda588e11eeb4798c9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

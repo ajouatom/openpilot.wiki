@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "5ab1b474d2066e3fd63bf50d331a2577693eabee",
-  "contentHash": "97814ee75dea63a3a8358626793674eeaff35ce2920bbf32d9a13a8db3f5776c",
-  "generatedAt": "2026-12-08T22:44:38Z",
+  "catalogCommit": "34c677ef611f8094adbde07856816091b1d952fd",
+  "contentHash": "941e67fae3be121c53f294cfdfdfe172c9224f8a9c1c8d3a5288aefd33552217",
+  "generatedAt": "2026-12-09T04:01:00Z",
   "locales": [
     "ko",
     "en",
@@ -933,8 +933,8 @@
       "hash": "0d0eb231df8df0beb114e516b0412d0e583dbe457611a57d63df882d7004ac9f"
     },
     "EN-vNAVI-Route-Driving.md": {
-      "bytes": 2442,
-      "hash": "e78310c989ecf84adb836727b3dc118cbf4411d78e41dc86843eaa35cdb26c71"
+      "bytes": 3111,
+      "hash": "03cda7cbfadc197d2715cabc51694e065e93e477f70f295c0f950dde539399d2"
     },
     "KO-AChangeCostStarting.md": {
       "bytes": 2354,
@@ -1245,8 +1245,8 @@
       "hash": "be0b9e94378b65367e8b8a5af04a56d4db22a9f62f9b4ca726a462a314c2bd93"
     },
     "KO-vNAVI-경로주행.md": {
-      "bytes": 2624,
-      "hash": "f5826e6335a67541d4c209c5152154ce349b088aaadfc7b9d5d0e40cc5c474c1"
+      "bytes": 3347,
+      "hash": "44de0b2937fa75b9eea1679620c4d612fc9c6ff6fe8886fc060bd8ed32d38de1"
     },
     "KO-vNAVI-전용-ATC-설정-사용.md": {
       "bytes": 2411,
@@ -1997,8 +1997,8 @@
       "hash": "d04b17254dfaf6b64d7569d7dcf70046fa53cdd762a1533e2c8415da494dde69"
     },
     "ZH-vNAVI-路线驾驶.md": {
-      "bytes": 2373,
-      "hash": "d294f495d41cc58182420e9fa10dc94bf00d300ab4f73e4295560bec07921b1a"
+      "bytes": 2949,
+      "hash": "ed0dfa5569d6c0dab71d7b4ae80af0ae276afb283058d6f98f66dc0e0bbbeb09"
     },
     "ZH-上路自动激活.md": {
       "bytes": 1144,
@@ -8483,25 +8483,25 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviRouteDrive",
-          "factsHash": "ba39d2cf7b8b0068c355d036b4bf5df616d28698451806e9c4fbc9b5d6e90a71",
+          "factsHash": "f5d119730c37e60efe444aa4030572b6dc6cfe0d705f8121fe1645fffb250376",
           "page": "EN-vNAVI-Route-Driving.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviRouteDrive",
-          "factsHash": "2f51ab4ef8c68bf27d479ed8f75ea8424e8c1b646164d64c16c9df6053eeffe7",
+          "factsHash": "80855847bb60dde80973bebad0d1bfe88973bf9fa86413bfdaa0c63a9f9c67e9",
           "page": "KO-vNAVI-경로주행.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviRouteDrive",
-          "factsHash": "bc7853620aeef2ac390e04331980b4d245468819480fba7fce8150b4ef3f833b",
+          "factsHash": "9fffdc4a90ae5512c2447154d3eec1b42da4a0c2d74a6d5eb081658938d03437",
           "page": "ZH-vNAVI-路线驾驶.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "89e87d7476b94325502d2c4a58874de5de23cff6022c44197c5b36fec812e9e1"
+      "semanticHash": "844f395cf7d1e1c335bb192a3648a1fdffe0241a9a5980cda588e11eeb4798c9"
     },
     "VehicleNaviSchoolZoneControl": {
       "group": "VNAVI_CAMERA",

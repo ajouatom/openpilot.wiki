@@ -13,10 +13,10 @@
 
 `VehicleNaviRouteDrive`
 
-호환되는 순정 TBT를 ATC와 지도 도로로 구성한 주변 경로에 사용합니다. 기본 꺼짐이며 외부 내비가 우선합니다. 현대·기아 CAN-FD는 차종명 제한 없이 유효한 24바이트 TBT를 받으며, 없거나 형식이 다르면 동작하지 않습니다. 순정 내비의 전체 경로를 가져오는 기능은 아닙니다.
+호환되는 순정 안내를 ATC와 지도 도로로 구성한 주변 경로에 사용합니다. 기본 꺼짐이며 외부 내비가 우선합니다. 현대·기아 CAN-FD는 유효한 24바이트 TBT를 우선하며, TBT가 없는 차량은 선택된 ADASIS 안내 경로의 뚜렷한 좌·우회전도 사용합니다. 목적지 없는 예상 경로는 제외하고 재탐색·안내 종료·수신 만료 시 후보를 버립니다. 차종명 대신 프로토콜로 판단하며 순정 내비의 전체 경로를 가져오지는 않습니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRouteDrive -->
-<!-- CARROT:AUTO:SOURCE facts="2f51ab4ef8c68bf27d479ed8f75ea8424e8c1b646164d64c16c9df6053eeffe7" semantic="89e87d7476b94325502d2c4a58874de5de23cff6022c44197c5b36fec812e9e1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="80855847bb60dde80973bebad0d1bfe88973bf9fa86413bfdaa0c63a9f9c67e9" semantic="844f395cf7d1e1c335bb192a3648a1fdffe0241a9a5980cda588e11eeb4798c9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
