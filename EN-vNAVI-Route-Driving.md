@@ -26,11 +26,13 @@ Use compatible stock TBT for ATC and a local route synthesized from map roads. O
 <!-- CARROT:AUTO:END VehicleNaviRouteDrive -->
 
 <!-- CARROT:MANUAL:BEGIN VehicleNaviRouteDrive -->
-<!-- CARROT:REVIEW reviewed-for="89e87d7476b94325502d2c4a58874de5de23cff6022c44197c5b36fec812e9e1" reviewed-at="2026-12-08T00:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="844f395cf7d1e1c335bb192a3648a1fdffe0241a9a5980cda588e11eeb4798c9" reviewed-at="2026-12-09T12:00:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Use compatible stock TBT for ATC and a local route synthesized from map roads. Off by default; external navigation takes priority. Hyundai/Kia CAN-FD accepts valid 24-byte TBT without a model whitelist; absent or incompatible data leaves it inactive. This does not recover the entire stock route.
+On connects stock guidance to existing ATC; off excludes this input. Connected external navigation and external destination guidance take priority.
+
+Valid 24-byte TBT has priority. Cars without TBT can use clear left/right turns on an active selected route carried by the same ADASIS protocol. Unguided predicted paths are excluded; recalculation, cancellation and expired reception discard candidates.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
@@ -40,7 +42,9 @@ Check the related parent setting and guidance state. After enabling, verify dire
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### Reference
 
-Actual CAN reception and driving validation remain separate checks. [Reference](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/lane-change.md).
+ADASIS fallback covers 45–135-degree turns on ordinary roads; it does not infer shallow forks, U-turns, compound junctions or roundabouts. New candidates wait one second and remain active for at most 35 m / 8 s after passing. Losing an explicit TBT stream does not switch to this fallback.
+
+This does not recover the entire stock route and retains existing ATC steering/lane-change conditions. Actual CAN reception and road validation are separate checks. [Guide](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/en/lane-change.md).
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END VehicleNaviRouteDrive -->
 
