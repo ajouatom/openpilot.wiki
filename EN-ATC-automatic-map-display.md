@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC automatic map display
 
-**Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+**Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 
 ---
 
@@ -16,12 +16,12 @@
 (APN) Turn On Map When ATC
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="4a421296fb9e2ae8ba4baa4eb6f213a7b278b1a67a064f2a662e0d4e5ea49b86" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0df4f1b12edcc5498f436d51dc42a7bf386b5a160c53ecb01943c9054dfaccc2" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+- **Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcMapChange -->
 

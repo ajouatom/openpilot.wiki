@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 자동 지도 전환
 
-**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+**메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 
 ---
 
@@ -16,12 +16,12 @@
 ATC 작동시 자동맵전환
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="498dfce3996164a372e97c61a5aea5ade645a0fed4ccf225af3f6cbdc8e63e72" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9d1f14e6f5ae9f45d6573a9a772fcebc7204728fffa97cfc7eeac654cce6894a" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
 - **범위:** `0` ~ `1`
-- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+- **메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcMapChange -->
 

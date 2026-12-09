@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 自动切换地图
 
-**菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+**菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 
 ---
 
@@ -16,12 +16,12 @@
 (APN) ATC 激活时开启地图
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="4413b5ed204399d94278495c6f53ba98a82d2f54ac3f037abe7a4999ab5ec4d8" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="07961607ddcd04216540af861c30ad12bc65b6ac4861e4f1a0cb837a001d03ff" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
 - **范围:** `0` ~ `1`
-- **菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+- **菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcMapChange -->
 

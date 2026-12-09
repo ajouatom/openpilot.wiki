@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="ko" group="STEER_LANECHANGE" param="AutoTurnControlTurnEnd" -->
+<!-- CARROT:GENERATED schema="1" locale="ko" group="ATC_GENERAL" param="AutoTurnControlTurnEnd" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC: 시간거리(3)
 
-**메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
+**메뉴:** ATC · 자동회전 \> 공통 ATC
 
 ---
 
@@ -16,13 +16,13 @@
 NOO완료 시간거리(속도\*시간)
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="e4160e7ee41e7f1ea1954e34dcd38bf97b593c9fec0ca4c675a568ed1ccc5bb1" semantic="55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="cdbb14044e5f05beb60262e28e9df449dd9215c099f2e5686300f8264ce77fd8" semantic="55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `6`
 - **범위:** `0` ~ `30`
 - **변경 단위:** `1`
-- **메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
+- **메뉴:** ATC · 자동회전 \> 공통 ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoTurnControlTurnEnd -->
 

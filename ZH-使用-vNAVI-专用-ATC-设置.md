@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 使用 vNAVI 专用 ATC 设置
 
-**菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> ATC 设置来源
+**菜单:** ATC · 自动转向 \> 原车导航 ATC \> ATC 设置来源
 
 ---
 
@@ -16,12 +16,12 @@
 开启后使用 TBT·ATC 中的 vNAVI 专用设置。关闭时沿用 Carrot 导航的 ATC 设置。原车导航联动由原车导航 ATC 开关控制。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcSeparateSettings -->
-<!-- CARROT:AUTO:SOURCE facts="ac2fcc00b598d71737b70333786357a0242768b591a9e811c14490000578b026" semantic="c01f523b5c5a9a93dec28b6031752d3b25edd0cdce0ea8ee56ff812fe5924779" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="33ddd61b8ad200a305a62194a08f0c6cfccee969285fca65b3e5c613499b133c" semantic="c01f523b5c5a9a93dec28b6031752d3b25edd0cdce0ea8ee56ff812fe5924779" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
 - **范围:** `0` ~ `1`
-- **菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> ATC 设置来源
+- **菜单:** ATC · 自动转向 \> 原车导航 ATC \> ATC 设置来源
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcSeparateSettings -->
 

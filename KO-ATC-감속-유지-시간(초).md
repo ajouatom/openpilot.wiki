@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 감속 유지 시간(초)
 
-**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+**메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 
 ---
 
@@ -16,13 +16,13 @@
 NOO완료 시간거리(속도\*시간)
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="96b87eeee2ba01db674c3cdbeea6563cd07dfabdaa952a4721507f9cc07c9077" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4626c03262a46ca3e7fdd5cfde7068ce0237bc3d5343946b8fece04861ab4af1" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `6`
 - **범위:** `0` ~ `30`
 - **변경 단위:** `1`
-- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+- **메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcTurnEnd -->
 

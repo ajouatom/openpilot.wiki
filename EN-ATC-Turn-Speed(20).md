@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="AutoTurnControlSpeedTurn" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="ATC_GENERAL" param="AutoTurnControlSpeedTurn" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC: Turn Speed(20)
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** ATC · Auto Turn \> General ATC
 
 ---
 
@@ -16,14 +16,14 @@
 (APN)0: not use, Turn Speed
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlSpeedTurn -->
-<!-- CARROT:AUTO:SOURCE facts="b482e655c1400182bfaeea02c8eec3a2535dcfbc7015aa9c7f6bc76f7e4bf54c" semantic="faad48b2a790f2c99af8ac2842c96d8e3a430972367fdf5e0eb2fa6ebfc3f18f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="97834aa1f85ca6fec7f85a68fa12778a4755d9c47bfcfe8046d6ce5d9206e5ec" semantic="faad48b2a790f2c99af8ac2842c96d8e3a430972367fdf5e0eb2fa6ebfc3f18f" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `20km/h`
 - **Range:** `0km/h` ~ `100km/h`
 - **Step:** `5`
 - **Display unit:** `km/h`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** ATC · Auto Turn \> General ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoTurnControlSpeedTurn -->
 

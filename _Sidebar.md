@@ -15,6 +15,27 @@
   - [[CarrotAssist 음성 도우미|Guide-CarrotAssist]]
   - [설정 이해하기](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/settings.md)
     - [[전체 설정|Settings-Catalog]] <!-- CARROT:SETTINGS-CATALOG:BEGIN -->
+      - ATC · 자동회전
+        - 공통 ATC
+          - [[ATC: AutoTurnControl(0)|KO-ATC-AutoTurnControl(0)]]
+          - [[우회전 전 자동 차선변경 거리(m)|KO-우회전-전-자동-차선변경-거리(m)]]
+          - [[ATC: 턴속도(20)|KO-ATC-턴속도(20)]]
+          - [[ATC: 시간거리(3)|KO-ATC-시간거리(3)]]
+          - [[ATC 분기 사전 차로 이동(0)|KO-ATC-분기-사전-차로-이동(0)]]
+          - [[ATC Helper 맵전환(0)|KO-ATC-Helper-맵전환(0)]]
+        - 순정 내비 ATC
+          - ATC 설정 출처
+            - [[vNAVI 전용 ATC 설정 사용|KO-vNAVI-전용-ATC-설정-사용]]
+          - TBT · ATC 연동
+            - [[하이패스 사용|KO-하이패스-사용]]
+            - [[vNAVI 경로주행|KO-vNAVI-경로주행]]
+            - [[ATC 동작 모드|KO-ATC-동작-모드]]
+            - [[ATC 회전 속도|KO-ATC-회전-속도]]
+            - [[vNAVI ATC 고속도로·자동차전용도로 속도|KO-vNAVI-ATC-고속도로·자동차전용도로-속도]]
+            - [[ATC 감속 유지 시간(초)|KO-ATC-감속-유지-시간(초)]]
+            - [[ATC 자동 지도 전환|KO-ATC-자동-지도-전환]]
+            - [[우회전 전 자동 차선변경 거리|KO-우회전-전-자동-차선변경-거리]]
+            - [[vNAVI ATC 분기 사전 차로 이동|KO-vNAVI-ATC-분기-사전-차로-이동]]
       - 주행 제어
         - 시작·오토
           - 시작 동작
@@ -75,13 +96,7 @@
             - [[자동조향일시중지각도(300)|KO-자동조향일시중지각도(300)]]
             - [[CustomSteerRatiox0.1(0)|KO-CustomSteerRatiox0.1(0)]]
             - [[CustomSteerRatioRatex0.01(100)|KO-CustomSteerRatioRatex0.01(100)]]
-          - 차로 변경 (자동 턴)
-            - [[ATC: AutoTurnControl(0)|KO-ATC-AutoTurnControl(0)]]
-            - [[우회전 전 자동 차선변경 거리(m)|KO-우회전-전-자동-차선변경-거리(m)]]
-            - [[ATC: 턴속도(20)|KO-ATC-턴속도(20)]]
-            - [[ATC: 시간거리(3)|KO-ATC-시간거리(3)]]
-            - [[ATC 분기 사전 차로 이동(0)|KO-ATC-분기-사전-차로-이동(0)]]
-            - [[ATC Helper 맵전환(0)|KO-ATC-Helper-맵전환(0)]]
+          - 차로 변경
             - [[차선변경 조향토크 사용|KO-차선변경-조향토크-사용]]
             - [[차선변경 지연시간x0.1s(0)|KO-차선변경-지연시간x0.1s(0)]]
             - [[차선변경 BSD|KO-차선변경-BSD]]
@@ -140,8 +155,6 @@
             - [[신호보조 모드 (시험)|KO-신호보조-모드-(시험)]]
             - [[신호감지 기능|KO-신호감지-기능]]
         - 순정 내비 (vNAVI)
-          - ATC 설정 출처
-            - [[vNAVI 전용 ATC 설정 사용|KO-vNAVI-전용-ATC-설정-사용]]
           - 카메라·구간·스쿨존
             - [[차량 내비 CAN 감속 적용 모드|KO-차량-내비-CAN-감속-적용-모드]]
             - [[차량 내비 어린이보호구역 30km/h 제한|KO-차량-내비-어린이보호구역-30km-h-제한]]
@@ -161,16 +174,6 @@
             - [[차량 내비 커브 목표속도 배율(100%)|KO-차량-내비-커브-목표속도-배율(100-)]]
             - [[차량 내비 커브 감속 완료 여유시간(3초)|KO-차량-내비-커브-감속-완료-여유시간(3초)]]
             - [[차량 내비 분기·합류부 주행 보조|KO-차량-내비-분기·합류부-주행-보조]]
-          - TBT · ATC 연동
-            - [[하이패스 사용|KO-하이패스-사용]]
-            - [[vNAVI 경로주행|KO-vNAVI-경로주행]]
-            - [[ATC 동작 모드|KO-ATC-동작-모드]]
-            - [[ATC 회전 속도|KO-ATC-회전-속도]]
-            - [[vNAVI ATC 고속도로·자동차전용도로 속도|KO-vNAVI-ATC-고속도로·자동차전용도로-속도]]
-            - [[ATC 감속 유지 시간(초)|KO-ATC-감속-유지-시간(초)]]
-            - [[ATC 자동 지도 전환|KO-ATC-자동-지도-전환]]
-            - [[우회전 전 자동 차선변경 거리|KO-우회전-전-자동-차선변경-거리]]
-            - [[vNAVI ATC 분기 사전 차로 이동|KO-vNAVI-ATC-분기-사전-차로-이동]]
         - 크루즈·차간
           - 가속 성향
             - 드라이브 모드

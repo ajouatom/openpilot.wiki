@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # vNAVI ATC motorway/expressway speed
 
-**Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+**Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 
 ---
 
@@ -16,14 +16,14 @@
 Sets the ATC turn and fork target on confirmed motorways and expressways. Zero uses the existing speed behavior.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcHighwaySpeed -->
-<!-- CARROT:AUTO:SOURCE facts="5a03c8e7b6906422ec35e0f4c57a5fef93ebbc129e3aec96e205d21918a2c8b2" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a0c26121414751e503d0a79620154d2870457124e68b8ff0926827c899a44a16" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h`
 - **Range:** `0km/h` ~ `120km/h`
 - **Step:** `5`
 - **Display unit:** `km/h`
-- **Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+- **Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcHighwaySpeed -->
 

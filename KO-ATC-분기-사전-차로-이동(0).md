@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="ko" group="STEER_LANECHANGE" param="AtcPreLaneChange" -->
+<!-- CARROT:GENERATED schema="1" locale="ko" group="ATC_GENERAL" param="AtcPreLaneChange" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 분기 사전 차로 이동(0)
 
-**메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
+**메뉴:** ATC · 자동회전 \> 공통 ATC
 
 ---
 
@@ -16,12 +16,12 @@
 기본 꺼짐입니다. 고속도로·자동차전용도로의 분기 2km 이내에서 분기 방향으로 한 차로씩 이동합니다. 일반도로 회전 준비는 500m 이내이며 검증된 현재 차로·전체 차로 정보가 필요합니다(현재 EV4). 좌측 ATC 자동 차로변경도 허용합니다. 좌우 모두 최신 차량·차선 입력, 알려진 점선, 전방 간격, 후측방 정보와 연속 확인을 요구하며 정보가 없으면 시작하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN AtcPreLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="953e0078640ee238886a84542d0dc172caff580986b0d50aa8549ff4f75a1960" semantic="5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="018efa096b5d95ba321feb18989abdcc7e45eebc56952cb9f6e35c93c150243e" semantic="5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
 - **범위:** `0` ~ `1`
-- **메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
+- **메뉴:** ATC · 자동회전 \> 공통 ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AtcPreLaneChange -->
 

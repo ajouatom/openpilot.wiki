@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 减速距离时间
 
-**菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+**菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 
 ---
 
@@ -16,13 +16,13 @@
 (APN) NOO 完成时间距离 (速度 × 时间)
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="0cb47d7d9f9bd9a83a1dd18e2f570dd9f7a978333cdf5e79d065a00c161ecfa3" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="22cbe46f0b958d3188cf2038b3550025c39c40b3cc2e9f52cef04f3823013d5a" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `6`
 - **范围:** `0` ~ `30`
 - **步长:** `1`
-- **菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+- **菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcTurnEnd -->
 

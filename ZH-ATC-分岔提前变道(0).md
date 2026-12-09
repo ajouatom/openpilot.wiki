@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="zh" group="STEER_LANECHANGE" param="AtcPreLaneChange" -->
+<!-- CARROT:GENERATED schema="1" locale="zh" group="ATC_GENERAL" param="AtcPreLaneChange" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 分岔提前变道(0)
 
-**菜单:** 驾驶控制 \> 转向 \> 变道 (自动转向)
+**菜单:** ATC · 自动转向 \> 通用 ATC
 
 ---
 
@@ -16,12 +16,12 @@
 默认关闭。在高速公路分岔前2公里内逐条向目标方向变道。市区转弯准备限于500米内，且需已验证的当前及总车道信息（目前为EV4）。也启用左侧ATC自动变道。左右两侧均需新鲜车辆及车道数据、已知虚线、前方间距、后侧信息及持续确认；缺少信息则不开始。
 
 <!-- CARROT:AUTO:BEGIN AtcPreLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="9e29337ae39d6193076e444f4a2c4777ff711f8213b9078b8d7d2f6426563553" semantic="5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0cce45377892520f51615a557580581bba0080b0e505132ae3dc24b4998adc42" semantic="5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
 - **范围:** `0` ~ `1`
-- **菜单:** 驾驶控制 \> 转向 \> 变道 (自动转向)
+- **菜单:** ATC · 自动转向 \> 通用 ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AtcPreLaneChange -->
 

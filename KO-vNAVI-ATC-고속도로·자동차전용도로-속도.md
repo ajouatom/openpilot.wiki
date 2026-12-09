@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # vNAVI ATC 고속도로·자동차전용도로 속도
 
-**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+**메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 
 ---
 
@@ -16,14 +16,14 @@
 확인된 고속도로·자동차전용도로에서 ATC 회전·분기 목표속도에 적용합니다. 0은 기존 속도 설정을 따릅니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcHighwaySpeed -->
-<!-- CARROT:AUTO:SOURCE facts="694ada466c463ea0882a6750a3338c0e001077ae0e14593623e4068c2144a5c6" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fcab9f2d53a73746b1cd8a0f1ce1cd252939d8c55c7baea34d1845c92b0c0785" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h`
 - **범위:** `0km/h` ~ `120km/h`
 - **변경 단위:** `5`
 - **표시 단위:** `km/h`
-- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+- **메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcHighwaySpeed -->
 

@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC mode
 
-**Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+**Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 
 ---
 
@@ -16,13 +16,13 @@
 0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Set the right lane-change distance in details. Zero metres disables it. The add-on operates with mode 1 or 2.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMode -->
-<!-- CARROT:AUTO:SOURCE facts="91d44749bff35d263677754748a74aeae338fb2f2058ded6e5f574034ec13190" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="af9a2a8a6ddb94465befd9c50b56573df0ffd4dafcc69eea75e89d2a4e35a230" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
 - **Range:** `0` ~ `3`
 - **Step:** `1`
-- **Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+- **Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcMode -->
 

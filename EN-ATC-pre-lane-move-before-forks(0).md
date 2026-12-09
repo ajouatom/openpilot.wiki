@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="AtcPreLaneChange" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="ATC_GENERAL" param="AtcPreLaneChange" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC pre-lane move before forks(0)
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** ATC · Auto Turn \> General ATC
 
 ---
 
@@ -16,12 +16,12 @@
 Off by default. Moves one lane at a time toward a freeway fork within 2 km. City turn preparation is limited to 500 m and requires verified current/total lane data (currently EV4). Also enables automatic left ATC lane changes. Both sides require fresh vehicle/lane inputs, a known dashed boundary, front clearance, rear-side information and sustained confirmation; missing information prevents a start.
 
 <!-- CARROT:AUTO:BEGIN AtcPreLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="9efe5d6cfd80c98a1d33163c41a54526fb40a59c876ca2d6aab83d5ea4ca8fa1" semantic="5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ee34a457e158d60f59aee7857c55fe766c6a5ed4bb5333e00af6a48f52a886a0" semantic="5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** ATC · Auto Turn \> General ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AtcPreLaneChange -->
 

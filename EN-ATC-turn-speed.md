@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC turn speed
 
-**Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+**Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 
 ---
 
@@ -16,14 +16,14 @@
 (APN)0: not use, Turn Speed
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="fa04886d88f98d33fc10dfa81322a06ecdc8f514dc07d6d190e327020bbbb600" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="87cb8c56da27a5d66ab3fd8486d6ec16deb59766cc2ea6be3a285d64459d4036" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `20km/h`
 - **Range:** `0km/h` ~ `100km/h`
 - **Step:** `5`
 - **Display unit:** `km/h`
-- **Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+- **Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcTurnSpeed -->
 

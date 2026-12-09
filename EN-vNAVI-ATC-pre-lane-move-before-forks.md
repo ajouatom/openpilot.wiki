@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # vNAVI ATC pre-lane move before forks
 
-**Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+**Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 
 ---
 
@@ -16,12 +16,12 @@
 Off by default. Moves one lane at a time toward a freeway fork within 2 km. City turn preparation is limited to 500 m and requires verified current/total lane data (currently EV4). Also enables automatic left ATC lane changes. Both sides require fresh vehicle/lane inputs, a known dashed boundary, front clearance, rear-side information and sustained confirmation; missing information prevents a start.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcPreLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="60f8d82f36fcb90816ff34a3f04f0c9c1f0574115114d1c1f6893ce5cb3f3d5c" semantic="d13f8b9c981798b57e5011696ef5e0310aaa88bad5b228968fad8f708a2bfd00" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3e7f395563c418dcb101d093ae8708f9f96e3f31f53acfc028e9333fce35c542" semantic="d13f8b9c981798b57e5011696ef5e0310aaa88bad5b228968fad8f708a2bfd00" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
 - **Range:** `0` ~ `1`
-- **Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+- **Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcPreLaneChange -->
 

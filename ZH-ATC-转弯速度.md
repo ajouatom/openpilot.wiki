@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 转弯速度
 
-**菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+**菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 
 ---
 
@@ -16,14 +16,14 @@
 (APN) 0: 不使用, 转向速度
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="3f4b79753d8999eecc87c7beea294b9320a564a9bfeb21393bf1122ac02db8a9" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9b58cc9f7200ad4bf2e2b2ccce7a6c012fd5b4d0936ec9a1c3fea536143ae513" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `20km/h`
 - **范围:** `0km/h` ~ `100km/h`
 - **步长:** `5`
 - **显示单位:** `km/h`
-- **菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+- **菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcTurnSpeed -->
 

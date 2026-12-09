@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="AutoTurnControl" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="ATC_GENERAL" param="AutoTurnControl" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC: AutoTurnControl
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** ATC · Auto Turn \> General ATC
 
 ---
 
@@ -16,13 +16,13 @@
 0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Set the right lane-change distance in details. Zero metres disables it. The add-on operates with mode 1 or 2.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="64653571dbab02bb4fa4e0a769088d32ba07e3b3e10ab903da2d6a077c0eb171" semantic="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b0febd1c8cd94159bd41cea194609e85c01cd932267029f1215dfd84f45c673b" semantic="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
 - **Range:** `0` ~ `3`
 - **Step:** `1`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** ATC · Auto Turn \> General ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoTurnControl -->
 

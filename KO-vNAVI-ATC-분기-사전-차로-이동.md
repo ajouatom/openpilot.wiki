@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # vNAVI ATC 분기 사전 차로 이동
 
-**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+**메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 
 ---
 
@@ -16,12 +16,12 @@
 기본 꺼짐입니다. 고속도로·자동차전용도로의 분기 2km 이내에서 분기 방향으로 한 차로씩 이동합니다. 일반도로 회전 준비는 500m 이내이며 검증된 현재 차로·전체 차로 정보가 필요합니다(현재 EV4). 좌측 ATC 자동 차로변경도 허용합니다. 좌우 모두 최신 차량·차선 입력, 알려진 점선, 전방 간격, 후측방 정보와 연속 확인을 요구하며 정보가 없으면 시작하지 않습니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcPreLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="08c8e43596609c0b15d87a38dec69f5aba0b57590a0b4f990ba9e9da7a99ae16" semantic="d13f8b9c981798b57e5011696ef5e0310aaa88bad5b228968fad8f708a2bfd00" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c31f1f93e136e34b0da33f69f92e30875b6ff3ec9e808a18e8e85e957125f4bd" semantic="d13f8b9c981798b57e5011696ef5e0310aaa88bad5b228968fad8f708a2bfd00" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
 - **범위:** `0` ~ `1`
-- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+- **메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcPreLaneChange -->
 

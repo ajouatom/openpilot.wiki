@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 차선변경 조향토크 사용
 
-**메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
+**메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경
 
 ---
 
@@ -16,13 +16,13 @@
 -1:자동차선변경사용안함 0: 즉시 차선변경 1: 토크필요
 
 <!-- CARROT:AUTO:BEGIN LaneChangeNeedTorque -->
-<!-- CARROT:AUTO:SOURCE facts="2aadb92b82e5d2a55f15bd21415c700f83dab5b98d02409fa206c32e8181cfd2" semantic="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d5b261d31fa5ff4bf5a0c247186969b1b0d59d482a2a7c778057650321fd359d" semantic="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
 - **범위:** `-1` ~ `1`
 - **변경 단위:** `1`
-- **메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경 (자동 턴)
+- **메뉴:** 주행 제어 \> 차량 조향 \> 차로 변경
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END LaneChangeNeedTorque -->
 

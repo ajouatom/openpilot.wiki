@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 동작 모드
 
-**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+**메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 
 ---
 
@@ -16,13 +16,13 @@
 0:사용안함 1:차선변경·턴 2:차선변경·턴+속도 3:속도 우회전 전 자동 차선변경 거리는 세부 설정에서 조정합니다. 0m는 끄기입니다. 추가 기능은 1·2번에서만 작동합니다.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMode -->
-<!-- CARROT:AUTO:SOURCE facts="e692f3401a9a473b168db113ab626e7f56615d2004ed2616179d17bd660b2d05" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="857209ad041f8656fd6ed56780db75378485076558eb9c96fb0d4f0eab4958d5" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
 - **범위:** `0` ~ `3`
 - **변경 단위:** `1`
-- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+- **메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcMode -->
 

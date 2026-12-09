@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # LaneChange BSD
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** Driving \> Steering \> Lane Change
 
 ---
 
@@ -16,13 +16,13 @@
 0:BSD detect(allow steer torque), 1: block steer torque, -1: ignore BSD
 
 <!-- CARROT:AUTO:BEGIN LaneChangeBsd -->
-<!-- CARROT:AUTO:SOURCE facts="e4ef47cf967046f0cbf5cd9565179628603762c1f787e7a4602db04da0015e57" semantic="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="873268e0430da13371a783a86b3b95d426eb92ea27e2eba7f62ddaf3c86bb6db" semantic="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
 - **Range:** `-1` ~ `1`
 - **Step:** `1`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** Driving \> Steering \> Lane Change
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END LaneChangeBsd -->
 

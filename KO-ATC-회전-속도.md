@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC 회전 속도
 
-**메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+**메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 
 ---
 
@@ -16,14 +16,14 @@
 ATC 턴시 적용속도 0:사용안함
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="a301c66ff9f9ae3ea06458c6e9c799259032f48aa59a038fba327bed08759ffc" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="524b5a4f04bc3290d5ff6977229ad8e28c11da41d3d13c4699f298e6ea1d4c93" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `20km/h`
 - **범위:** `0km/h` ~ `100km/h`
 - **변경 단위:** `5`
 - **표시 단위:** `km/h`
-- **메뉴:** 주행 제어 \> 순정 내비 (vNAVI) \> TBT · ATC 연동
+- **메뉴:** ATC · 자동회전 \> 순정 내비 ATC \> TBT · ATC 연동
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcTurnSpeed -->
 

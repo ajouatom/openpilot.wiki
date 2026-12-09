@@ -7,6 +7,35 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 현재 설정 카탈로그에서 자동 생성된 설정별 페이지입니다.
 
+### ATC · 자동회전
+
+#### 공통 ATC
+
+- [ATC: AutoTurnControl(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-AutoTurnControl%280%29) — `AutoTurnControl`
+- [우회전 전 자동 차선변경 거리(m)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B1%B0%EB%A6%AC%28m%29) — `AutoTurnControlRightLaneChange`
+- [ATC: 턴속도(20)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%84%B4%EC%86%8D%EB%8F%84%2820%29) — `AutoTurnControlSpeedTurn`
+- [ATC: 시간거리(3)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%8B%9C%EA%B0%84%EA%B1%B0%EB%A6%AC%283%29) — `AutoTurnControlTurnEnd`
+- [ATC 분기 사전 차로 이동(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EB%B6%84%EA%B8%B0-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%A1%9C-%EC%9D%B4%EB%8F%99%280%29) — `AtcPreLaneChange`
+- [ATC Helper 맵전환(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-Helper-%EB%A7%B5%EC%A0%84%ED%99%98%280%29) — `AutoTurnMapChange`
+
+#### 순정 내비 ATC
+
+##### ATC 설정 출처
+
+- [vNAVI 전용 ATC 설정 사용](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-%EC%A0%84%EC%9A%A9-ATC-%EC%84%A4%EC%A0%95-%EC%82%AC%EC%9A%A9) — `VehicleNaviAtcSeparateSettings`
+
+##### TBT · ATC 연동
+
+- [하이패스 사용](https://github.com/ajouatom/openpilot/wiki/KO-%ED%95%98%EC%9D%B4%ED%8C%A8%EC%8A%A4-%EC%82%AC%EC%9A%A9) — `UseHiPass`
+- [vNAVI 경로주행](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-%EA%B2%BD%EB%A1%9C%EC%A3%BC%ED%96%89) — `VehicleNaviRouteDrive`
+- [ATC 동작 모드](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EB%8F%99%EC%9E%91-%EB%AA%A8%EB%93%9C) — `VehicleNaviAtcMode`
+- [ATC 회전 속도](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%9A%8C%EC%A0%84-%EC%86%8D%EB%8F%84) — `VehicleNaviAtcTurnSpeed`
+- [vNAVI ATC 고속도로·자동차전용도로 속도](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-ATC-%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%C2%B7%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A0%84%EC%9A%A9%EB%8F%84%EB%A1%9C-%EC%86%8D%EB%8F%84) — `VehicleNaviAtcHighwaySpeed`
+- [ATC 감속 유지 시간(초)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EA%B0%90%EC%86%8D-%EC%9C%A0%EC%A7%80-%EC%8B%9C%EA%B0%84%28%EC%B4%88%29) — `VehicleNaviAtcTurnEnd`
+- [ATC 자동 지도 전환](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%9E%90%EB%8F%99-%EC%A7%80%EB%8F%84-%EC%A0%84%ED%99%98) — `VehicleNaviAtcMapChange`
+- [우회전 전 자동 차선변경 거리](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B1%B0%EB%A6%AC) — `VehicleNaviAtcRightLaneChange`
+- [vNAVI ATC 분기 사전 차로 이동](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-ATC-%EB%B6%84%EA%B8%B0-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%A1%9C-%EC%9D%B4%EB%8F%99) — `VehicleNaviAtcPreLaneChange`
+
 ### 주행 제어
 
 #### 시작·오토
@@ -92,14 +121,8 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [CustomSteerRatiox0.1(0)](https://github.com/ajouatom/openpilot/wiki/KO-CustomSteerRatiox0.1%280%29) — `CustomSR`
 - [CustomSteerRatioRatex0.01(100)](https://github.com/ajouatom/openpilot/wiki/KO-CustomSteerRatioRatex0.01%28100%29) — `SteerRatioRate`
 
-##### 차로 변경 (자동 턴)
+##### 차로 변경
 
-- [ATC: AutoTurnControl(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-AutoTurnControl%280%29) — `AutoTurnControl`
-- [우회전 전 자동 차선변경 거리(m)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B1%B0%EB%A6%AC%28m%29) — `AutoTurnControlRightLaneChange`
-- [ATC: 턴속도(20)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%84%B4%EC%86%8D%EB%8F%84%2820%29) — `AutoTurnControlSpeedTurn`
-- [ATC: 시간거리(3)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%8B%9C%EA%B0%84%EA%B1%B0%EB%A6%AC%283%29) — `AutoTurnControlTurnEnd`
-- [ATC 분기 사전 차로 이동(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EB%B6%84%EA%B8%B0-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%A1%9C-%EC%9D%B4%EB%8F%99%280%29) — `AtcPreLaneChange`
-- [ATC Helper 맵전환(0)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-Helper-%EB%A7%B5%EC%A0%84%ED%99%98%280%29) — `AutoTurnMapChange`
 - [차선변경 조향토크 사용](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A1%B0%ED%96%A5%ED%86%A0%ED%81%AC-%EC%82%AC%EC%9A%A9) — `LaneChangeNeedTorque`
 - [차선변경 지연시간x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EC%A7%80%EC%97%B0%EC%8B%9C%EA%B0%84x0.1s%280%29) — `LaneChangeDelay`
 - [차선변경 BSD](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-BSD) — `LaneChangeBsd`
@@ -178,10 +201,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 #### 순정 내비 (vNAVI)
 
-##### ATC 설정 출처
-
-- [vNAVI 전용 ATC 설정 사용](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-%EC%A0%84%EC%9A%A9-ATC-%EC%84%A4%EC%A0%95-%EC%82%AC%EC%9A%A9) — `VehicleNaviAtcSeparateSettings`
-
 ##### 카메라·구간·스쿨존
 
 - [차량 내비 CAN 감속 적용 모드](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-CAN-%EA%B0%90%EC%86%8D-%EC%A0%81%EC%9A%A9-%EB%AA%A8%EB%93%9C) — `VehicleNaviCanControl`
@@ -204,18 +223,6 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [차량 내비 커브 목표속도 배율(100%)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EB%AA%A9%ED%91%9C%EC%86%8D%EB%8F%84-%EB%B0%B0%EC%9C%A8%28100-%29) — `VehicleNaviCurveSpeedFactor`
 - [차량 내비 커브 감속 완료 여유시간(3초)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EC%BB%A4%EB%B8%8C-%EA%B0%90%EC%86%8D-%EC%99%84%EB%A3%8C-%EC%97%AC%EC%9C%A0%EC%8B%9C%EA%B0%84%283%EC%B4%88%29) — `VehicleNaviCurveCtrlEnd`
 - [차량 내비 분기·합류부 주행 보조](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EB%9F%89-%EB%82%B4%EB%B9%84-%EB%B6%84%EA%B8%B0%C2%B7%ED%95%A9%EB%A5%98%EB%B6%80-%EC%A3%BC%ED%96%89-%EB%B3%B4%EC%A1%B0) — `VehicleNaviJunctionAssist`
-
-##### TBT · ATC 연동
-
-- [하이패스 사용](https://github.com/ajouatom/openpilot/wiki/KO-%ED%95%98%EC%9D%B4%ED%8C%A8%EC%8A%A4-%EC%82%AC%EC%9A%A9) — `UseHiPass`
-- [vNAVI 경로주행](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-%EA%B2%BD%EB%A1%9C%EC%A3%BC%ED%96%89) — `VehicleNaviRouteDrive`
-- [ATC 동작 모드](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EB%8F%99%EC%9E%91-%EB%AA%A8%EB%93%9C) — `VehicleNaviAtcMode`
-- [ATC 회전 속도](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%ED%9A%8C%EC%A0%84-%EC%86%8D%EB%8F%84) — `VehicleNaviAtcTurnSpeed`
-- [vNAVI ATC 고속도로·자동차전용도로 속도](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-ATC-%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C%C2%B7%EC%9E%90%EB%8F%99%EC%B0%A8%EC%A0%84%EC%9A%A9%EB%8F%84%EB%A1%9C-%EC%86%8D%EB%8F%84) — `VehicleNaviAtcHighwaySpeed`
-- [ATC 감속 유지 시간(초)](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EA%B0%90%EC%86%8D-%EC%9C%A0%EC%A7%80-%EC%8B%9C%EA%B0%84%28%EC%B4%88%29) — `VehicleNaviAtcTurnEnd`
-- [ATC 자동 지도 전환](https://github.com/ajouatom/openpilot/wiki/KO-ATC-%EC%9E%90%EB%8F%99-%EC%A7%80%EB%8F%84-%EC%A0%84%ED%99%98) — `VehicleNaviAtcMapChange`
-- [우회전 전 자동 차선변경 거리](https://github.com/ajouatom/openpilot/wiki/KO-%EC%9A%B0%ED%9A%8C%EC%A0%84-%EC%A0%84-%EC%9E%90%EB%8F%99-%EC%B0%A8%EC%84%A0%EB%B3%80%EA%B2%BD-%EA%B1%B0%EB%A6%AC) — `VehicleNaviAtcRightLaneChange`
-- [vNAVI ATC 분기 사전 차로 이동](https://github.com/ajouatom/openpilot/wiki/KO-vNAVI-ATC-%EB%B6%84%EA%B8%B0-%EC%82%AC%EC%A0%84-%EC%B0%A8%EB%A1%9C-%EC%9D%B4%EB%8F%99) — `VehicleNaviAtcPreLaneChange`
 
 #### 크루즈·차간
 
@@ -425,6 +432,35 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 Per-setting pages generated from the current settings catalog.
 
+### ATC · Auto Turn
+
+#### General ATC
+
+- [ATC: AutoTurnControl](https://github.com/ajouatom/openpilot/wiki/EN-ATC-AutoTurnControl) — `AutoTurnControl`
+- [Right lane-change distance before a turn (m)](https://github.com/ajouatom/openpilot/wiki/EN-Right-lane-change-distance-before-a-turn-%28m%29) — `AutoTurnControlRightLaneChange`
+- [ATC: Turn Speed(20)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Turn-Speed%2820%29) — `AutoTurnControlSpeedTurn`
+- [ATC: Speed Ctrl left Time(3)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Speed-Ctrl-left-Time%283%29) — `AutoTurnControlTurnEnd`
+- [ATC pre-lane move before forks(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-pre-lane-move-before-forks%280%29) — `AtcPreLaneChange`
+- [ATC Helper Map display(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Helper-Map-display%280%29) — `AutoTurnMapChange`
+
+#### Stock Navi ATC
+
+##### ATC Settings Source
+
+- [Use vNAVI ATC settings](https://github.com/ajouatom/openpilot/wiki/EN-Use-vNAVI-ATC-settings) — `VehicleNaviAtcSeparateSettings`
+
+##### TBT & ATC
+
+- [Use Hi-Pass (skip tollgate ATC decel)](https://github.com/ajouatom/openpilot/wiki/EN-Use-Hi-Pass-%28skip-tollgate-ATC-decel%29) — `UseHiPass`
+- [vNAVI Route Driving](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-Route-Driving) — `VehicleNaviRouteDrive`
+- [ATC mode](https://github.com/ajouatom/openpilot/wiki/EN-ATC-mode) — `VehicleNaviAtcMode`
+- [ATC turn speed](https://github.com/ajouatom/openpilot/wiki/EN-ATC-turn-speed) — `VehicleNaviAtcTurnSpeed`
+- [vNAVI ATC motorway/expressway speed](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-ATC-motorway-expressway-speed) — `VehicleNaviAtcHighwaySpeed`
+- [ATC speed-control time distance](https://github.com/ajouatom/openpilot/wiki/EN-ATC-speed-control-time-distance) — `VehicleNaviAtcTurnEnd`
+- [ATC automatic map display](https://github.com/ajouatom/openpilot/wiki/EN-ATC-automatic-map-display) — `VehicleNaviAtcMapChange`
+- [Automatic lane-change distance before right turns](https://github.com/ajouatom/openpilot/wiki/EN-Automatic-lane-change-distance-before-right-turns) — `VehicleNaviAtcRightLaneChange`
+- [vNAVI ATC pre-lane move before forks](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-ATC-pre-lane-move-before-forks) — `VehicleNaviAtcPreLaneChange`
+
 ### Driving
 
 #### Start & Auto
@@ -510,14 +546,8 @@ Per-setting pages generated from the current settings catalog.
 - [CustomSteerRatiox0.1(0)](https://github.com/ajouatom/openpilot/wiki/EN-CustomSteerRatiox0.1%280%29) — `CustomSR`
 - [CustomSteerRatioRatex0.01(100)](https://github.com/ajouatom/openpilot/wiki/EN-CustomSteerRatioRatex0.01%28100%29) — `SteerRatioRate`
 
-##### Lane Change (Auto Turn)
+##### Lane Change
 
-- [ATC: AutoTurnControl](https://github.com/ajouatom/openpilot/wiki/EN-ATC-AutoTurnControl) — `AutoTurnControl`
-- [Right lane-change distance before a turn (m)](https://github.com/ajouatom/openpilot/wiki/EN-Right-lane-change-distance-before-a-turn-%28m%29) — `AutoTurnControlRightLaneChange`
-- [ATC: Turn Speed(20)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Turn-Speed%2820%29) — `AutoTurnControlSpeedTurn`
-- [ATC: Speed Ctrl left Time(3)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Speed-Ctrl-left-Time%283%29) — `AutoTurnControlTurnEnd`
-- [ATC pre-lane move before forks(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-pre-lane-move-before-forks%280%29) — `AtcPreLaneChange`
-- [ATC Helper Map display(0)](https://github.com/ajouatom/openpilot/wiki/EN-ATC-Helper-Map-display%280%29) — `AutoTurnMapChange`
 - [LaneChange use steering torque](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-use-steering-torque) — `LaneChangeNeedTorque`
 - [LaneChange delayx0.1s(0)](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-delayx0.1s%280%29) — `LaneChangeDelay`
 - [LaneChange BSD](https://github.com/ajouatom/openpilot/wiki/EN-LaneChange-BSD) — `LaneChangeBsd`
@@ -596,10 +626,6 @@ Per-setting pages generated from the current settings catalog.
 
 #### Stock Navi (vNAVI)
 
-##### ATC Settings Source
-
-- [Use vNAVI ATC settings](https://github.com/ajouatom/openpilot/wiki/EN-Use-vNAVI-ATC-settings) — `VehicleNaviAtcSeparateSettings`
-
 ##### Camera, Section & School Zone
 
 - [Vehicle Navigation CAN Deceleration Mode](https://github.com/ajouatom/openpilot/wiki/EN-Vehicle-Navigation-CAN-Deceleration-Mode) — `VehicleNaviCanControl`
@@ -622,18 +648,6 @@ Per-setting pages generated from the current settings catalog.
 - [Stock Navi Curve Speed Factor (100%)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Speed-Factor-%28100-%29) — `VehicleNaviCurveSpeedFactor`
 - [Stock Navi Curve Decel Lead Time (3 s)](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navi-Curve-Decel-Lead-Time-%283-s%29) — `VehicleNaviCurveCtrlEnd`
 - [Stock Navigation Merge & Diverge Assist](https://github.com/ajouatom/openpilot/wiki/EN-Stock-Navigation-Merge-%26-Diverge-Assist) — `VehicleNaviJunctionAssist`
-
-##### TBT & ATC
-
-- [Use Hi-Pass (skip tollgate ATC decel)](https://github.com/ajouatom/openpilot/wiki/EN-Use-Hi-Pass-%28skip-tollgate-ATC-decel%29) — `UseHiPass`
-- [vNAVI Route Driving](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-Route-Driving) — `VehicleNaviRouteDrive`
-- [ATC mode](https://github.com/ajouatom/openpilot/wiki/EN-ATC-mode) — `VehicleNaviAtcMode`
-- [ATC turn speed](https://github.com/ajouatom/openpilot/wiki/EN-ATC-turn-speed) — `VehicleNaviAtcTurnSpeed`
-- [vNAVI ATC motorway/expressway speed](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-ATC-motorway-expressway-speed) — `VehicleNaviAtcHighwaySpeed`
-- [ATC speed-control time distance](https://github.com/ajouatom/openpilot/wiki/EN-ATC-speed-control-time-distance) — `VehicleNaviAtcTurnEnd`
-- [ATC automatic map display](https://github.com/ajouatom/openpilot/wiki/EN-ATC-automatic-map-display) — `VehicleNaviAtcMapChange`
-- [Automatic lane-change distance before right turns](https://github.com/ajouatom/openpilot/wiki/EN-Automatic-lane-change-distance-before-right-turns) — `VehicleNaviAtcRightLaneChange`
-- [vNAVI ATC pre-lane move before forks](https://github.com/ajouatom/openpilot/wiki/EN-vNAVI-ATC-pre-lane-move-before-forks) — `VehicleNaviAtcPreLaneChange`
 
 #### Cruise & Gap
 
@@ -843,6 +857,35 @@ Per-setting pages generated from the current settings catalog.
 
 根据当前设置目录自动生成的各项设置页面。
 
+### ATC · 自动转向
+
+#### 通用 ATC
+
+- [ATC: 自动转向控制](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E6%8E%A7%E5%88%B6) — `AutoTurnControl`
+- [右转前自动变道距离(米)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D%E8%87%AA%E5%8A%A8%E5%8F%98%E9%81%93%E8%B7%9D%E7%A6%BB%28%E7%B1%B3%29) — `AutoTurnControlRightLaneChange`
+- [ATC: 转向速度(20)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%2820%29) — `AutoTurnControlSpeedTurn`
+- [ATC: 速度控制剩余时间(3)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E5%89%A9%E4%BD%99%E6%97%B6%E9%97%B4%283%29) — `AutoTurnControlTurnEnd`
+- [ATC 分岔提前变道(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E5%88%86%E5%B2%94%E6%8F%90%E5%89%8D%E5%8F%98%E9%81%93%280%29) — `AtcPreLaneChange`
+- [ATC 辅助地图显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BE%85%E5%8A%A9%E5%9C%B0%E5%9B%BE%E6%98%BE%E7%A4%BA%280%29) — `AutoTurnMapChange`
+
+#### 原车导航 ATC
+
+##### ATC 设置来源
+
+- [使用 vNAVI 专用 ATC 设置](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-vNAVI-%E4%B8%93%E7%94%A8-ATC-%E8%AE%BE%E7%BD%AE) — `VehicleNaviAtcSeparateSettings`
+
+##### TBT · ATC 联动
+
+- [使用 ETC / Hi-Pass（跳过收费站 ATC 减速）](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-ETC-Hi-Pass%28%E8%B7%B3%E8%BF%87%E6%94%B6%E8%B4%B9%E7%AB%99-ATC-%E5%87%8F%E9%80%9F%29) — `UseHiPass`
+- [vNAVI 路线驾驶](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-%E8%B7%AF%E7%BA%BF%E9%A9%BE%E9%A9%B6) — `VehicleNaviRouteDrive`
+- [ATC 模式](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E6%A8%A1%E5%BC%8F) — `VehicleNaviAtcMode`
+- [ATC 转弯速度](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%BC%AF%E9%80%9F%E5%BA%A6) — `VehicleNaviAtcTurnSpeed`
+- [vNAVI ATC 高速公路及快速路速度](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-ATC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E5%8F%8A%E5%BF%AB%E9%80%9F%E8%B7%AF%E9%80%9F%E5%BA%A6) — `VehicleNaviAtcHighwaySpeed`
+- [ATC 减速距离时间](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E5%87%8F%E9%80%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4) — `VehicleNaviAtcTurnEnd`
+- [ATC 自动切换地图](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E5%88%87%E6%8D%A2%E5%9C%B0%E5%9B%BE) — `VehicleNaviAtcMapChange`
+- [右转前自动变道距离](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D%E8%87%AA%E5%8A%A8%E5%8F%98%E9%81%93%E8%B7%9D%E7%A6%BB) — `VehicleNaviAtcRightLaneChange`
+- [vNAVI ATC 分岔提前变道](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-ATC-%E5%88%86%E5%B2%94%E6%8F%90%E5%89%8D%E5%8F%98%E9%81%93) — `VehicleNaviAtcPreLaneChange`
+
 ### 驾驶控制
 
 #### 启动·自动
@@ -928,14 +971,8 @@ Per-setting pages generated from the current settings catalog.
 - [自定义转向比x0.1(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E6%AF%94x0.1%280%29) — `CustomSR`
 - [自定义转向比率x0.01(100)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%87%AA%E5%AE%9A%E4%B9%89%E8%BD%AC%E5%90%91%E6%AF%94%E7%8E%87x0.01%28100%29) — `SteerRatioRate`
 
-##### 变道 (自动转向)
+##### 变道
 
-- [ATC: 自动转向控制](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E8%BD%AC%E5%90%91%E6%8E%A7%E5%88%B6) — `AutoTurnControl`
-- [右转前自动变道距离(米)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D%E8%87%AA%E5%8A%A8%E5%8F%98%E9%81%93%E8%B7%9D%E7%A6%BB%28%E7%B1%B3%29) — `AutoTurnControlRightLaneChange`
-- [ATC: 转向速度(20)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%90%91%E9%80%9F%E5%BA%A6%2820%29) — `AutoTurnControlSpeedTurn`
-- [ATC: 速度控制剩余时间(3)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E9%80%9F%E5%BA%A6%E6%8E%A7%E5%88%B6%E5%89%A9%E4%BD%99%E6%97%B6%E9%97%B4%283%29) — `AutoTurnControlTurnEnd`
-- [ATC 分岔提前变道(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E5%88%86%E5%B2%94%E6%8F%90%E5%89%8D%E5%8F%98%E9%81%93%280%29) — `AtcPreLaneChange`
-- [ATC 辅助地图显示(0)](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BE%85%E5%8A%A9%E5%9C%B0%E5%9B%BE%E6%98%BE%E7%A4%BA%280%29) — `AutoTurnMapChange`
 - [变道使用转向力矩](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E4%BD%BF%E7%94%A8%E8%BD%AC%E5%90%91%E5%8A%9B%E7%9F%A9) — `LaneChangeNeedTorque`
 - [变道延迟 x0.1s(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E5%BB%B6%E8%BF%9F-x0.1s%280%29) — `LaneChangeDelay`
 - [变道盲点监测 (BSD)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%98%E9%81%93%E7%9B%B2%E7%82%B9%E7%9B%91%E6%B5%8B-%28BSD%29) — `LaneChangeBsd`
@@ -1014,10 +1051,6 @@ Per-setting pages generated from the current settings catalog.
 
 #### 原车导航 (vNAVI)
 
-##### ATC 设置来源
-
-- [使用 vNAVI 专用 ATC 设置](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-vNAVI-%E4%B8%93%E7%94%A8-ATC-%E8%AE%BE%E7%BD%AE) — `VehicleNaviAtcSeparateSettings`
-
 ##### 测速·区间·学区
 
 - [车辆导航 CAN 减速应用模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%BE%86%E5%AF%BC%E8%88%AA-CAN-%E5%87%8F%E9%80%9F%E5%BA%94%E7%94%A8%E6%A8%A1%E5%BC%8F) — `VehicleNaviCanControl`
@@ -1040,18 +1073,6 @@ Per-setting pages generated from the current settings catalog.
 - [原车导航弯道目标速度倍率 (100%)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E7%9B%AE%E6%A0%87%E9%80%9F%E5%BA%A6%E5%80%8D%E7%8E%87-%28100-%29) — `VehicleNaviCurveSpeedFactor`
 - [原车导航弯道减速提前完成时间 (3秒)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%BC%AF%E9%81%93%E5%87%8F%E9%80%9F%E6%8F%90%E5%89%8D%E5%AE%8C%E6%88%90%E6%97%B6%E9%97%B4-%283%E7%A7%92%29) — `VehicleNaviCurveCtrlEnd`
 - [原车导航合流与分流驾驶辅助](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8E%9F%E8%BD%A6%E5%AF%BC%E8%88%AA%E5%90%88%E6%B5%81%E4%B8%8E%E5%88%86%E6%B5%81%E9%A9%BE%E9%A9%B6%E8%BE%85%E5%8A%A9) — `VehicleNaviJunctionAssist`
-
-##### TBT · ATC 联动
-
-- [使用 ETC / Hi-Pass（跳过收费站 ATC 减速）](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BD%BF%E7%94%A8-ETC-Hi-Pass%28%E8%B7%B3%E8%BF%87%E6%94%B6%E8%B4%B9%E7%AB%99-ATC-%E5%87%8F%E9%80%9F%29) — `UseHiPass`
-- [vNAVI 路线驾驶](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-%E8%B7%AF%E7%BA%BF%E9%A9%BE%E9%A9%B6) — `VehicleNaviRouteDrive`
-- [ATC 模式](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E6%A8%A1%E5%BC%8F) — `VehicleNaviAtcMode`
-- [ATC 转弯速度](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%BD%AC%E5%BC%AF%E9%80%9F%E5%BA%A6) — `VehicleNaviAtcTurnSpeed`
-- [vNAVI ATC 高速公路及快速路速度](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-ATC-%E9%AB%98%E9%80%9F%E5%85%AC%E8%B7%AF%E5%8F%8A%E5%BF%AB%E9%80%9F%E8%B7%AF%E9%80%9F%E5%BA%A6) — `VehicleNaviAtcHighwaySpeed`
-- [ATC 减速距离时间](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E5%87%8F%E9%80%9F%E8%B7%9D%E7%A6%BB%E6%97%B6%E9%97%B4) — `VehicleNaviAtcTurnEnd`
-- [ATC 自动切换地图](https://github.com/ajouatom/openpilot/wiki/ZH-ATC-%E8%87%AA%E5%8A%A8%E5%88%87%E6%8D%A2%E5%9C%B0%E5%9B%BE) — `VehicleNaviAtcMapChange`
-- [右转前自动变道距离](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%B3%E8%BD%AC%E5%89%8D%E8%87%AA%E5%8A%A8%E5%8F%98%E9%81%93%E8%B7%9D%E7%A6%BB) — `VehicleNaviAtcRightLaneChange`
-- [vNAVI ATC 分岔提前变道](https://github.com/ajouatom/openpilot/wiki/ZH-vNAVI-ATC-%E5%88%86%E5%B2%94%E6%8F%90%E5%89%8D%E5%8F%98%E9%81%93) — `VehicleNaviAtcPreLaneChange`
 
 #### 巡航与车距
 

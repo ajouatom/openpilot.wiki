@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 右转前自动变道距离
 
-**菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+**菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 
 ---
 
@@ -16,14 +16,14 @@
 0米关闭。确认是高速公路时使用设定距离，其他情况最多500米。适用现有 ATC 变道条件。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="8db6b916ab9bac035c764062e1865ecf9e54dc3c4e4045151e5339be54712ef3" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="70e11e8af4b105fca7e283cb48287edc265b1f9acf4e80865ee46646f3ce60a4" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0m`
 - **范围:** `0m` ~ `2000m`
 - **步长:** `50`
 - **显示单位:** `m`
-- **菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+- **菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcRightLaneChange -->
 

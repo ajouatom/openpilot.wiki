@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 使用 ETC / Hi-Pass（跳过收费站 ATC 减速）
 
-**菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+**菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 
 ---
 
@@ -16,12 +16,12 @@
 开启后在收费站关闭 ATC 强制减速，由前车跟随、弯道控制和驾驶员控制车速。关闭时沿用原有收费站限速减速。
 
 <!-- CARROT:AUTO:BEGIN UseHiPass -->
-<!-- CARROT:AUTO:SOURCE facts="0c8b825060a6497461e7955dba59de4ef199c90e208fd701b24b4b600f0c07fb" semantic="d6396051cb9020c58643cea6ed2af5e883c017ac7e919048685b30f3d0b0e8a6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="48e6f77b7d1f83757eca6d6d9a6f674759a41e558979dd1dbc34da8b76760d08" semantic="d6396051cb9020c58643cea6ed2af5e883c017ac7e919048685b30f3d0b0e8a6" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
 - **范围:** `0` ~ `1`
-- **菜单:** 驾驶控制 \> 原车导航 (vNAVI) \> TBT · ATC 联动
+- **菜单:** ATC · 自动转向 \> 原车导航 ATC \> TBT · ATC 联动
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END UseHiPass -->
 

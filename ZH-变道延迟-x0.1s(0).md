@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # 变道延迟 x0.1s(0)
 
-**菜单:** 驾驶控制 \> 转向 \> 变道 (自动转向)
+**菜单:** 驾驶控制 \> 转向 \> 变道
 
 ---
 
@@ -16,13 +16,13 @@
 开启转向灯后在设定时间后变道
 
 <!-- CARROT:AUTO:BEGIN LaneChangeDelay -->
-<!-- CARROT:AUTO:SOURCE facts="eea0ad9d31927dd7fe3d527f4dbfcbcd4c43c6ae3b0b651083859e1885e8562f" semantic="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5392d0ba50d3d8a716eed1ffb35b0e6b2ab8437504fef48800bb314e04b453e1" semantic="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`
 - **范围:** `0` ~ `100`
 - **步长:** `10`
-- **菜单:** 驾驶控制 \> 转向 \> 变道 (自动转向)
+- **菜单:** 驾驶控制 \> 转向 \> 变道
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END LaneChangeDelay -->
 

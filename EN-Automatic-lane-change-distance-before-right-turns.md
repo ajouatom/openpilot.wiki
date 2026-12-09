@@ -2,7 +2,7 @@
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # Automatic lane-change distance before right turns
 
-**Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+**Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 
 ---
 
@@ -16,14 +16,14 @@
 Zero metres disables this feature. The selected distance applies on confirmed highways, capped at 500m otherwise. Existing ATC lane-change conditions apply.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="eb2a391f1ac0e4fe963f49278e50092fc0e62196c3abdd1307e62c93784a4aa7" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="97196534ec796c570deb3b28b653909acd43437c075f9db4add5c731c7fea382" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0m`
 - **Range:** `0m` ~ `2000m`
 - **Step:** `50`
 - **Display unit:** `m`
-- **Menu:** Driving \> Stock Navi (vNAVI) \> TBT & ATC
+- **Menu:** ATC · Auto Turn \> Stock Navi ATC \> TBT & ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END VehicleNaviAtcRightLaneChange -->
 

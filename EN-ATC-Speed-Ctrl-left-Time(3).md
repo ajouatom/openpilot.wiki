@@ -1,8 +1,8 @@
-<!-- CARROT:GENERATED schema="1" locale="en" group="STEER_LANECHANGE" param="AutoTurnControlTurnEnd" -->
+<!-- CARROT:GENERATED schema="1" locale="en" group="ATC_GENERAL" param="AutoTurnControlTurnEnd" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
 # ATC: Speed Ctrl left Time(3)
 
-**Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+**Menu:** ATC · Auto Turn \> General ATC
 
 ---
 
@@ -16,13 +16,13 @@
 (APN) NOO Completion Time Distance (Speed × Time)
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="a78ad4883ebc5f7a9755ca5921da026df3f7e3e8ce4752596e9fa857e7de3f3c" semantic="55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="46cb44904021f8eebd229c4c5e6f6a35204627f8aef9ba79a6e2f2d97a974281" semantic="55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `6`
 - **Range:** `0` ~ `30`
 - **Step:** `1`
-- **Menu:** Driving \> Steering \> Lane Change (Auto Turn)
+- **Menu:** ATC · Auto Turn \> General ATC
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END AutoTurnControlTurnEnd -->
 

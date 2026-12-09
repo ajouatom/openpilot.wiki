@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "34c677ef611f8094adbde07856816091b1d952fd",
-  "contentHash": "941e67fae3be121c53f294cfdfdfe172c9224f8a9c1c8d3a5288aefd33552217",
-  "generatedAt": "2026-12-09T04:01:00Z",
+  "catalogCommit": "cfb4b16060a1a1ed7c5194049eae91014d7416d3",
+  "contentHash": "f23031565d7208235bef5b440658c6c8f44b2a718edbd99f2fd58b4c159a4c51",
+  "generatedAt": "2026-12-09T06:47:48Z",
   "locales": [
     "ko",
     "en",
@@ -13,40 +13,40 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 3483,
-      "hash": "e86d39d3ed22fc7cf5ddc744e362f5ac409e3000d56f30d4ca20d80dc0ae123b"
+      "bytes": 3448,
+      "hash": "5e254f3879f6fa15d5f1e28c293544ddeca47ec09eab2640f58237b3d44f2a77"
     },
     "EN-ATC-Helper-Map-display(0).md": {
-      "bytes": 2027,
-      "hash": "6594c9c50c69c287a3c80f05726c5bba7debe73ed25db8675e8e271c309c6764"
+      "bytes": 1992,
+      "hash": "d9e505a1fd49bffeca7ad401088361b5ef99354d076222b6ba4bcea47e796357"
     },
     "EN-ATC-Speed-Ctrl-left-Time(3).md": {
-      "bytes": 1827,
-      "hash": "f62785433ae6d63c82657f2cbb0cece2b7995f902625f103eee0f774cc2ee45d"
+      "bytes": 1792,
+      "hash": "84d0afad6b441de143de70852b24ec1ee9e9a3abecadad9cd6713ef943d8b06f"
     },
     "EN-ATC-Turn-Speed(20).md": {
-      "bytes": 2289,
-      "hash": "1658a7bd5f17c481a4413381f88397fe7d38fa738fd1f074a9e0598d0ea8b1d8"
+      "bytes": 2254,
+      "hash": "76dd8a5d74252fdde0acf9a289a80026bbfc6ea188f609c3c263fd735ba6ab86"
     },
     "EN-ATC-automatic-map-display.md": {
-      "bytes": 2101,
-      "hash": "91ae244a1aa8934d9dff428bd58274412942a67d4d1a3b664cd08ee308ac03d8"
+      "bytes": 2111,
+      "hash": "9d35b5e70ec0c36e30725a69cdf800d53f65cd3ce03b0e3c9aa7c53e856b36cc"
     },
     "EN-ATC-mode.md": {
-      "bytes": 2206,
-      "hash": "4a0a8d89fd214d651d294f3debdc06254ba8a900eeb1145e48f359c63acbc90d"
+      "bytes": 2216,
+      "hash": "041bcd308c61b06e4931c494e8a1b69cc76b6d4f4141f425715a97d8de79b903"
     },
     "EN-ATC-pre-lane-move-before-forks(0).md": {
-      "bytes": 2644,
-      "hash": "53eb6ae40c1a75e076851207090fff665f510658c6ebd62cfd6c3c2a0e564739"
+      "bytes": 2609,
+      "hash": "b1345aaf0525cdd70f013d584220f5171503959b9b3e15ed50d3331f5afafc9d"
     },
     "EN-ATC-speed-control-time-distance.md": {
-      "bytes": 2131,
-      "hash": "a13e306f9d03da7d6bfba9e2b56e82f0b5e1ece6b65963240593cbe5b1bf43f5"
+      "bytes": 2141,
+      "hash": "092e29489098ce3ee75089f34000cac6b49badc69e008141bc7ad6656127b337"
     },
     "EN-ATC-turn-speed.md": {
-      "bytes": 2100,
-      "hash": "0845ce139fd1f2c8b180b361dd59184f058e3d72b3a69f6cdac610d9fbb5506b"
+      "bytes": 2110,
+      "hash": "07192870dc3d1d48ad252b848dc014d7cc352282d3027f6c25700465d7afca4d"
     },
     "EN-AccelSet0-0km-h(160).md": {
       "bytes": 1946,
@@ -125,8 +125,8 @@
       "hash": "132252ab24d7f8cc44bb0e64f4a1f11f87d7d848dfee8662c16caa4dd28dff6f"
     },
     "EN-Automatic-lane-change-distance-before-right-turns.md": {
-      "bytes": 2366,
-      "hash": "28465c34ed78bc6cd7906573619a7bc6172ec534c5d9dabed9db4ac93dc6906a"
+      "bytes": 2376,
+      "hash": "c0ef9987e8c7aadc67de56906dce9eeae83b91be5daf7b12e9d4b6dd8585ea40"
     },
     "EN-Automatic-turn-signals.md": {
       "bytes": 4950,
@@ -465,20 +465,20 @@
       "hash": "8687bc2f557cc402729fe791c4dc399d8e7021615b9108b422eab03e4e306138"
     },
     "EN-LaneChange-BSD.md": {
-      "bytes": 2022,
-      "hash": "dc71eafea3e822f8181dcc69bf04818868225022e1f9c4da6661af3973488010"
+      "bytes": 1998,
+      "hash": "e90b200a3866a6cdefd68f408311c4d9348994bc81781c2fc06647d7f220cd57"
     },
     "EN-LaneChange-LineCheck.md": {
-      "bytes": 2080,
-      "hash": "c7d9c26e83c7232429fa6177b08bfb58b307c91b47a1aea1aca99febff96157a"
+      "bytes": 2056,
+      "hash": "75feb928bcbdbe6af0e7dc22e1745a4006b806628cbe5a7ba7386c68ef250d9b"
     },
     "EN-LaneChange-delayx0.1s(0).md": {
-      "bytes": 2097,
-      "hash": "e494cac8c8486e0bb5e91b0210fc50c3b58c192652a51ab66e83b3c3f113005f"
+      "bytes": 2073,
+      "hash": "7ad8eb9e1afaa38c9fd8fc64dea97f6d0d7b110b659da601cd794530b11bb600"
     },
     "EN-LaneChange-use-steering-torque.md": {
-      "bytes": 2092,
-      "hash": "bc6d73d2dbe0489aac3745e4bc9581e9a050619daf3cc438aacd14fd9f2ecef0"
+      "bytes": 2068,
+      "hash": "08472ac8630246c92743e64c1193776ebff9f91038597d2fde8af48364109dfc"
     },
     "EN-LaneLine-AdjustLaneOffset-(0)cm.md": {
       "bytes": 2376,
@@ -629,8 +629,8 @@
       "hash": "17dfdfbd24de8c71f975450f198ba7db6bbcd9a5b152a8ca70c673d877eab8dd"
     },
     "EN-Right-lane-change-distance-before-a-turn-(m).md": {
-      "bytes": 4829,
-      "hash": "f227650fbbf39add2aaaaa3911b387421dff2a9273729d189e163b30e3c5fa9f"
+      "bytes": 4794,
+      "hash": "fb40ea14aa5fbdf445401a9369e9ec90f9e68451212a7daf1dc3bd8ee3a1c1ea"
     },
     "EN-RoadSpeedLimitOffset(-1).md": {
       "bytes": 2386,
@@ -849,16 +849,16 @@
       "hash": "4f4353e2ecbf746c0190397ef5900269b792529af57f5d4ac9381e33328fc8f1"
     },
     "EN-Use-Hi-Pass-(skip-tollgate-ATC-decel).md": {
-      "bytes": 2147,
-      "hash": "b0ca69be0a781b282529836cf600681e693ca29955261cf579b21640a4e1a903"
+      "bytes": 2157,
+      "hash": "8fe02d7e12ba8864fe13eba53f95feaa55b8a6d769a2c2efd8ebf0aba1e6be65"
     },
     "EN-Use-Wide-Road-Camera.md": {
       "bytes": 1330,
       "hash": "c46bd05a181d3716e0cf9f2b9a2c6f8228d3ec62822c87bf88499153bd732735"
     },
     "EN-Use-vNAVI-ATC-settings.md": {
-      "bytes": 2267,
-      "hash": "df99c377d13fa00fc2c7c2ee5869e876a3c76949295b2982ed2b964eddfc573c"
+      "bytes": 2277,
+      "hash": "8edcf87b1aa33229dca6be57b3258b6d23e72a001d7e82c3f444462013aedc6f"
     },
     "EN-VEgoStopping(50)x0.01.md": {
       "bytes": 2681,
@@ -925,56 +925,56 @@
       "hash": "d4f5161a6a1975e6720c7fac70306af8d752f060ed172812ac41579b7d6aee27"
     },
     "EN-vNAVI-ATC-motorway-expressway-speed.md": {
-      "bytes": 2233,
-      "hash": "811473427c9b7ca76261c7cf6bba2fb5a738c0f3012fd69ba21bfc5f8ffa404e"
+      "bytes": 2243,
+      "hash": "1d18fa7f88d6d1e0afe53587da5fbb21b21dde586da1ae38ae17f83016eb9058"
     },
     "EN-vNAVI-ATC-pre-lane-move-before-forks.md": {
-      "bytes": 2744,
-      "hash": "0d0eb231df8df0beb114e516b0412d0e583dbe457611a57d63df882d7004ac9f"
+      "bytes": 2754,
+      "hash": "6b2cd60f40d452c93d7ad2432d5928fcb2c70227d1258e51920b3a6363397ec0"
     },
     "EN-vNAVI-Route-Driving.md": {
-      "bytes": 3111,
-      "hash": "03cda7cbfadc197d2715cabc51694e065e93e477f70f295c0f950dde539399d2"
+      "bytes": 3121,
+      "hash": "0c48fa7cee1c12b8d3379c3619c39a46019250cc3ad169c59e6dc5ca30323fd0"
     },
     "KO-AChangeCostStarting.md": {
       "bytes": 2354,
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 3789,
-      "hash": "7a7801ea772f70dea5681bf750b6bf0a0b1b3abe5ffdb245b6610b1f1e61052a"
+      "bytes": 3730,
+      "hash": "745520c2db71d5eb12976da3b331d1c56855212d3ea1da6e9fc8470f10676746"
     },
     "KO-ATC-Helper-맵전환(0).md": {
-      "bytes": 2121,
-      "hash": "97efaec9aea2fc1f69b76277f82751c62be4e74ced12ef09035399d06a177959"
+      "bytes": 2062,
+      "hash": "168b102d182a33c4fff9e1a6813b2d3b00b20506c1716d68beacc17d01a93269"
     },
     "KO-ATC-감속-유지-시간(초).md": {
-      "bytes": 2216,
-      "hash": "afe7d50495697ad9f33a36c62e68c3be03d4d26dc3c0f5a0c95fcd593e3b9637"
+      "bytes": 2220,
+      "hash": "126046efb3479335091f2c8a07f873a13eabcc455a5c47418aa86dd2d8b6f9cc"
     },
     "KO-ATC-동작-모드.md": {
-      "bytes": 2383,
-      "hash": "dac69b9304ef805c27accfce10cfe208d016b9915dc711be4df571b34b407b74"
+      "bytes": 2387,
+      "hash": "5305ebd7fb30eb7f6c7ead74fdd4304f3fe9c70bd58dabf70110e9d4416531e7"
     },
     "KO-ATC-분기-사전-차로-이동(0).md": {
-      "bytes": 2875,
-      "hash": "e4006292b6bf03bed0ccb82170ffd2b09e5644dc163c773d8602c6f52f41d9ec"
+      "bytes": 2816,
+      "hash": "0b60859cda2d14955018c65570a40a11e2673e0189f18ba42cb0813b0724b789"
     },
     "KO-ATC-시간거리(3).md": {
-      "bytes": 1897,
-      "hash": "bad1d9b7424a207574e10368f5e2c4d7ddab06bf73efb55fb940c5ee72f7357b"
+      "bytes": 1838,
+      "hash": "adc714df28d51287f49fed5324925b473fb78030923a50dc2f463213b05969ca"
     },
     "KO-ATC-자동-지도-전환.md": {
-      "bytes": 2170,
-      "hash": "cf3b28ae3e16cfae17c9720a15ed9559deb9958c829ffc87424efaaa182f4cd3"
+      "bytes": 2174,
+      "hash": "9067015dcc328072ef03d848d79630103eaa5bc1aa243217539a9b37621eb359"
     },
     "KO-ATC-턴속도(20).md": {
-      "bytes": 2453,
-      "hash": "d45b233ac70df19eaef33585515d6bca2c3eb398468d207836322e41d2c3f5fa"
+      "bytes": 2394,
+      "hash": "285efe23189e97a2b7e0f2fcf6cbe8fb7d7ad6c4e5a71430bd3410ff9eb66fc1"
     },
     "KO-ATC-회전-속도.md": {
-      "bytes": 2223,
-      "hash": "b11d59f0254e6cac8fd60d65af02bcc2950e058813333e4fc63a305205eaa0af"
+      "bytes": 2227,
+      "hash": "989859ebb87219dc593f12bfe3dcf54dbbc27a2a1ffeaf2dde8e91256ab2c1b2"
     },
     "KO-BSD-계산-간격.md": {
       "bytes": 1296,
@@ -1237,20 +1237,20 @@
       "hash": "92f59aaf1d7b7cfeaa2868b66a885fa4446e723d30afacd10fa06d2393b36d30"
     },
     "KO-vNAVI-ATC-고속도로·자동차전용도로-속도.md": {
-      "bytes": 2402,
-      "hash": "f8257a7fcd9b571671cbd52303b0f7ffa3bc312082f4a59dd8586d61da82a0ea"
+      "bytes": 2406,
+      "hash": "5b6a184ba824bc409102d6fed15476aa54e2c3abeb1f7e2256f0d1c683821032"
     },
     "KO-vNAVI-ATC-분기-사전-차로-이동.md": {
-      "bytes": 2967,
-      "hash": "be0b9e94378b65367e8b8a5af04a56d4db22a9f62f9b4ca726a462a314c2bd93"
+      "bytes": 2971,
+      "hash": "aacfeafd77836a9f97cf83fea10ec1e660682cefcaa6e3a3671878e5f6a918a5"
     },
     "KO-vNAVI-경로주행.md": {
-      "bytes": 3347,
-      "hash": "44de0b2937fa75b9eea1679620c4d612fc9c6ff6fe8886fc060bd8ed32d38de1"
+      "bytes": 3351,
+      "hash": "11f36c67fd7b133727926486f307c026f6eafac25259906cfcaec21185638a1d"
     },
     "KO-vNAVI-전용-ATC-설정-사용.md": {
-      "bytes": 2411,
-      "hash": "2997807f95a2cc63fefddfa7f80505e76b28b42e1e7520d4c270b92f8f837e83"
+      "bytes": 2415,
+      "hash": "a030c8c7a6692d81fe29dc9c9ce4c8aa689709b7e4b9c5eaaa07bf1d1731479f"
     },
     "KO-가속도설정-0-0km-h(160).md": {
       "bytes": 2042,
@@ -1577,12 +1577,12 @@
       "hash": "339de54e3270a74b458624a7fa7ac71dd80a215e34fae2f5edf4ac890b730e6c"
     },
     "KO-우회전-전-자동-차선변경-거리(m).md": {
-      "bytes": 5382,
-      "hash": "52c3d5a0dc3830814ca3bb69a07038ed6f8959a013ee827801790b53e8e6a311"
+      "bytes": 5323,
+      "hash": "a51419e907cb33ca05a9ba17faed677d22a581f69064e9a1540cd6dbe5a7a11e"
     },
     "KO-우회전-전-자동-차선변경-거리.md": {
-      "bytes": 2537,
-      "hash": "f7e5970eff01538f46b409923d539e8e7df15461de421c3d62e58db498da3414"
+      "bytes": 2541,
+      "hash": "9983e9eed21e624e8fbfad0f00f8882580b695c3a8262ab97439b25f93233fea"
     },
     "KO-운전자-감시-모드.md": {
       "bytes": 6484,
@@ -1689,24 +1689,24 @@
       "hash": "921f2c000ff52ad263ce69fc96bac563e012d6a3fe68c0a03755d5b819331492"
     },
     "KO-차선변경-BSD.md": {
-      "bytes": 2071,
-      "hash": "b43fe0c4f355d8f176bc318d4601c9fa8195cafff0eac0207a934eee058fcacf"
+      "bytes": 2045,
+      "hash": "1d7927a112b657a70dc5e8f3749c1ebd04c44373d362ada3b9ebe3db8c6f4786"
     },
     "KO-차선변경-반응(100-).md": {
       "bytes": 2867,
       "hash": "5e5949777074b2d9b8690b2d7d1e26c3f137985ad376ee6c509b203908cf5db3"
     },
     "KO-차선변경-조향토크-사용.md": {
-      "bytes": 2130,
-      "hash": "5eb4347119bc1c8a3d78623d534544f77b469b9a6aefc420ae1dc3ab9ee31992"
+      "bytes": 2104,
+      "hash": "48e47c30d88cc25d511ebfa6fb31d0da930dfcab5335f2f358753dc816d50578"
     },
     "KO-차선변경-지연시간x0.1s(0).md": {
-      "bytes": 2206,
-      "hash": "98d725a71fb69a2061a96dbef2077e332e6ec8a1f9d5de445b37dca346a63a73"
+      "bytes": 2180,
+      "hash": "be909b681e50484c1243a1304d30db9ee29128436ed17ed3698982b4fb3b8e25"
     },
     "KO-차선변경-차선판단.md": {
-      "bytes": 2193,
-      "hash": "322421a97c480ee92d7b667a242032d11423d66f1f54ff1fb45f7f5ab782f0ec"
+      "bytes": 2167,
+      "hash": "ab101ca06d2fb4e1f8cfb184996fba3d8a525f9bf5530de075186fde78eb954f"
     },
     "KO-차선정보.md": {
       "bytes": 1651,
@@ -1853,8 +1853,8 @@
       "hash": "2e91ab44e51b74289cdf5c90131e21b8456c77e0f5b0c043cb3f6d0735940e55"
     },
     "KO-하이패스-사용.md": {
-      "bytes": 2165,
-      "hash": "6f36ae5e25d8f25b1e793c7f56fcbd8acf91a4671977ace7c928286fcadbd0da"
+      "bytes": 2169,
+      "hash": "926e13eac5ab325732d6f8943c130bc149baaffe056a5f295278e9bc9ea77a66"
     },
     "KO-핸들햅틱기능사용(0).md": {
       "bytes": 2194,
@@ -1865,44 +1865,44 @@
       "hash": "8039520473db8d60dff8f8d073d0a1cf3fc973ff60a5db3f96ab68f0d9425445"
     },
     "Settings-Catalog.md": {
-      "bytes": 116213,
-      "hash": "9bda17d9010d7ce9e65da892f6dd495d03cd26ecfe2c6568844a98d17b88aa2c"
+      "bytes": 116368,
+      "hash": "22fce53a270bdbb7b67deba2205ab24a51a6e8ad088736156d1ebe1905aa8f3e"
     },
     "ZH-ATC-减速距离时间.md": {
-      "bytes": 2070,
-      "hash": "539e4b327ef25957118347e60128de43e977685b7e3a51d8deb41cc7d259167c"
+      "bytes": 2076,
+      "hash": "bf0d74f1986f496ade60fefd98db151668f3f9f14e3b84fdaac8c213f9b62099"
     },
     "ZH-ATC-分岔提前变道(0).md": {
-      "bytes": 2496,
-      "hash": "6e4c45f457b2e543ab197f84c667cd8f66b9407b8c182c5ab69047ce15f4b2e2"
+      "bytes": 2463,
+      "hash": "2a4f989a13b88f058f7dc77702748d4d4bda4431268eb05d91ef77daa93f6068"
     },
     "ZH-ATC-模式.md": {
-      "bytes": 2166,
-      "hash": "6df8a552f517701106096ae0d0cabd4f7ca31a1e29dc70997c472440ba5df0d4"
+      "bytes": 2172,
+      "hash": "b96ee481029da0947bda14b86403f736568508a02e7ed0bfb185a4294e078f8c"
     },
     "ZH-ATC-自动切换地图.md": {
-      "bytes": 2029,
-      "hash": "afc472da3ffc61ce621865d045efc1a0a805f1baf7367429f7cfcebe7f8c32b2"
+      "bytes": 2035,
+      "hash": "858440dc817893cdd2a25c975ca0380b549aa665abde1ce6499e5c3f97cdbbbe"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 3180,
-      "hash": "0cf352c114a306c3f6adfe4fe44f2db610b131a727905d6e7c60878d53a07744"
+      "bytes": 3147,
+      "hash": "c3486246c95ecf39cc423007039a0846e3933a47f02d677e3abbaa5ac3ab474b"
     },
     "ZH-ATC-转向速度(20).md": {
-      "bytes": 1614,
-      "hash": "c2ca03fa669a71089910d6c8cbab910ab7634ccb9274730ef9f5f7bfbc1c32d6"
+      "bytes": 1581,
+      "hash": "9dc82bbb2f8d2c666520f1573cb39bd93d4e07219b2050ccb247d038f6598a5a"
     },
     "ZH-ATC-转弯速度.md": {
-      "bytes": 2076,
-      "hash": "0f1be7caeb307bf9c3af752dd49a5acb07e49430c820848233a96c9e08d597f2"
+      "bytes": 2082,
+      "hash": "7053ed6fc7a4a39dce37fd6099b3d37464cc4af89cf6cc3c4aaaaa12affbe46b"
     },
     "ZH-ATC-辅助地图显示(0).md": {
-      "bytes": 1191,
-      "hash": "59a45d903518cfe9f871e5610fc0e5309b32e30e19a368da3ee175f818f27e52"
+      "bytes": 1158,
+      "hash": "b57a18d3f5b1de803e2e326eebf0ed69e026a9a154796d678e222f2d876e0c87"
     },
     "ZH-ATC-速度控制剩余时间(3).md": {
-      "bytes": 1285,
-      "hash": "c6e0edd59cee5fc6b325a59a73ba0c420d956b45bfc363a194cce5387804cd36"
+      "bytes": 1252,
+      "hash": "dc09126961dcb99e37c27a10844a318a87bd3b52d9e938cf905e9634ef682d24"
     },
     "ZH-AutoSteering-Suspend-Angle(300).md": {
       "bytes": 1265,
@@ -1989,16 +1989,16 @@
       "hash": "7512f311ac4a94e91ebfb9e2e7881738298267ce617efaa904c08e7a5741e396"
     },
     "ZH-vNAVI-ATC-分岔提前变道.md": {
-      "bytes": 2599,
-      "hash": "1c2657b7186e24f564d015fcabdad2b701042b7226c7d6abcc24616adaed09a7"
+      "bytes": 2605,
+      "hash": "ee1c143e812542ea3b9bcda059be6cfcd5995c7152c4f50a00dbf7cae95165e4"
     },
     "ZH-vNAVI-ATC-高速公路及快速路速度.md": {
-      "bytes": 2241,
-      "hash": "d04b17254dfaf6b64d7569d7dcf70046fa53cdd762a1533e2c8415da494dde69"
+      "bytes": 2247,
+      "hash": "b79e08e32fb0f25bfbc4e0f845e9a2c89a878c78a1e579055e06f6742d0c7e3a"
     },
     "ZH-vNAVI-路线驾驶.md": {
-      "bytes": 2949,
-      "hash": "ed0dfa5569d6c0dab71d7b4ae80af0ae276afb283058d6f98f66dc0e0bbbeb09"
+      "bytes": 2955,
+      "hash": "3b2aaca6bfb88125006e0f2cb6d70cd7930a0d18d681ac4a41b2f36956f18cc2"
     },
     "ZH-上路自动激活.md": {
       "bytes": 1144,
@@ -2013,16 +2013,16 @@
       "hash": "aaecc6b34b45bf9bf598a228f0b40733fd2a9abf1c530256afb7abd95501f287"
     },
     "ZH-使用-ETC-Hi-Pass(跳过收费站-ATC-减速).md": {
-      "bytes": 2104,
-      "hash": "f0db494ecf532dce9e42aa095cae4c839c125681371c4524e8f534ed3e45c319"
+      "bytes": 2110,
+      "hash": "f473eb39b18ea036f2a663e92b3652400cdf637f2b373cda749f695805e6a4cf"
     },
     "ZH-使用-HDP-(CCNC).md": {
       "bytes": 1054,
       "hash": "b6d90023c0f65d02364abc6615ee90a61b9ec366bdb64e3d3e111d6e262b6816"
     },
     "ZH-使用-vNAVI-专用-ATC-设置.md": {
-      "bytes": 2258,
-      "hash": "dbd1b437b4d86e0f6c06bd7fc12f947f7e5fa2c91ce0c38239ffabd9b0401404"
+      "bytes": 2264,
+      "hash": "29625e10a05b0348bf74a1d1e2de108a0d0f0797af90c7e2f20295b41c1cf7a0"
     },
     "ZH-使用广角前置摄像头.md": {
       "bytes": 1342,
@@ -2169,20 +2169,20 @@
       "hash": "8d2b8825411270297fb2ba01e8be5ad4af3e169a42ae7604f6370d560e75531b"
     },
     "ZH-变道使用转向力矩.md": {
-      "bytes": 1275,
-      "hash": "f0e2a56b7a0b6dc6870360e9fede41dd6666b8ce09d15c60ee3e5de1f907c818"
+      "bytes": 1245,
+      "hash": "d7852aaba85c602e02b47998a89c46527e12c370109b5aef471ab0da68838aa3"
     },
     "ZH-变道响应-(100-).md": {
       "bytes": 2418,
       "hash": "2499fd5ee856783d8c9bc96d4662b7bc171cf817c0c9a6d8a366a2e4e20a17df"
     },
     "ZH-变道延迟-x0.1s(0).md": {
-      "bytes": 1197,
-      "hash": "5b083b3d0bef3c147379f4e7046ce56af847fcbdcbdad0bd46c992304c53010f"
+      "bytes": 1167,
+      "hash": "c246546644597ec80bc6ec638d1d4ad68b846745cbd998d12d4729667a5dbcbb"
     },
     "ZH-变道盲点监测-(BSD).md": {
-      "bytes": 1220,
-      "hash": "5ffa987f071cbc56f1faaa8ba85d3f634589dafcb847787f1b96ad3b12cbd3d2"
+      "bytes": 1190,
+      "hash": "e9d606765dfcc7474fadb4edeaa01b1d934ce068752f92e8516f5f93e7034c55"
     },
     "ZH-变道自定义转向减小斜率(0).md": {
       "bytes": 1327,
@@ -2193,16 +2193,16 @@
       "hash": "cc4996b67cdaa0677e1378bce9502b946dbedf10281cb49285b4f46a56d4d58a"
     },
     "ZH-变道车道判断.md": {
-      "bytes": 1228,
-      "hash": "e5d5262ec38e12c9a7afff3547cd7cbf1dc84c685b082e805b9d8ae3bb0166bb"
+      "bytes": 1198,
+      "hash": "e16d62ecf07826fd2362296b03cc55f79d4ae9096e346d7a3c2972df3ddd1332"
     },
     "ZH-右转前自动变道距离(米).md": {
-      "bytes": 4391,
-      "hash": "19e5fb0089e963d0ad6b4b40e5905529d55829363c52205fe68333b379ac844d"
+      "bytes": 4358,
+      "hash": "f2a770e2cd828c0f680eca4a274cc615eb0d4faa3ceb7aea9abb20ab42301264"
     },
     "ZH-右转前自动变道距离.md": {
-      "bytes": 2228,
-      "hash": "12dd13058a8448d00b2f87a7fb964cef1105d995cb788f4935c4014ce229e97d"
+      "bytes": 2234,
+      "hash": "b2efe5b6313724008d5269b178745716f336b6779224355e05a9aa96dd6beab9"
     },
     "ZH-后向摄像头通过后保持距离(m).md": {
       "bytes": 3214,
@@ -2904,23 +2904,23 @@
       "semanticHash": "8039edb57e0c4c2bb0d6e9911d247c64a6f0c42f2e912402bc572f0a4701f388"
     },
     "AtcPreLaneChange": {
-      "group": "STEER_LANECHANGE",
+      "group": "ATC_GENERAL",
       "locales": {
         "en": {
           "anchor": "AtcPreLaneChange",
-          "factsHash": "9efe5d6cfd80c98a1d33163c41a54526fb40a59c876ca2d6aab83d5ea4ca8fa1",
+          "factsHash": "ee34a457e158d60f59aee7857c55fe766c6a5ed4bb5333e00af6a48f52a886a0",
           "page": "EN-ATC-pre-lane-move-before-forks(0).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AtcPreLaneChange",
-          "factsHash": "953e0078640ee238886a84542d0dc172caff580986b0d50aa8549ff4f75a1960",
+          "factsHash": "018efa096b5d95ba321feb18989abdcc7e45eebc56952cb9f6e35c93c150243e",
           "page": "KO-ATC-분기-사전-차로-이동(0).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AtcPreLaneChange",
-          "factsHash": "9e29337ae39d6193076e444f4a2c4777ff711f8213b9078b8d7d2f6426563553",
+          "factsHash": "0cce45377892520f51615a557580581bba0080b0e505132ae3dc24b4998adc42",
           "page": "ZH-ATC-分岔提前变道(0).md",
           "reviewStatus": "current"
         }
@@ -3429,23 +3429,23 @@
       "semanticHash": "c05370fd34043aeafdf056f429b15308e3f72dadec462c9d4d3b6c332b0d48d1"
     },
     "AutoTurnControl": {
-      "group": "STEER_LANECHANGE",
+      "group": "ATC_GENERAL",
       "locales": {
         "en": {
           "anchor": "AutoTurnControl",
-          "factsHash": "64653571dbab02bb4fa4e0a769088d32ba07e3b3e10ab903da2d6a077c0eb171",
+          "factsHash": "b0febd1c8cd94159bd41cea194609e85c01cd932267029f1215dfd84f45c673b",
           "page": "EN-ATC-AutoTurnControl.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControl",
-          "factsHash": "f3a8a67a911690494be79e9e0b046b4346d4b8086ea1221974ce23bdcc281b70",
+          "factsHash": "7a4888d820f8efca02423d33ec14d8d0f132aaa9a587e49e54137fa7f96133b2",
           "page": "KO-ATC-AutoTurnControl(0).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControl",
-          "factsHash": "3d0e31c8b1f9f8ea943a70ef47c4b99a502d197a20beec1975fd764860a7f31b",
+          "factsHash": "94d6fa24defc846ef967ff9dc8654dbd71984d10e3619ea01c99662f05de71e5",
           "page": "ZH-ATC-自动转向控制.md",
           "reviewStatus": "current"
         }
@@ -3454,23 +3454,23 @@
       "semanticHash": "e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d"
     },
     "AutoTurnControlRightLaneChange": {
-      "group": "STEER_LANECHANGE",
+      "group": "ATC_GENERAL",
       "locales": {
         "en": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "7c55da943c2a495bf7fe1a95309777c0207c8733e0fb58842c40404703220ce4",
+          "factsHash": "1a712e2eb8cbc39a25d5300ac83132997366ca7805103af12bd964148f1aa425",
           "page": "EN-Right-lane-change-distance-before-a-turn-(m).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "bfe0da907d0ccbdd4e16aefd91440787168904949697cd10eb0e8faebafb6c70",
+          "factsHash": "8f71f9a0712391b178beb339f82f801381a053e26d75ad05906471e110d41e0f",
           "page": "KO-우회전-전-자동-차선변경-거리(m).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoTurnControlRightLaneChange",
-          "factsHash": "aa5272290cdc154027ff2286b0474502d8b84e09d6d3f19ddf4582d36ee6645c",
+          "factsHash": "541850ca41193c48edf41518f8f72683fd6017d93cede96829648aa59110aaa7",
           "page": "ZH-右转前自动变道距离(米).md",
           "reviewStatus": "needs_review"
         }
@@ -3479,23 +3479,23 @@
       "semanticHash": "8f6ea81a2e1d5cb313724bec122b94e8c060249fe1c4b7163989ef304bb0fb96"
     },
     "AutoTurnControlSpeedTurn": {
-      "group": "STEER_LANECHANGE",
+      "group": "ATC_GENERAL",
       "locales": {
         "en": {
           "anchor": "AutoTurnControlSpeedTurn",
-          "factsHash": "b482e655c1400182bfaeea02c8eec3a2535dcfbc7015aa9c7f6bc76f7e4bf54c",
+          "factsHash": "97834aa1f85ca6fec7f85a68fa12778a4755d9c47bfcfe8046d6ce5d9206e5ec",
           "page": "EN-ATC-Turn-Speed(20).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControlSpeedTurn",
-          "factsHash": "b82b867e293d373914e76f2611697ef35b9f6a995bfed4ab449c39089eb05d75",
+          "factsHash": "e89c4b82115316b2b103d7de1fdc6028f10964cf16b5e7c583f45fc2a4a28a78",
           "page": "KO-ATC-턴속도(20).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControlSpeedTurn",
-          "factsHash": "ff4a404201de09409aa94d88446fcb87f51cee6aaa79e349d462842aef8bed9a",
+          "factsHash": "0452be8d82a74d1a28f90d49172253e4e783c9139a9bd1a5ec1c73f9bf088068",
           "page": "ZH-ATC-转向速度(20).md",
           "reviewStatus": "needs_review"
         }
@@ -3504,23 +3504,23 @@
       "semanticHash": "faad48b2a790f2c99af8ac2842c96d8e3a430972367fdf5e0eb2fa6ebfc3f18f"
     },
     "AutoTurnControlTurnEnd": {
-      "group": "STEER_LANECHANGE",
+      "group": "ATC_GENERAL",
       "locales": {
         "en": {
           "anchor": "AutoTurnControlTurnEnd",
-          "factsHash": "a78ad4883ebc5f7a9755ca5921da026df3f7e3e8ce4752596e9fa857e7de3f3c",
+          "factsHash": "46cb44904021f8eebd229c4c5e6f6a35204627f8aef9ba79a6e2f2d97a974281",
           "page": "EN-ATC-Speed-Ctrl-left-Time(3).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControlTurnEnd",
-          "factsHash": "e4160e7ee41e7f1ea1954e34dcd38bf97b593c9fec0ca4c675a568ed1ccc5bb1",
+          "factsHash": "cdbb14044e5f05beb60262e28e9df449dd9215c099f2e5686300f8264ce77fd8",
           "page": "KO-ATC-시간거리(3).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControlTurnEnd",
-          "factsHash": "8d44b33963a48aa29e6deb5030bea3b03176fbcde245ec2088f80f194afbc1f9",
+          "factsHash": "f2f9e6e26f7425eadf4ac186fe62067502841e04c8f8256e61220417ca9c3dc1",
           "page": "ZH-ATC-速度控制剩余时间(3).md",
           "reviewStatus": "needs_review"
         }
@@ -3529,23 +3529,23 @@
       "semanticHash": "55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d"
     },
     "AutoTurnMapChange": {
-      "group": "STEER_LANECHANGE",
+      "group": "ATC_GENERAL",
       "locales": {
         "en": {
           "anchor": "AutoTurnMapChange",
-          "factsHash": "c8c1c2154b81f626de00c00e1d294a8826d4821d676caa647bb33075a188b42c",
+          "factsHash": "25147a03711decd82effb9c3c2548d440331c02af09b4424a9def234b65008e1",
           "page": "EN-ATC-Helper-Map-display(0).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnMapChange",
-          "factsHash": "7e5fa8700ca81ede020f21cb2ec6932542390ff893abb87a8b6eeecdb575ab62",
+          "factsHash": "f9a0cb0f90cded690a3d7de6e4b67e90d952549b6a2a7c1c1bd2743192933ba8",
           "page": "KO-ATC-Helper-맵전환(0).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnMapChange",
-          "factsHash": "f212d04f52f389ac5d6e88631f575f64df9ead6ee886d205661df056428c0607",
+          "factsHash": "bd51f8762e63e1497f6f1ad8299504bfeebde2500d90139fc30ff2a5701faf7c",
           "page": "ZH-ATC-辅助地图显示(0).md",
           "reviewStatus": "needs_review"
         }
@@ -5383,19 +5383,19 @@
       "locales": {
         "en": {
           "anchor": "LaneChangeBsd",
-          "factsHash": "e4ef47cf967046f0cbf5cd9565179628603762c1f787e7a4602db04da0015e57",
+          "factsHash": "873268e0430da13371a783a86b3b95d426eb92ea27e2eba7f62ddaf3c86bb6db",
           "page": "EN-LaneChange-BSD.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LaneChangeBsd",
-          "factsHash": "8efcf399132ae8f8c8fdde603d643f88bfc018c67b9cadbae7d40c3f4bcfbdf8",
+          "factsHash": "339d94f0fbc50eb6d24dbc576bde162547d54d71c7211bd169d9cb7b31d85d28",
           "page": "KO-차선변경-BSD.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LaneChangeBsd",
-          "factsHash": "2661be792476c5c473fdae10e0229645372f6dadba4f2583d5d42d36621dc55d",
+          "factsHash": "f833322fa20b1b4ebe4e8c3509a0f85f71dd31d0df5f3243b72e177f6a46a2c2",
           "page": "ZH-变道盲点监测-(BSD).md",
           "reviewStatus": "needs_review"
         }
@@ -5408,19 +5408,19 @@
       "locales": {
         "en": {
           "anchor": "LaneChangeDelay",
-          "factsHash": "a82528b55d319d511c85e0a663115ceaad2792b2e56b0786f526220e12f63c0d",
+          "factsHash": "4950a16f6e86f91ab299fdbfc2ee40aa0ea7621c4d32cb9a145f0ea1ae28ba8a",
           "page": "EN-LaneChange-delayx0.1s(0).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LaneChangeDelay",
-          "factsHash": "2ae517026e726f0f44294702ff17c7f72ced26663dbbb1d3c8ebf65da4fdb244",
+          "factsHash": "d6047cf8a1366a93029c00499a6c6f63b402c56fa52495d73512a2c33d7544ff",
           "page": "KO-차선변경-지연시간x0.1s(0).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LaneChangeDelay",
-          "factsHash": "eea0ad9d31927dd7fe3d527f4dbfcbcd4c43c6ae3b0b651083859e1885e8562f",
+          "factsHash": "5392d0ba50d3d8a716eed1ffb35b0e6b2ab8437504fef48800bb314e04b453e1",
           "page": "ZH-变道延迟-x0.1s(0).md",
           "reviewStatus": "needs_review"
         }
@@ -5458,19 +5458,19 @@
       "locales": {
         "en": {
           "anchor": "LaneChangeNeedTorque",
-          "factsHash": "0bd744c26fc69aad74106daeb3ca8b4b15cbb65c8b79c9178a358976163ef05b",
+          "factsHash": "bc26c096baa9e2ce81c1b7c76ee3bfb9e973931eb3d0c0da0b414768e9e1fd1c",
           "page": "EN-LaneChange-use-steering-torque.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LaneChangeNeedTorque",
-          "factsHash": "2aadb92b82e5d2a55f15bd21415c700f83dab5b98d02409fa206c32e8181cfd2",
+          "factsHash": "d5b261d31fa5ff4bf5a0c247186969b1b0d59d482a2a7c778057650321fd359d",
           "page": "KO-차선변경-조향토크-사용.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LaneChangeNeedTorque",
-          "factsHash": "15eb1331ed858646b0bc102fa46de7cd737786b593753c0b57ea37b8b3d6b06e",
+          "factsHash": "d0f6bbd4ec90db8789fa71212c28e47861f16635f7185665ea5c5c6876b9e95c",
           "page": "ZH-变道使用转向力矩.md",
           "reviewStatus": "needs_review"
         }
@@ -5483,19 +5483,19 @@
       "locales": {
         "en": {
           "anchor": "LaneLineCheck",
-          "factsHash": "73b060388730d74547d0ae973a86e2199e47e66bd0d6ebda60ef7af49ac17d43",
+          "factsHash": "da670266388011497484de4d7ec0b6b5c17e8b472c43720ee6288b112f62bad1",
           "page": "EN-LaneChange-LineCheck.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LaneLineCheck",
-          "factsHash": "6eb68fc79d6bcf04c8b1cf4ae2d680e8d6eb3495b3b89305d10e01af6ee35488",
+          "factsHash": "b4ee2572938f35364b15568b3bc6d0ef02c90e29ca6d61b1f5267d33101c23fc",
           "page": "KO-차선변경-차선판단.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LaneLineCheck",
-          "factsHash": "ff0e4013f72ecf7c57891e1008bc351ee26e0e8ec697fa39f1e87ade17c06ee8",
+          "factsHash": "57d34f5557fec502f525dac6f666167891478cae9f800d96c322bea3a3ac53b8",
           "page": "ZH-变道车道判断.md",
           "reviewStatus": "needs_review"
         }
@@ -7833,19 +7833,19 @@
       "locales": {
         "en": {
           "anchor": "UseHiPass",
-          "factsHash": "7379a36b18a3bc0467c17ae49fcacff9ee2757ecf0473a755536091c355b3e6b",
+          "factsHash": "e30cd2a0070d4368250e2a20bb3a340277f2546434f637e3130cd56fc3c2f36b",
           "page": "EN-Use-Hi-Pass-(skip-tollgate-ATC-decel).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "UseHiPass",
-          "factsHash": "bec2cb4019482db3b53860fcaf83677cd3a3663b7e834edac9f22ac4398f7731",
+          "factsHash": "246c40d21a316be1abfaab8dbff5d05e82f17ebaf006bf591c116e03d51dd505",
           "page": "KO-하이패스-사용.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "UseHiPass",
-          "factsHash": "0c8b825060a6497461e7955dba59de4ef199c90e208fd701b24b4b600f0c07fb",
+          "factsHash": "48e6f77b7d1f83757eca6d6d9a6f674759a41e558979dd1dbc34da8b76760d08",
           "page": "ZH-使用-ETC-Hi-Pass(跳过收费站-ATC-减速).md",
           "reviewStatus": "current"
         }
@@ -7958,19 +7958,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcHighwaySpeed",
-          "factsHash": "5a03c8e7b6906422ec35e0f4c57a5fef93ebbc129e3aec96e205d21918a2c8b2",
+          "factsHash": "a0c26121414751e503d0a79620154d2870457124e68b8ff0926827c899a44a16",
           "page": "EN-vNAVI-ATC-motorway-expressway-speed.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcHighwaySpeed",
-          "factsHash": "694ada466c463ea0882a6750a3338c0e001077ae0e14593623e4068c2144a5c6",
+          "factsHash": "fcab9f2d53a73746b1cd8a0f1ce1cd252939d8c55c7baea34d1845c92b0c0785",
           "page": "KO-vNAVI-ATC-고속도로·자동차전용도로-속도.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcHighwaySpeed",
-          "factsHash": "36b9a6879399245d907e7714eb9fd8f2a33fb10aa32efe4a7b8d85c393c4c3ab",
+          "factsHash": "af53cb63d18c505e57ef6e8ffbd0dc9d8d8341854d1dbe415e2a84113110f112",
           "page": "ZH-vNAVI-ATC-高速公路及快速路速度.md",
           "reviewStatus": "current"
         }
@@ -7983,19 +7983,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcMapChange",
-          "factsHash": "4a421296fb9e2ae8ba4baa4eb6f213a7b278b1a67a064f2a662e0d4e5ea49b86",
+          "factsHash": "0df4f1b12edcc5498f436d51dc42a7bf386b5a160c53ecb01943c9054dfaccc2",
           "page": "EN-ATC-automatic-map-display.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcMapChange",
-          "factsHash": "498dfce3996164a372e97c61a5aea5ade645a0fed4ccf225af3f6cbdc8e63e72",
+          "factsHash": "9d1f14e6f5ae9f45d6573a9a772fcebc7204728fffa97cfc7eeac654cce6894a",
           "page": "KO-ATC-자동-지도-전환.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcMapChange",
-          "factsHash": "4413b5ed204399d94278495c6f53ba98a82d2f54ac3f037abe7a4999ab5ec4d8",
+          "factsHash": "07961607ddcd04216540af861c30ad12bc65b6ac4861e4f1a0cb837a001d03ff",
           "page": "ZH-ATC-自动切换地图.md",
           "reviewStatus": "current"
         }
@@ -8008,19 +8008,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcMode",
-          "factsHash": "91d44749bff35d263677754748a74aeae338fb2f2058ded6e5f574034ec13190",
+          "factsHash": "af9a2a8a6ddb94465befd9c50b56573df0ffd4dafcc69eea75e89d2a4e35a230",
           "page": "EN-ATC-mode.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcMode",
-          "factsHash": "e692f3401a9a473b168db113ab626e7f56615d2004ed2616179d17bd660b2d05",
+          "factsHash": "857209ad041f8656fd6ed56780db75378485076558eb9c96fb0d4f0eab4958d5",
           "page": "KO-ATC-동작-모드.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcMode",
-          "factsHash": "196563dc329b6d0257fdd00535578613061557b2269db3bf049120b6064e940d",
+          "factsHash": "d615891cfc0a139909afff78e2b83cc1c1c53ff4613097c8d40cdec6e891bc18",
           "page": "ZH-ATC-模式.md",
           "reviewStatus": "current"
         }
@@ -8033,19 +8033,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcPreLaneChange",
-          "factsHash": "60f8d82f36fcb90816ff34a3f04f0c9c1f0574115114d1c1f6893ce5cb3f3d5c",
+          "factsHash": "3e7f395563c418dcb101d093ae8708f9f96e3f31f53acfc028e9333fce35c542",
           "page": "EN-vNAVI-ATC-pre-lane-move-before-forks.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcPreLaneChange",
-          "factsHash": "08c8e43596609c0b15d87a38dec69f5aba0b57590a0b4f990ba9e9da7a99ae16",
+          "factsHash": "c31f1f93e136e34b0da33f69f92e30875b6ff3ec9e808a18e8e85e957125f4bd",
           "page": "KO-vNAVI-ATC-분기-사전-차로-이동.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcPreLaneChange",
-          "factsHash": "0a7a1ab9ec77ba12a3935b4db057b538972595f8fbac774a6e15fd272acfd16b",
+          "factsHash": "1d4f4314b36aeecea4ef6b4e4c1a232953c322549fdbd80ed2630037cb005647",
           "page": "ZH-vNAVI-ATC-分岔提前变道.md",
           "reviewStatus": "current"
         }
@@ -8058,19 +8058,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcRightLaneChange",
-          "factsHash": "eb2a391f1ac0e4fe963f49278e50092fc0e62196c3abdd1307e62c93784a4aa7",
+          "factsHash": "97196534ec796c570deb3b28b653909acd43437c075f9db4add5c731c7fea382",
           "page": "EN-Automatic-lane-change-distance-before-right-turns.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcRightLaneChange",
-          "factsHash": "f032c4301d32fa90268870e60a5aaa58dc24a7fd2a52b3c0d0353316ffaf52e7",
+          "factsHash": "74cd73382b10f774809cc76184bc886d214c52b4ebb4b79f76bbe9487d497795",
           "page": "KO-우회전-전-자동-차선변경-거리.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcRightLaneChange",
-          "factsHash": "8db6b916ab9bac035c764062e1865ecf9e54dc3c4e4045151e5339be54712ef3",
+          "factsHash": "70e11e8af4b105fca7e283cb48287edc265b1f9acf4e80865ee46646f3ce60a4",
           "page": "ZH-右转前自动变道距离.md",
           "reviewStatus": "current"
         }
@@ -8083,19 +8083,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcSeparateSettings",
-          "factsHash": "8191723679c04692e1cea04bce8112ff9735ff07994798c0b717d2e13bb10cc5",
+          "factsHash": "d34f2f4faf46547a03b33c41ff6021eb3031edd2ee5a9fb340220570177c46d6",
           "page": "EN-Use-vNAVI-ATC-settings.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcSeparateSettings",
-          "factsHash": "ceff18bdf40b7a2e7517ece65b83dcfb8c833b30c14e04a5fe3e8defea4a6fed",
+          "factsHash": "8033220791f7d883f63bd5deedfc41d1482c26f9a3a543d2a09062021b319ba6",
           "page": "KO-vNAVI-전용-ATC-설정-사용.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcSeparateSettings",
-          "factsHash": "ac2fcc00b598d71737b70333786357a0242768b591a9e811c14490000578b026",
+          "factsHash": "33ddd61b8ad200a305a62194a08f0c6cfccee969285fca65b3e5c613499b133c",
           "page": "ZH-使用-vNAVI-专用-ATC-设置.md",
           "reviewStatus": "current"
         }
@@ -8108,19 +8108,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcTurnEnd",
-          "factsHash": "80d3f04b6b949bdcb1bfcd484ae909e574da653623f1cb54767f7e418fac988d",
+          "factsHash": "017e0c761b5db350584790243b4b7caca63d0a52759fa0fe53832cd61b101416",
           "page": "EN-ATC-speed-control-time-distance.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcTurnEnd",
-          "factsHash": "96b87eeee2ba01db674c3cdbeea6563cd07dfabdaa952a4721507f9cc07c9077",
+          "factsHash": "4626c03262a46ca3e7fdd5cfde7068ce0237bc3d5343946b8fece04861ab4af1",
           "page": "KO-ATC-감속-유지-시간(초).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcTurnEnd",
-          "factsHash": "0cb47d7d9f9bd9a83a1dd18e2f570dd9f7a978333cdf5e79d065a00c161ecfa3",
+          "factsHash": "22cbe46f0b958d3188cf2038b3550025c39c40b3cc2e9f52cef04f3823013d5a",
           "page": "ZH-ATC-减速距离时间.md",
           "reviewStatus": "current"
         }
@@ -8133,19 +8133,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviAtcTurnSpeed",
-          "factsHash": "fa04886d88f98d33fc10dfa81322a06ecdc8f514dc07d6d190e327020bbbb600",
+          "factsHash": "87cb8c56da27a5d66ab3fd8486d6ec16deb59766cc2ea6be3a285d64459d4036",
           "page": "EN-ATC-turn-speed.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviAtcTurnSpeed",
-          "factsHash": "a301c66ff9f9ae3ea06458c6e9c799259032f48aa59a038fba327bed08759ffc",
+          "factsHash": "524b5a4f04bc3290d5ff6977229ad8e28c11da41d3d13c4699f298e6ea1d4c93",
           "page": "KO-ATC-회전-속도.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviAtcTurnSpeed",
-          "factsHash": "3f4b79753d8999eecc87c7beea294b9320a564a9bfeb21393bf1122ac02db8a9",
+          "factsHash": "9b58cc9f7200ad4bf2e2b2ccce7a6c012fd5b4d0936ec9a1c3fea536143ae513",
           "page": "ZH-ATC-转弯速度.md",
           "reviewStatus": "current"
         }
@@ -8483,19 +8483,19 @@
       "locales": {
         "en": {
           "anchor": "VehicleNaviRouteDrive",
-          "factsHash": "f5d119730c37e60efe444aa4030572b6dc6cfe0d705f8121fe1645fffb250376",
+          "factsHash": "72a4c4de91725d5e56f9521f42904cbcba796092cae96129086ef24dc85f06b9",
           "page": "EN-vNAVI-Route-Driving.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "VehicleNaviRouteDrive",
-          "factsHash": "80855847bb60dde80973bebad0d1bfe88973bf9fa86413bfdaa0c63a9f9c67e9",
+          "factsHash": "6601f2a50964a11c84a03fb6dc5f5c83f51b1735b01345b7182e9e00c553e7c0",
           "page": "KO-vNAVI-경로주행.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "VehicleNaviRouteDrive",
-          "factsHash": "9fffdc4a90ae5512c2447154d3eec1b42da4a0c2d74a6d5eb081658938d03437",
+          "factsHash": "c98958e9faf5d22196a0799c9c09d34ed8567727dde03cf573f369b34fb3fb04",
           "page": "ZH-vNAVI-路线驾驶.md",
           "reviewStatus": "current"
         }
