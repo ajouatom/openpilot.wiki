@@ -13,10 +13,10 @@
 
 `MapTurnSpeedFactor`
 
-The smaller the value, the more the speed will decrease along the route.
+Lower values reduce the navigation route-turn target speed. Route turns preview lower limits about five seconds ahead at current speed while retaining the current curve limit. Available valid route length bounds the preview. This lead does not apply to cameras, bumps or stock CAN curves.
 
 <!-- CARROT:AUTO:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="7a203c4c5111a0cf21a1abc9de9aa55345db366756b6ba7013fd934b28c17994" semantic="70911cfe4337b36f9b1812b46852781a33788b52e9f58c2bf5e64debf1f9fa80" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7f41ff9222890894931752d040dbd6300cfc5b6252f1362b9a540deae378ead1" semantic="bcdae8ae96b0409c6b91c4a5d1e782bfea33985a8bffab005068e3d0cf7cbf1d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`

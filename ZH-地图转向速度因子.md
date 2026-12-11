@@ -13,10 +13,10 @@
 
 `MapTurnSpeedFactor`
 
-值越小，沿路线减速越多。
+数值越低，导航路线转弯目标速度越低。按当前车速提前约五秒采用较低限速，同时保留当前弯道限制。预览范围受有效路线长度限制。此提前量不适用于摄像头、减速带或原车CAN弯道。
 
 <!-- CARROT:AUTO:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="d95261015e89ce8328f518f240b25a5c6e075e86f0ef66b682f1a61fe5723e04" semantic="70911cfe4337b36f9b1812b46852781a33788b52e9f58c2bf5e64debf1f9fa80" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="444142e280b2ac9a8558db4c5c59e7838fe68b4e12b975cf28027282ecd9b0b3" semantic="bcdae8ae96b0409c6b91c4a5d1e782bfea33985a8bffab005068e3d0cf7cbf1d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100%`
