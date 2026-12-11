@@ -28,7 +28,12 @@
 <!-- CARROT:AUTO:END MapTurnSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="bcdae8ae96b0409c6b91c4a5d1e782bfea33985a8bffab005068e3d0cf7cbf1d" reviewed-at="2026-12-11T16:10:56+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+生成路线速度表后，提前采用当前车速约五秒距离内的较低限速，并保留当前弯道限制。长弯不会消耗额外提前量，也不会因出口之后速度较高而提前解除限制。摄像头、减速带及原车CAN弯道独立计算。有效路线长度限制预览范围，没有单独时间设置。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END MapTurnSpeedFactor -->
 
 <!-- CARROT:SETTING:END MapTurnSpeedFactor -->
