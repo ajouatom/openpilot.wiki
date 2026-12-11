@@ -27,7 +27,7 @@ Used directly to calculate the approach curve for cameras and speed bumps. Neith
 <!-- CARROT:AUTO:END AutoNaviSpeedDecelRate -->
 
 <!-- CARROT:MANUAL:BEGIN AutoNaviSpeedDecelRate -->
-<!-- CARROT:REVIEW reviewed-for="f8c301abb791623a5f1ff08eb2caea713c2ab3040a02a6f6035af09687c06afa" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="2b2d203787dd3f84992935752dd38b3855bff1ecef695d5c8f64392abaebae4a" reviewed-at="2026-12-11T13:51:40+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -35,6 +35,8 @@ The lower the value, the further away it decelerates.
 
 - **Higher:** Decelerates more strongly over a shorter distance.
 - **Lower:** Starts farther away with gentler deceleration.
+Stock and external navigation cameras and bumps use the configured rate and completion margin directly. No fixed two-second lead or 80% rate scaling is added.
+
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

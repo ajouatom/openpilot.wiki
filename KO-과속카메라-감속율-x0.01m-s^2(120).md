@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoNaviSpeedDecelRate -->
 
 <!-- CARROT:MANUAL:BEGIN AutoNaviSpeedDecelRate -->
-<!-- CARROT:REVIEW reviewed-for="f8c301abb791623a5f1ff08eb2caea713c2ab3040a02a6f6035af09687c06afa" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="2b2d203787dd3f84992935752dd38b3855bff1ecef695d5c8f64392abaebae4a" reviewed-at="2026-12-11T13:51:40+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -35,6 +35,8 @@
 
 - **값을 높이면:** 더 짧은 거리에서 강하게 감속합니다.
 - **값을 낮추면:** 더 먼 거리부터 완만하게 감속합니다.
+순정·외부 내비의 카메라와 방지턱은 설정 감속률과 완료 거리로 계산합니다. 고정 2초 선행 거리나 감속률 80% 보정을 추가하지 않습니다.
+
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

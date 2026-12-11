@@ -27,7 +27,12 @@
 <!-- CARROT:AUTO:END AutoNaviSpeedDecelRate -->
 
 <!-- CARROT:MANUAL:BEGIN AutoNaviSpeedDecelRate -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="2b2d203787dd3f84992935752dd38b3855bff1ecef695d5c8f64392abaebae4a" reviewed-at="2026-12-11T13:51:40+09:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+数值降低时更早减速，数值提高时更接近目标点才减速。原车及外部导航均使用设定减速度与完成距离直接计算，不额外增加固定两秒提前量，也不将减速度缩减为80%。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END AutoNaviSpeedDecelRate -->
 
 <!-- CARROT:SETTING:END AutoNaviSpeedDecelRate -->
