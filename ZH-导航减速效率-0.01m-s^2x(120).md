@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedDecelRate`
 
-用于计算接近摄像头和减速带时的减速曲线。存储值乘以 0.01 m/s²，120 表示 1.2 m/s²。数值越低，开始减速的距离越远；数值越高，开始减速的距离越近。软件更新不会更改已保存的设置。
+直接用于计算接近摄像头和减速带时的减速曲线。原车及外部导航均不额外增加固定两秒提前量，也不将此值缩减为80%。存储值乘以 0.01 m/s²，120 表示 1.2 m/s²。数值越低，开始减速的距离越远；数值越高，开始减速的距离越近。软件更新不会更改已保存的设置。
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedDecelRate -->
-<!-- CARROT:AUTO:SOURCE facts="a36c1b1c8832f3bd31f1946f958595c0c61acf3ec1baa869a5d4021e7588a23d" semantic="dd424d47dfc026837af962b9c56209e7643717b0eba2e3136437850b8bdd30c3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="aff8ba2081e79cb8498cb2e3708f47d9b9e4a8896b841f3330346ffbbb786ca5" semantic="2b2d203787dd3f84992935752dd38b3855bff1ecef695d5c8f64392abaebae4a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `120`

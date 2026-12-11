@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedDecelRate`
 
-Used to calculate the deceleration curve when approaching cameras and speed bumps. The stored value is multiplied by 0.01 m/s², so 120 means 1.2 m/s². Lower values start slowing farther away; higher values start closer. Updating the software does not change an existing saved setting.
+Used directly to calculate the approach curve for cameras and speed bumps. Neither stock nor external navigation adds a fixed two-second lead or scales this rate to 80%. The stored value is multiplied by 0.01 m/s², so 120 means 1.2 m/s². Lower values start slowing farther away; higher values start closer. Updating the software does not change an existing saved setting.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedDecelRate -->
-<!-- CARROT:AUTO:SOURCE facts="43420bb5ce296dc2a10a14a43092f5322fec680780d62dfd6ac0d53108d2690c" semantic="dd424d47dfc026837af962b9c56209e7643717b0eba2e3136437850b8bdd30c3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="08720f0922faf1daae7a19c81992273b194c01afbba118ef7b24fb90e56cd22c" semantic="2b2d203787dd3f84992935752dd38b3855bff1ecef695d5c8f64392abaebae4a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `120`

@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "1aebc9dc43d8137c7001b7563cb117e5faeda473",
-  "contentHash": "7ed04b3572506d159ea828e52f9891e1138eeb0904cc71a3c5a30d02a5c988f9",
-  "generatedAt": "2026-12-09T22:14:02Z",
+  "catalogCommit": "b03fa2054d0bddd66a56c13dbc53bb19d7ad4ca1",
+  "contentHash": "3327e165a39db38b6b896f3b6995e7c4e8c317d00a5026db32555f8b915a8bad",
+  "generatedAt": "2026-12-11T04:51:42Z",
   "locales": [
     "ko",
     "en",
@@ -569,8 +569,8 @@
       "hash": "0159ebd653396ff29aff46a8329342f5bc3a9bed9bea0c39c564c692d5c43867"
     },
     "EN-NaviSpeedDecelRate-0.01m-s^2x(120).md": {
-      "bytes": 2299,
-      "hash": "6d30c03ff2fe0646a3cc57101d549c3c7d1abb2fc2f14ccb2748657b0822125a"
+      "bytes": 2386,
+      "hash": "b0435cc119ff6c7ef5de53eb7e878675a1d6b3d4b769a9b29d914207117a61f4"
     },
     "EN-NaviSpeedEndingPoint(6s).md": {
       "bytes": 2114,
@@ -1329,8 +1329,8 @@
       "hash": "b201db5fe5e2ea5ab657e50ddd289741e4e1a85132dad41a5515e99cab974aa4"
     },
     "KO-과속카메라-감속율-x0.01m-s^2(120).md": {
-      "bytes": 2415,
-      "hash": "493a3e866c5d479f8d48c8727022ee00e71c6601c7148f51998d209e688c2805"
+      "bytes": 2534,
+      "hash": "96f53c53ada5b9466a58f1c4417b7a853af168221dc2c2fe971bff0ad3fe675e"
     },
     "KO-과속카메라-제한속도적용율(105).md": {
       "bytes": 2266,
@@ -2277,8 +2277,8 @@
       "hash": "415027656a1cd9ee7da00f20bda943924754fdb9b3dff7d3122a01398887898f"
     },
     "ZH-导航减速效率-0.01m-s^2x(120).md": {
-      "bytes": 1496,
-      "hash": "74fb2a23e3a56413f082d194238e5ae6444d8322098dea5749033863f8738bd5"
+      "bytes": 1595,
+      "hash": "22b7c5b9da032b8b059455ee9217fe8ecc822b59a06b438dc6d6ef2c9b592614"
     },
     "ZH-导航减速模式-(2).md": {
       "bytes": 1568,
@@ -3308,25 +3308,25 @@
       "locales": {
         "en": {
           "anchor": "AutoNaviSpeedDecelRate",
-          "factsHash": "43420bb5ce296dc2a10a14a43092f5322fec680780d62dfd6ac0d53108d2690c",
+          "factsHash": "08720f0922faf1daae7a19c81992273b194c01afbba118ef7b24fb90e56cd22c",
           "page": "EN-NaviSpeedDecelRate-0.01m-s^2x(120).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "AutoNaviSpeedDecelRate",
-          "factsHash": "0afba83fccd66983f6a5c5457f63b206d84ec6e318b8cc7f84faef3bc8962762",
+          "factsHash": "6a650549e83a4b5ffb3853f32354292e077c3b8d8bb48cb3f2fc81fe0a398065",
           "page": "KO-과속카메라-감속율-x0.01m-s^2(120).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "AutoNaviSpeedDecelRate",
-          "factsHash": "a36c1b1c8832f3bd31f1946f958595c0c61acf3ec1baa869a5d4021e7588a23d",
+          "factsHash": "aff8ba2081e79cb8498cb2e3708f47d9b9e4a8896b841f3330346ffbbb786ca5",
           "page": "ZH-导航减速效率-0.01m-s^2x(120).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "dd424d47dfc026837af962b9c56209e7643717b0eba2e3136437850b8bdd30c3"
+      "semanticHash": "2b2d203787dd3f84992935752dd38b3855bff1ecef695d5c8f64392abaebae4a"
     },
     "AutoNaviSpeedSafetyFactor": {
       "group": "SPEED_CAMERA",
