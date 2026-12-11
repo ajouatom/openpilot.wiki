@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "9f212fae5cb07838a8c87823939cac21fe669879",
-  "contentHash": "0f3b9ce07969a8ae3ac079b6ab919f921dc6519d56e110f84d642ef62a836ad8",
-  "generatedAt": "2026-12-11T11:01:11Z",
+  "catalogCommit": "0bf62edd42aed4b8d5d5b94781d83c509f4a7f8f",
+  "contentHash": "d417fcc04b5932770f104474fc0f1526c47bbec972b14d2a487734f59bc215b6",
+  "generatedAt": "2026-12-11T12:59:07Z",
   "locales": [
     "ko",
     "en",
@@ -35,10 +35,6 @@
     "EN-ATC-mode.md": {
       "bytes": 2216,
       "hash": "041bcd308c61b06e4931c494e8a1b69cc76b6d4f4141f425715a97d8de79b903"
-    },
-    "EN-ATC-pre-lane-move-before-forks(0).md": {
-      "bytes": 2609,
-      "hash": "b1345aaf0525cdd70f013d584220f5171503959b9b3e15ed50d3331f5afafc9d"
     },
     "EN-ATC-speed-control-time-distance.md": {
       "bytes": 2141,
@@ -928,10 +924,6 @@
       "bytes": 2243,
       "hash": "1d18fa7f88d6d1e0afe53587da5fbb21b21dde586da1ae38ae17f83016eb9058"
     },
-    "EN-vNAVI-ATC-pre-lane-move-before-forks.md": {
-      "bytes": 2754,
-      "hash": "6b2cd60f40d452c93d7ad2432d5928fcb2c70227d1258e51920b3a6363397ec0"
-    },
     "EN-vNAVI-Route-Driving.md": {
       "bytes": 3121,
       "hash": "0c48fa7cee1c12b8d3379c3619c39a46019250cc3ad169c59e6dc5ca30323fd0"
@@ -955,10 +947,6 @@
     "KO-ATC-동작-모드.md": {
       "bytes": 2387,
       "hash": "5305ebd7fb30eb7f6c7ead74fdd4304f3fe9c70bd58dabf70110e9d4416531e7"
-    },
-    "KO-ATC-분기-사전-차로-이동(0).md": {
-      "bytes": 2816,
-      "hash": "0b60859cda2d14955018c65570a40a11e2673e0189f18ba42cb0813b0724b789"
     },
     "KO-ATC-시간거리(3).md": {
       "bytes": 1838,
@@ -1239,10 +1227,6 @@
     "KO-vNAVI-ATC-고속도로·자동차전용도로-속도.md": {
       "bytes": 2406,
       "hash": "5b6a184ba824bc409102d6fed15476aa54e2c3abeb1f7e2256f0d1c683821032"
-    },
-    "KO-vNAVI-ATC-분기-사전-차로-이동.md": {
-      "bytes": 2971,
-      "hash": "aacfeafd77836a9f97cf83fea10ec1e660682cefcaa6e3a3671878e5f6a918a5"
     },
     "KO-vNAVI-경로주행.md": {
       "bytes": 3351,
@@ -1865,16 +1849,12 @@
       "hash": "8039520473db8d60dff8f8d073d0a1cf3fc973ff60a5db3f96ab68f0d9425445"
     },
     "Settings-Catalog.md": {
-      "bytes": 116368,
-      "hash": "22fce53a270bdbb7b67deba2205ab24a51a6e8ad088736156d1ebe1905aa8f3e"
+      "bytes": 115313,
+      "hash": "e720aec7aefeba182c863e7c49d26bd96b0770f6de186d3969a2cc9969e1e5e2"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2076,
       "hash": "bf0d74f1986f496ade60fefd98db151668f3f9f14e3b84fdaac8c213f9b62099"
-    },
-    "ZH-ATC-分岔提前变道(0).md": {
-      "bytes": 2463,
-      "hash": "2a4f989a13b88f058f7dc77702748d4d4bda4431268eb05d91ef77daa93f6068"
     },
     "ZH-ATC-模式.md": {
       "bytes": 2172,
@@ -1987,10 +1967,6 @@
     "ZH-TF4-跟车响应性.md": {
       "bytes": 3220,
       "hash": "7512f311ac4a94e91ebfb9e2e7881738298267ce617efaa904c08e7a5741e396"
-    },
-    "ZH-vNAVI-ATC-分岔提前变道.md": {
-      "bytes": 2605,
-      "hash": "ee1c143e812542ea3b9bcda059be6cfcd5995c7152c4f50a00dbf7cae95165e4"
     },
     "ZH-vNAVI-ATC-高速公路及快速路速度.md": {
       "bytes": 2247,
@@ -2798,7 +2774,7 @@
     }
   },
   "review": {
-    "current": 69,
+    "current": 67,
     "needs_review": 163
   },
   "schemaVersion": 1,
@@ -2902,31 +2878,6 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "8039edb57e0c4c2bb0d6e9911d247c64a6f0c42f2e912402bc572f0a4701f388"
-    },
-    "AtcPreLaneChange": {
-      "group": "ATC_GENERAL",
-      "locales": {
-        "en": {
-          "anchor": "AtcPreLaneChange",
-          "factsHash": "ee34a457e158d60f59aee7857c55fe766c6a5ed4bb5333e00af6a48f52a886a0",
-          "page": "EN-ATC-pre-lane-move-before-forks(0).md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "AtcPreLaneChange",
-          "factsHash": "018efa096b5d95ba321feb18989abdcc7e45eebc56952cb9f6e35c93c150243e",
-          "page": "KO-ATC-분기-사전-차로-이동(0).md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "AtcPreLaneChange",
-          "factsHash": "0cce45377892520f51615a557580581bba0080b0e505132ae3dc24b4998adc42",
-          "page": "ZH-ATC-分岔提前变道(0).md",
-          "reviewStatus": "current"
-        }
-      },
-      "reviewStatus": "current",
-      "semanticHash": "5ebc7ca25ca58ca6d2281fa9b329cf81453050f7ec8966df4bf8d4b047bdfb8b"
     },
     "AutoBlinkerControl": {
       "group": "INDICATOR_AUTO",
@@ -8027,31 +7978,6 @@
       },
       "reviewStatus": "current",
       "semanticHash": "a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199"
-    },
-    "VehicleNaviAtcPreLaneChange": {
-      "group": "VNAVI_TBT",
-      "locales": {
-        "en": {
-          "anchor": "VehicleNaviAtcPreLaneChange",
-          "factsHash": "3e7f395563c418dcb101d093ae8708f9f96e3f31f53acfc028e9333fce35c542",
-          "page": "EN-vNAVI-ATC-pre-lane-move-before-forks.md",
-          "reviewStatus": "current"
-        },
-        "ko": {
-          "anchor": "VehicleNaviAtcPreLaneChange",
-          "factsHash": "c31f1f93e136e34b0da33f69f92e30875b6ff3ec9e808a18e8e85e957125f4bd",
-          "page": "KO-vNAVI-ATC-분기-사전-차로-이동.md",
-          "reviewStatus": "current"
-        },
-        "zh": {
-          "anchor": "VehicleNaviAtcPreLaneChange",
-          "factsHash": "1d4f4314b36aeecea4ef6b4e4c1a232953c322549fdbd80ed2630037cb005647",
-          "page": "ZH-vNAVI-ATC-分岔提前变道.md",
-          "reviewStatus": "current"
-        }
-      },
-      "reviewStatus": "current",
-      "semanticHash": "d13f8b9c981798b57e5011696ef5e0310aaa88bad5b228968fad8f708a2bfd00"
     },
     "VehicleNaviAtcRightLaneChange": {
       "group": "VNAVI_TBT",
