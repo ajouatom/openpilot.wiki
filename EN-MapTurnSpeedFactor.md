@@ -28,7 +28,7 @@ Lower values reduce the navigation route-turn target speed. Route turns preview 
 <!-- CARROT:AUTO:END MapTurnSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="bcdae8ae96b0409c6b91c4a5d1e782bfea33985a8bffab005068e3d0cf7cbf1d" reviewed-at="2026-12-11T16:10:56+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="67831044e3e49c1817569e516ed4f7aa5e09ba9ac01556d15d48ed63511a12d1" reviewed-at="2026-12-11T18:20:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,8 @@ The smaller the value, the more the speed will decrease along the route.
 - **Higher:** Reduces route-turn deceleration.
 - **Lower:** Increases route-based deceleration.
 After building the route-speed table, lower limits within five seconds of current-speed travel are previewed. The current curve limit is retained: long curves cannot consume the extra margin and a faster exit point cannot release it early. Camera, bump and stock CAN curve calculations remain separate. Valid route length limits the preview; no separate time setting is provided.
+
+Small isolated kinks are checked against heading changes over a wider route section, while sustained curves, S-bends and U-turns are distinguished separately. The speed table uses remaining distance and the navigation deceleration rate. Past curve limits are not retained on the following straight; without another constraint, the existing longitudinal controller can accelerate toward the set speed. This cannot identify every map error.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
