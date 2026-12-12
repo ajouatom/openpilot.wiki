@@ -28,7 +28,7 @@ Lower values reduce the navigation route-turn target speed. Braking allowance fo
 <!-- CARROT:AUTO:END MapTurnSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="adae009838c1517539eba619be16631d70958a9c2e3685965c70b677c48994be" reviewed-at="2026-12-12T12:00:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d474baaf0f72d7f71a3bbfbe255aa61c881d2725be5d6dc2ce9f6f7c97cf8371" reviewed-at="2026-12-12T19:40:00+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -39,6 +39,8 @@ The smaller the value, the more the speed will decrease along the route.
 Route-turn braking uses the remaining distance and the difference between current and target speed. Larger speed reductions reserve up to two seconds for control response; that extra allowance vanishes when current speed reaches the target. It no longer copies a low speed from a fixed five-second lookahead, and there is no separate time setting. This calculation applies only to route-turn candidates, not camera, bump or stock CAN curve calculations.
 
 Small isolated kinks are checked against heading changes over a wider route section, while sustained curves, S-bends and U-turns are distinguished separately. The speed table uses remaining distance and the navigation deceleration rate. Past curve limits are not retained on the following straight; without another constraint, the existing longitudinal controller can accelerate toward the set speed. This cannot identify every map error.
+
+Compact sharp turns also use a shorter geometry window. For route turns, holding the accelerator overrides the limit; releasing it resumes the current route ceiling.
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
