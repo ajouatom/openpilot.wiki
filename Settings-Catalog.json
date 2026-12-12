@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "0bf62edd42aed4b8d5d5b94781d83c509f4a7f8f",
-  "contentHash": "d417fcc04b5932770f104474fc0f1526c47bbec972b14d2a487734f59bc215b6",
-  "generatedAt": "2026-12-11T12:59:07Z",
+  "catalogCommit": "afc25184a74d5fd6d6706c1d1fb35dbd059614ed",
+  "contentHash": "19b53bf26cb8f11b8ea241bf4ff3005410400d4eaa4fb7df05989bfc5d9bbf7c",
+  "generatedAt": "2026-12-12T00:42:33Z",
   "locales": [
     "ko",
     "en",
@@ -521,8 +521,8 @@
       "hash": "430f7df928da0e547bfbf2ff013fe908dbc3795f1260ebff0bb01158342cdfda"
     },
     "EN-MapTurnSpeedFactor.md": {
-      "bytes": 3334,
-      "hash": "d8cbc55df74180aefc162e3c8e9b4a5361c0c3af9bf5c07b756697e6f4aef4e5"
+      "bytes": 3367,
+      "hash": "c42fdb0902d2fa0b6917c0cc088fda6d2237a5b038cc1d5889f6d0728ed738c8"
     },
     "EN-MapboxStyle.md": {
       "bytes": 1600,
@@ -1301,8 +1301,8 @@
       "hash": "9d12e8bd4bca668865ac0f9aaba6472314ab06a141c99b1f77d61d58b4f9b00a"
     },
     "KO-경로턴속도반영비율(100-).md": {
-      "bytes": 3657,
-      "hash": "56ba3328651458de1e20c589a940cd1b36d35835f3f433d9cff6003a666cc35a"
+      "bytes": 3593,
+      "hash": "062a094f21b0db3c43df8cc69a8fe26e515c5c47aad177756ec1a5537973f456"
     },
     "KO-계기판-CAN-직접-송신.md": {
       "bytes": 1516,
@@ -2197,8 +2197,8 @@
       "hash": "00f0684c4b68e78a9c657552894fcbced80f158eddcfe50cf84adeb6841d1ea4"
     },
     "ZH-地图转向速度因子.md": {
-      "bytes": 1991,
-      "hash": "5ea358a97d7f2539ac08e8911b49b78d575e5a6bc904ed6228231d672c8d1ee0"
+      "bytes": 2079,
+      "hash": "efd7e2171a35ffad25992dbea23f52b1b5009911e6af6c6fd53165cfce959413"
     },
     "ZH-声音语言.md": {
       "bytes": 1140,
@@ -2774,8 +2774,8 @@
     }
   },
   "review": {
-    "current": 67,
-    "needs_review": 163
+    "current": 68,
+    "needs_review": 162
   },
   "schemaVersion": 1,
   "settings": {
@@ -6159,25 +6159,25 @@
       "locales": {
         "en": {
           "anchor": "MapTurnSpeedFactor",
-          "factsHash": "1d94e51ef6078fc35bdaf5b51b5c546fc26f1d835b39072944816a6f3d589271",
+          "factsHash": "5dc72c33e769c4f270dfc7485565e95f4594a13d2aac83a17cdcd6a88879df52",
           "page": "EN-MapTurnSpeedFactor.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "MapTurnSpeedFactor",
-          "factsHash": "e000cd5e14e9afe6399838db39fe01567053fa7657fbba5b95b71aa99765daff",
+          "factsHash": "91480164ba483021e72bc3dd05dac1f74c019b6132d02f05c683ad8089b7d483",
           "page": "KO-경로턴속도반영비율(100-).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "MapTurnSpeedFactor",
-          "factsHash": "a92b4c0d502715ae8608dcba7e3be4e71bb441017f282036a111f289b70e14ae",
+          "factsHash": "8bce254cb2a0091896f7c7dffaf573a3b8286e53d3ef81c21d977f8075e92520",
           "page": "ZH-地图转向速度因子.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
-      "semanticHash": "67831044e3e49c1817569e516ed4f7aa5e09ba9ac01556d15d48ed63511a12d1"
+      "reviewStatus": "current",
+      "semanticHash": "adae009838c1517539eba619be16631d70958a9c2e3685965c70b677c48994be"
     },
     "MapboxStyle": {
       "group": "SYS_NET",

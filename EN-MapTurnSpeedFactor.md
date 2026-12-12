@@ -13,10 +13,10 @@
 
 `MapTurnSpeedFactor`
 
-Lower values reduce the navigation route-turn target speed. Route turns preview lower limits about five seconds ahead at current speed while retaining the current curve limit. Small isolated kinks are checked against surrounding geometry, and past curve limits release on the following straight. Available valid route length bounds the preview. This lead does not apply to cameras, bumps or stock CAN curves.
+Lower values reduce the navigation route-turn target speed. Braking allowance follows remaining distance and the current-to-target speed difference, shrinking when already slow enough. Small isolated kinks are checked against surrounding geometry, and past curve limits release on the following straight. Camera, bump and stock CAN curve calculations remain separate.
 
 <!-- CARROT:AUTO:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="1d94e51ef6078fc35bdaf5b51b5c546fc26f1d835b39072944816a6f3d589271" semantic="67831044e3e49c1817569e516ed4f7aa5e09ba9ac01556d15d48ed63511a12d1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5dc72c33e769c4f270dfc7485565e95f4594a13d2aac83a17cdcd6a88879df52" semantic="adae009838c1517539eba619be16631d70958a9c2e3685965c70b677c48994be" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`
