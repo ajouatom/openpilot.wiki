@@ -13,10 +13,10 @@
 
 `MapTurnSpeedFactor`
 
-Lower values reduce the navigation route-turn target speed. Braking allowance follows remaining distance and the current-to-target speed difference, shrinking when already slow enough. Small isolated kinks are checked against surrounding geometry, and past curve limits release on the following straight. Camera, bump and stock CAN curve calculations remain separate.
+Lower values reduce the navigation route-turn target speed. Braking allowance follows remaining distance and the current-to-target speed difference, shrinking when already slow enough. Small isolated kinks are checked against surrounding geometry, and compact sharp turns also use a shorter window. Past curve limits release on the following straight; route braking resumes when the accelerator is released. Camera, bump and stock CAN curve calculations remain separate.
 
 <!-- CARROT:AUTO:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="5dc72c33e769c4f270dfc7485565e95f4594a13d2aac83a17cdcd6a88879df52" semantic="adae009838c1517539eba619be16631d70958a9c2e3685965c70b677c48994be" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d117b3fc31089eed2ec0ce32c8d71c15a68eb769c32575a8ac1cb5028d9fd3ee" semantic="d474baaf0f72d7f71a3bbfbe255aa61c881d2725be5d6dc2ce9f6f7c97cf8371" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`
