@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d" reviewed-at="2026-11-02T22:15:29.548185+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" reviewed-at="2026-12-13T10:48:43+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,6 +38,8 @@ ATC 可以同时使用 Mapbox 路线和转向指引，以及 Waze 限速和测�
 右侧 ATC 变道等待期间会持续重新检查白色或蓝色的普通虚线，以及变道一侧为虚线的复合标线、可用空间、周围车辆和 BSD。在车道类型、车辆、导航及雷达输入有效且条件保持约 0.2 秒时，`LaneChangeNeedTorque=0` 可无需驾驶员转向力矩开始变道。黄虚线变为白虚线或障碍消失后也会重新判断。连续变道必须先确认上一条车道边界已经通过且变道结束，然后重新检查条件；未确认越线时不自动继续变道。
 
 变道语音在 ATC 实际开始变道时播放一次，而不是在导航准备阶段结束时播放；后续每次变道开始时也会提示。导航倒计时会等待这句话播放完一次，紧急警告等车辆提示仍可立即打断。 即使导航指引方向相同，驾驶员通过普通转向灯发起变道时也不会播放此语音。
+
+ATC 自动变道时，如果检测到驾驶员反向转动方向盘，系统会同时取消变道和自动转向灯请求。车辆转向灯可能会短暂继续闪烁。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

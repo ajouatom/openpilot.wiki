@@ -28,11 +28,11 @@
 <!-- CARROT:AUTO:END MapTurnSpeedFactor -->
 
 <!-- CARROT:MANUAL:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:REVIEW reviewed-for="d474baaf0f72d7f71a3bbfbe255aa61c881d2725be5d6dc2ce9f6f7c97cf8371" reviewed-at="2026-12-12T19:40:00+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d107261928a008ccfa3e4a8ef7efb675fe196295907e52b801514adcc389fdea" reviewed-at="2026-12-13T10:48:43+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
-路线转弯减速根据剩余距离及当前车速与目标速度的差值计算。速度差较大时预留最多两秒的控制响应时间，达到目标速度后取消额外余量。不再直接采用固定五秒前瞻位置的低速，没有单独的时间设置。此计算仅用于路线转弯，不影响摄像头、减速带或原车CAN弯道。
+路线转弯减速根据剩余距离及当前车速与目标速度的差值计算。速度差较大时，在原有两秒基础上最多增加两秒提前量。接近弯道时逐步减少额外余量，避免延长低速保持区间。达到目标速度后余量归零。不再直接采用固定五秒前瞻位置的低速，没有单独的时间设置。此计算仅用于路线转弯，不影响摄像头、减速带或原车CAN弯道。
 紧凑急弯还使用较短范围检查。路线转弯时踩下油门可覆盖限速，松开后恢复当前位置的路线减速。
 
 <!-- CARROT:SECTION:END BEHAVIOR -->
