@@ -13,10 +13,10 @@
 
 `MapTurnSpeedFactor`
 
-数值越低，导航路线转弯目标速度越低。减速余量根据剩余距离和当前与目标速度之差计算，车速已足够低时减少余量。结合周围路线判断小幅孤立折点，并用较短范围检查紧凑急弯。驶出弯道进入直线后解除已通过弯道的限制；松开油门后恢复路线减速。摄像头、减速带和原车CAN弯道独立计算。
+数值越低，导航路线转弯目标速度越低。减速余量根据剩余距离和当前与目标速度之差计算，车速已足够低时减少余量。结合周围路线判断小幅孤立折点，并用较短范围检查紧凑急弯。驶出弯道进入直线后解除已通过弯道的限制；松开油门后恢复路线减速。摄像头、减速带和原车CAN弯道独立计算。 需要大幅减速时最多额外提前两秒，接近弯道时逐步减少提前量。
 
 <!-- CARROT:AUTO:BEGIN MapTurnSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="2d18175c368ca2912496105cecc6fae7145c86da419bc2e8ee4311e785f72343" semantic="d474baaf0f72d7f71a3bbfbe255aa61c881d2725be5d6dc2ce9f6f7c97cf8371" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1ac4228961976f820c44abddf8323b66686dd5bf5febe09ff4fa35ae78e44f5f" semantic="d107261928a008ccfa3e4a8ef7efb675fe196295907e52b801514adcc389fdea" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100%`

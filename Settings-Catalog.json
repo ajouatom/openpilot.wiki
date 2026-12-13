@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "a5350e34cadd2ac5c599178f620c801cc373a731",
-  "contentHash": "8b0220c0a91d2b6a1beb7b0c11642871126c85f4decd1624cc4d5288a717e69c",
-  "generatedAt": "2026-12-12T10:39:53Z",
+  "catalogCommit": "fc3d9d1468bbacfa382dd3c6aa38692d06c25110",
+  "contentHash": "6276ce7ab72c36a7fb94241567d0d74f10bb86c625b4a905acb3f357fc5ee267",
+  "generatedAt": "2026-12-13T01:50:05Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "d8b28077707c7563324faacaf876532769d03ab2495a32e1b593507d65f920e1"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 3597,
-      "hash": "6fe161f8c3ec77b20bfbb7b82d980685bb92b9359356f804d4e311f5b271cb00"
+      "bytes": 3929,
+      "hash": "f331571f2eb2e37c4f5daaa4e82979d6368dfc8411b516660c66b6a07d9941f4"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 1992,
@@ -521,8 +521,8 @@
       "hash": "430f7df928da0e547bfbf2ff013fe908dbc3795f1260ebff0bb01158342cdfda"
     },
     "EN-MapTurnSpeedFactor.md": {
-      "bytes": 3637,
-      "hash": "9bd3143e1175b7e45e23ddabf2fe90a26ab2280770569f559ea7138ca14e6397"
+      "bytes": 3806,
+      "hash": "0664642a87dad08972e39fa0f268228e46a69a7170e3c11d7827a6d318bf4b19"
     },
     "EN-MapboxStyle.md": {
       "bytes": 1600,
@@ -933,8 +933,8 @@
       "hash": "f619a1733a5f74342b466c02edba87be3dacd59211100c5b9caa1ab113c4f951"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 3874,
-      "hash": "80369b53fb2bb1e36a42bc52748d88b530a27ac0a021cfcf734d96a9a610cff8"
+      "bytes": 4280,
+      "hash": "9d516d253e8624e09c6dd75a8c9df6e0b8f00649cf6e55456c99a360e28fdd73"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2062,
@@ -1301,8 +1301,8 @@
       "hash": "9d12e8bd4bca668865ac0f9aaba6472314ab06a141c99b1f77d61d58b4f9b00a"
     },
     "KO-경로턴속도반영비율(100-).md": {
-      "bytes": 3937,
-      "hash": "038203178304f343cb62dde38cf5d4abe7e7a46bf50caf8a1b47bc0a0012e84a"
+      "bytes": 4144,
+      "hash": "c056379fa1a486f4245039d3c15d28b7353380b906992140f4821833da06e622"
     },
     "KO-계기판-CAN-직접-송신.md": {
       "bytes": 1516,
@@ -1865,8 +1865,8 @@
       "hash": "858440dc817893cdd2a25c975ca0380b549aa665abde1ce6499e5c3f97cdbbbe"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 3253,
-      "hash": "66e804cc0cda67fba2ac972cafef754ca5b8ff4e09f70095e5522b54918f9221"
+      "bytes": 3587,
+      "hash": "496dc9fee7be7acf3f3975ec7f1fcdf2265b2e982717168869e36b0278244f23"
     },
     "ZH-ATC-转向速度(20).md": {
       "bytes": 1581,
@@ -2197,8 +2197,8 @@
       "hash": "00f0684c4b68e78a9c657552894fcbced80f158eddcfe50cf84adeb6841d1ea4"
     },
     "ZH-地图转向速度因子.md": {
-      "bytes": 2288,
-      "hash": "bd244e78b64723dc33506988b248c55d6af5466b7dcd9d6e11ca1c43e2e2f907"
+      "bytes": 2460,
+      "hash": "93fb001d57f280e11ccff51c6950229bae1488b624e446da793070ad0ae2f337"
     },
     "ZH-声音语言.md": {
       "bytes": 1140,
@@ -3384,25 +3384,25 @@
       "locales": {
         "en": {
           "anchor": "AutoTurnControl",
-          "factsHash": "b0febd1c8cd94159bd41cea194609e85c01cd932267029f1215dfd84f45c673b",
+          "factsHash": "d12ffee51d839ef51ed60a7ec89b619fe493ee082e15e08903c48d63d5635093",
           "page": "EN-ATC-AutoTurnControl.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControl",
-          "factsHash": "7a4888d820f8efca02423d33ec14d8d0f132aaa9a587e49e54137fa7f96133b2",
+          "factsHash": "8eadd4cd11f7651032deeff88ab39b797e9825248a57e2074a71216596537046",
           "page": "KO-ATC-AutoTurnControl(0).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControl",
-          "factsHash": "94d6fa24defc846ef967ff9dc8654dbd71984d10e3619ea01c99662f05de71e5",
+          "factsHash": "3215da52d62163c0e39d72764f603bb9dbe2e99a7ca91677d651e3faa4ed3343",
           "page": "ZH-ATC-自动转向控制.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "e075079f91a03599fc073d2fd981a0d2f880dba4f6b9252ca9cc7782a5ecb64d"
+      "semanticHash": "edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb"
     },
     "AutoTurnControlRightLaneChange": {
       "group": "ATC_GENERAL",
@@ -6159,25 +6159,25 @@
       "locales": {
         "en": {
           "anchor": "MapTurnSpeedFactor",
-          "factsHash": "d117b3fc31089eed2ec0ce32c8d71c15a68eb769c32575a8ac1cb5028d9fd3ee",
+          "factsHash": "451bfa33a8403ae815c04cc82c462cd906faaf5ff356e791281cdd9a496c956d",
           "page": "EN-MapTurnSpeedFactor.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "MapTurnSpeedFactor",
-          "factsHash": "6cce118c83240ce00e1db67513613bb939caddf86af4fc62f753fe9799b26c33",
+          "factsHash": "9ef713e062d842ed02bcebaa9a529b1a769cf9b93575d131a08a50294e43f4c0",
           "page": "KO-경로턴속도반영비율(100-).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "MapTurnSpeedFactor",
-          "factsHash": "2d18175c368ca2912496105cecc6fae7145c86da419bc2e8ee4311e785f72343",
+          "factsHash": "1ac4228961976f820c44abddf8323b66686dd5bf5febe09ff4fa35ae78e44f5f",
           "page": "ZH-地图转向速度因子.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "d474baaf0f72d7f71a3bbfbe255aa61c881d2725be5d6dc2ce9f6f7c97cf8371"
+      "semanticHash": "d107261928a008ccfa3e4a8ef7efb675fe196295907e52b801514adcc389fdea"
     },
     "MapboxStyle": {
       "group": "SYS_NET",
