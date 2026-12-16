@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END LaneLineCheck -->
 
 <!-- CARROT:MANUAL:BEGIN LaneLineCheck -->
-<!-- CARROT:REVIEW reviewed-for="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" reviewed-at="2026-08-22T10:36:15+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" reviewed-at="2026-12-16T21:25:55+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -36,6 +36,8 @@
 - `0` — 색상+타입(노란선차단)
 - `1` — 타입만(점선/실선)
 - `2` — 타입만+실선토크override
+
+ATC는 실선을 감지한 뒤 별도로 1초를 기다리지 않습니다. 오른쪽에 새 차로가 열릴 때 설정 `0`은 노란선을 차단하지만, 흰색 실선이거나 색상을 알 수 없어도 다른 조건을 충족하면 자동으로 차로 변경을 시작할 수 있습니다. `1`과 `2`는 실선에서 자동으로 시작하지 않습니다. 점선으로 바뀌면 기존대로 약 0.2초 동안 점선과 주변 차량 등 진입 조건을 확인합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
