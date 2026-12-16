@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcMapChange`
 
-(APN) ATC 激活时开启地图
+ATC 工作时自动切换到地图。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="07961607ddcd04216540af861c30ad12bc65b6ac4861e4f1a0cb837a001d03ff" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="92952a0f81edb4c685641f973aa56fae966c04e36fe0384a441249a268749ee9" semantic="e1041c74abefddc4c5aff32303494b8f5d38590906ef16871523d0c52eeaafca" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `OnnxBsdThreshold`
 
-Minimum confidence required to treat a vehicle in the detection area as a camera blindspot warning.
+Minimum confidence for a camera blind-spot alert.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="3b293b576efc4243e18bee30d125ef9e3e60fe05ca8d3a993e71db3e48365182" semantic="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d105fc78cb27e5556688b5bb2d742b10057a9fb1c8194f67024ffaf17437a7a5" semantic="3be161f7f629f88ceff51ac0aaec70ed3e79d28de81fdc6bc073d54935b31a7a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `94%`

@@ -13,10 +13,10 @@
 
 `BlinkerLatchedTurn`
 
-현대 CAN-FD(0x3C1 레버 신호) 전용. 0이면 끔. 설정 속도 이하에서는 반만 밀어(원터치) 깜빡이가 켜짐-꺼짐-켜짐을 본 뒤 끝까지 걸면(고정) 좌/우회전, 그냥 고정하거나 원터치만 하면 차선변경으로 정하고, 레버가 원터치 위치에 있는 동안은 차선변경을 시작하지 않습니다(고정도 걸리기 전 약 0.1초 그 위치를 지나감). 설정 속도를 넘으면 레버를 고정해도 차선변경만 합니다.
+0: 사용 안 함 설정속도 이하에서 원터치로 두 번 점등 후 레버를 고정하면 회전으로 판단함. 그 외에는 차선변경으로 판단함. 현대 CAN-FD 지원 차량 전용.
 
 <!-- CARROT:AUTO:BEGIN BlinkerLatchedTurn -->
-<!-- CARROT:AUTO:SOURCE facts="be4bd6ac01bd1d7c143ee917c2c2d85850ddc0a20610ce087e801f5e5382bb56" semantic="76514ada656e4e01d74e337bcc01f3dc8948509aca88bc57278eade000b25502" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e6bc9799dc7883b5a88430271ece2716fe3f523103ba18b285128dd846dcc43e" semantic="deb60f74d520e0d4a00b8d3120d23d6918e9ed0d9e53ee22c1d8c04447846804" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h`

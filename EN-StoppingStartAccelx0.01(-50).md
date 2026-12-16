@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-Adjust the stop-entry acceleration threshold and stopping target. Only -100 to -50 is allowed; -50 means -0.50 m/s². More negative values request stronger deceleration. Existing stronger braking is retained, and soft hold uses the vehicle-specific hold acceleration. Changes apply within about one second, including while driving. For Hyundai/Kia CANFD openpilot longitudinal control, aReqRaw and aReqValue become zero in the first StopReq frame, so this setting does not change transmitted acceleration while StopReq remains active. Automatic release/retry is removed.
+Braking target when entering a stop. -50 means -0.50 m/s². Values closer to -100 brake harder.
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="dda627c068e414ef029b768b503cebbe4b2df17300d23fcb41e1e7c2f6cdd83e" semantic="804fd76b953b107e414ad27b3ef47d2d75140f0fd06273972f700c8ec2f23490" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ba5cd1134814269a1571754ac1886c885fdd9c4f7c074dba9ce6c62621a6eeb5" semantic="d4114abf7f1596a74c3bc3332a6cb5893c1798dc528cea705ee80094d08c0378" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-50`

@@ -13,10 +13,10 @@
 
 `ShowLaneInfo`
 
--1: 无, 0: 路径, 1: 路径+车道, 2: 路径+车道+路缘
+-1: 隐藏 0: 仅路径 1: 加车道线 2: 再加道路边缘
 
 <!-- CARROT:AUTO:BEGIN ShowLaneInfo -->
-<!-- CARROT:AUTO:SOURCE facts="48659bc8d59a30867b5b079dbcd1a20bed3e65a5446dd3e626a6c900933f29bb" semantic="7c35ba7d1d497e19a704752026f79ad2d1e535149cf588d95bce85285926322b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="24bd12dfc909fdb9ee0f47601ff6f86d47b1aa468f01ef660e3ca56802233b47" semantic="a0dd76f310ef6ae98e2694c4c1cfc5f6f6743136701457e045ff593c3be56be0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `1`

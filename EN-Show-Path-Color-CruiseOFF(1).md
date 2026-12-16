@@ -13,10 +13,10 @@
 
 `ShowPathColorCruiseOff`
 
-(+10:stroke)0(R),1(O),2(Y),3(B),5(N),6(V),7(K),8(W),9(B)
+0–4: Red, orange, yellow, green, blue 5–9: Navy, violet, brown, white, black 10–19: Same colors with outline
 
 <!-- CARROT:AUTO:BEGIN ShowPathColorCruiseOff -->
-<!-- CARROT:AUTO:SOURCE facts="6bacec663b4912db51bcfa66a964437cf54e9c6a1536924e8f51ed5a0ab3f9f4" semantic="a49ee2ac59951411b6a5ff92f21e37706f20d0ab78df06c01f21fdaff8b23119" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8bf6f0e07abda3885cbdd75d9f6070d91e723c3c6ea4ef338276f210dd26a66f" semantic="37ea33febf5f02da00603b8c8b98f9bcefe44b82c569ba43d3439b8cc07c9fc4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `1`

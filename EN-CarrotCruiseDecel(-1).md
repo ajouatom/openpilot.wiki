@@ -13,10 +13,10 @@
 
 `CarrotCruiseDecel`
 
-Carrot Cruise Deceleration Setting, -1: Cruise OFF
+Carrot Cruise deceleration. -1: Cruise off
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseDecel -->
-<!-- CARROT:AUTO:SOURCE facts="c0cbf76671180837a217d092d12d29833b29b2f94b5f050aca51db2efa769bb3" semantic="ba7e233d65895feac8118c77053f75720240197ed3ffa0ecf87ea2f953e899d2" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="878f2f8a73560e26f9a108a6b35c9ffe367e19092a80d76fce1d5eb81d614fb7" semantic="48bea43ad36b1bb1cc2a771296fefcaa768a2625eaa82005739b0c1d9d72f0f3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-1`

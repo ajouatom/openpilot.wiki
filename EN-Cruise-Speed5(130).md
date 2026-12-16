@@ -13,10 +13,10 @@
 
 `CruiseSpeed5`
 
-Button Mode User 3, Fifth Speed
+User 3 speed preset 5.
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeed5 -->
-<!-- CARROT:AUTO:SOURCE facts="a7e4a2828845c7c589bd4c4829105d723b44de0d104757b0ab7ff6e01bf6b384" semantic="ecfe90e444278c59f6a0702c6c631c832eb8ebbd13b713854c08678d95f34c97" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2c12e69832f4c3b796ef290a6c052465da2b2bb1ff1d4b7578ff2e7a5712a96f" semantic="82470fd0e0856dd3a52d5f4019e4bc0afc5b674be916e31f92846ef832ee7cd2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10km/h / mph (IsMetric)`

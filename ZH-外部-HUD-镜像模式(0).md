@@ -13,10 +13,10 @@
 
 `ClusterHudMirror`
 
-0: 默认 1: 左右镜像
+0: 正常 1: 左右镜像
 
 <!-- CARROT:AUTO:BEGIN ClusterHudMirror -->
-<!-- CARROT:AUTO:SOURCE facts="d7b4c1bd140491a520a8388599109b0d359e00924d1cac4d8ef10fceb2267183" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d27a4a47703e40cf667df83ac0fb1dddf130e0f04b6fe18179de8901180679e2" semantic="0cedaebe9dc882bec69191703915633ab151eb37d02349639c61699755148323" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

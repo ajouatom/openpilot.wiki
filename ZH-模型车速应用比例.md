@@ -13,10 +13,10 @@
 
 `ApplyModelSpeed`
 
-按设定比例应用模型计算的行驶速度。
+按设定比例应用模型计算的车速。
 
 <!-- CARROT:AUTO:BEGIN ApplyModelSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="61afbdce8881e72faceda50c172177aa74a359fb7f6b51ac5213eb9b373600a8" semantic="8039edb57e0c4c2bb0d6e9911d247c64a6f0c42f2e912402bc572f0a4701f388" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b9212f6d051542a5d5fba90787f04ef896686a804dfe444b23c0ab5ff14c1fe7" semantic="ea0d65db86f32deb6812a62405bc50ed13ab1248d573204781f0cd82ed0f5b60" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0%`

@@ -13,10 +13,10 @@
 
 `ShowModelView`
 
-Choose camera video and lane/path graphics on the C4 driving screen. Lane/path graphics include lead-vehicle markers. Applies regardless of brightness; changes while driving appear within about 5 seconds. Speed and alerts stay visible even when both are hidden. When an external HUD is connected, On-device Camera with External HUD takes precedence.
+Speed and alerts stay visible even with the camera and path hidden. With an external HUD, its on-device camera setting takes priority.
 
 <!-- CARROT:AUTO:BEGIN ShowModelView -->
-<!-- CARROT:AUTO:SOURCE facts="02748511a62d996890c32242f90fff3bb54fce7992fc78fd35152118166dbff6" semantic="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="969b254db3b7f717de21858240a187bea88dff06821cf159e0a4fa1b91850021" semantic="5d0063eeb9b8ab9cea6fe73e30a6570b6ee1cdb82d23babd6f5affdf05b96c13" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Camera + lanes/path (`0`)

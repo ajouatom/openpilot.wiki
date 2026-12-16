@@ -13,10 +13,10 @@
 
 `LatMpcPathCost`
 
-(레인모드) 경로추종가중치 높으면 경로우선시함.
+높을수록 레인 모드에서 목표 경로를 더 가깝게 따라감.
 
 <!-- CARROT:AUTO:BEGIN LatMpcPathCost -->
-<!-- CARROT:AUTO:SOURCE facts="e72cb9e9b534f1bca4960e56b00d4df2cd113c0ecaa2e5267551ba52ac61dfef" semantic="b83cc299182908b4d8c01ed9a897df4983bc1c8e59c535005d5f9ddde372c233" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e4c2e91eb4710e32d8108d48fd5808f97226c947faf60f8e1878d2f2845d0fec" semantic="7d5ec0e9b7a7d32c60751e70b2551c33d87d7a3a04eb68f712ebefdc10d64cc3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `200`

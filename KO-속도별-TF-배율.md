@@ -13,10 +13,10 @@
 
 `SpeedTFFactor`
 
-100km/h에서 적용할 TF 배율입니다. 10=1.0배(변화 없음), 20=2.0배. 정지 시 1.0배이며 속도에 따라 선형으로 증가합니다. 추종응답성은 바꾸지 않습니다.
+100km/h에서의 차간 시간 배율. 정지 시 1배에서 속도에 따라 증가함. 10: 1배 20: 2배
 
 <!-- CARROT:AUTO:BEGIN SpeedTFFactor -->
-<!-- CARROT:AUTO:SOURCE facts="943292ade81d2ad63d72f84cbc412e834c5861a054e282c6b7445ce78548d65f" semantic="30e6f810d7c848cee9d2cd1418a796be2fceb37cc490d986d4fc0ca93177a33d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="eb65e74c6cd7db704b08d3568ccabe52205b35ebc9e0c2b78a0e36787345a60e" semantic="4114cbdd929129edc5647188395f0816669d7658c09341cb9e1c7fa1b92eb1e5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** 1.0× (`10`)

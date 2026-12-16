@@ -13,10 +13,10 @@
 
 `ClusterHudScreenMode`
 
--1: 3D fullscreen 0: Default (navigation/driving report) 1: Debug 2: Debug (system) 3: Debug (graph1) 4: Debug (graph2) 5: Driving Report 6: External navigation fullscreen 7: Driving view + Nav map on right Onroad P prioritizes the parking screen; R shows a reverse reference based on EV6 geometry. Other gears and offroad restore the existing screen mode.
+-1: 3D fullscreen 0: Default (navigation/driving report) 1: Debug 2: System debug 3–4: Debug graphs 1–2 5: Driving report 6: Fullscreen external navigation 7: Drive view with map on right Park and reverse views take priority in P and R.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="d87a0de981abe5733884d1c9adcb546640b17ca0f8f8eea54c656c01eb36f4e9" semantic="4454f6bc7bf3c1b0d27dc7adfae91475bc67670dc85dee7fee357a165b54433d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7268d3cffa97e8634dbf66fe82f5d52c7a45b704da935b912250eeabf4c23b0a" semantic="b707c5e551b5242f77cc1b42164a74506113e58180b81b2a55d7a3e514ce0384" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `0`

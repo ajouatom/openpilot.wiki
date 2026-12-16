@@ -13,10 +13,10 @@
 
 `AutoSpeedUptoRoadSpeedLimit`
 
-Automatically increases speed on lead car, up to (road speed x ratio)
+Raise speed with the lead vehicle up to the road limit × this percentage.
 
 <!-- CARROT:AUTO:BEGIN AutoSpeedUptoRoadSpeedLimit -->
-<!-- CARROT:AUTO:SOURCE facts="1e333cd54360f0280c641d0e346fd07d02ab19c9271b97fd60db50168998ce7a" semantic="c05370fd34043aeafdf056f429b15308e3f72dadec462c9d4d3b6c332b0d48d1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f96abf1403808d570f90108e8f786a17cc552a4685890d6c5da3530c70f40cfa" semantic="22facbb727f1c59015307b039e8f62adce7233f51cc4b17a14f4dde153968674" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

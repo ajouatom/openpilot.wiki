@@ -13,10 +13,10 @@
 
 `OnnxLaneThreshold`
 
-실선·점선 후보를 유효한 차선으로 판단하는 최소 신뢰도입니다.
+실선·점선으로 판단할 최소 신뢰도.
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="c2b7deea22b2eadf67dabb47db3dbc3e7afe5fc5e003021ac8fdc9f4902339d7" semantic="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f6d69777eb55b2b5c8dace1791c252c458d60c5d01c6c9a3c204cb352a94a899" semantic="12bf204afba06c87dfc64f62fc32e0fbd0c3f9343ab0e6516dd1e3f5fab8553d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `25%`

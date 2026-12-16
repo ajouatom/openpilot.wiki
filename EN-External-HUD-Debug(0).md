@@ -13,10 +13,10 @@
 
 `ClusterHudDebug`
 
-0: Onroad only 1: Always 2: Always + UI 3: Always + Navi
+0: Driving only 1: Always on 2: Always on with UI 3: Always on with navigation
 
 <!-- CARROT:AUTO:BEGIN ClusterHudDebug -->
-<!-- CARROT:AUTO:SOURCE facts="0d9229b829c0f201fb996d55d05e51dd8653726197fd540dc47c3e19da781473" semantic="f3690826c5fa0e74264bedafa8192c8a74e880f3190c33ebf87d9b5748bcdf27" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ae42301bbc4136599ddcba5fd5f1f4b2b27d85f1b7f9c32d30e3486bd147775c" semantic="4ebd620199f1cb2edb1ccbf3691c4c09c0d84adc51de28234e7f167e1ea74c1e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

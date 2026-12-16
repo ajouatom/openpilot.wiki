@@ -13,10 +13,10 @@
 
 `LongActuatorDelay`
 
-롱컨 지연값(높을수록 미리 가감속) HKG: 20으로 설정 권장
+높을수록 가감속을 일찍 시작함.
 
 <!-- CARROT:AUTO:BEGIN LongActuatorDelay -->
-<!-- CARROT:AUTO:SOURCE facts="86c8598d8be0e6e22624bff6bc552c7649bce34398fcd896eaccf4ca4fe5c6cc" semantic="83f945e2bbe7928bc6258df845c0f2c9ea2701fa8ecf7a6225873c62d3a181cc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b9b52e7a3fcead7ff5582968ab4196c1b8908abf99f39c31f42057c8ae595d87" semantic="1a473a732b9a25c44e2bec22abbe437620c06f3b49429bdaa81c4734d952db64" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `20`

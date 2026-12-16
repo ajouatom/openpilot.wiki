@@ -13,10 +13,10 @@
 
 `RecordRoadCam`
 
-1: 标准摄像头, 2: 标准摄像头 + 广角摄像头
+0: 不录像 1: 普通摄像头 2: 普通和广角摄像头
 
 <!-- CARROT:AUTO:BEGIN RecordRoadCam -->
-<!-- CARROT:AUTO:SOURCE facts="2c483fe9159ab3b80be3b8ec7da4367e201368e3afda224ea5bc4def8b07da31" semantic="ae86d8c67fad0c96a2cfaad63d1ccea6d5408fea17c62cd5a549ab67faf97d69" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4229571888128ba420932baa0b92ce3e93342f04aa71b4b09a2a94d3dd20e50b" semantic="846224f87c1a5f81da23700b4ec8f36f125bea3361dc8d5b667d10ca7d78e400" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

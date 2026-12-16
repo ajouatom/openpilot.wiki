@@ -13,10 +13,10 @@
 
 `ClusterHudOrientation`
 
-更改后立即应用到 TURZX 屏幕。 0: 0 度 1: 不支持 2: 180 度 3: 不支持
+0: 0° 1: 不支持 2: 180° 3: 不支持
 
 <!-- CARROT:AUTO:BEGIN ClusterHudOrientation -->
-<!-- CARROT:AUTO:SOURCE facts="6a23a079839b266278f378a0daac8ea7a0556dd619970f8afac6463f7f0b1633" semantic="4492491970308674d7756fa8c88a58818c90269c4b55397be3460bf61adcc0f2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="534e427f3902dc80b408d83a83f3b3e85d7354e35f22a7343200e1e9e76be585" semantic="8b9a92dfb8505337b93d917bd24f1bbc0a2120ddd870a4ca671a4774138ee0f9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 度 (`0`)

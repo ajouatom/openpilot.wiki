@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveCtrlEnd`
 
-Lead time for reaching the target speed before the curve point. Higher values finish deceleration earlier. Independent of the camera deceleration lead time.
+Seconds before the curve to finish slowing. Higher values finish earlier.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="3dc49c6b0f6f60077918bb74b6ed14cb21c004e9915f72a38f7c4e82d59f5bbe" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a754517becf0ea525abaa2737c3160a2d294ab80252ee3fb42eddd5f6074ac82" semantic="885467ab3f081bcc84fde4172ea3593aca09e20a61d6da1d4a04d4967f0522f0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `3`

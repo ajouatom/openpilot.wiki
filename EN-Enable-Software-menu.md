@@ -13,10 +13,10 @@
 
 `SoftwareMenu`
 
-Turn off on memory error
+Disable if memory errors occur.
 
 <!-- CARROT:AUTO:BEGIN SoftwareMenu -->
-<!-- CARROT:AUTO:SOURCE facts="fdcef19fca9c50224bfd1c5ee205fe5fcdac2aa68ebed14f2f8bc82582b8567b" semantic="faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="df0252cb3d92d9dea374d64d7024bcb6f609257716f2d4a74a8d51cb7f667e2c" semantic="3c1467d73d6743db5954c9be282689b26d438695eadab4601a402cf0d1c9f455" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

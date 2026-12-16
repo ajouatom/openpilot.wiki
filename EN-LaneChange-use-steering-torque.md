@@ -13,10 +13,10 @@
 
 `LaneChangeNeedTorque`
 
-0:immediate, 1: need torque(nudge), -1: auto lane change off
+-1: Automatic lane changes off 0: No steering nudge required 1: Driver steering nudge required
 
 <!-- CARROT:AUTO:BEGIN LaneChangeNeedTorque -->
-<!-- CARROT:AUTO:SOURCE facts="bc26c096baa9e2ce81c1b7c76ee3bfb9e973931eb3d0c0da0b414768e9e1fd1c" semantic="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b26a59fe1c8b2aabf78d68cd4d289ca21edc799861915be6123c9f89c3756d86" semantic="4aef038f8d1034fe52f8b95b63ba2be90e815fe284e12b3a4a93720f47b4fc52" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

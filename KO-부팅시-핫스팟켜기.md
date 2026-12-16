@@ -13,10 +13,10 @@
 
 `HotspotOnBoot`
 
-COMMA에 USIM을 장착한경우 핫스팟을 자동으로 켜주는 기능
+USIM 장착 시 기기를 켜면 핫스팟을 자동으로 켬.
 
 <!-- CARROT:AUTO:BEGIN HotspotOnBoot -->
-<!-- CARROT:AUTO:SOURCE facts="e644cd0d78ca06f5dc4e1471a510bc4394c4323b119bc9cef3552f9f6f564a02" semantic="f60b11ad1a9e01c9a2140827ce36a15ff5fc686b902d45a7c578afb846582f96" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d57cdb900bf06622848d7f199110fc3a5dc0f7d4032c4e7631b58f37ac901c51" semantic="bb79328820f2951a95434428addbbad447cc9214962e2fb7993d3a80a4902a57" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

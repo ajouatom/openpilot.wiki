@@ -13,10 +13,10 @@
 
 `AutoTurnControl`
 
-0:사용안함 1:차선변경·턴 2:차선변경·턴+속도 3:속도 우회전 전 자동 차선변경 거리는 세부 설정에서 조정합니다. 0m는 끄기입니다. 추가 기능은 1·2번에서만 작동합니다. ATC가 시작한 차선변경 중 운전자의 반대 조향이 감지되면 차선변경과 자동 깜박이 요청을 함께 취소합니다. 차량의 잔여 점멸은 잠시 이어질 수 있습니다.
+0: 사용 안 함 1: 차선변경·턴 2: 차선변경·턴 + 속도 제어 3: 속도 제어만
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="8eadd4cd11f7651032deeff88ab39b797e9825248a57e2074a71216596537046" semantic="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b1b637f8eeddb73062a31542f653521823952f2d6945f95433d8ffaa4d574639" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

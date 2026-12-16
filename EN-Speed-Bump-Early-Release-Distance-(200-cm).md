@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpEndDistance`
 
-While external navigation is connected, release uses only its remaining distance; otherwise it uses stock-navigation distance. Release the speed-bump deceleration limit when the remaining distance from stock navigation or Carrot Navi is at or below this value. Stored in cm and displayed in ft in imperial mode; 0 keeps control until the received point. This compensates when the mapped bump lies behind the physical bump and speed recovery otherwise starts late. Setting it too high can allow acceleration before the actual bump.
+0: Maintain the limit until the bump Other values: Release this far before the bump Too large a value may cause acceleration before the bump.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpEndDistance -->
-<!-- CARROT:AUTO:SOURCE facts="25b0323cce69e06caf4984222c493c637ee81e9208f45fbff9ba5d6f66b7a74a" semantic="edad75a8d7ae3f8ba8ba96ba86a1737317f442e168cc8df3e7e5978353daa2ce" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="dd9e9e6a2cf7e9fcdff938ec2415e2bd3b0fdad262911c086f5cbb9a4e99e15b" semantic="9e1701dcaf109c70cb478f740f3ee43407e505d6e6ff17022eea901faa6fa4df" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `200cm`

@@ -13,10 +13,10 @@
 
 `AdjustLaneOffset`
 
-Corrects toward the road edge/inside of the curve
+Shift toward the road edge or the inside of a curve.
 
 <!-- CARROT:AUTO:BEGIN AdjustLaneOffset -->
-<!-- CARROT:AUTO:SOURCE facts="26ca36734c1dae896a72531a1912cb7b9910abe92658e597a835a08e93d81dfa" semantic="919b501dd31d3d3f258b212892e8fb3d2436b4872e6787e10d4fb65765fa6cfb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="870b25c98cf31328a71799fdf24e00f9d1b5e6b9bed13baecfceef1190b67afb" semantic="02b3cb212e6937750958ff1e8fbe8155ec0491ad101f6efda37a21825a45dad6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0cm`

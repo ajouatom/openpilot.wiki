@@ -13,10 +13,10 @@
 
 `CarrotCruiseAtcDecel`
 
-胡萝卜巡航 ATC 减速度设置，-1: 不改变
+设置 ATC 期间的巡航减速度。 -1: 保持原值
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseAtcDecel -->
-<!-- CARROT:AUTO:SOURCE facts="c4e21078f761252ba2d2e64b78c45a9eb47ccd5caf477d34c549c3762986f227" semantic="a6733fcd86fb76d04b17b6518d26eb29a1989d9fad23e0faca06bbe22b4919a0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="27c4abf6d0ae241443e60c6db1e75ba706c5782fa5687fc69e18e15a3317190d" semantic="b7d616cf6c9daee94e74ce6807eab2eb7ec35a1790d3fe8de078c1bbef96d314" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-1`

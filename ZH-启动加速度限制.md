@@ -13,10 +13,10 @@
 
 `AChangeCostStarting`
 
-启动加速代价，0: 快速启动
+限制起步加速度。 0: 快速起步
 
 <!-- CARROT:AUTO:BEGIN AChangeCostStarting -->
-<!-- CARROT:AUTO:SOURCE facts="e77d6246db0902fdbec1d50e8da8d196c364280e584e57fbc7bf63690d105393" semantic="66fd2bf8a16210234cb0ec52d03ef432cc413d2ec880fd815f8fb436da528c88" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="eae1bee2050f0188963d813d91377a24bf5a48da3eff110a40cfb27efbe6411c" semantic="8281d357af99b6dfa5bf3e30b7614ca33ef124caad6ad8245e463e0cb1e553a0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `10`

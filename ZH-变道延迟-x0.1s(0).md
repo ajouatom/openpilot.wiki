@@ -13,10 +13,10 @@
 
 `LaneChangeDelay`
 
-开启转向灯后在设定时间后变道
+开启转向灯到开始变道的等待时间。
 
 <!-- CARROT:AUTO:BEGIN LaneChangeDelay -->
-<!-- CARROT:AUTO:SOURCE facts="5392d0ba50d3d8a716eed1ffb35b0e6b2ab8437504fef48800bb314e04b453e1" semantic="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b6d4b28b12fb4fa269702257f19bfcfb80b24d39e4dba62181cb3451714a0299" semantic="d7035fe3c68181f759f8f70fa9aa8146f6b2e600b1c0e7084042b9487151fe12" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

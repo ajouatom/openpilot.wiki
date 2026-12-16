@@ -13,10 +13,10 @@
 
 `LateralTorqueKf`
 
-转向前馈修正 — 推荐 85
+预估转向需求并提前补偿。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKf -->
-<!-- CARROT:AUTO:SOURCE facts="fe6f5e1a96d106d6b6b5e4f468a7f8b8a6e2954ea5156296cc32647c8c450470" semantic="ea6d27099c3e8610130f74384cd9fe8bee6c2a22a6291c942b50541fc25fcd81" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5fa1e603a06abb9f4f662814749c6eb5358df5bdaf895d02c61a7a0bd9aae0ce" semantic="fe865620bb3e739e8b828236527c57ce37214511277e1a71379d85dc3a041d8e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

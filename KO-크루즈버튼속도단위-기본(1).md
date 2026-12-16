@@ -13,10 +13,10 @@
 
 `CruiseSpeedUnitBasic`
 
-크루즈버튼 속도조절 단위(기본단위)
+크루즈 버튼의 기본 속도 조절 단위.
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:AUTO:SOURCE facts="bc9468f84d586ed2d95b58ab710e45f6876cae3346c2b4437c3dc2cb8ae75d0a" semantic="35a68519a9ccc12a45ae170f34a5b8fb630ba7ea4adf6ed13f0f56d871249075" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1dccd52e6a32741f44c9fbcbe780628335099479eceed1d47537853d6050c3ac" semantic="ca16809c2a75a27b98656daad465243fc6cf85000e49660ce9ba39e0666844b6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `10km/h / mph (IsMetric)`

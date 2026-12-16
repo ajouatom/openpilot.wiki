@@ -13,10 +13,10 @@
 
 `UseHiPass`
 
-开启后在收费站关闭 ATC 强制减速，由前车跟随、弯道控制和驾驶员控制车速。关闭时沿用原有收费站限速减速。
+关闭: 按收费站限速减速 开启: 取消收费站 ATC 强制减速
 
 <!-- CARROT:AUTO:BEGIN UseHiPass -->
-<!-- CARROT:AUTO:SOURCE facts="48e6f77b7d1f83757eca6d6d9a6f674759a41e558979dd1dbc34da8b76760d08" semantic="d6396051cb9020c58643cea6ed2af5e883c017ac7e919048685b30f3d0b0e8a6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b69dfd759d3c1f8d909c6e559cd2858449b4bf1043793f1676e8c31abb974ce1" semantic="87708445bab790f479eff085b1229087ba490fc6ff912867589fe25a11e94e2f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcSeparateSettings`
 
-开启后使用 TBT·ATC 中的 vNAVI 专用设置。关闭时沿用 Carrot 导航的 ATC 设置。原车导航联动由原车导航 ATC 开关控制。
+关闭: 沿用 Carrot 导航的 ATC 设置 开启: 使用原车导航专用 ATC 设置
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcSeparateSettings -->
-<!-- CARROT:AUTO:SOURCE facts="33ddd61b8ad200a305a62194a08f0c6cfccee969285fca65b3e5c613499b133c" semantic="c01f523b5c5a9a93dec28b6031752d3b25edd0cdce0ea8ee56ff812fe5924779" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e1631d850de4480f942db168703774478a25fd37086deae66fc45c46781e3508" semantic="9402d47c4d5df20bc034d024d4d0b30d18bb7dd67f4171470c0a505c62c8342c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

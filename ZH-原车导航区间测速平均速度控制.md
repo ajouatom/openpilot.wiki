@@ -13,10 +13,10 @@
 
 `VehicleNaviSectionAvgControl`
 
-仅在外部导航未连接时生效。区间限速乘以安全系数作为目标平均速度。低于目标速度行驶积累的时间可自动用于提高车速，最高不超过巡航设定速度。余量用尽后恢复区间上限，离开区间时重置计算。巡航按键和油门保持原有操作。起点、中间及终点摄像头仍应用点位减速。
+仅使用原车导航时，目标平均车速为区间限速 × 安全系数。 时间有余量时最高可达巡航设定车速。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviSectionAvgControl -->
-<!-- CARROT:AUTO:SOURCE facts="aa3146500a9f3a9a94e3f71bd8f5d5b19b79795ef1894caca4c3a5349348387a" semantic="f92e02f1453bb5f67d0ed5bd91b502a028d80f4bf726eb3f6b635e25b42a445e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="272c4f4c9f0126d22079a9144b0b9747fabe4628974c6bad32771e3788a26ba4" semantic="d80e22cc579e3f477859a0b168a0d9b018cdb0ae4cdb1c2e1e99cfdd28406e1d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

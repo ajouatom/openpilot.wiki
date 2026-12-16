@@ -13,10 +13,10 @@
 
 `CruiseOnDist`
 
-페달을 땠을 때, 앞차가 가까워지면 크루즈ON
+페달을 놓고 앞차와의 거리가 설정값 이내가 되면 크루즈를 켬.
 
 <!-- CARROT:AUTO:BEGIN CruiseOnDist -->
-<!-- CARROT:AUTO:SOURCE facts="2f06c5f171c032a43329c89ec1a65f3b57fd9d135a53084ad2039047fc8a52b3" semantic="0c44a52dc53d02fb2b5c312b7ff88bdfab957c811fecd2c138ecd67868f032bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f493e0fcc2e1fc0081ca12f98644963ae05d148a47b70119e4ad596ccc4ad669" semantic="e6cf6f4b96d2d519b8dc750382f69f8dddafe8fe2066280dad5254dce107f88a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0cm`

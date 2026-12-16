@@ -13,10 +13,10 @@
 
 `CarrotCruiseAtcDecel`
 
-Carrot Cruise ATC Deceleration Setting, -1: Not Change
+Carrot Cruise deceleration during ATC. -1: Keep current value
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseAtcDecel -->
-<!-- CARROT:AUTO:SOURCE facts="37748823016b1c2ce9df31383dc9c009c47d76a6ab10e44a812f9d7dca86f05d" semantic="a6733fcd86fb76d04b17b6518d26eb29a1989d9fad23e0faca06bbe22b4919a0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5e4104b26f200b3b063802b3b85aeebd44a7068b70ef9a9ed9ff4856db8c18ac" semantic="b7d616cf6c9daee94e74ce6807eab2eb7ec35a1790d3fe8de078c1bbef96d314" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-1`

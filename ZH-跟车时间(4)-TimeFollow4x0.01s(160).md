@@ -13,10 +13,10 @@
 
 `TFollowGap4`
 
-巡航车距4级的基本跟车时间。50=0.50秒。应用速度TF倍率及驾驶、减速修正。
+第 4 档的基础跟车时距。50 表示 0.50 秒。
 
 <!-- CARROT:AUTO:BEGIN TFollowGap4 -->
-<!-- CARROT:AUTO:SOURCE facts="20420d5fd460d47f9b4f818c993d8b0e81fa6a8e157b82b4ec73f57700e03c72" semantic="a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0892f24006f52579e8a2d55317bbd2658c8a04ca969470f1f8ec6fa63e66ceef" semantic="72378df777bde5860a60653ec3aa5eaf5c64b141268b714a0e57e66ef0ca2a77" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `160`

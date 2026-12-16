@@ -13,10 +13,10 @@
 
 `ClusterHudBrightness`
 
-0: 자동 1~100: 밝기
+0: 자동 1~100: 밝기 직접 설정
 
 <!-- CARROT:AUTO:BEGIN ClusterHudBrightness -->
-<!-- CARROT:AUTO:SOURCE facts="e413c595da8148d1f541449ec11753a0311585b37a937aca8a5f2f5fe1982558" semantic="22a87e6cddc1752b7b1eeb6748de1b1b2c63a65f6e171b170e1ca2b1f17a1ece" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="51fb1120912d866ed5673c5e9cc1f3878c58efd7e0432c8201859cec24cce49e" semantic="55db1b566657fdfd7bf32ede96f504ca0a319e1a74c67cc8ccebf76cf9d9c0bc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0%`

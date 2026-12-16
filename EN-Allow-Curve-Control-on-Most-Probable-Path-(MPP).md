@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveMppControl`
 
-With stock-navigation curve control enabled, also allows the predicted path without a destination. Turn off to use destination guidance only. Highway/ramp and path-validity conditions still apply.
+Off: Guided routes only On: Include predicted routes without a destination
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:AUTO:SOURCE facts="b6ddddf81447bf31fcbed3d201650bbccea314b69586e2367ff3299c4bf81b87" semantic="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1c42f0419f4e26a9e204392fff2b2607f6016a9efa625348cbdc2896dd009159" semantic="28898aac253a0b468498f2e73bd64d693173f6391a82ce20b5b0c610ed0230d6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

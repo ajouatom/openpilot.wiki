@@ -13,10 +13,10 @@
 
 `HyundaiCanfdClusterDirectTx`
 
-현대·기아·제네시스 CAN-FD CameraSCC 차량에서 간헐적인 계기판 경고가 발생할 때 켜서 비교하세요. 계기판 메시지를 기존 직접 송신 방식으로 보냅니다. 모든 차량에서 기본 꺼짐이며, 변경 후 기기를 재부팅해야 적용됩니다.
+현대·기아·제네시스 CAN-FD CameraSCC 차량의 계기판 경고 확인용. 계기판 메시지를 직접 송신함. 재부팅 필요.
 
 <!-- CARROT:AUTO:BEGIN HyundaiCanfdClusterDirectTx -->
-<!-- CARROT:AUTO:SOURCE facts="2cf9e86a90c4468af61ac7b5a00f5580747089f6030468bd08c2d3abc3fb65c9" semantic="73de8556350bb983167823ea8dc96c661c0f36cb4141529c766cb4262b74517b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="70615ff608c8fe360d685d2321d038315b561f987ac1cc0ca05487a35c91fdd2" semantic="51516da84cd7dcd1cc6afc78fd3173b12072714f844f4392c07713dcdfb7fd42" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

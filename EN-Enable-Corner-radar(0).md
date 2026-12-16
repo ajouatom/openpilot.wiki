@@ -13,10 +13,10 @@
 
 `EnableCornerRadar`
 
-1:Enable Corner radar, 2: Cutin Detection for CCNC car
+0: Off 1: Corner radar 2: Detect merging vehicles
 
 <!-- CARROT:AUTO:BEGIN EnableCornerRadar -->
-<!-- CARROT:AUTO:SOURCE facts="11ad710bcf1654461da63ae08a41114801a167ed7047b47714dc127528afea7a" semantic="f3344cc43f62d863ecb64a7db5ee5dc1890061598ea1a111001723780943390c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="93d611759cc2a667e8f6ab77dfdefda897a0d3aa118b24136ce45c54dafde818" semantic="67f4b4a95ce12cb46b4b65c5a53093fc99ba83ff269d87c41cebe8078790b43d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

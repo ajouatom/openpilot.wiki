@@ -13,10 +13,10 @@
 
 `LatMpcPathCost`
 
-(LaneMode) Path Following Weight — Higher values prioritize the path
+Higher values prioritize path tracking in lane mode.
 
 <!-- CARROT:AUTO:BEGIN LatMpcPathCost -->
-<!-- CARROT:AUTO:SOURCE facts="23d4e2c427392b4328573eaad0a36a44f76e911fec46b049953006812dea3abb" semantic="b83cc299182908b4d8c01ed9a897df4983bc1c8e59c535005d5f9ddde372c233" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="64b2d17a80f0568ec578505ad265a378665b5de9b752417fb1bd363306c9309a" semantic="7d5ec0e9b7a7d32c60751e70b2551c33d87d7a3a04eb68f712ebefdc10d64cc3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `200`

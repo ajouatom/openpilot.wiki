@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaUpLC`
 
-Torque Vehicle — Temporarily applies SteerDeltaUp during lane changes
+Steering turn-in rate during lane changes only.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaUpLC -->
-<!-- CARROT:AUTO:SOURCE facts="c655555c406d420121bd99d8189ed9a01892af858988d334d038a60058765515" semantic="4c4f646026bac5f61b4baffbdf4b28f1bd790783dd022d744209c74a30c33e3e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="887fb1025fcacb963a3b6cb5ded9d4b3f77eaff80023fd26f2bf410d7f950a9a" semantic="a88fc0c466774086ef35de69d1a39ed81918a433dd8f0708fa5bf9e9d921a39f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

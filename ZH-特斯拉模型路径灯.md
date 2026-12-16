@@ -13,10 +13,10 @@
 
 `TeslaModelPathSignals`
 
-独立且默认关闭的路径预测灯：需特斯拉自动转向灯、数据共享、横向控制激活、30km/h 以上、相对车道曲率连续预测越线及新鲜 ONNX 虚线和相邻车道证据。可能提前或错误亮灯；不恢复导航转弯提前亮灯，不增加掉头逻辑或转向权限。修改后重启，需封闭场地验证。
+辅助转向且车速达到 30 km/h 时，按预测路径越线情况仅亮灯。 可能误亮。需重启。仅限封闭场地测试。
 
 <!-- CARROT:AUTO:BEGIN TeslaModelPathSignals -->
-<!-- CARROT:AUTO:SOURCE facts="ef8c0cc2dd26de749b1e443ae8d097cc7a1cda169d4d18de845ceeee5c2c068d" semantic="edf04a247afa9d6aaf6f0a28c3a2a9441df5e3bfed9758d06e290ced61ea05b0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="01c2e73b92fafb87e91a1b0142163719a6b877d73b9aec01302b1f612f226a89" semantic="7cca5f4863d9b12cbd79a4f99ffd2e1f8646ad2c2da531eebbdb44ceac73efdd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

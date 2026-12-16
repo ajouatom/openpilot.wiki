@@ -13,10 +13,10 @@
 
 `LateralTorqueFriction`
 
-More fine steering at higher values — 0-50 recommended
+Higher values produce more small steering corrections.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueFriction -->
-<!-- CARROT:AUTO:SOURCE facts="a1d6942df0538ffe1f2297c7bb04493e34ba10670eae20bc3bbdfb56bd6f79c5" semantic="bcb493a10728312a73f302531a0693387e121c32f1573d25390eaa2d30c5454a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="55340bc8fb456c48c32e34a86aaac84e5c3dae91de8931fe037afe6f14d1ff2a" semantic="68f9f6048c70a3da3b2aa526f2d99ccd17fd9d8589f9add3123a6bbca6562df1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

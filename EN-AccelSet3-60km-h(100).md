@@ -13,10 +13,10 @@
 
 `CruiseMaxVals3`
 
-Acceleration from 60 km/h to 80 km/h
+Acceleration at 60–80 km/h.
 
 <!-- CARROT:AUTO:BEGIN CruiseMaxVals3 -->
-<!-- CARROT:AUTO:SOURCE facts="7c5392dedb3f4d56d0cb57342abeb7eaf0c56b69935457c2893d4aae225e1783" semantic="4f57b387beb33a3e51f30a8d098f704fd6277f5c4e5b82981b748a8f5f432cc0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9b2baa4b96caecbb63dd768b59fecda05432e2026ae405b33ca56c26d5dd4d09" semantic="ecc1fa437d000fdcdc0cc6ec5d88b5dc6dd2b3a62a185260ead4b810258521cf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

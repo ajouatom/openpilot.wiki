@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcMapChange`
 
-(APN) Turn On Map When ATC
+Switch to the map automatically during ATC.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="0df4f1b12edcc5498f436d51dc42a7bf386b5a160c53ecb01943c9054dfaccc2" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e4a932a0c23783b93030ac2dab8239e3685030d7ef38fab6269785f3bd0ce37b" semantic="e1041c74abefddc4c5aff32303494b8f5d38590906ef16871523d0c52eeaafca" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

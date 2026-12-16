@@ -13,10 +13,10 @@
 
 `HotspotOnBoot`
 
-在 COMMA 中插入 USIM 卡时自动开启热点的功能
+插入 SIM 卡后，开机自动开启热点。
 
 <!-- CARROT:AUTO:BEGIN HotspotOnBoot -->
-<!-- CARROT:AUTO:SOURCE facts="b5e99864e8b79ced4d30df363e23788dcaaf3390dade6f224977d978ca8e0fd1" semantic="f60b11ad1a9e01c9a2140827ce36a15ff5fc686b902d45a7c578afb846582f96" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b1489c9e2dbe8d5c8f657af47a457ddb95f5560ee4a50cb7287e2d1dc242f99c" semantic="bb79328820f2951a95434428addbbad447cc9214962e2fb7993d3a80a4902a57" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

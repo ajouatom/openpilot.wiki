@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcSeparateSettings`
 
-On uses the dedicated vNAVI values under TBT & ATC. Off follows the Carrot navigation ATC settings. Use vNAVI Route Driving to enable stock guidance.
+Off: Use Carrot navigation ATC settings On: Use separate stock navigation ATC settings
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcSeparateSettings -->
-<!-- CARROT:AUTO:SOURCE facts="d34f2f4faf46547a03b33c41ff6021eb3031edd2ee5a9fb340220570177c46d6" semantic="c01f523b5c5a9a93dec28b6031752d3b25edd0cdce0ea8ee56ff812fe5924779" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8b60f7f4cfb74356f5f89df534b5e2d932666669d4af04975be19015118561b7" semantic="9402d47c4d5df20bc034d024d4d0b30d18bb7dd67f4171470c0a505c62c8342c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

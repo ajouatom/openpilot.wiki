@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaDownLC`
 
-(토크차량) 차선변경 시 일시적용 SteerDeltaDown
+차선변경 중 핸들을 푸는 속도에만 적용함.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaDownLC -->
-<!-- CARROT:AUTO:SOURCE facts="3ba9cf450c6a26a169894fc8dc5b804c96b78f13ad3cb0ec66c0426278a99312" semantic="a336e35a09a15ab311502cba35f76a68aa166dc74ce982901b724dd1b69de65e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fffb788a44f0c45ae6e802211e21afc41e14de480aa3c0dce3c86e820b948b9d" semantic="f109d70957d604c85005e9d7c000b78a8d66966c8457a87ecd23042a47c5f8d9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

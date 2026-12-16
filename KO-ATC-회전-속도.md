@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcTurnSpeed`
 
-ATC 턴시 적용속도 0:사용안함
+회전 시 목표속도를 설정함. 0: 사용 안 함
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="524b5a4f04bc3290d5ff6977229ad8e28c11da41d3d13c4699f298e6ea1d4c93" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="45200bdb24a427be02a2c2c7c960fc942806ccf0e26442f872a02d1ba9cd1c3f" semantic="d1f1bac7c9ea51d0d1e57b6891e5330fcb0b701c4a3c283f52cd7261b19daba6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `20km/h`

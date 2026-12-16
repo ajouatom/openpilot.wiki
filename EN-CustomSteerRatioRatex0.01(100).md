@@ -13,10 +13,10 @@
 
 `SteerRatioRate`
 
-LiveSteerRatio Application Ratio (Requires CustomSR set to 0)
+Scale the learned steering ratio. Requires CustomSR = 0.
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="973cbb821a8c9f24e2121d154452c9014d351bfef15f1d658b1295b79a82f5f0" semantic="3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="29d7d78c6b57f9d2e9720241ded8a044f0173820e7573524d2752af4ddecb8b5" semantic="4a7d78f28019d08ce7f9382b1e7c23d080b06315dda78091bf45024e08e3c0b2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`

@@ -13,10 +13,10 @@
 
 `VEgoStopping`
 
-Uses planned speeds to determine stop entry and departure. Lower values delay stop recognition and may release stop state sooner on departure. The minimum is 10 (0.10 m/s); previously stored values below 10 are automatically raised to 10.
+Use planned speed to detect stops and starts. Lower values enter stop mode later and may exit sooner.
 
 <!-- CARROT:AUTO:BEGIN VEgoStopping -->
-<!-- CARROT:AUTO:SOURCE facts="84d49c554660c2bbb1f43b0318ce727f754becb2d68aa27630eeeccaea4e2af4" semantic="887184b01d8bb7422533a0039715941602b954e65f56f045b2a9a34d9b135001" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="66214b5cdbfc0966d1ad2d110e1bd756fb269934bd1a8580d3efb11de88c0d99" semantic="311a61ee6f7f73f8f60cb19b1b0a38a179a7b58997b2e3b28e47045ececbef05" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `50`

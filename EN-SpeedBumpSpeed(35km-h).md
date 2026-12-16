@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpSpeed`
 
-SpeedBumpSpeed(35km/h)
+Target speed over a speed bump.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="9db567627367e563db89f441d66595da840f1ce5c07e0651b2aa63c6e3f845b8" semantic="f2f0361ff03c1cf9dab3e3e9dbbd9e6353118fe6de59f64759f708d81ec23587" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8c4c1655cc350b8afe4384c0d6200fd5a0bd3c3f7251349b9a94b3b8e6c98d9a" semantic="9493c5581ef0557ef5378f2a68e73297235bb2cbb551fc51426d550288754c34" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `35km/h`

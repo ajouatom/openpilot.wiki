@@ -13,10 +13,10 @@
 
 `ShowLaneInfo`
 
--1:없음 0:패스만 1:레인 2:로드엣지
+-1: 표시 안 함 0: 경로만 1: 차선 2: 도로 경계
 
 <!-- CARROT:AUTO:BEGIN ShowLaneInfo -->
-<!-- CARROT:AUTO:SOURCE facts="f0eed7ada2a60be0c9d9a7e215c2d533a8a1c5d4f33d6c8e04523645df8c6655" semantic="7c35ba7d1d497e19a704752026f79ad2d1e535149cf588d95bce85285926322b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9fca4793e67a75939eec08379db8e97eba880540803efc38c9f414632c798450" semantic="a0dd76f310ef6ae98e2694c4c1cfc5f6f6743136701457e045ff593c3be56be0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `1`

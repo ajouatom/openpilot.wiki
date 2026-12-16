@@ -13,10 +13,10 @@
 
 `LaneChangeBsd`
 
-0:BSD detect(allow steer torque), 1: block steer torque, -1: ignore BSD
+-1: Ignore BSD 0: Allow a steering nudge during a blind-spot alert 1: Block the lane change even with a nudge
 
 <!-- CARROT:AUTO:BEGIN LaneChangeBsd -->
-<!-- CARROT:AUTO:SOURCE facts="873268e0430da13371a783a86b3b95d426eb92ea27e2eba7f62ddaf3c86bb6db" semantic="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9d6602644ad98ea48d3cc618be067ccaabe19a0bcd0a718cb984f958429cff9c" semantic="a78899be5c10228f45dc71d06e0f6f0e0e1560fb781751a2ebec888552c83ffc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

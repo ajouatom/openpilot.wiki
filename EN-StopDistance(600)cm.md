@@ -13,10 +13,10 @@
 
 `StopDistanceCarrot`
 
-Stop Distance \* 0.8
+Target gap behind a stopped vehicle.
 
 <!-- CARROT:AUTO:BEGIN StopDistanceCarrot -->
-<!-- CARROT:AUTO:SOURCE facts="7cdd8af4705561d05db47357ae6bb58f755fa12c0e1d287906337a6f7887d472" semantic="828f04295b09ba58b2345b32de89023747b2e835cd5f40e45378caea5d4fc7d8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8623d7bf9ae65a3871e2e8c564205526a9baa23b540eef2f797d433dda5f457d" semantic="0e5e3a4940484e82fae18f31da95989649406e2cf58f077dc3df469cc70dbf99" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `600cm`

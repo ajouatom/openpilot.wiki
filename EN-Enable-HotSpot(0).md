@@ -13,10 +13,10 @@
 
 `HotspotOnBoot`
 
-Feature to automatically enable hotspot when a USIM is inserted in COMMA
+Start the hotspot at boot when a SIM is installed.
 
 <!-- CARROT:AUTO:BEGIN HotspotOnBoot -->
-<!-- CARROT:AUTO:SOURCE facts="d77a1734cbc66e6bdd936dec2762a0c273635f80f2a7fdac1c4a9dd1d8e9be37" semantic="f60b11ad1a9e01c9a2140827ce36a15ff5fc686b902d45a7c578afb846582f96" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5a1ac072d0240462ae9e0bffb0369002e0130aa220aff18a5f19691edec048ff" semantic="bb79328820f2951a95434428addbbad447cc9214962e2fb7993d3a80a4902a57" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

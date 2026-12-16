@@ -13,10 +13,10 @@
 
 `TeslaManualLaneSignals`
 
-Requires Tesla Automatic Turn Signals and Share Data. At 30 km/h or more, driver torque, sustained boundary approach, repeated ONNX dashed classification and adjacent-lane geometry request lamps only, even without cruise. Solid, unknown or stale results block new requests, never physical stalk operation. No colour or same-direction proof and no steering permission. Default OFF; reboot and closed-course validation required.
+Signal manual lane changes from 30 km/h. No steering request. Cannot identify line color or traffic direction. Reboot required. Closed-course testing only.
 
 <!-- CARROT:AUTO:BEGIN TeslaManualLaneSignals -->
-<!-- CARROT:AUTO:SOURCE facts="e2c112faf7706d4587a5d9f3e5b79c1e8c6a187de011cb9f8abc3a9f1bda8ac3" semantic="669db437b176b1b2fdb9d4effef75f18f63f9ba24fa2385698d782ce9d784aec" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="21ff2bf1df76aaba5c8e4421f2433bd46c373a8ba2051a12ff10f3a3bad9a9fb" semantic="129e8167347696aa5cd1461e5e05ba7b682d78363db159cec58d5938f132c88d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

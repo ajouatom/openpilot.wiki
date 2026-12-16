@@ -13,10 +13,10 @@
 
 `TFollowDecelBoost`
 
-감속 강도에 따라 기준 목표 간격에 추가 여유를 한 번만 더합니다. 감속이 지속되어도 같은 보정이 반복 누적되지 않습니다. 값이 클수록 여유가 커지고, 감속이 약해지면 추가 여유를 서서히 줄입니다. 0%는 추가 여유를 끄며 이미 적용된 여유는 서서히 해제됩니다. 감속 중 기준 차간 축소 보류는 유지합니다.
+0%: 추가 여유 없음 높을수록 감속 시 목표 간격을 더 넓힘. 감속이 약해지면 서서히 복원함.
 
 <!-- CARROT:AUTO:BEGIN TFollowDecelBoost -->
-<!-- CARROT:AUTO:SOURCE facts="3b503844092eb188a7454f4a9ecbb5a25ad990c492ef2354d7ac4927460ad5a0" semantic="a003496b606637110045bb4c8096e6fd7af91b9b8c2778f41be61772125c46ca" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="01f6cd7ea5107ec08e3982ee92773f8f5f779dbfc6130ffc88a487a9bbbddb98" semantic="0e5c91bbc90e64f907cf172d3a0d38465fbe4cf7d9943ef7ff974df20129ce41" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0%`

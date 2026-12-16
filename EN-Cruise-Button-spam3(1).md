@@ -13,10 +13,10 @@
 
 `CruiseButtonTest3`
 
-For Non-Long Vehicle Only — Consecutive Speed Button Signal Count
+Consecutive speed-button signals for stock cruise.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonTest3 -->
-<!-- CARROT:AUTO:SOURCE facts="67a1e3b9399234ed7f2b2cb87097f7bb592d07b20527ed275700e4f69488e335" semantic="af261696361d69a11ca78c75dec91ea37bd659d2db7fd9b1cb1ba1a8c17aa391" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ed9e05688382d1decb2082cc17947cab46205db091f7a116c8653ed97eebc50e" semantic="8cc2e7ba70b27633571f74d4085e39c693dc0324bc2932fabf5c4c22389cb0e8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

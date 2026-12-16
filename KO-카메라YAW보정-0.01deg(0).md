@@ -13,10 +13,10 @@
 
 `CameraYawTrimDeg`
 
-카메라 좌우(YAW) 값을 미세조정(+: 오른쪽)
+카메라 방향을 미세 조정함. −: 왼쪽 / +: 오른쪽
 
 <!-- CARROT:AUTO:BEGIN CameraYawTrimDeg -->
-<!-- CARROT:AUTO:SOURCE facts="d6c0eaa20936594e946aab2e8b6a0119adfe98bb62c0d2949634c7682d732449" semantic="290906bf88c0f6a12d995faeea4c0ab18dad803aefe18bf89e349b3a45474f4a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="06b4b9316d920a7f17c7f76222fe40f7b6f1c1cdc0a39ef5fab67fd0dba18ddf" semantic="c7171cc8941a16d6e614db7ba7609e907440701724ef430a8a5c9845ef772b9e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

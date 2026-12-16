@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveControl`
 
-外部导航未连接时，使用支持的现代、起亚、捷尼赛思原车导航弯道信息，在高速公路和匝道弯道前减速。需要有效路径和最新道路信息，默认关闭。
+外部导航未连接时，按原车导航在高速和匝道弯道前减速。 仅限支持的现代、起亚及捷尼赛思车辆。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="141971e0f76c193d34330cbfecd95c125d520df4420a63789bd5c42fcb2748a6" semantic="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="972d5678d1eb4e94e84f11caa6a96b6100842463d06ce928ca11e6ad1b5c21e7" semantic="9e898a0cbd78284c9d1439772dc400614df2e2e6eee9c9525897d51a4a4e4bed" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `ShowDebugUI`
 
-Show Debug Info
+0: Hide 1–2: Show debug information
 
 <!-- CARROT:AUTO:BEGIN ShowDebugUI -->
-<!-- CARROT:AUTO:SOURCE facts="91da89bf0eefc2a49b8555778b2850db177779df505e126bb8f918a30c36ffd5" semantic="5427f7c6ad263c8644a81441bc61043f741eccdf5c7938a34fb92f7a0320090d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7db87b6516683fd0ca53192bffcce32df4b17fac1f74361fddeaa33b04912cbe" semantic="7e044c864c08b7504e1bc53a50b893a40f0cc220de7ae9bffaaa917446a26198" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`

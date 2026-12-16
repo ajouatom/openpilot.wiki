@@ -13,10 +13,10 @@
 
 `CenterToFrontRatio`
 
-0=차종별 기본값. 그 외 31~69%=휠베이스×비율. 저장하면 재시작 없이 부드럽게 반영됩니다. 기본: 현대·기아·제네시스 40%, 토요타·렉서스 44%, 마쓰다 41%, 폭스바겐 45%, 혼다는 차종별 상이. 진입이 늦으면 ↑, 초입에 파고들면 ↓를 소폭 비교하세요. 효과는 차선 모드·차량에 따라 다릅니다. SAD·SR은 유지하고 하나씩 조절하세요. 악화되면 이전 값이나 0으로 복원하세요.
+0: 차종 기본값 31~69: 앞축에서 무게중심까지의 거리(휠베이스 대비 %) 재시작 없이 서서히 적용함.
 
 <!-- CARROT:AUTO:BEGIN CenterToFrontRatio -->
-<!-- CARROT:AUTO:SOURCE facts="706bd8909b807d26e7cd0b9894329b9bd9cc75dffcef679e78ce5616692745ba" semantic="ffcefcd7552894afdf0dbf200567b02117bac3fdd8a60a8f29a28907d3976f52" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c569358fac839e489bb62ecd63e7ea74dfe060d3ee7c96a2abeb6e896fbd6900" semantic="5511fa48d872a88dc1ff8bdcc5188f645b6fe402c2569e634a299184b0b807e0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0%`

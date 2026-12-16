@@ -13,10 +13,10 @@
 
 `VehicleNaviRampCurveControl`
 
-With stock-navigation curve control enabled, allows exit-ramp curves only with a confirmed nearby exit and one matching turn signal. Unknown direction, hazards and unrelated branch paths are excluded.
+Slow for an exit ramp when the nearby exit and active turn signal match. Excludes hazard lights.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="a3e10c41fbd5a048051f51880248c0d9b13dbf9cc5ab8415427fa60281f2c14c" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9dbe6a7c519f277c2ed9358f3c5179c0d96278a8de02ba2d28e8ce4e7d4d043b" semantic="97274fdee125f02cf4b4356aa9c231887c9ac326ca92996446ed86baa6082ad3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

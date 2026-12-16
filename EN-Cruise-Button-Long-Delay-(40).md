@@ -13,10 +13,10 @@
 
 `CruiseButtonLongDelay`
 
-Delay before the long-press action is triggered. Long-press speed adjustment moves to 10 km/h boundaries in metric mode or 10 mph boundaries in imperial mode.
+Hold time for a long press. Speed moves to the next 10 km/h or 10 mph mark.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonLongDelay -->
-<!-- CARROT:AUTO:SOURCE facts="87f7f9074a51a448211cf64bb759a50a48b30c7255d2afde66f02639c6f34aff" semantic="a264787cac5bdae5c73df0fa4b8ce0a8446c93037fe7da51035ca2b01afe62f3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="228862bbe7c2a3fc721c2fdd416f2c530a0769187e0d60a0897077d4f7471bb3" semantic="d777268cc8228ad8eca01f1bbb523dfb37e359a3684f81951925d61ac58e66ef" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `40`

@@ -13,10 +13,10 @@
 
 `CruiseMaxVals0`
 
-Acceleration from 0 km/h to 10 km/h
+Acceleration at 0–10 km/h.
 
 <!-- CARROT:AUTO:BEGIN CruiseMaxVals0 -->
-<!-- CARROT:AUTO:SOURCE facts="31ff58a30059c6d0e2bd975f126fd1dae9c4e3b73374dc21457548ef479e9443" semantic="10e4085bba3a9694e8a989ade4077d532afaa5245b9d72df8bcdfd397cb650f0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="86ebcd55672e3d08dbc3b5cdd5fd3bbd3d23e3fb5180772db640ce31e5f5095f" semantic="c2d62f75758be9fbacba86a82b187596fb21579d97282a01b2e1c6e07346cf13" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `160`

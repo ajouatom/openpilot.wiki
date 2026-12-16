@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelMobileZone`
 
-With the deceleration cancel request on, lets cruise + or a gas tap cancel the deceleration for a mobile enforcement zone (blue circle). Mobile zones decelerate only when AutoNaviSpeedCtrlMode is 3, so this is unused at mode 2 or lower.
+Allow cancellation in mobile enforcement zones. Requires navigation slowing mode 3.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelMobileZone -->
-<!-- CARROT:AUTO:SOURCE facts="8a36ce95a470ee4bc112fa1d6d1f1ba17ed8e351e13dad9f1c31e5e3e88d4511" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="db4607a4fa936a12e3da0278bb3ded187a32bf9ef31a30ced5e29d4984a6d80a" semantic="804d562c9fab72cc386cd9325d30599f902f61999c905d5de69afa99a747b78c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

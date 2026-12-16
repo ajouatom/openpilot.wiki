@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraControlMode`
 
-외부 내비가 연결되지 않았을 때만 적용합니다. 외부 내비 연결 중에는 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 차량 CAN에서 수신한 과속카메라 단속속도를 자동 감속에 적용하는 방식을 선택합니다. Carrot Navi에서 수신하는 과속카메라 정보에는 영향을 주지 않습니다. 0: 사용 안 함 1: 가속페달과 관계없이 항상 적용 2: 차량 수신 카메라 감속이 시작된 뒤 새로 가속페달을 밟으면 현재 이벤트를 무시하는 것으로 보고, 감속구간에서 가속으로 도달한 최고속도를 감속 하한으로 유지 3: 가속페달을 밟는 동안 차량 수신 과속카메라 감속 해제
+외부 내비 미연결 시 차량이 수신한 단속속도를 적용함. 0: 사용 안 함 1: 항상 감속 2: 감속 시작 후 가속페달을 새로 밟으면 도달한 최고속도를 감속 하한으로 유지 3: 가속페달을 밟는 동안만 감속 해제
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="0bbc3da118ce1b6392f67ae55d5116d69a52e67a08a5ad1337f73c996b2c1441" semantic="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2c2dc386ee94fd17eefd59d9a1d844430e6c94735c873f09f59d81bed1825480" semantic="361edd1dde0822772ceb0a2e5332a9ba78b7e2d996518ba8a1aa2f41bb839542" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 항상 적용 (`1`)

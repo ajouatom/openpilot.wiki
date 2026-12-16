@@ -13,10 +13,10 @@
 
 `LaneChangeBsd`
 
-0: BSD 检测 (允许转向力矩), 1: 阻止转向力矩, -1: 忽略 BSD
+-1: 不使用盲区监测 0: 盲区报警时允许驾驶员施加转向力矩变道 1: 报警时即使施加力矩也禁止变道
 
 <!-- CARROT:AUTO:BEGIN LaneChangeBsd -->
-<!-- CARROT:AUTO:SOURCE facts="f833322fa20b1b4ebe4e8c3509a0f85f71dd31d0df5f3243b72e177f6a46a2c2" semantic="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="90911df0b3a74f747208f264d505dcf8d98a4fee33bbfaf1f1bef3baa24fccd4" semantic="a78899be5c10228f45dc71d06e0f6f0e0e1560fb781751a2ebec888552c83ffc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

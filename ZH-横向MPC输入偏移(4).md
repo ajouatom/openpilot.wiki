@@ -13,10 +13,10 @@
 
 `LatMpcInputOffset`
 
-(车道模式) MPC 输入补偿 — 值越高进入弯道越早
+车道模式下，值越大越早入弯。
 
 <!-- CARROT:AUTO:BEGIN LatMpcInputOffset -->
-<!-- CARROT:AUTO:SOURCE facts="88af3f99ce6e20f2572c5ac21f5f174fb39ca57199f36b255d96b62f27e3e602" semantic="efc63caea6708ae570390d3c639d780d27edaa7d333175c03cd31e82d16b81cf" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="471f2996d45d1cae67d8b641816338d4d7554ee5afd3b60d9160f2320722fd90" semantic="76d9f695ad6e857d949852ec687c61fecdf378afbca141c5109de4dcf937d521" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `4`

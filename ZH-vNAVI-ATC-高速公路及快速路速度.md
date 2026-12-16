@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcHighwaySpeed`
 
-在确认的高速公路和快速路上设置 ATC 转弯与分岔目标速度。设为 0 时沿用原有速度逻辑。
+高速及快速路的转弯和分岔目标车速。 0: 沿用常规转弯速度
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcHighwaySpeed -->
-<!-- CARROT:AUTO:SOURCE facts="af53cb63d18c505e57ef6e8ffbd0dc9d8d8341854d1dbe415e2a84113110f112" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9d45458077f9b5a20a99977871804d48c00d2225d12550bf01cf0cbde605c79b" semantic="19e25737b4a157711c33243e83328d8b50c94c2874bee060dea58347af988956" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0km/h`

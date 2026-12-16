@@ -13,10 +13,10 @@
 
 `LateralTorqueKiV`
 
-Steering Accumulated Error Correction — 20 Recommended
+Correct accumulated steering error.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKiV -->
-<!-- CARROT:AUTO:SOURCE facts="f599e6cb360c45afc60d1fb99441d8c0db3c17ac658580c3a31670406b1f4441" semantic="1009f0b89dab98fe24e61983fa04ccf3c2daebed428a26b892370ecf0301a095" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3ed434224cd1c62078e46298ace841fa3fc40db4ed5867344fcf1474d32e2794" semantic="8407ba3afdfe4fe0a0260177164b68b463ba32d49bc8f811d6dadc8d196ebffe" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10`

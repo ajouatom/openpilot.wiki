@@ -13,10 +13,10 @@
 
 `TFollowGap4`
 
-크루즈갭 4단계의 기본 차간시간입니다. 50=0.50초. 속도별 TF 배율과 주행·감속 보정이 적용됩니다.
+갭 4단계의 기본 차간 시간. 50은 0.50초에 해당함.
 
 <!-- CARROT:AUTO:BEGIN TFollowGap4 -->
-<!-- CARROT:AUTO:SOURCE facts="af2cc59094403b55f0399183066f91e938787d2eeee5ca6d3902e21c4cf3a7a3" semantic="a772a1a64ce8b511e296150a40a883a31e7950a6c45ae92c5a364b37c775e817" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5e599cee8a1b72429c3f46ffdba7d89f15f287df219d66645a9207563f448ed2" semantic="72378df777bde5860a60653ec3aa5eaf5c64b141268b714a0e57e66ef0ca2a77" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `160`

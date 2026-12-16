@@ -13,10 +13,10 @@
 
 `TFollowGap1`
 
-巡航车距1级的基本跟车时间。50=0.50秒。应用速度TF倍率及驾驶、减速修正。
+第 1 档的基础跟车时距。50 表示 0.50 秒。
 
 <!-- CARROT:AUTO:BEGIN TFollowGap1 -->
-<!-- CARROT:AUTO:SOURCE facts="75a34d280cac2c8471e07f68b5fff6467c8680c1d9fbcde0f0f45d7bd949ca16" semantic="ed3db450ac23993e30fe62a41b6390389aef7f0343a5afe4ff667f18b0fc589a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a3c1c4d0385965658a9e7d9835f8c8b544bf353be101f9629f5aa340bc565426" semantic="c373981b848288a08ad3aacd324bf59aa033e821b12a96f5faf49d4dc704f8ed" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `110`

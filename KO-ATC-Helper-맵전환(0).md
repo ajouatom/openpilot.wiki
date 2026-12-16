@@ -13,10 +13,10 @@
 
 `AutoTurnMapChange`
 
-ATC 작동시 자동맵전환
+ATC 작동 시 지도로 자동 전환함.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="f9a0cb0f90cded690a3d7de6e4b67e90d952549b6a2a7c1c1bd2743192933ba8" semantic="e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c96e30b16f16066e9ddd72b131f27791a7ac69ffe98f7ec7db170be9ce12df54" semantic="f1041068c715faeecdca6c95a58d0b4e590c0eeeb6caa32b2b54ec8376b4ede4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

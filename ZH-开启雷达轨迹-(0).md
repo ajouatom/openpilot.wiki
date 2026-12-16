@@ -13,10 +13,10 @@
 
 `EnableRadarTracks`
 
--2: VOACC 纯视觉测试 -1: 无视觉匹配始终使用 SCC；无 SCC 时使用视觉 0: 始终使用 SCC 纵向距离和相对速度；无 SCC 时使用视觉 1: 仅前雷达与视觉匹配；失败时使用视觉 2: 前雷达 + 低速 SCC 与视觉匹配；失败时使用视觉 3: 前雷达视觉匹配失败后始终使用 SCC；无 SCC 时使用视觉 新视觉目标要求 prob \>= 0.40；所有 SCC 匹配均忽略横向位置 自动支持传统 Mando 32/64 槽位版本
+-2: 仅视觉（测试） -1: 优先 SCC 0: 使用 SCC 距离和相对速度 1: 前雷达与视觉匹配 2: 模式 1 加低速 SCC 匹配 3: 前雷达匹配失败时使用 SCC 无可用数据时使用视觉。
 
 <!-- CARROT:AUTO:BEGIN EnableRadarTracks -->
-<!-- CARROT:AUTO:SOURCE facts="d2673d15516ce2d1b33d40a1a192ccc3f051c9234d1ac1800e4eeb486a7ff718" semantic="0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a6e8839889490a4b2e564385d3056cc713f73d1b2afdeacb7ae7185a271214f9" semantic="d8d1b0d4622399f5956a622c4458c4c7c80e0c672e5a7aaea17fa128dc2e0755" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraControlMode`
 
-仅在外部导航未连接时应用。外部导航连接期间，即使没有当前引导项目也不使用原车导航。 选择如何将通过车辆 CAN 接收的测速摄像头执法速度用于自动减速。此设置不影响从 Carrot Navi 接收的测速摄像头信息。 0：禁用 1：无论加速踏板输入如何都始终应用 2：车辆接收的摄像头减速开始后，新踩下加速踏板会忽略当前事件，并将覆盖期间达到的最高车速保持为减速下限 3：踩下加速踏板期间暂停车辆接收的测速摄像头减速
+外部导航未连接时，按车辆收到的摄像头限速减速。 0: 关闭 1: 始终生效 2: 减速开始后重新踩油门，以达到的最高车速作为减速下限 3: 踩油门期间暂停减速
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="fa0aad74139b617c250310fe297868a82a28ec32817c6e77016dff431f4a3c9c" semantic="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b45d82c9f6f06d19520be9e26ca5ee9d4c5ee25109329fa9998cd4e7aa654a86" semantic="361edd1dde0822772ceb0a2e5332a9ba78b7e2d996518ba8a1aa2f41bb839542" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 始终应用 (`1`)

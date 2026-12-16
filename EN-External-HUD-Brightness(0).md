@@ -13,10 +13,10 @@
 
 `ClusterHudBrightness`
 
-0: Auto 1-100: Brightness
+0: Auto 1–100: Manual brightness
 
 <!-- CARROT:AUTO:BEGIN ClusterHudBrightness -->
-<!-- CARROT:AUTO:SOURCE facts="f1f8da1a2c7cdcff42bbf0ff5930ba2d9f5f4af459a2421f76c542343a891bb0" semantic="22a87e6cddc1752b7b1eeb6748de1b1b2c63a65f6e171b170e1ca2b1f17a1ece" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="820dfe048ffc55e7dee4ad2670452d2a874e783f6097471d6994afdf76d33142" semantic="55db1b566657fdfd7bf32ede96f504ca0a319e1a74c67cc8ccebf76cf9d9c0bc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

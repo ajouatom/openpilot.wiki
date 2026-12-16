@@ -13,10 +13,10 @@
 
 `AutoEngage`
 
-1: 仅转向, 2: 转向开启 + 巡航待机
+行驶开始时自动启用的功能。 0: 关闭 1: 转向 2: 转向和巡航待命
 
 <!-- CARROT:AUTO:BEGIN AutoEngage -->
-<!-- CARROT:AUTO:SOURCE facts="cd4a2a398099a466bdad0d894e88e7b6a9b42850ce5c214f7fa840966bc96d52" semantic="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="83b9b7ab7f8226c82cbceef6dc8de8311f71c006ac8630b4953606ab2a4f6717" semantic="6971d97e5c0875acfb35557754d3e6d5fcbf728d2a03b3043d4303e1cc481ea2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

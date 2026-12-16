@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaDownLC`
 
-力矩控制车辆 — 变道期间临时应用转向减小斜率
+仅调整变道时的回正速度。
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaDownLC -->
-<!-- CARROT:AUTO:SOURCE facts="bdabf373cb4b46ff28a4129368b4f5eeb5c2789fbcfe0d736ea43312c3b7aa2a" semantic="a336e35a09a15ab311502cba35f76a68aa166dc74ce982901b724dd1b69de65e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="618097a10ffaa99937b944d2e8d4a00e7007d0e712192f652282c78e74e85b40" semantic="f109d70957d604c85005e9d7c000b78a8d66966c8457a87ecd23042a47c5f8d9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

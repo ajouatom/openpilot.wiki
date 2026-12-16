@@ -13,10 +13,10 @@
 
 `TurnSpeedControlMode`
 
-0: 속도제어안함 1: 비젼 2: 비젼+경로(TBT) 3: 경로(항상)
+0: 속도 제어 끔 1: 비전 2: 비전 + 경로(TBT) 3: 항상 경로 사용
 
 <!-- CARROT:AUTO:BEGIN TurnSpeedControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="e0d18053fe490a4ddc6f916fc11280bc1c6b0e3861c86f3d0af13609f86f1b27" semantic="0e0a5e58e9061594b9a41986ec433b7b6680c5f6ce99da897cd9b4e52ded8e38" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="38033f5304f5b30e05d9923dfbe9f06f512ccde5fdc15f2884a4cd5ee38d8f8b" semantic="5bfa2a232aebc2ecb8a34d277d8ac32d1eb697cf38f85d760b0ef9c5c7014250" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `1`

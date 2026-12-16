@@ -13,10 +13,10 @@
 
 `OnnxBsdIntervalMs`
 
-Base interval between BSD ONNX inferences from the wide camera.
+Time between wide-camera blind-spot checks.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdIntervalMs -->
-<!-- CARROT:AUTO:SOURCE facts="d08467656b8683495b55781c4ef06ec5a6c361942e26e7e1de9ad82add15dd1f" semantic="8156f300015b69311234a92f46c5392b9dad5625ed97a7a4df3397baa69dbb41" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5605b9d02dcbbcfa4f2835fec93758bf10d69eaa24e9be45b0d724d995a36f92" semantic="aa19a1f83446252ad9cb207017e5e4eacd7a1953d579c11abbd76a47e96fafb3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `250ms`

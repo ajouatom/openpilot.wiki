@@ -13,10 +13,10 @@
 
 `ShowDeviceState`
 
-Show Device Info
+Show device status on the driving screen.
 
 <!-- CARROT:AUTO:BEGIN ShowDeviceState -->
-<!-- CARROT:AUTO:SOURCE facts="650ba8ddf26f1de547280b65238751c6fdead7679c7e0cc26c6ae4086167de31" semantic="8a73859d7671881ac742cd8ff077a0351b890d70d1b91e02acafa07a24cebf7a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d86ed17c2b577dbef90a4918891f8434c1942cb8f90bda6de06f06cda980fb66" semantic="be7bd397b84c0727d3bf1c47e2269a6a3308f5839f929906adc3df48564fcfb9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

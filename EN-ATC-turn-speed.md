@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcTurnSpeed`
 
-(APN)0: not use, Turn Speed
+Target speed during a turn. 0: Off
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="87cb8c56da27a5d66ab3fd8486d6ec16deb59766cc2ea6be3a285d64459d4036" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="951e59e6d820b6489d29acc38df19be631d28a0baf1b4f16209b65c78879f5ac" semantic="d1f1bac7c9ea51d0d1e57b6891e5330fcb0b701c4a3c283f52cd7261b19daba6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `20km/h`

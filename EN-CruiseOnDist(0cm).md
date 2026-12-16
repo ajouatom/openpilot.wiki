@@ -13,10 +13,10 @@
 
 `CruiseOnDist`
 
-Cruise ON when releasing the pedal and the front car gets close
+Engage cruise after pedal release when the lead vehicle is within range.
 
 <!-- CARROT:AUTO:BEGIN CruiseOnDist -->
-<!-- CARROT:AUTO:SOURCE facts="60730388b34975f86e855da0fd94f6252da28d7d6f637e16f085ec9e249734e0" semantic="0c44a52dc53d02fb2b5c312b7ff88bdfab957c811fecd2c138ecd67868f032bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d84580ec02282f4f3012557aeb47828a238554ae97afeb97662c0fca4e3cf001" semantic="e6cf6f4b96d2d519b8dc750382f69f8dddafe8fe2066280dad5254dce107f88a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0cm`

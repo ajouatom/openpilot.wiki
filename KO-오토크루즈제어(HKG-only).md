@@ -13,10 +13,10 @@
 
 `AutoCruiseControl`
 
-조건에 따라 자동으로 크루즈 ON(소프트홀드포함) 1:오토크루즈사용 2:소프트홀드 오류 발생 차량(스팅어등)
+0: 사용 안 함 1: 오토크루즈 + 소프트홀드 2·3: 소프트홀드 오류 차량용
 
 <!-- CARROT:AUTO:BEGIN AutoCruiseControl -->
-<!-- CARROT:AUTO:SOURCE facts="a0dcec96bdbcb25a9147ce2705119f1e70ca6359d51e574459f1ca4228095d1f" semantic="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e1f34781ab43f0e158a8e55a241bab4c168a217d4d35d3e3d95e8bcb7d5ec00c" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

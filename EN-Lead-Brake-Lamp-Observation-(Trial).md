@@ -13,10 +13,10 @@
 
 `LeadBrakeLights`
 
-0: Off (default). 1: Display/log a central brake-lamp candidate on the immediate radar/vision-matched lead in signal modes 1/2. BRAKE? is a candidate, not verified braking; missing evidence is unknown, not off. No braking or departure control. Skips busy signal iterations, turns and uncertain lead association. Signal mode 0 disables all auxiliary work.
+In Signal Assist 1 or 2, show and log possible brake lights as BRAKE?. Detection is uncertain and does not control speed.
 
 <!-- CARROT:AUTO:BEGIN LeadBrakeLights -->
-<!-- CARROT:AUTO:SOURCE facts="0fa2b265e92306b1fcbe6ef73a06058cd27e6207f22f8e64005b4fb111198e6d" semantic="1c52b548b46d979bac0118c3daafe7304a87141b48ac8f9662b240448cd8289a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fe71f4a71af5aa77baadf5d4500ba6b457cf05da7c8ef9d40415af5f3064b87c" semantic="0b44b5f7aec6490767918e690155712c3534d901854b5c09e8270e4a7b7abe42" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

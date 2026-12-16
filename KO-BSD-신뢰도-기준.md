@@ -13,10 +13,10 @@
 
 `OnnxBsdThreshold`
 
-감지영역의 차량을 카메라 사각지대 경고로 판단하는 최소 신뢰도입니다.
+사각지대 차량으로 판단할 최소 신뢰도.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="d8f43e12f3cfd3d49c55d066605465de1cabdae44248597a0ea691e92a7d4507" semantic="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="cc9b4b871c0d423196040492e662950b8923b7d634dc86f9feff6b798b621348" semantic="3be161f7f629f88ceff51ac0aaec70ed3e79d28de81fdc6bc073d54935b31a7a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `94%`

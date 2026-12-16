@@ -13,10 +13,10 @@
 
 `SoundLanguageSetting`
 
-选择提示音使用的语言。自动会跟随设备语言设置。
+自动模式跟随设备语言。
 
 <!-- CARROT:AUTO:BEGIN SoundLanguageSetting -->
-<!-- CARROT:AUTO:SOURCE facts="90e7406aaba18267e0ba4b57dbad15cc5d932cefc7c6f2d8a8e45f0bba586655" semantic="e8353a1e741bf71c2729229e8e681ce88a49651279e82e6caad385a353f63560" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e4777909e5e7ab97ea9279dca7a0ab08f8dc71f2fff8565e0124b7377d80ffea" semantic="3d8a87b0c353d2abc665c7ee069ebde7e4dab827e459c0890d4a7a01fccf22c6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `auto`

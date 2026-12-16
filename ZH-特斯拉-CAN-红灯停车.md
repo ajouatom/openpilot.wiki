@@ -13,10 +13,10 @@
 
 `TeslaCanTrafficStop`
 
-默认关闭，修改后重启。仅 Tesla Model 3/Y 且 openpilot 纵向已激活时，使用新鲜 APP\_trafficControl 红灯及小于126米的停止线补充停车约束。仅支持8字节、米制、视觉来源协议，拒绝6字节 DAS\_road。绿灯只解除本约束，不覆盖其他障碍和人工停车。近距离变红可能超出制动能力；信号丢失或距离不一致会提示接管并请求既有软退出。需核对实车协议和距离参考点，并在封闭场地验证，不代表已通过道路验收。
+Model 3/Y 使用 openpilot 纵向控制时，按车辆红灯数据辅助停车。 识别过晚可能无法停下。需重启。仅限封闭场地测试。
 
 <!-- CARROT:AUTO:BEGIN TeslaCanTrafficStop -->
-<!-- CARROT:AUTO:SOURCE facts="86c76e5224ed8d636ac3a6d71b3d3b6768ea57f90c0c9e4cf6000469a4b5fc3b" semantic="046215718bed37d52f0c6633e5d551de2ff163be2a341b1cb647fab8b5f803dc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="294f44439026e444bd6faec7b4644eece68cfe295f9a87414819a7716c877e05" semantic="85322a5b42a11c81b9852dc1ab18cd46af4078b24083d7ef6cca599c577a5342" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

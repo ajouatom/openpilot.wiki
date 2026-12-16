@@ -13,10 +13,10 @@
 
 `ShowPathColorLane`
 
-(+10:띠)0:빨,1:주,2:노,3:초,4:파,5:남,6:보,7:고,8:흰,9:검,20:Auto
+0~4: 빨강·주황·노랑·초록·파랑 5~9: 남색·보라·고동색·흰색·검정 10~19: 같은 색에 띠 추가 20: 자동
 
 <!-- CARROT:AUTO:BEGIN ShowPathColorLane -->
-<!-- CARROT:AUTO:SOURCE facts="9c0d8eadf1cdb03190e2a80ae8bf143b1c91086c64b4fadeee9082afbf17b085" semantic="d7455a9fd2a86afc0293993b98b72bc99a8a9c2a0375adef24f7a5d5888c9f38" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3f6679aa29d55804454eaff7dc921884ccae10bf4f8a0d1f192ddb8661467a94" semantic="0b83d44605d3369a085c7371dced2ea3cd81a74d4ed10c2f227674c96eaff91d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `3`

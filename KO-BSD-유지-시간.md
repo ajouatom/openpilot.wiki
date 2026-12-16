@@ -13,10 +13,10 @@
 
 `OnnxBsdSmoothingMs`
 
-BSD 신뢰도를 평활화하며 활성화 후에는 시작 기준보다 15%p 낮아질 때 해제합니다.
+BSD 신뢰도를 평활화하는 시간. 시작 기준보다 15%p 낮아지면 경고를 해제함.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
-<!-- CARROT:AUTO:SOURCE facts="e2637601c39d2e9ef202c9a41cc608fbea1985f029b891791797f984b0fc63ba" semantic="fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4b4f5ee7b323ed7998030799aa3f981a2d60976ce3ee06dd783ee63ae226c213" semantic="37da22c6a53b6b2ce4254c3a2638735ac077aff8361123271e1cd58ddaafb443" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `200ms`

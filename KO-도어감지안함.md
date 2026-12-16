@@ -13,10 +13,10 @@
 
 `MuteDoor`
 
-도어감지안함
+문 열림 감지를 무시함. 문이 열려도 경고하지 않을 수 있음.
 
 <!-- CARROT:AUTO:BEGIN MuteDoor -->
-<!-- CARROT:AUTO:SOURCE facts="8210252c35e1d2603d2c2f872be3c938d3823bf6c492e9b19cb64efa56cdbc2e" semantic="2e4b627828fbc876d79a4469748d14cb1cd2ea8824c9f737817ecc770bcaf8db" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="67ee5ed567e4f88312e36c90c26c666c8c01e133aba175f405adb114370eed54" semantic="5eee0d498ce2932a332f8fbf21d49814c465a0c6eb2f8a8b925f8e556bf10b92" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

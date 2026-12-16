@@ -13,10 +13,10 @@
 
 `LongActuatorDelay`
 
-Longitudinal Delay Value (Higher values lead to earlier acceleration/deceleration) — HKG: 20 Recommeded
+Higher values start acceleration and braking earlier.
 
 <!-- CARROT:AUTO:BEGIN LongActuatorDelay -->
-<!-- CARROT:AUTO:SOURCE facts="105a480bf7b399fbd639f2a5ab7bdb728b19c0f83993b50c83571547ae347b53" semantic="83f945e2bbe7928bc6258df845c0f2c9ea2701fa8ecf7a6225873c62d3a181cc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="05d9409d74adeb6a95be02ee9e82fcdd165a688a36773184f3aaa3de59df9a68" semantic="1a473a732b9a25c44e2bec22abbe437620c06f3b49429bdaa81c4734d952db64" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `20`

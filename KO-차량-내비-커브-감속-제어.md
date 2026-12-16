@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveControl`
 
-외부 내비가 연결되지 않았을 때, 지원되는 현대·기아·제네시스 순정 내비의 커브 정보를 사용해 고속도로·램프에서 미리 감속합니다. 유효한 경로와 최신 도로 정보가 필요하며 기본값은 꺼짐입니다.
+외부 내비 미연결 시 순정 내비 정보로 고속도로·램프 커브에서 미리 감속함. 현대·기아·제네시스 지원 차량 전용.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="40c14f0a92afc73fce2cb0770847c5cc029bc8038a823da9ce3f8e8768b0c22d" semantic="c120f6ec7550e093165934396e842d1e260e220a7df544ae5de477660ed6c1cd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="15d215cb1145a54857f705b1caebb77a0fa380313ca9bf0baa3d889aabebaa86" semantic="9e898a0cbd78284c9d1439772dc400614df2e2e6eee9c9525897d51a4a4e4bed" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

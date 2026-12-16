@@ -13,10 +13,10 @@
 
 `CustomSteerMax`
 
-Maximum Steering Torque — Use the largest value among 270/384/409 that does not cause errors
+Maximum steering torque. Check vehicle limits.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerMax -->
-<!-- CARROT:AUTO:SOURCE facts="a09cd2547b2eaf1ed9be7641c4573b050aa8013d6a740444d6fe0cbb7df76953" semantic="669ef6b96724cee684584bacd4c6c1cce990b4de53df8969d58d5f175dc0e1ed" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8c08f8cd490cbb97d43a3c85a33841a5a885defdb5bb0c1820e7c4c7bbcc252f" semantic="dc3b1e060ba86f806a1344614509de4315f5cb88a826c8fb20ad1812e50ffbe8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

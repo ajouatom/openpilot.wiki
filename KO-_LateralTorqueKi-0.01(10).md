@@ -13,10 +13,10 @@
 
 `LateralTorqueKiV`
 
-조향 누적 오차 보정 20 권장
+누적된 조향 오차를 보정함.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKiV -->
-<!-- CARROT:AUTO:SOURCE facts="e29f4b61611b9e1d0eaef728c202dcd318f78a55f7a2add65aa04a24b34353d5" semantic="1009f0b89dab98fe24e61983fa04ccf3c2daebed428a26b892370ecf0301a095" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b89582bcceb07e761a65ab26da9864987bbcc07d7a44419d60ab134d7ea7a17e" semantic="8407ba3afdfe4fe0a0260177164b68b463ba32d49bc8f811d6dadc8d196ebffe" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `10`

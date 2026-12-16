@@ -13,10 +13,10 @@
 
 `CanfdDebug`
 
-CANFD 调试 (0)
+CAN-FD 诊断。
 
 <!-- CARROT:AUTO:BEGIN CanfdDebug -->
-<!-- CARROT:AUTO:SOURCE facts="e336b5d004876521762ab04ba180c22089337cb1d218bf711287f6a1b86313e3" semantic="12eb933ab9caf967e2a49d1d4a6b0a39f236a64333398e155efc78871fd68181" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="474d20d417250aa37ad230719d9bb5bc2940c6f8e424c195cc0108d930cbe4da" semantic="12ad4978f93c869aae80709cecbb3193cd06c56a9cb22a46541e74f15cc7fa19" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `CancelButtonMode`
 
-0:Long control, 1: Long + Lateral
+0: 가감속 제어 해제 1: 가감속·조향 제어 해제
 
 <!-- CARROT:AUTO:BEGIN CancelButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="4f3203374a9066f295341e3a7b9e20f9923e512024514ca3a29cbdc9f7aac3fa" semantic="3a5b61a8a0ff59fd0ac9cd4cb53b19b9c3f8b4e3a4a5aaae74449a4c4e87df04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="05c2f0eaaaca69e37e6c1a6ad049e5c2924e8e1f12248475e762fbf6e80f8cf2" semantic="b9fb5cb773aed3ae5bb7da13b740b3445f0062e552cc6771be6b88534b15cbf0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

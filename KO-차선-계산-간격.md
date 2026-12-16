@@ -13,10 +13,10 @@
 
 `OnnxLaneIntervalMs`
 
-도로 카메라에서 차선 ONNX 추론을 다시 실행하는 최소 간격입니다.
+차선을 다시 인식하기까지의 최소 간격.
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneIntervalMs -->
-<!-- CARROT:AUTO:SOURCE facts="36ddd87a23a3e14494a6daf884421fd802260d855206a21aef20cd1b9813ec60" semantic="a6072f5036c55f60ab02c7512948ef310595ab36ffe4ce34cabca4fa94f95de1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e3d79c4989da7d98472ef35e6c68deb09eb1110e3d58cf6d2ca286a8ccb8d718" semantic="5e4da60a7cc15093621d046b1e6dd5de25fc4751e26a8ef4db231a9e40201fc9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `400ms`

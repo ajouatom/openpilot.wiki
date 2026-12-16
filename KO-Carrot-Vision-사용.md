@@ -13,10 +13,10 @@
 
 `CarrotVisionEnabled`
 
-웹 도로 영상 스트리밍을 활성화합니다. 운전자 감시와 독립적으로 동작하며 외부 HUD와 함께 사용할 수 있습니다. 동시 영상 사용 시 기기 부하가 증가할 수 있습니다.
+전방 영상을 웹으로 전송함. 외부 HUD와 함께 쓰면 기기 부하가 커질 수 있음.
 
 <!-- CARROT:AUTO:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="d610a7ca8ce001485bfd59cbfb5b7f5a077bb542368b6656bee1546d12e11bf2" semantic="e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5fa1d136f270c3d4eeac4851454e80d5f17d7d24313004c1aed8af83ffdeffc2" semantic="074eff17184d96218ee30a4c3cac0d952dd8e1ab7bd17e40369ce0ac0d1f2481" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 끄기 (`0`)

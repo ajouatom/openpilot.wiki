@@ -13,10 +13,10 @@
 
 `ClusterHudScreenMode`
 
--1: 3D全屏 0: 默认(导航/驾驶报告) 1: 调试 2: 调试(系统) 3: 调试(图表1) 4: 调试(图表2) 5: 驾驶报告 6: 外部导航全屏 7: 驾驶画面 + 右侧Nav地图 Onroad 状态下，P 挡优先显示驻车画面，R 挡显示基于 EV6 尺寸的倒车参考图。其他挡位或 offroad 恢复原画面模式。
+-1: 3D全屏 0: 默认(导航/驾驶报告) 1: 调试 2: 系统调试 3–4: 调试图表 1、2 5: 驾驶报告 6: 外部导航全屏 7: 驾驶画面和右侧地图 P、R 档优先显示停车、倒车参考画面。
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="3bd735c9ea5a8877b5bf6bdeb9a7d1c4f55af7bc1749f023e964fa1b1d1fbeae" semantic="4454f6bc7bf3c1b0d27dc7adfae91475bc67670dc85dee7fee357a165b54433d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a8517364bd3136b68477ab4344c22625f8f87dfbaa46510ad0ec8a4b804df96d" semantic="b707c5e551b5242f77cc1b42164a74506113e58180b81b2a55d7a3e514ce0384" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`

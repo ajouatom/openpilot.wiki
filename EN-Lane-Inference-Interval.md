@@ -13,10 +13,10 @@
 
 `OnnxLaneIntervalMs`
 
-Minimum interval between ONNX lane inferences from the road camera.
+Minimum time between lane checks.
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneIntervalMs -->
-<!-- CARROT:AUTO:SOURCE facts="e740ee28d213f99f5e21ae203fdd86f9e63bbf7e96dacb4787f6dbb9470f6c24" semantic="a6072f5036c55f60ab02c7512948ef310595ab36ffe4ce34cabca4fa94f95de1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f91f474c9f3285485d60c741803d225bf7e0b38651575ce1f3db9895aad88fe2" semantic="5e4da60a7cc15093621d046b1e6dd5de25fc4751e26a8ef4db231a9e40201fc9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `400ms`

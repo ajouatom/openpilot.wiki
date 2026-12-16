@@ -13,10 +13,10 @@
 
 `CarrotTireTrajectory`
 
-차선 이탈 정도를 타이어 경로에 그라데이션(초록→빨강)으로 표시하고 하단에 편차(L/R/C, m)를 함께 표시합니다. 0:끄기, 1:켜기
+차선 이탈 정도를 타이어 궤적 색상(초록→빨강)으로 표시함. 하단에 좌우 편차를 m 단위로 표시함.
 
 <!-- CARROT:AUTO:BEGIN CarrotTireTrajectory -->
-<!-- CARROT:AUTO:SOURCE facts="9012f6ee7e1f37f11d9ab07e691cdcd53b91ee157ebf5b82af5ca1bfa3a54f90" semantic="5a96ee68d440c85103f4c4ff1d0ac55cc74ac347d5e3536e424bbf25810c2a34" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="db0b275b8e8c347cc6df44f66ab6548ea84e61e33382799bc1691b4a7c23df62" semantic="be456312d8763011d17bdf6a392505fb2a2327ccfbc4c93e0bb65a1b7d751d05" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

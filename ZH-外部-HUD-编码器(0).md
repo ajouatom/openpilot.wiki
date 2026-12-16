@@ -13,10 +13,10 @@
 
 `ClusterHudEncoder`
 
-0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264)
+0: 自动（H.264 硬编码 → H.264 软编码 → JPEG） 1: JPEG 2: H.264 硬编码 3: H.264 软编码
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="4b7e1a46412320db427b40bc26d36e5004ac545af82c13ccb0bb97ded5f47bd0" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="63ca71039fdd049ad0214da73a02eb7a519c7a1a2084f423a3e2bbdd8f31adbe" semantic="9705637097b3f08fb4158124a1ab77903ee40840d8144b81d4afc5ffbd038ad1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

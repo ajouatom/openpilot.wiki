@@ -13,10 +13,10 @@
 
 `LatSmoothSec`
 
-조향필터링값 높으면 부드러운조향
+높을수록 조향이 부드러워짐.
 
 <!-- CARROT:AUTO:BEGIN LatSmoothSec -->
-<!-- CARROT:AUTO:SOURCE facts="58984111f44d3e4c18716463c0f2814d6e72d2e4bdcbe27429fc0f2a64ffd657" semantic="42a46c7c6b551635f61326eed6731f5eccaa1f0669f7bb23fa20a4f8626c95c2" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7c55a051a0a1cec3896c734ab13dbd4eb47493cba83e0c2d45c5f9244b7d800b" semantic="a0d55c02d8b9477c4620e5a0c1681480c0f3d7ecbf7ed3b1e9ba014a8e1b2735" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `13`

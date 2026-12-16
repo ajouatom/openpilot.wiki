@@ -13,10 +13,10 @@
 
 `CruiseEcoControl`
 
-Temporarily increases the target speed for fuel efficiency
+Briefly raise the target speed to help a hybrid enter EV mode.
 
 <!-- CARROT:AUTO:BEGIN CruiseEcoControl -->
-<!-- CARROT:AUTO:SOURCE facts="003641918254bf3f3a7340567fc69363e59a77712f44cf5d1d56cbd03dc7e364" semantic="246d47bc61ed89bbb5fb72086ee161e3d96147de49d94b9b9459f285b9fc06e3" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c9c140e8543823dc78da034626e4953b3df556d198c448cc1a455a6b2e32a9a8" semantic="904cc51fb49f0b8f7be1a526ecde0b3ae973c383943c31922bba25f267f33b65" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `2km/h`

@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF3`
 
-크루즈갭 3단계의 추종응답성입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다. 추가 여유의 유지 조건은 TF 거리(속도×TF＋정지거리)의 1.2배까지 적용하고, 1.2~1.5배에서 점차 해제합니다. 1.5배 이상에서는 앞차 속도와 관계없이 여유를 회수합니다. 감속 시작 거리를 별도로 기억하거나 정차 후 유지하지 않습니다.
+-1: 공통값 사용 0~5: 갭 3단계에만 적용. 높을수록 앞차에 빠르게 반응함.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="4e783dfcf8692d516574d8fec0bf6ed8e85386818d8c1d645b6c0c5eee0d3fa2" semantic="617501c2c26b581e9a4cc61d05c13b2a12622b2e882e4bd1d6302ab0b22b84b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="30df1de49ae1af8b6e8eeeaebb22978a36c571b8002d7418714881ef38791b37" semantic="15ea397bfe27ba4f1d21087ea62cff99a3841bbc45f9991daa5ea1a8e14111b2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

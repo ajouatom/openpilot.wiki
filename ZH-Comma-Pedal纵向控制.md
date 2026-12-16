@@ -13,10 +13,10 @@
 
 `CommaPedalEnabled`
 
-允许在未配备ACC的车辆上通过Comma Pedal设备进行纵向控制。仅适用于CC\_ONLY\_CAR车辆，且车辆的Cruise ready必须关闭。Cruise ready开启时原厂巡航优先，无法使用Comma Pedal控制。
+无 ACC 车辆（CC\_ONLY\_CAR）使用 Comma Pedal 控制加减速。 Cruise ready 开启时，原车巡航优先。
 
 <!-- CARROT:AUTO:BEGIN CommaPedalEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="52fbfd486cb2c70e588edda2a559bcc4e10fda08634e2344e3940a2c079963f4" semantic="5cbde9f56254e3cc6a7304e4b3cf2da6b07f9ec7b1a494bfc3889cd0e17da671" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="07244eca03adcf9aaf5b8ac5bd2c3d50d8ed3ace7cb7ccf1a8a2350b6c4285a4" semantic="0a4a9e75fb1b2130c42884ea3a5a734199baf7dc48d60c0ebda546ccb4991af1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

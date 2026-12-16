@@ -13,10 +13,10 @@
 
 `TeslaModelPathSignals`
 
-Independent default-OFF path prediction lamps: requires Tesla Automatic Turn Signals, Share Data, active lateral control, 30 km/h, repeated predicted boundary crossing relative to lane curvature and fresh ONNX dashed/adjacent-lane evidence. May light early or falsely; no navigation turn preannouncement, U-turn logic or steering permission. Reboot and closed-course validation required.
+Signal predicted lane crossings during assisted steering from 30 km/h. False signals possible. Reboot required. Closed-course testing only.
 
 <!-- CARROT:AUTO:BEGIN TeslaModelPathSignals -->
-<!-- CARROT:AUTO:SOURCE facts="6c305a043bec2738c5e4234f10b7159b5b23ef209a7ec633e10f55582c3e60a8" semantic="edf04a247afa9d6aaf6f0a28c3a2a9441df5e3bfed9758d06e290ced61ea05b0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7b0c59d9c8c7bdea0cfd946e3a8c0bcfb9f79be00ddec44b99539612114300c2" semantic="7cca5f4863d9b12cbd79a4f99ffd2e1f8646ad2c2da531eebbdb44ceac73efdd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

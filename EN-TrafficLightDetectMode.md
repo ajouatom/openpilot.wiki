@@ -13,10 +13,10 @@
 
 `TrafficLightDetectMode`
 
-0:None,1:Stopping only, 2:Stop & Go
+0: Off 1: Stop signals only 2: Stop and start signals
 
 <!-- CARROT:AUTO:BEGIN TrafficLightDetectMode -->
-<!-- CARROT:AUTO:SOURCE facts="1d1fb189ed216e0fc84c6eb24bfde3a977c7498addc53b2a7ef171dce6f45993" semantic="fd5f942d148667ec255b07cf1ad246adcea8b41be25a134af644d9c7d0792e99" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="968ff3f8d62c4dadf36dae833c5ce4f3a4303991669373573f4bbb9c33b2a4e3" semantic="1fd94d056486995f8163f87c420777c17d12f45647e2790b6d9c8596ecfbdee3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `2`

@@ -13,10 +13,10 @@
 
 `AutoGasCancelSpeed`
 
-When releasing the accelerator pedal, cruise is canceled below this speed.
+Cancel cruise below this speed when the accelerator is released.
 
 <!-- CARROT:AUTO:BEGIN AutoGasCancelSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="fa733019845d0c385d76a521cec764c6c3ed3231dddbb7c41424e2cc974cc573" semantic="aab994319d3da1bd0b7c5e38cf40bbb3ef3f80f31d5b4b82ed25fedd8629bc6c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e58104e3ebd2248337a6d97a782acf060e2f1cdd677f1b8c407eb481bc2e37e0" semantic="a0fb5096516fa2ac288485a05f75099803a220a250dd6492fdaf9c6361627b63" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `30km/h / mph (IsMetric)`

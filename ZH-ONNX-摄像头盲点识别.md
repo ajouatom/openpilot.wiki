@@ -13,10 +13,10 @@
 
 `OnnxBsdEnabled`
 
-开启广角摄像头的 ONNX 车辆侧方盲点识别。它与车道识别独立，默认关闭，不影响车辆自身提供的盲点信息。
+用广角摄像头检测盲区车辆。不影响原车盲区监测。
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="fd71c1e06be9fd2bc9705166473dd13e855d222081b3cbe4ac7cc9e72c130563" semantic="96272d6cd431cbf5a7da6b15e4a4e61a939dbe4357ffcbbc432c06e64be4efbd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8c2118a3f48df3365e4ef45810add50cd9abbb089219ddb0f2153125af34ea4b" semantic="e84bc3f8697a244bf2e8f26aedd32a66020c12f36f60f7245366c281fc9dcf24" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

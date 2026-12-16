@@ -13,10 +13,10 @@
 
 `CruiseButtonMode`
 
-0: 常规, 1: 用户1, 2: 用户2, 3: 用户3 (使用速度表)
+0: 普通 1: 用户 1 2: 用户 2 3: 用户 3（速度表）
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="17fdff6e00f4b5ffb82ff7dbe27720931034b625f17c62ec934c9a4cbc4ca5dc" semantic="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="34f9d0f542bd5ec01c1cd704b22e76a590998f967d8275605ef71b6c16648aa9" semantic="f56c7d9286256f2037f38a46f7f4eb766c9277456b2ae3256dae9e648ee62edc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

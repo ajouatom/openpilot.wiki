@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-纵向控制积分增益。现代、起亚和捷尼赛思的一般纵向控制固定为 Ki 0，因此不会显示或应用此设置。 丰田/雷克萨斯的通用 Ki=0 固定，以避免与专用控制器重复补偿；此设置隐藏且不应用保存值。 已识别为 Ray EV Comma Pedal 控制时显示此设置，并在约一秒内将保存值应用于速度 PID。 实际 Ki 为保存值乘以 0.001。
+修正累积车速误差。 现代、起亚、捷尼赛思及丰田、雷克萨斯固定为 0。 配备 Comma Pedal 的 Ray EV 使用设定值。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="b038d0f6a4e9537c25b607c4a8f53b7ab6a092ae2fb4fc24404426f913409b9e" semantic="408a16f2cac3b273bfca7a6a8fe50a70b9f2aed1b3ad6042d70f49451eb04700" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fa91112577a40d24004c9188f2be739f63e0b633854f7371eb5364e85fba7626" semantic="c7a9acac8baac9bf7974c1546306414eff8a86d2a6c8cb0e48ed9e54b6b92126" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

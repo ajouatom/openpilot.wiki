@@ -13,10 +13,10 @@
 
 `LaneChangeBsd`
 
-0: BSD검출(조향토크허용) 1: 조향토크불허 -1: BSD사용안함
+-1: BSD 사용 안 함 0: BSD 감지 시 운전자 조향 토크로 차선변경 허용 1: BSD 감지 시 조향 토크로도 차선변경 차단
 
 <!-- CARROT:AUTO:BEGIN LaneChangeBsd -->
-<!-- CARROT:AUTO:SOURCE facts="339d94f0fbc50eb6d24dbc576bde162547d54d71c7211bd169d9cb7b31d85d28" semantic="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1cf8936e3a9cfbb505877a14dfd759f13f303d851d05f0bc2c38defeba0eb3f4" semantic="a78899be5c10228f45dc71d06e0f6f0e0e1560fb781751a2ebec888552c83ffc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

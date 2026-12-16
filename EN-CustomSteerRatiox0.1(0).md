@@ -13,10 +13,10 @@
 
 `CustomSR`
 
-Steering Ratio (Refer to Vehicle Specs), 0: Uses LiveSteerRatio
+0: Learned steering ratio Other values: Fixed ratio
 
 <!-- CARROT:AUTO:BEGIN CustomSR -->
-<!-- CARROT:AUTO:SOURCE facts="018567132cbaa8763f00f7dfaa3d150551aed52924712e6788e30a2d1a7c5e45" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="641dcc39e94130b2ceaee74402237dd9bc6bb70060f0ae70c3d900534d224108" semantic="e95c3e19466ade8e5622cd9507274e703259cd910707e7cf59921c682a870cc4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

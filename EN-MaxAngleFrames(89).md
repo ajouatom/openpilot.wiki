@@ -13,10 +13,10 @@
 
 `MaxAngleFrames`
 
-89 Recommeded
+Maximum frames at a high steering angle. Recommended value 89.
 
 <!-- CARROT:AUTO:BEGIN MaxAngleFrames -->
-<!-- CARROT:AUTO:SOURCE facts="ef51ac5ed189ed14f4379ba77bcceb7b3c94b72a3275d91ca41fb422ec2693ce" semantic="c21f5b2f6d919fcc7d07af6ad5fe3f43c01fc42b1a190dd097bbd44f74ebad29" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="360eeeb158fbd66fce6af7839b19134bf109814ff3b11a151f55f92f4afff55d" semantic="3ff4bcd2e149ee915bc9f8c419b47cd7846e0074c1066f9e3a3a2d234312de81" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `89`

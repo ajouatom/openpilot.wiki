@@ -13,10 +13,10 @@
 
 `TeslaCanTrafficStop`
 
-기본 꺼짐, 변경 후 재시작. Tesla Model 3/Y의 활성 openpilot 종제어에서만 신선한 APP\_trafficControl 빨간불·126m 미만 정지선을 보조 정지 제약으로 사용합니다. 8바이트·미터 단위·비전 출처만 지원하며 6바이트 DAS\_road는 차단합니다. 초록불은 이 제약만 해제합니다. 늦은 빨간불은 제동 한계를 넘을 수 있고, 신호 상실·거리 불일치는 인계와 기존 soft-disable을 요청합니다. 모델·주변 차량·수동 정지는 유지됩니다. 실차 신호와 거리 기준을 확인하고 폐쇄 시험장에서 검증해야 하며 도로 사용 승인을 뜻하지 않습니다.
+Model 3/Y 종제어 중 차량이 감지한 빨간불로 정지를 보조함. 늦게 감지하면 멈추지 못할 수 있음. 재시작 필요. 폐쇄 시험장 전용.
 
 <!-- CARROT:AUTO:BEGIN TeslaCanTrafficStop -->
-<!-- CARROT:AUTO:SOURCE facts="a0c55e30d8b93bfb52e4732942ee95a0588de4d33687f89f92d276222a1888ff" semantic="046215718bed37d52f0c6633e5d551de2ff163be2a341b1cb647fab8b5f803dc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="cc0e768a514fae767584270152b56ef4de2566777433d6091a693bfae2a1abbf" semantic="85322a5b42a11c81b9852dc1ab18cd46af4078b24083d7ef6cca599c577a5342" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

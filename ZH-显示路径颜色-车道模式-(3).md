@@ -13,10 +13,10 @@
 
 `ShowPathColorLane`
 
-(+10: 描边) 0(红), 1(橙), 2(黄), 3(蓝), 5(深蓝), 6(紫), 7(黑), 8(白), 9(蓝), 20: 自动
+0–4: 红、橙、黄、绿、蓝 5–9: 深蓝、紫、棕、白、黑 10–19: 同色加描边 20: 自动
 
 <!-- CARROT:AUTO:BEGIN ShowPathColorLane -->
-<!-- CARROT:AUTO:SOURCE facts="b07c81339a813c1f5539f7861cf767ed5bb4d92b873960e79e3ff1ba75bf8c8c" semantic="d7455a9fd2a86afc0293993b98b72bc99a8a9c2a0375adef24f7a5d5888c9f38" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8e0f8b299d008cf186c1e070a3dce6bf4fd08e40ab388c58e6cd50d68d995a7e" semantic="0b83d44605d3369a085c7371dced2ea3cd81a74d4ed10c2f227674c96eaff91d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `3`

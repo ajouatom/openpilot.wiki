@@ -13,10 +13,10 @@
 
 `ShowCustomBrightness`
 
-Screen brightness ratio ~10s after driving starts 0: Auto adjust by ambient light 100: Always max brightness
+Applies about 10 seconds after starting a drive. 0: Automatic brightness 100: Maximum brightness
 
 <!-- CARROT:AUTO:BEGIN ShowCustomBrightness -->
-<!-- CARROT:AUTO:SOURCE facts="454d3b901b90a60ecfa7557a05de6fcc9a7848d94ab10f3bb884eaee0e9fb359" semantic="fc03de2baf9a00998b9705313c1101cb5d556a9067d5a4ab5b539596ebe94454" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="11f9bc838240c43c3fbad4b6922e50218d6ccac1c4b6d5a7f79f052724f7fec2" semantic="2b822f38ad864566b5550d41baf34ed8af3aa257fbeead6661d20cdd6a508510" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`

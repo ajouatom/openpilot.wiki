@@ -13,10 +13,10 @@
 
 `LatMpcInputOffset`
 
-(레인모드) Mpc입력보상 값이 크면 일찍커브에 진입함
+높을수록 레인 모드에서 커브에 일찍 진입함.
 
 <!-- CARROT:AUTO:BEGIN LatMpcInputOffset -->
-<!-- CARROT:AUTO:SOURCE facts="cf0fd6516a2adc0433371ce6bd95da3cad1a055035c6b6e8857cb7490d8a52b2" semantic="efc63caea6708ae570390d3c639d780d27edaa7d333175c03cd31e82d16b81cf" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b1ab7c74257d2732f5f2237058ade51cde8b7ae734406626a9b02331ed14d046" semantic="76d9f695ad6e857d949852ec687c61fecdf378afbca141c5109de4dcf937d521" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `4`

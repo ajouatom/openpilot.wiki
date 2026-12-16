@@ -13,10 +13,10 @@
 
 `MuteSeatbelt`
 
-屏蔽安全带感应
+忽略安全带未系状态，可能不再发出安全带警告。
 
 <!-- CARROT:AUTO:BEGIN MuteSeatbelt -->
-<!-- CARROT:AUTO:SOURCE facts="1cd8c887fb41203dfcc9d09bbeb5b016c37c45f3e78dc6699f61f0a346a51a2c" semantic="1ebf5b7d58dbd61bfd90f74ebd2f43ac41e416f817f1109e30249922d3cd775e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1d128debfc85c7fa0d237daf8370f11ba67f94d9f3ddaebcf00508159a08d956" semantic="2cb0eb12fec314f8a4930a0b3b4bdce3108a51229079742298d5026d1fc4247b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

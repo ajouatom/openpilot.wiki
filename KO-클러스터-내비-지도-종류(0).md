@@ -13,10 +13,10 @@
 
 `ClusterNaviMapType`
 
-0: 일반 지도 1: 위성 지도 변경하면 외부 내비가 자동으로 다시 연결됩니다.
+0: 일반 지도 1: 위성 지도 변경 시 외부 내비를 다시 연결함.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapType -->
-<!-- CARROT:AUTO:SOURCE facts="f55888988f40912a3921246ef3f829231ecb8764a7fe06c3da8b13873ab34327" semantic="cecc953658fa7976938bc4de62a707ed52b4d1c7a0755356e26cbb8c2f7e090e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="21a7d1d20b5ec324c941c4705e2447c7c205c1c4bac8fa972cbd4b094cbd900a" semantic="69ddf30fac4bb1ad7dba03533c751c72128fa8895dc16d7e0e700a054924ede1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 일반 지도 (`0`)

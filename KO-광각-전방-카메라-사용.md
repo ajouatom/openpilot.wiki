@@ -13,10 +13,10 @@
 
 `UseWideCamera`
 
-기본값은 켜짐입니다. 광각 전방 카메라가 고장 난 장치에서만 끄세요. 끄면 camerad가 광각 카메라를 동기화 대상에서 제외하고 modeld가 일반 전방 카메라 영상을 두 입력에 재사용합니다. 카메라 화각과 모델 성능이 달라질 수 있습니다. 변경 후 기기를 재부팅하세요.
+광각 카메라 고장 시에만 끔. 일반 카메라로 대체함. 화각과 모델 성능이 달라질 수 있음. 변경 후 재부팅 필요.
 
 <!-- CARROT:AUTO:BEGIN UseWideCamera -->
-<!-- CARROT:AUTO:SOURCE facts="665fdac7ed8e35177c50179944546b75d0b2731d89d0ce5d11be94bdc928a105" semantic="98f6143429525738b1a1748e10af5089802e78c1eeeb632ec050ee74ca08fd18" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="119b91aa518ccfe2838f8c29253622721eec81eaa22bddc4b5f319f87c59182d" semantic="a3db286e52fcce64ed7a47c5d963ad103471010b3644f154bd5a1672c941c0b3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

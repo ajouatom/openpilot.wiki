@@ -13,10 +13,10 @@
 
 `LateralTorqueKpV`
 
-조향 비례 계수(오차가 클수록 강하게 반응) 140 권장
+현재 조향 오차에 비례해 보정함.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKpV -->
-<!-- CARROT:AUTO:SOURCE facts="519b3e6232bcb9da6b83726cac18f63c4b50de7b5befb3a30b28bd0bffe491e5" semantic="03a3a5b716a1a1c2a0bb05b45da9e8adcadcf2e1c1a3232e2fbc606fc1ab928a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d4e900cf621365f6feb633e1b46a6fda7da6ae30532d3d81a834c9f2894a3da0" semantic="55ace653c2d06ee77b686b85ef8ef67dfb3035c5daf6307171e0473d3d6e990f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

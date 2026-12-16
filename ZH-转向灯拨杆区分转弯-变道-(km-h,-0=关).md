@@ -13,10 +13,10 @@
 
 `BlinkerLatchedTurn`
 
-仅限现代 CAN-FD（0x3C1 拨杆信号）。0 为关闭。设定速度及以下时，先半拨（单触），转向灯亮-灭-亮之后再拨到底（锁定）为左/右转弯；直接锁定或仅单触为变道；拨杆仍在单触位置时不开始变道（锁定前也会经过该位置约 0.1 秒）。超过设定速度时，即使锁定拨杆也只变道。
+0: 关闭 不超过设定车速时，轻拨闪两次后将拨杆推到底视为转弯。 其他情况视为变道。仅适用于支持的现代 CAN-FD 车辆。
 
 <!-- CARROT:AUTO:BEGIN BlinkerLatchedTurn -->
-<!-- CARROT:AUTO:SOURCE facts="8e1bb2dae7ec6974779e19abaad9e0865f08d1299cd852fe76784431a1a8fef8" semantic="76514ada656e4e01d74e337bcc01f3dc8948509aca88bc57278eade000b25502" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a3d1894b8bc959a0d203398137e03935b33ec3ccf24285e0afe8127d9ae932fe" semantic="deb60f74d520e0d4a00b8d3120d23d6918e9ed0d9e53ee22c1d8c04447846804" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0km/h`

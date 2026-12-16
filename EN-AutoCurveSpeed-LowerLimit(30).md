@@ -13,10 +13,10 @@
 
 `AutoCurveSpeedLowerLimit`
 
-Curve Minimum Speed Setting
+Minimum target speed for curves.
 
 <!-- CARROT:AUTO:BEGIN AutoCurveSpeedLowerLimit -->
-<!-- CARROT:AUTO:SOURCE facts="1d4bb4c3ea824f8685b585b9b01fcde230769f55421ece977bd626da7cf10d64" semantic="185888d940778f15492f4238006adf9ccc06f2ab8e488209936b2cf8bd099102" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e9e888d9a6bf39bebb1827a6d15915fd3f4e343d075fb02bd70b1531cc1f51c6" semantic="b2760b0881d69e31b5beb2f6b368d737a3f2542472f662e10dc5afad78f8de18" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `30km/h`

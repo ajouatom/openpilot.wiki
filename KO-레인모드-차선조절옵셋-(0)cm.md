@@ -13,10 +13,10 @@
 
 `AdjustLaneOffset`
 
-도로경계쪽/커브안쪽으로 보정합니다.
+주행 위치를 도로 경계 쪽이나 커브 안쪽으로 보정함.
 
 <!-- CARROT:AUTO:BEGIN AdjustLaneOffset -->
-<!-- CARROT:AUTO:SOURCE facts="0aa44a4649c9d58885cccb487bd27f6b0ed5446cdb74bb4300a0261cd4443914" semantic="919b501dd31d3d3f258b212892e8fb3d2436b4872e6787e10d4fb65765fa6cfb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="042363538683cfb9fd568d27bf4ca1cac663b349a7c323c65f15bc280d849db0" semantic="02b3cb212e6937750958ff1e8fbe8155ec0491ad101f6efda37a21825a45dad6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0cm`

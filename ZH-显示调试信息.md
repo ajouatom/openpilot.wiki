@@ -13,10 +13,10 @@
 
 `ShowDebugUI`
 
-显示调试信息
+0: 隐藏 1–2: 显示调试信息
 
 <!-- CARROT:AUTO:BEGIN ShowDebugUI -->
-<!-- CARROT:AUTO:SOURCE facts="3e2d0d8e16f32486d320fe79cd4f4b327beec8b3f618c0e1743841517c601409" semantic="5427f7c6ad263c8644a81441bc61043f741eccdf5c7938a34fb92f7a0320090d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a1685a593d06dfef3322c7a8f0729377ee4ec4c884c09b85c333950e5846c317" semantic="7e044c864c08b7504e1bc53a50b893a40f0cc220de7ae9bffaaa917446a26198" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `1`

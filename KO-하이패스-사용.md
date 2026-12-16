@@ -13,10 +13,10 @@
 
 `UseHiPass`
 
-켜면 톨게이트 구간에서 ATC 강제 감속을 끕니다(앞차·커브·운전자 속도에 맡김). 끄면 기존처럼 톨게이트 제한속도에 맞춰 ATC 감속합니다.
+끔: 톨게이트 제한속도에 맞춰 감속함. 켬: 톨게이트에서 ATC 강제 감속을 생략함.
 
 <!-- CARROT:AUTO:BEGIN UseHiPass -->
-<!-- CARROT:AUTO:SOURCE facts="246c40d21a316be1abfaab8dbff5d05e82f17ebaf006bf591c116e03d51dd505" semantic="d6396051cb9020c58643cea6ed2af5e883c017ac7e919048685b30f3d0b0e8a6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a313af80421b0c5d801779f6c9b5be92da48b378c56436bfb20eec3a91bf7f39" semantic="87708445bab790f479eff085b1229087ba490fc6ff912867589fe25a11e94e2f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

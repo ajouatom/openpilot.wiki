@@ -13,10 +13,10 @@
 
 `LatMpcAccelCost`
 
-(车道模式) 侧向加速度限制 — 值越低灵活性越高但稳定性降低
+车道模式下，值越小越灵敏，稳定性越低。
 
 <!-- CARROT:AUTO:BEGIN LatMpcAccelCost -->
-<!-- CARROT:AUTO:SOURCE facts="34e013fad9c35b9734208c129636b3544fb71b70bf4ab18d9e4ba77208a904f9" semantic="8538f6cbd23edf0ba7f4d95ad4afb9b20e5a66792ca42c8559874d43490b0ca6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="05fae1d16f34b46676f37ab4110b669bba00bbb3b1e73c7b6861df806cc5d095" semantic="b08fb334275660d7048ad8dc6ceb0fc7780cd2b008a0d7a07047340ef1752bf1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

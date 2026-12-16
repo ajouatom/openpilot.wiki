@@ -13,10 +13,10 @@
 
 `ApplyModelSpeed`
 
-모델이 계산한 주행속도를 설정한 비율만큼 적용합니다.
+모델이 계산한 주행속도를 설정 비율만큼 반영함.
 
 <!-- CARROT:AUTO:BEGIN ApplyModelSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="c600b8715290851c0d1420039659e3583d28cb320fa08e511c2be294ac242bcb" semantic="8039edb57e0c4c2bb0d6e9911d247c64a6f0c42f2e912402bc572f0a4701f388" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f6a61688f3db54f47b06620950063a4683e267df1454f506a3b27686eb6a6f3f" semantic="ea0d65db86f32deb6812a62405bc50ed13ab1248d573204781f0cd82ed0f5b60" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0%`

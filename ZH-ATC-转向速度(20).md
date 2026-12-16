@@ -13,10 +13,10 @@
 
 `AutoTurnControlSpeedTurn`
 
-(APN) 0: 不使用, 转向速度
+转弯目标车速。 0: 关闭
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlSpeedTurn -->
-<!-- CARROT:AUTO:SOURCE facts="0452be8d82a74d1a28f90d49172253e4e783c9139a9bd1a5ec1c73f9bf088068" semantic="faad48b2a790f2c99af8ac2842c96d8e3a430972367fdf5e0eb2fa6ebfc3f18f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1546e452ec79ada9d83ae8f5da68f74d784a6765ef7a540329f8e657bcd2c32a" semantic="343ab947f2017113e8b11038c40baf40d708b938439fde241f23947ddcde4049" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `20km/h`

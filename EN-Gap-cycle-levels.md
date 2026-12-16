@@ -13,10 +13,10 @@
 
 `CruiseGapLevels`
 
-Number of levels cycled by the gap button, from 2 to the vehicle-supported maximum (the default). 2 uses TF1 and TF2; 3 uses TF1 through TF3. Applies on the next gap-button press and preserves unused TF and following responsiveness values. Applies with openpilot longitudinal control; stock ACC keeps its own levels.
+Number of following gaps cycled by the gap button. Applies on the next press. Stock ACC is unaffected.
 
 <!-- CARROT:AUTO:BEGIN CruiseGapLevels -->
-<!-- CARROT:AUTO:SOURCE facts="8daf555000a4d7b91210a5b9d68d49e566284425268a6781abb67cee207191e1" semantic="b2352234554b23274725679682321503fb6a7f50b5ffcb7350199583f4fbdd71" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8d9f894b166382397155b231f47ab7f73e9d32cb75521263a7f25c00bfa0e4f7" semantic="13b1cbf689ec167942b43b864a8f7e0b7b559bc63e071af4c470a8170139862d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 4 levels (`4`)

@@ -13,10 +13,10 @@
 
 `ClusterNaviMapFps`
 
-0: 5 FPS 1: 10 FPS（默认） 2: 20 FPS 3: 30 FPS 此设置独立于 HUD FPS，地图比特率自动设置。 更改后外部导航应用会自动重新连接。
+0: 5 FPS 1: 10 FPS 2: 20 FPS 3: 30 FPS 仅影响地图。更改后重新连接外部导航。
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapFps -->
-<!-- CARROT:AUTO:SOURCE facts="c21ce13eb604a9224c90252f93c78e0498b81694a75ba1462be49ace54a55d2c" semantic="60a988eea43a59afc28a79f8db4eb165d0c12f35d06be7d5355a8d51c79c7451" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="62d32a2cd45f8e44bc039560b2d963b4d802cbcb0eb87e848082d8e51c529572" semantic="897d1815e8f30fb0aed14add86ebab1a996ee135a40d53add0088eeca5f49cc6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** 10 FPS (`1`)

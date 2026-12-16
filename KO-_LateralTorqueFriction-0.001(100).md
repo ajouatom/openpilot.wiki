@@ -13,10 +13,10 @@
 
 `LateralTorqueFriction`
 
-높을수록 미세조향이 많아짐 0~50 권장
+높을수록 미세 조향이 잦아짐.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueFriction -->
-<!-- CARROT:AUTO:SOURCE facts="458418e94b762cf82e055c9cfb67b8195c61bb657f2a75b7233c3148896dfc67" semantic="bcb493a10728312a73f302531a0693387e121c32f1573d25390eaa2d30c5454a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a4ae5e30a9fef282249825fe0d2c80504e672c067febd40eb174e6bc9a3d5aaa" semantic="68f9f6048c70a3da3b2aa526f2d99ccd17fd9d8589f9add3123a6bbca6562df1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

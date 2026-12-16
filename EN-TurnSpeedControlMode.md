@@ -13,10 +13,10 @@
 
 `TurnSpeedControlMode`
 
-0:not use, 1:vision, 2:vision+route, 3:route(always)
+0: Off 1: Vision 2: Vision and route (TBT) 3: Always use route
 
 <!-- CARROT:AUTO:BEGIN TurnSpeedControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="99dce64487e63c1fb30b6dc73cdcce2d565df6ff830407a1ab8c1428ad673e4e" semantic="0e0a5e58e9061594b9a41986ec433b7b6680c5f6ce99da897cd9b4e52ded8e38" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="003151d5f6a0655643df14c03bf1e95b3387acdf1032c106025ce725339a53c0" semantic="5bfa2a232aebc2ecb8a34d277d8ac32d1eb697cf38f85d760b0ef9c5c7014250" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`

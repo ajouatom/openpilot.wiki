@@ -13,10 +13,10 @@
 
 `HapticFeedbackWhenSpeedCamera`
 
-0: 사용안함 1: 진동 2: 계기판 3: HUD표시
+0: 사용 안 함 1: 핸들 진동 2: 계기판 표시 3: HUD 표시
 
 <!-- CARROT:AUTO:BEGIN HapticFeedbackWhenSpeedCamera -->
-<!-- CARROT:AUTO:SOURCE facts="48cb6e1193a8c5a4822d39328bf9cab00bb8e39474b4828ab5421fca0faaa4d4" semantic="e9e7ad9d957bc03d8cb260062ab40a0f6d2de683d9c3d9106ea39f476072aad3" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ea25537aaed229835e0b0ca419b9a1310774d38006892e4cff1aa063e85001bf" semantic="c02c677d44877c46a8c2c180826ac30ef0fcd61a4eacfda98535e4a1d4991b78" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

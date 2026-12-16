@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelBump`
 
-감속 중지 요청이 켜져 있을 때, 순정 내비 과속방지턱 감속을 + 버튼·악셀톡으로 중지할 수 있게 합니다. 방지턱 감속 목표(AutoNaviSpeedBumpSpeed·AutoNaviSpeedBumpTime·AutoNaviSpeedDecelRate로 계산)가 설정 속도보다 낮아 실제로 감속 중일 때만 입력을 씁니다. 중지는 가장 가까운 방지턱 하나에만 적용됩니다.
+가장 가까운 방지턱 하나의 감속 중지를 허용함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBump -->
-<!-- CARROT:AUTO:SOURCE facts="8ad63400ef311b031a9c4f47bc8938ac428a10436dee626cc97a9925f952a5e3" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a5af51a1f6dc910f27af32ca2e95b6602991783c4fb00046ba2096b63c5dc94d" semantic="2c13a72b74889741eb6e385ecc8b906ea14701c227c089aef56c648dc189a05a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

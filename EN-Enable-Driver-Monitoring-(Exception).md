@@ -13,10 +13,10 @@
 
 `DriverMonitoringEnabled`
 
-Enabled by default, and leaving it enabled is recommended. This exception is intended only for devices without a DM camera or with a failed DM camera that cannot provide normal driver monitoring. Turning it off disables the normal-driving DM model and alerts, monitoring-triggered force deceleration, and lockout. Driving without driver monitoring may violate applicable laws, vehicle requirements, or terms of use; turn it off only after checking the requirements and accepting the safety responsibility.
+Disable only for a missing or broken DM camera. Disables driver monitoring, warnings, forced slowing and lockouts. Check safety requirements and local laws first.
 
 <!-- CARROT:AUTO:BEGIN DriverMonitoringEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="dca37ae66efdce4405c05a0b0663c94878ef7aef8c61720bc7061a4086e068fd" semantic="75de16e159e826f4dfe20f040bbaada4fc65960b24b5d45781569bb9bb118027" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="80a63b18c7ff199afb93617a24bd00fc419fb2514061496f007cf0e7e680a670" semantic="4530032406fbb00a33a266a7927f26e28700eef540a2f03bdf25cb11c3752fd1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

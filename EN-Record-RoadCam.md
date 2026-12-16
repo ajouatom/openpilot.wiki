@@ -13,10 +13,10 @@
 
 `RecordRoadCam`
 
-1: Standard Camera, 2: Standard Camera + Wide Camera
+0: No recording 1: Standard camera 2: Standard and wide cameras
 
 <!-- CARROT:AUTO:BEGIN RecordRoadCam -->
-<!-- CARROT:AUTO:SOURCE facts="b89c534783bcf295e83520a8b44dc874a3ca1eb89979dacb5604a2e20873c324" semantic="ae86d8c67fad0c96a2cfaad63d1ccea6d5408fea17c62cd5a549ab67faf97d69" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="efc0eec003e96e22d76e324c4d992f1d5ef517bafd42b3f9ddbf81bcd9cc2499" semantic="846224f87c1a5f81da23700b4ec8f36f125bea3361dc8d5b667d10ca7d78e400" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

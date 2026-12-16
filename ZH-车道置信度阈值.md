@@ -13,10 +13,10 @@
 
 `OnnxLaneThreshold`
 
-将实线或虚线候选判定为有效车道所需的最低置信度。
+判定实线或虚线的最低置信度。
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="7f136387b15ed6fd242bfdf194e721c968828d9f2da8d2ffaeb2dae0553840ad" semantic="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ab5252abb32b5c88a3a85519ae56e3cc93afafe6c0cdd5df3fefe661cab58e53" semantic="12bf204afba06c87dfc64f62fc32e0fbd0c3f9343ab0e6516dd1e3f5fab8553d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `25%`

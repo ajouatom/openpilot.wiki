@@ -13,10 +13,10 @@
 
 `CruiseCoastingPercent`
 
-0%保持原有控制。在超过设定速度时减弱巡航减速，接近余量上限时恢复减速。不提高设定速度，也不关闭SCC。仅在无前车、停车或外部速度控制介入的普通巡航中生效。
+0%: 原有控制 超过设定车速时减弱减速，接近余量上限时恢复。 跟车、停车和外部控速时不生效。
 
 <!-- CARROT:AUTO:BEGIN CruiseCoastingPercent -->
-<!-- CARROT:AUTO:SOURCE facts="aacd2e5d376a1f801269d875a1fec89f64c0c5abb8fef7f6ccb78bd179d0238f" semantic="9e7ec0cc19d4be87699aad493790df42abd5125510f4ee68a4722b620c403b7a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="705731084134f28c32f4e802523c8bdbce3dbd78f8b62ff1b15de1e90aab42fc" semantic="08b8e385c570cbad2dc6ed19c017a0d1d45ac7d8d9950310b4e4ac7449a0a8a7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0%`

@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcMode`
 
-0:사용안함 1:차선변경·턴 2:차선변경·턴+속도 3:속도 우회전 전 자동 차선변경 거리는 세부 설정에서 조정합니다. 0m는 끄기입니다. 추가 기능은 1·2번에서만 작동합니다.
+0: 사용 안 함 1: 차선변경·턴 2: 차선변경·턴 + 속도 제어 3: 속도 제어만
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMode -->
-<!-- CARROT:AUTO:SOURCE facts="857209ad041f8656fd6ed56780db75378485076558eb9c96fb0d4f0eab4958d5" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7a561bdd1b0cbb00c5eaef0c3b6a0f01de694898c51e23e721a3f80fdd2ac66a" semantic="45eb06587589ad80e139785024152a7d4b2132f0c32f8b33eb45120e8d95c808" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

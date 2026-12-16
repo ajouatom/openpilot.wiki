@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcRightLaneChange`
 
-0米关闭。确认是高速公路时使用设定距离，其他情况最多500米。适用现有 ATC 变道条件。
+0 米: 关闭 ATC 模式 1、2 下，在右转或右侧分岔前生效。 高速及快速路: 设定距离 其他或未知道路: 最多 500 米 开始时车速须达到 30 km/h 并满足安全条件才可变道。 转向灯按其设置工作。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="70e11e8af4b105fca7e283cb48287edc265b1f9acf4e80865ee46646f3ce60a4" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d4d3292117205cb53d9eaadcf6f89106f277b2947b2dbeb2bf0a8ecc3ff68df8" semantic="a15064f8b83fc20450fe46e835c3d152094e746fb891a36e579b0aa5f632a68b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0m`

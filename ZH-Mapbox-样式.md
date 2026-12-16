@@ -13,10 +13,10 @@
 
 `MapboxStyle`
 
-0: 默认背景, 1: 深色背景, 2: 卫星地图
+0: 普通地图 1: 深色地图 2: 卫星地图
 
 <!-- CARROT:AUTO:BEGIN MapboxStyle -->
-<!-- CARROT:AUTO:SOURCE facts="80908bd5680d717abfc45061dbb73ce5b78e3700182be5ba3cd1f30db100dcc5" semantic="4fa181aa8b1ee134ff859a4de7be4d66b9ab4e4a0dbaef9ee15a589c4024141e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="01c1cea0947272ccf06fcf18bdd6a9250597fbd11b4bf66cc0a6c27bec2a0c3b" semantic="fd00da9e7fd65789d01a62c462da6299d338e5e840ebb8705493d78f519180c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

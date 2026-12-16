@@ -13,10 +13,10 @@
 
 `LatMpcAccelCost`
 
-(레인모드) 횡가속도제한 낮으면 민첩성증가 안정성감소
+낮을수록 레인 모드에서 민첩해지지만 안정성이 떨어짐.
 
 <!-- CARROT:AUTO:BEGIN LatMpcAccelCost -->
-<!-- CARROT:AUTO:SOURCE facts="611a30cd94908b5e6009e95f7ae0c316395722bdc66263d2f9836be01780dbcf" semantic="8538f6cbd23edf0ba7f4d95ad4afb9b20e5a66792ca42c8559874d43490b0ca6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="921f01974a7eca4781dc55404cdf0b7faaffcc0f5fd86da06ed3ccd0cf16533f" semantic="b08fb334275660d7048ad8dc6ceb0fc7780cd2b008a0d7a07047340ef1752bf1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

@@ -13,10 +13,10 @@
 
 `OnnxBsdIntervalMs`
 
-从广角摄像头再次执行 BSD ONNX 推理的基本间隔。
+广角摄像头检测盲区的间隔。
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdIntervalMs -->
-<!-- CARROT:AUTO:SOURCE facts="57939932d961be3e8843bd1da5f88d293c267f06935b4ca95cff8fd4df103e56" semantic="8156f300015b69311234a92f46c5392b9dad5625ed97a7a4df3397baa69dbb41" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b09b27d35adc4a9b618d6c47e58e72b2200193d87268276113f3f68b64bd6f02" semantic="aa19a1f83446252ad9cb207017e5e4eacd7a1953d579c11abbd76a47e96fafb3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `250ms`

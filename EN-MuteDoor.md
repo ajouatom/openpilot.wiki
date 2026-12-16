@@ -13,10 +13,10 @@
 
 `MuteDoor`
 
-MuteDoor
+Ignore open doors. Door warnings may be suppressed.
 
 <!-- CARROT:AUTO:BEGIN MuteDoor -->
-<!-- CARROT:AUTO:SOURCE facts="00ea196d2c126b86c2271f5e3d328bef08146b3d2d90743ee52352ae86cea5cf" semantic="2e4b627828fbc876d79a4469748d14cb1cd2ea8824c9f737817ecc770bcaf8db" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6d63e0b5b70bb54653fc715f5296e9db21cde29af18125c673d2cb26c221dfe3" semantic="5eee0d498ce2932a332f8fbf21d49814c465a0c6eb2f8a8b925f8e556bf10b92" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

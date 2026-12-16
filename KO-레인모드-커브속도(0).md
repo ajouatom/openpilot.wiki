@@ -13,10 +13,10 @@
 
 `UseLaneLineCurveSpeed`
 
-레인모드를 설정속도 이하에서는 사용하지 않습니다.
+커브 속도가 설정값 이하면 레인 모드를 해제함.
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineCurveSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="4a2ba2db5065867fbf153c7f425d2a186a4b750645f2e23a38a7b38fdb1a5972" semantic="ba0eea8757a1b91d43653961d6c80ce6c8384ba9524d5ee91a71df24e30beb5e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8730bec29f80790f632e8b610ddd248cc9d7d5a9c770e01be0d94dd6946b1a8b" semantic="24d897c5c14d954e75af75fdbbcf0f1de3906b533e0e1effa4e6966059a9dab5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h`

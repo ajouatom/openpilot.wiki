@@ -13,10 +13,10 @@
 
 `TFollowGap3`
 
-크루즈갭 3단계의 기본 차간시간입니다. 50=0.50초. 속도별 TF 배율과 주행·감속 보정이 적용됩니다.
+갭 3단계의 기본 차간 시간. 50은 0.50초에 해당함.
 
 <!-- CARROT:AUTO:BEGIN TFollowGap3 -->
-<!-- CARROT:AUTO:SOURCE facts="526a1d8a16fa618e9b7549a56938bf214ff29396dfce907e5be35ab31aabdd8e" semantic="9716f07b3b27c698d4848f5f0616674737d977a27f883067bb593444a3008774" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="68983f489555ec7faaece04765af1795f0f1a0d87b6586e15cdaa51afb064182" semantic="996c243fa91debfe4f7c4c061dd20b2f0ce24f7fbdc97cd112788ed27376d8db" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `140`

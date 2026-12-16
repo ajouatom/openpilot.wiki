@@ -13,10 +13,10 @@
 
 `StopDistanceCarrot`
 
-停止距离 \* 0.8
+跟车停车时的目标间距。
 
 <!-- CARROT:AUTO:BEGIN StopDistanceCarrot -->
-<!-- CARROT:AUTO:SOURCE facts="3a682cddb4dd0601aac3a0e683031a560343e4f471cc9a2b328388d41d341ca6" semantic="828f04295b09ba58b2345b32de89023747b2e835cd5f40e45378caea5d4fc7d8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="25fd96cb458d26bae8b6cf487206e1fba072c82043651f185ffffe7fd32770ea" semantic="0e5e3a4940484e82fae18f31da95989649406e2cf58f077dc3df469cc70dbf99" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `600cm`

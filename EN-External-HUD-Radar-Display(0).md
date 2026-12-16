@@ -13,10 +13,10 @@
 
 `ClusterHudRadarDisplay`
 
-0: Default (merge nearby radar points) 1: Detail (raw radar points)
+0: Merge nearby radar points 1: Show individual points
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarDisplay -->
-<!-- CARROT:AUTO:SOURCE facts="635f1c1f5853ac8b5547617b63f810a8bff13caf400a7220b4ac6e5dbd712959" semantic="c0542f70ce7ff639693facf6fed2c23f3d14b8dd10885a9e546818549e5afdce" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f55644189810eef422498086172387f4f24cd55ac8fed07132b59c66b22238fb" semantic="eb33ca3b68ec0c725d985d0bab1c5895017e51a3df473a66c2ae77fb95c8a669" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

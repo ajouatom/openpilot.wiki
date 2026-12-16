@@ -13,10 +13,10 @@
 
 `AutoTurnControlTurnEnd`
 
-(APN) NOO Completion Time Distance (Speed × Time)
+Braking completion distance equals speed × time.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="46cb44904021f8eebd229c4c5e6f6a35204627f8aef9ba79a6e2f2d97a974281" semantic="55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0e6faa348cc728c2a70797b0e7e60650b46a2879555657c989cec2e810200d64" semantic="adeb1e3215ec88cbf663fbb6e6dcb06b8253ce06e625de9a2317bf5fa872eb81" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `6`

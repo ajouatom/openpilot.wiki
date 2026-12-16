@@ -13,10 +13,10 @@
 
 `CruiseMaxVals5`
 
-Acceleration from 110 km/h to 140 km/h
+Acceleration at 110–140 km/h.
 
 <!-- CARROT:AUTO:BEGIN CruiseMaxVals5 -->
-<!-- CARROT:AUTO:SOURCE facts="f6ef6ee6751afe778bdadfc536d35fd6c9966802956f936cc8465f618bb2d65b" semantic="a0f4ffd54b85589db8416339bd40445bb361ec457c039fe5e700bad5f7e4c5ae" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fd33ab69739c23d56c0fba3b81a912932aec924b6d37c6b669bc8b452d297517" semantic="68543f89c25af5afb7073266297cc3a059f3128198ad7724ae1b693f9fe4e002" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `70`

@@ -13,10 +13,10 @@
 
 `AChangeCostStarting`
 
-출발가속도제한, 0:빠른가속도
+출발 가속을 제한함. 0: 빠른 가속
 
 <!-- CARROT:AUTO:BEGIN AChangeCostStarting -->
-<!-- CARROT:AUTO:SOURCE facts="3ab6304ff512960839cc74428b72fee8b008468a11108b475dc1ab39db483661" semantic="66fd2bf8a16210234cb0ec52d03ef432cc413d2ec880fd815f8fb436da528c88" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="35d6d3b60aabf11895c0a9b77547c54206b042c39d4ad6bf5228ac499d6609f5" semantic="8281d357af99b6dfa5bf3e30b7614ca33ef124caad6ad8245e463e0cb1e553a0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `10`

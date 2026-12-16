@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcTurnEnd`
 
-NOO완료 시간거리(속도\*시간)
+속도 × 설정 시간으로 ATC 감속 완료 거리를 정함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="4626c03262a46ca3e7fdd5cfde7068ce0237bc3d5343946b8fece04861ab4af1" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0a9189091cafb2c015e02f46bcd871ed7df008b69d180ba8232e3ec1161fa27d" semantic="f57bda380fefe508ecae64ee71977dda9a2f04abd436fcf2f4f29f08af53c406" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `6`

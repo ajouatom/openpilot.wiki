@@ -13,10 +13,10 @@
 
 `AChangeCostStarting`
 
-AccelCost Starting, 0:rapid starting
+Limit acceleration from a stop. 0: Quick start
 
 <!-- CARROT:AUTO:BEGIN AChangeCostStarting -->
-<!-- CARROT:AUTO:SOURCE facts="a4361bb150d95ad771f44ddb234bfc2f7fd840ca96a49e6ac63e544ed7aae93b" semantic="66fd2bf8a16210234cb0ec52d03ef432cc413d2ec880fd815f8fb436da528c88" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7e343c74b8de686f9d4dc7b46de119b3cfe59d69bfdfeaa5f595642f720d34e4" semantic="8281d357af99b6dfa5bf3e30b7614ca33ef124caad6ad8245e463e0cb1e553a0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10`

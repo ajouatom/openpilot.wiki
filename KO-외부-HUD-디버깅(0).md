@@ -13,10 +13,10 @@
 
 `ClusterHudDebug`
 
-0: 온로드에서만 1: 항상 2: 항상+UI 3: 항상+Navi
+0: 주행 중에만 켬 1: 항상 켬 2: 항상 켬 + UI 3: 항상 켬 + 내비
 
 <!-- CARROT:AUTO:BEGIN ClusterHudDebug -->
-<!-- CARROT:AUTO:SOURCE facts="48cdacfc5b862aa0f2ded3ce0c91af7656e4af6012b5de0cfed2d2e95b5c03f1" semantic="f3690826c5fa0e74264bedafa8192c8a74e880f3190c33ebf87d9b5748bcdf27" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="116541f771cef3632b234ef3451b48f0cb1a33f2a3073f7cfd0824473f866197" semantic="4ebd620199f1cb2edb1ccbf3691c4c09c0d84adc51de28234e7f167e1ea74c1e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

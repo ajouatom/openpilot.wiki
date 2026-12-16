@@ -13,10 +13,10 @@
 
 `AutoGasCancelSpeed`
 
-松开油门踏板时，当前速度低于设定值则取消巡航。
+松开油门时，车速低于设定值则取消巡航。
 
 <!-- CARROT:AUTO:BEGIN AutoGasCancelSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="068961b579ca4eb58319f02aaf5d40f1890aff762acc2a10ec31284d3487f6c0" semantic="aab994319d3da1bd0b7c5e38cf40bbb3ef3f80f31d5b4b82ed25fedd8629bc6c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="33c3cc75aadf95c790473781f691867ed72aa8a6fd1380af9056233557ee3919" semantic="a0fb5096516fa2ac288485a05f75099803a220a250dd6492fdaf9c6361627b63" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `30km/h / mph (IsMetric)`

@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcRightLaneChange`
 
-0m는 끄기입니다. 최신 고속도로 정보가 확인되면 설정 거리, 일반도로 또는 도로 정보 미확인 시에는 최대 500m를 사용합니다. 기존 ATC 차선변경 조건을 적용합니다.
+0m: 사용 안 함 ATC 1·2에서 우회전·우측 분기 전에 작동함. 고속도로·자동차전용도로: 설정 거리 그 외: 최대 500m 30km/h 이상에서 안전 조건 충족 시 차선변경함. 깜박이는 설정에 따라 작동함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="74cd73382b10f774809cc76184bc886d214c52b4ebb4b79f76bbe9487d497795" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="15d0c5b10da97f7341cb0d897fdefdf0f9c1a7708fbcc0a82e2855255f873941" semantic="a15064f8b83fc20450fe46e835c3d152094e746fb891a36e579b0aa5f632a68b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0m`

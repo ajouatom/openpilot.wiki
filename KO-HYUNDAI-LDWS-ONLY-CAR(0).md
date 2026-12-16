@@ -13,10 +13,10 @@
 
 `IsLdwsCar`
 
-LDWS ONLY CAR는 ON
+차선 이탈 경고(LDWS)만 지원하는 차량에서 켬.
 
 <!-- CARROT:AUTO:BEGIN IsLdwsCar -->
-<!-- CARROT:AUTO:SOURCE facts="56e2a71714521fae4d2acc44e1fa09d68ccc29837aa1ec2966f66cc24a879602" semantic="34f98ba7f7fd321a9bdd1b0e97bda0d45664cf5d320a3024bcfddb0784f5c889" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a09c2c673e10e7c244119c33a90f2527f7238d8920b27ad27f330f0d528735a2" semantic="ac6f044ae95121e9e5d9875bde962a3fe04d0e8720d8c69ab81d03ecfac3dcfd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

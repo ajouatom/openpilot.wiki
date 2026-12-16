@@ -13,10 +13,10 @@
 
 `RecordRoadCam`
 
-저장소에 비디오 녹화 0:녹화안함,1:일반카메라 2:일반카메라+광각카메라
+0: 녹화 안 함 1: 일반 카메라 2: 일반 + 광각 카메라
 
 <!-- CARROT:AUTO:BEGIN RecordRoadCam -->
-<!-- CARROT:AUTO:SOURCE facts="649532970663a116c715887082c8273b9cdc86b1933a2e8b5091ee2a48195be2" semantic="ae86d8c67fad0c96a2cfaad63d1ccea6d5408fea17c62cd5a549ab67faf97d69" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c4acc873b0cb865e6c372a3c7e65bd5b7b81e9f582c2ea89cc9548e4836f4a0e" semantic="846224f87c1a5f81da23700b4ec8f36f125bea3361dc8d5b667d10ca7d78e400" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

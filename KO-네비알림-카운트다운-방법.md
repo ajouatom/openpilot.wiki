@@ -13,10 +13,10 @@
 
 `AutoNaviCountDownMode`
 
-외부 내비 연결 중에는 외부 내비 거리만, 미연결 시에는 순정 내비 거리를 사용합니다. 연결 상태가 바뀌면 이전 카운트다운을 초기화합니다. 0: 알림없음 1: 턴지점+속도 2: 턴지점+속도+방지턱
+0: 알림 없음 1: 회전 지점·속도 2: 회전 지점·속도·방지턱
 
 <!-- CARROT:AUTO:BEGIN AutoNaviCountDownMode -->
-<!-- CARROT:AUTO:SOURCE facts="d9e73548d8bb5459854a22192745dca370540f833eb7a8d8fc8e274865b257d7" semantic="164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="422b2ad032004f3f269e150b66bec90c78b0840b925a69b44dc03f4e4dd8db7c" semantic="f535576ee13f33f4484be74db2ce4992de7e5c670ffcc8f8eefee97ee211a17f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `2`

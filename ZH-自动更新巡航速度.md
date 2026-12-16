@@ -13,10 +13,10 @@
 
 `AutoGasSyncSpeed`
 
-如果踩下油门且速度超过设定速度，则更新设定速度
+踩油门超过设定车速时，按当前车速更新设定值。
 
 <!-- CARROT:AUTO:BEGIN AutoGasSyncSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="9a01082ef4d4c6b592fd1ec57aaf04bc21d3a7a17770edddced6008618431aef" semantic="b7d50e021ae02dfaf5a91c4919bed99b902eecbb6a56c177e5cbdc093c729db0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c2d44b9d98bbc6311f99eabb6f121f72d9eb76976f3e10df5ab8b79d8ba5240d" semantic="4933a220534a0fb1b00709a5f7d60cca8b0b9127760288d720dea4b64bf4ca94" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

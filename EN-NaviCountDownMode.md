@@ -13,10 +13,10 @@
 
 `AutoNaviCountDownMode`
 
-Uses only external-navigation distances while connected, and stock-navigation distances otherwise. Changing the connection state resets the previous countdown. 0:not use, 1: turn point + speed, 2: turn point + speed + bump
+0: Off 1: Turns and speed 2: Turns, speed and bumps
 
 <!-- CARROT:AUTO:BEGIN AutoNaviCountDownMode -->
-<!-- CARROT:AUTO:SOURCE facts="0226a6962074019817aa7aabdca880556f39740be5ccd79cf8fbc29dd70ac54d" semantic="164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3af3b18f037458efbec385dfea0ac25f6f30fc311b0cd0633d3f846d92c3186b" semantic="f535576ee13f33f4484be74db2ce4992de7e5c670ffcc8f8eefee97ee211a17f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `2`

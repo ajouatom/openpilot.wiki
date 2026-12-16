@@ -13,10 +13,10 @@
 
 `HDPuse`
 
-1:While using APN, 2:Always
+0: Off 1: With APN 2: Always
 
 <!-- CARROT:AUTO:BEGIN HDPuse -->
-<!-- CARROT:AUTO:SOURCE facts="82b995658173bf2c4f84726ee1af19eb1faf3e2b7066c20e43e84d70bf04bbb2" semantic="81f1a1ef230e556daa86169f16be0dde67d63f336598dd28620fff74b35b9139" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7477ef27fd950066d6835ec9eadb94385a3ba9e9de03e1f5a99335da9f7e678a" semantic="2c9b4396e441ef0ff1241e7e9b94fa0914268200ad0bdba8baa1cd920a46a24f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

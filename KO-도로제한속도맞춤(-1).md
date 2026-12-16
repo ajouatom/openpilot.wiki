@@ -13,10 +13,10 @@
 
 `AutoRoadSpeedLimitOffset`
 
-도로제한속도 + 설정값 -1: 안함,
+-1: 사용 안 함 0 이상: 도로 제한속도에 설정값을 더함.
 
 <!-- CARROT:AUTO:BEGIN AutoRoadSpeedLimitOffset -->
-<!-- CARROT:AUTO:SOURCE facts="b2d36fe54f51f42828ffbff50e0034bf5881da4ea9f8775f3ac5c14e7884f040" semantic="4e35d5a4d2ce2702b10b336d7e982781e60ea48724b8f97f29540fa36a14137d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="bbd37cbfb5e1703a7a3206c884c847ab8b4e46beb1595995af1bd611c7bf85df" semantic="fad9e9c0c4ec5d230a18a4b6c806137bdd721167d55f0c74cd227d83d3ac7afc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-1km/h`

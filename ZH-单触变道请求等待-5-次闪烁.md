@@ -13,10 +13,10 @@
 
 `LaneChangeLeverWait`
 
-仅限现代 CAN-FD（0x3C1 拨杆信号）。单触拨杆后若变道未立即获批（BSD、侧方车辆、车道线等原有判断），从拨杆起保持转向灯并等待 5 次闪烁（约 4 秒）。期间解除则变道，否则放弃请求，剩余闪烁不会再触发。锁定拨杆时照旧持续等待。
+轻拨后最多等待闪灯 5 次（约 4 秒）。变道条件仍不满足则取消。 仅适用于支持的现代 CAN-FD 车辆。
 
 <!-- CARROT:AUTO:BEGIN LaneChangeLeverWait -->
-<!-- CARROT:AUTO:SOURCE facts="619c4c4b310e4805fc1faa123ab22c11fd6b8def83e3b1f5d1cba3ad63dcaa26" semantic="ea223332818ad995bfa4b772614a0e20f4c64f676f70ec1be8afd5eb871ae2db" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="21f5126ead99296fd3e09e1dc88d776b1c13b4db43c2f16ad9c6775f8ade7625" semantic="ae33831bc0e5141171b75224bf864786e7903e5addc1ddf98a8150add9c62d6d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

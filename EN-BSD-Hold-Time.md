@@ -13,10 +13,10 @@
 
 `OnnxBsdSmoothingMs`
 
-Smooths BSD confidence; an active warning clears 15 percentage points below its activation threshold.
+Smooth BSD confidence over this period. Clear the alert 15 percentage points below the trigger threshold.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdSmoothingMs -->
-<!-- CARROT:AUTO:SOURCE facts="c7cae7fff0027addb2261106c8a30b6fa40796c134620f12fdba9941feb98107" semantic="fbbb637458a2aa850365acb0eff1f4fa744b9934ed8dfd981401753968ba6375" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a197adf9fa9403bd1bf97f9a947acdb6c5c0d4009752158229c841f22ee5d822" semantic="37da22c6a53b6b2ce4254c3a2638735ac077aff8361123271e1cd58ddaafb443" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `200ms`

@@ -13,10 +13,10 @@
 
 `CruiseSpeedUnitBasic`
 
-SET/DECEL up/down speed unit(Basic unit)
+Basic cruise button speed step.
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeedUnitBasic -->
-<!-- CARROT:AUTO:SOURCE facts="df3f8aac6a5548902e78c1e0ae02de266915e34dec8643fa00e04f16f54e0b35" semantic="35a68519a9ccc12a45ae170f34a5b8fb630ba7ea4adf6ed13f0f56d871249075" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a88289d7dc8a891f19bfa5ea7fd1b7fe0addd194c8eb0dc10008c56060ff63ba" semantic="ca16809c2a75a27b98656daad465243fc6cf85000e49660ce9ba39e0666844b6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10km/h / mph (IsMetric)`

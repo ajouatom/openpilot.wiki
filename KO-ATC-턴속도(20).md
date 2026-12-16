@@ -13,10 +13,10 @@
 
 `AutoTurnControlSpeedTurn`
 
-ATC 턴시 적용속도 0:사용안함
+회전 시 목표속도를 설정함. 0: 사용 안 함
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlSpeedTurn -->
-<!-- CARROT:AUTO:SOURCE facts="e89c4b82115316b2b103d7de1fdc6028f10964cf16b5e7c583f45fc2a4a28a78" semantic="faad48b2a790f2c99af8ac2842c96d8e3a430972367fdf5e0eb2fa6ebfc3f18f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b486b2263412a2e8f4e6e995b6a7faa1ba3e9c54ed6196f2a60d4c9edd98f40b" semantic="343ab947f2017113e8b11038c40baf40d708b938439fde241f23947ddcde4049" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `20km/h`

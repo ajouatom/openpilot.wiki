@@ -13,10 +13,10 @@
 
 `EnableCornerRadar`
 
-1: 开启角雷达, 2: CCNC 车辆的切入检测
+0: 关闭 1: 启用角雷达 2: 检测加塞车辆
 
 <!-- CARROT:AUTO:BEGIN EnableCornerRadar -->
-<!-- CARROT:AUTO:SOURCE facts="4e0a01f35c9c9604da0eb04f87f4176525f446f3491c66c12d94935f0509c79c" semantic="f3344cc43f62d863ecb64a7db5ee5dc1890061598ea1a111001723780943390c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c555fe7c3d17b7973143a5cdf1fcfbb564d125281fd780f4c7532ffe1e4bd75e" semantic="67f4b4a95ce12cb46b4b65c5a53093fc99ba83ff269d87c41cebe8078790b43d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

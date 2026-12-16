@@ -13,10 +13,10 @@
 
 `SoftwareMenu`
 
-메모리오류가 있을때 끄기
+메모리 오류 발생 시 끔.
 
 <!-- CARROT:AUTO:BEGIN SoftwareMenu -->
-<!-- CARROT:AUTO:SOURCE facts="003ad3b78ac120170b8f90fd4e9772ce6b87e3cf10b094dbbe24231173ebb8a5" semantic="faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4643809ee79a62240e980a3a4705b5e00010ea1e12a128c1f73aac097ccb1dc1" semantic="3c1467d73d6743db5954c9be282689b26d438695eadab4601a402cf0d1c9f455" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

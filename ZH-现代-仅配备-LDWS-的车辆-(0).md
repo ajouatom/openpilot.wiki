@@ -13,10 +13,10 @@
 
 `IsLdwsCar`
 
-仅配备 LDWS 的车辆
+仅限只有车道偏离预警（LDWS）的车辆开启。
 
 <!-- CARROT:AUTO:BEGIN IsLdwsCar -->
-<!-- CARROT:AUTO:SOURCE facts="09019f5fa42373ed213f008204b7e0cf2e5a36279c8ac947eb8bfcbf7109ab8a" semantic="34f98ba7f7fd321a9bdd1b0e97bda0d45664cf5d320a3024bcfddb0784f5c889" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6ca98f3dca2f19e5af7fb067da7bb8f18fc57db68853162df31137bf0f9a7ee5" semantic="ac6f044ae95121e9e5d9875bde962a3fe04d0e8720d8c69ab81d03ecfac3dcfd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

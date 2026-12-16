@@ -13,10 +13,10 @@
 
 `LateralTorqueKiV`
 
-转向累积误差修正 — 推荐 20
+修正累积转向误差。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKiV -->
-<!-- CARROT:AUTO:SOURCE facts="44d8b8c7eea76e55f7feb2fcef736df060847af9c9d05fa33a47dc916890c27d" semantic="1009f0b89dab98fe24e61983fa04ccf3c2daebed428a26b892370ecf0301a095" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7269d1aa5801eee85f73234b0a2213d989124cf73ede5c7a7615ca8970a97796" semantic="8407ba3afdfe4fe0a0260177164b68b463ba32d49bc8f811d6dadc8d196ebffe" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `10`

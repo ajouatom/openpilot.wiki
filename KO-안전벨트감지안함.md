@@ -13,10 +13,10 @@
 
 `MuteSeatbelt`
 
-안전벨트감지안함
+안전벨트 미착용 감지를 무시함. 미착용 경고가 나오지 않을 수 있음.
 
 <!-- CARROT:AUTO:BEGIN MuteSeatbelt -->
-<!-- CARROT:AUTO:SOURCE facts="b0cf61b5607c6c3982caaf5e3ec51c3e1d4996f989900a02832416d5a327304c" semantic="1ebf5b7d58dbd61bfd90f74ebd2f43ac41e416f817f1109e30249922d3cd775e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="16de67547c9f98700cf235fa47ccc01e15644ab92f9b2ccc17da11a23145fd2f" semantic="2cb0eb12fec314f8a4930a0b3b4bdce3108a51229079742298d5026d1fc4247b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

@@ -13,10 +13,10 @@
 
 `UseHiPass`
 
-When enabled, disables ATC deceleration at tollgates so speed is left to lead following, curve control, and the driver. When off, uses the existing road-limit tollgate deceleration.
+Off: Slow to the toll gate speed limit On: Skip forced ATC slowing at toll gates
 
 <!-- CARROT:AUTO:BEGIN UseHiPass -->
-<!-- CARROT:AUTO:SOURCE facts="e30cd2a0070d4368250e2a20bb3a340277f2546434f637e3130cd56fc3c2f36b" semantic="d6396051cb9020c58643cea6ed2af5e883c017ac7e919048685b30f3d0b0e8a6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c6307739959742deffc694fe955bf7d7b373c915d2af6b9892560761a74ab214" semantic="87708445bab790f479eff085b1229087ba490fc6ff912867589fe25a11e94e2f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

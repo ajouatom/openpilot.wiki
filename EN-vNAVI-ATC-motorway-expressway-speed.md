@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcHighwaySpeed`
 
-Sets the ATC turn and fork target on confirmed motorways and expressways. Zero uses the existing speed behavior.
+Turn and fork speed on motorways and expressways. 0: Use regular turn speed
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcHighwaySpeed -->
-<!-- CARROT:AUTO:SOURCE facts="a0c26121414751e503d0a79620154d2870457124e68b8ff0926827c899a44a16" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="04882ba31bda96ce32febc5b068cadd4507adf07c40e860f596385e1494e5fed" semantic="19e25737b4a157711c33243e83328d8b50c94c2874bee060dea58347af988956" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h`

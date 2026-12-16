@@ -13,10 +13,10 @@
 
 `LatMpcMotionCost`
 
-(레인모드) 헤딩가중치
+레인 모드에서 진행 방향에 주는 가중치.
 
 <!-- CARROT:AUTO:BEGIN LatMpcMotionCost -->
-<!-- CARROT:AUTO:SOURCE facts="62db1f934a755fac8be02719f0fecce4dc23ddbde748d8595a4b3900367c3ffa" semantic="1bdf8d77309360a95334d5df9779a59844b5330500ee823a8f43986ad8d5667f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="21f0947cb40572cdd7030ddb201770c7b83c0508c59013dd794179c06229475a" semantic="770e4012a880d42e35d37eadb472235aeab1cab9a2dff60375522ed64d61b383" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `7`

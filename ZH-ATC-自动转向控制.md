@@ -13,10 +13,10 @@
 
 `AutoTurnControl`
 
-0: 关闭，1: 变道/转弯，2: 变道/转弯+速度，3: 速度。右转前自动变道距离在详细设置中调整，0米关闭，仅在模式1或2下工作。 ATC 自动变道时，如果检测到驾驶员反向转动方向盘，系统会同时取消变道和自动转向灯请求。车辆转向灯可能会短暂继续闪烁。
+0: 关闭 1: 变道和转弯 2: 变道、转弯和控速 3: 仅控速
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="3215da52d62163c0e39d72764f603bb9dbe2e99a7ca91677d651e3faa4ed3343" semantic="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6137214655232451237206275c9c3311b8de1f6a6ee585f0dcb84df79c2e83d4" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

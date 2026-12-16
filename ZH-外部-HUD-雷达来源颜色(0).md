@@ -13,10 +13,10 @@
 
 `ClusterHudRadarSourceColor`
 
-0: 默认(所有车辆灰色) 1: 开启(SCC=R, HDA=B, RADAR=O)
+0: 车辆均为灰色 1: SCC 红色、HDA 蓝色、雷达橙色
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarSourceColor -->
-<!-- CARROT:AUTO:SOURCE facts="b8f856f41f972e0966b8cf4682c7404cbc36e1bff7313f8e89242adaec5796ea" semantic="e1a4577beb594b1aee54203a64b4d871bb2dcc847004a709ddfd411c1a3f15b9" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b6eedf172f66e4c56af3382614e41eea0d069fa586df86e455b667b2722a1314" semantic="67ce545510934b1301696e4e79b02d096bdf5d5b65f86a78e8641bc3dcd77bb2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

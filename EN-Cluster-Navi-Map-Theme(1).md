@@ -13,10 +13,10 @@
 
 `ClusterNaviMapTheme`
 
-0: Auto 1: Dark 2: Light The external navigation app reconnects automatically when changed.
+0: Auto 1: Dark 2: Light Reconnects external navigation after changes.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:AUTO:SOURCE facts="3a88d9dba8ca8beae4ad1b7782d7a9a9f112d09e04ec983d0b6e6c2da79795e2" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="09cf97b8715f041603374e70aa8d68afda3de11d2aaffbb556c0185e5ebdeaa4" semantic="8ec06949a361ee6c9eb85b19bd46e552c09667ebfb0c8f31df07bc5308a8c652" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Dark (`1`)

@@ -13,10 +13,10 @@
 
 `AutoNaviRearCameraHoldDistance`
 
-When external navigation reports a rear speed or rear signal-and-speed camera (TMAP 75/76), retain the target-speed cap for this distance beyond the camera. The position is captured within the final 50 m and tracked by traveled distance even when guidance disappears or changes to the next item. Units are meters; 0 disables the extra hold. Increasing the value holds the cap farther beyond the camera. Stopping does not consume the distance. Disconnection, off-route status, or a new navigation session clears it. This distance does not apply to stock CAN warnings because their rear-camera type is not identified. Countdown completion does not end the speed hold.
+Keep the speed limit for this distance after a rear-facing camera reported by external navigation. 0 m: No extra hold
 
 <!-- CARROT:AUTO:BEGIN AutoNaviRearCameraHoldDistance -->
-<!-- CARROT:AUTO:SOURCE facts="dfc62aca573d29dff3bb5875df8af56778460e82e723a8b271f61b3136ab69af" semantic="dd3bce6a935a476d8b4677157550799b48abb73be3d7dfed2188ceed509fde7f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="48873151f63de92239546baf12498111de2b36519b680d1927b95ef2d2219647" semantic="a2e579bbec3d9e22929aa84837e1318825372586d87c8aa322ce8ea956c9f881" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100m`

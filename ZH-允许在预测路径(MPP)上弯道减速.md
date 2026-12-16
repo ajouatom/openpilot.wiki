@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveMppControl`
 
-开启原车导航弯道减速后，也允许对未设目的地的预测路径减速。关闭则仅用于目的地引导路径，仍需满足高速公路、匝道和路径有效条件。
+关闭: 仅导航路线 开启: 包含未设目的地的预测路线
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:AUTO:SOURCE facts="b59cd8520f729a35f1f2658f32fd9ae20fc3ec6888a3b995f7ea5278238aeae0" semantic="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a00bf14079981520518dbf10d6275cad7f04e40f7eb3da087c5c9bc269131599" semantic="28898aac253a0b468498f2e73bd64d693173f6391a82ce20b5b0c610ed0230d6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

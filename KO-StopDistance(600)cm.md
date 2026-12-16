@@ -13,10 +13,10 @@
 
 `StopDistanceCarrot`
 
-정지위치 \* 0.8
+앞차 뒤에 정차할 때의 기준 거리를 설정함.
 
 <!-- CARROT:AUTO:BEGIN StopDistanceCarrot -->
-<!-- CARROT:AUTO:SOURCE facts="cda4ed210c1cc88c5be3c4061f257045895de3b652c19bb4e0b8f01af6bb2320" semantic="828f04295b09ba58b2345b32de89023747b2e835cd5f40e45378caea5d4fc7d8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f7a21567d56c112deb25423a8c23dbd0146a64781571cfcf783afef5959f7cf9" semantic="0e5e3a4940484e82fae18f31da95989649406e2cf58f077dc3df469cc70dbf99" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `600cm`

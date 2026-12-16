@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcTurnEnd`
 
-(APN) NOO Completion Time Distance (Speed × Time)
+Braking completion distance equals speed × time.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="017e0c761b5db350584790243b4b7caca63d0a52759fa0fe53832cd61b101416" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d4be4fe7dc52661a48800179696d951d16d60103f243f9784deda3b00290b896" semantic="f57bda380fefe508ecae64ee71977dda9a2f04abd436fcf2f4f29f08af53c406" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `6`

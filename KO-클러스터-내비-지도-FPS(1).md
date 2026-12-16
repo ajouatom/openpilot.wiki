@@ -13,10 +13,10 @@
 
 `ClusterNaviMapFps`
 
-0: 5 FPS 1: 10 FPS(기본) 2: 20 FPS 3: 30 FPS HUD FPS와는 별개이며 지도 비트레이트는 자동 설정됩니다. 변경하면 외부 내비가 자동으로 다시 연결됩니다.
+0: 5 FPS 1: 10 FPS 2: 20 FPS 3: 30 FPS 지도에만 적용함. 변경 시 외부 내비를 다시 연결함.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapFps -->
-<!-- CARROT:AUTO:SOURCE facts="25566109586f91e6934006b81937cece9d907d8fb5c8d7f836c0f4c4e82d1fee" semantic="60a988eea43a59afc28a79f8db4eb165d0c12f35d06be7d5355a8d51c79c7451" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b5a7b9f5bfbdacf620e7b2fe35ce5735cb4c9c2ce7bf03daadc28a22a0e45165" semantic="897d1815e8f30fb0aed14add86ebab1a996ee135a40d53add0088eeca5f49cc6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** 10 FPS (`1`)

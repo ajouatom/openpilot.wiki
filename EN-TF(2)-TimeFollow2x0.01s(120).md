@@ -13,10 +13,10 @@
 
 `TFollowGap2`
 
-Base following time at cruise gap 2. 50=0.50 seconds. Speed TF and driving/deceleration adjustments apply.
+Base time gap for level 2. A value of 50 means 0.50 s.
 
 <!-- CARROT:AUTO:BEGIN TFollowGap2 -->
-<!-- CARROT:AUTO:SOURCE facts="fe6e62dd612f062f5059076d3954c018978d82b44fbd99a69a55bde9ab697470" semantic="4352d22a167ac26fa0a74811c302d3a719e21aaf91e7e7767b23e77fec61b555" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ecbc3a5f1969ea24a2f822ad1d9d3ae6f97bd0f2f46f63947443568cace0672a" semantic="c97db9db14fe078a249201cf20556612033c208dc3f464647af6de927bd6e6bf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `120`

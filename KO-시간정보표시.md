@@ -13,10 +13,10 @@
 
 `ShowDateTime`
 
-0:표시안함 1:시간+날짜 2:시간 3:날짜
+0: 표시 안 함 1: 시간과 날짜 2: 시간만 3: 날짜만
 
 <!-- CARROT:AUTO:BEGIN ShowDateTime -->
-<!-- CARROT:AUTO:SOURCE facts="2a576cd03406d5a48fcf68a4fb3c4cf8df8205fde8eb62efa0a886700302bd6a" semantic="8a8a68471ac48ff4050425e0bbfaa30b75d9672c261cc13c269e729cc3d39c41" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e2c25e44f55c64043f4d05846d45367285a039b1211ef9ee64973105d84b31f1" semantic="5bbacd31ae41bb4f1361663612660642ec0e8c964ea72e3dd8237ad8ca796c6d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `1`

@@ -13,10 +13,10 @@
 
 `CanfdBlinkerKickMode`
 
-How Panda/SPAS Indicator Output sends its blinker command. Default 1. 0: only after the parking ECU answers the pause request and its stock SPAS frames stop; no answer, no lamp (the IONIQ 5 PE did not answer). 1: piggyback. If the ECU does not answer, panda sends our SPAS frame right behind each stock SPAS frame, so the same id never starts at the same moment and does not collide. If the ECU answers, same as 0. - Cars and wiring: the same as Panda/SPAS Indicator Output. In mode 1, a confirmed unanswered probe can be reused for 60 seconds from that probe while stock SPAS reception and output ownership remain healthy, avoiding another 0.4s reply wait on the next request. Interrupted reception, a new ECU reply, lost ownership, changed settings or expiry require another probe. Mode 0 still requires an ECU reply; stock-frame synchronization and driver cancellation remain.
+0: Require parking ECU response and stock transmission stop 1: If no response, send just after the stock signal (piggyback)
 
 <!-- CARROT:AUTO:BEGIN CanfdBlinkerKickMode -->
-<!-- CARROT:AUTO:SOURCE facts="dd16e946087dd51224e3210de5820b07915e361c650352e9bfb6cbd2df9f9c8e" semantic="39b365938614d9898789f1946499b9ea5fc7dc95d148705e3075f0890fc617d6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="192ce7d064c2afe2511d0ed976f7ca8f775a8466b4ec1835e400d9340465b2cb" semantic="798abbe1b484f988c5769ebcdb00329905172c9143af4db1ef7f8f2f74440f01" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Allow piggyback (`1`)

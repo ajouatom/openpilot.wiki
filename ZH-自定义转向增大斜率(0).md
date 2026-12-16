@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaUp`
 
-力矩控制车辆 — 值越高方向盘转动速度越快
+扭矩控制时，值越大打方向越快。
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaUp -->
-<!-- CARROT:AUTO:SOURCE facts="8d3fc6879d7307d52140709b7b4bd5d624f1ac64c2d8822cfe77f93de1d0d5b4" semantic="22505d7f9d2fdc5441ecca4890ef75dd0dd73869c71f0347effa2d7f6d892664" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="12213ed68ebd32d6e2ba26138a0201c5c716c93b3353b5e5adb4ca37a57c24fc" semantic="ec48a32afe7af0748ff2ebfa2a20f958fef7a7cf6a7fa741614abe2cb1ea8957" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcMode`
 
-0: 关闭，1: 变道/转弯，2: 变道/转弯+速度，3: 速度。右转前自动变道距离在详细设置中调整，0米关闭，仅在模式1或2下工作。
+0: 关闭 1: 变道和转弯 2: 变道、转弯和控速 3: 仅控速
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMode -->
-<!-- CARROT:AUTO:SOURCE facts="d615891cfc0a139909afff78e2b83cc1c1c53ff4613097c8d40cdec6e891bc18" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="106931fb18416b00d4bf203abbcaac7ee5488cd07dc4433c046213f5928ec274" semantic="45eb06587589ad80e139785024152a7d4b2132f0c32f8b33eb45120e8d95c808" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `LatMpcJerkCost`
 
-(LaneMode) Lower values allow quicker steering — reduces smoothness
+Lower values allow quicker, less smooth steering in lane mode.
 
 <!-- CARROT:AUTO:BEGIN LatMpcJerkCost -->
-<!-- CARROT:AUTO:SOURCE facts="1fd7f8d85a39afd1f5d67392bb433f7c4cf2f1fd0eaf30d145af36d251ba00cc" semantic="b03aeed762639a7ad9e574bc0a93999bce2ccf72dd07f737014001472e26b1fb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="53f86df9c4838df806a1a3bd520205245590314f0d5c36b50c9f2f46c6f6236f" semantic="7e76d0a31de1247dde51f738c17415b970eea036bb40eb9918c7de15e79531f1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `1`

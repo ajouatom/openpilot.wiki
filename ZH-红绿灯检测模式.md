@@ -13,10 +13,10 @@
 
 `TrafficLightDetectMode`
 
-0: 无, 1: 仅停止, 2: 停止和起步
+0: 关闭 1: 仅识别停车信号 2: 识别停车和起步信号
 
 <!-- CARROT:AUTO:BEGIN TrafficLightDetectMode -->
-<!-- CARROT:AUTO:SOURCE facts="9fc3d6d6648819f3c5da7388a9337d70afb193fbc350ed71cc9c05776419bf3b" semantic="fd5f942d148667ec255b07cf1ad246adcea8b41be25a134af644d9c7d0792e99" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="089321c97107bed66b797a65c01a37e1acb2608e3fcb070387afb2fc56daf5a7" semantic="1fd94d056486995f8163f87c420777c17d12f45647e2790b6d9c8596ecfbdee3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `2`

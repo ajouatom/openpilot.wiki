@@ -13,10 +13,10 @@
 
 `ShowModelView`
 
-选择 C4 行车画面的摄像头视频和车道线/行驶路径图形。车道线/路径图形包含前车标记。 不受亮度设置影响，行车中更改后约 5 秒内生效。 即使隐藏两者，速度和警告仍会显示。连接外部 HUD 时，优先遵循“外部 HUD 连接时本机摄像头”设置。
+隐藏摄像头和路径后仍显示车速和警告。 连接外接 HUD 时，优先使用对应的本机摄像头设置。
 
 <!-- CARROT:AUTO:BEGIN ShowModelView -->
-<!-- CARROT:AUTO:SOURCE facts="ce3637e9e811827bdd52500841cba0283138d80fb6f6574646817b3d60f838e2" semantic="c8040075196baa91f6b37ffa483d6e1197e44f8bd97dd6bfca9c50ab762b41de" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7682899b39e76655451faea0e35faa59bd3f5390c563a6350a0af82a42bcb837" semantic="5d0063eeb9b8ab9cea6fe73e30a6570b6ee1cdb82d23babd6f5affdf05b96c13" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 摄像头 + 车道线/路径 (`0`)

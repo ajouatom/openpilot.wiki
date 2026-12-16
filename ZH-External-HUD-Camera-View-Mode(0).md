@@ -13,10 +13,10 @@
 
 `ClusterHudCameraViewMode`
 
-0: Default 1: Mode 1 (bottom view) 2: Narrow road camera 3: Wide road camera 4: Automatic narrow/wide camera by speed
+0: 默认 1: 下方视图 2: 普通前摄像头 3: 广角前摄像头 4: 按车速自动切换
 
 <!-- CARROT:AUTO:BEGIN ClusterHudCameraViewMode -->
-<!-- CARROT:AUTO:SOURCE facts="e8fad2e96c1a516915f40993280a9351bdf22ae7f43469b6bcdc5a329be72e6b" semantic="35d781e68c05fc9dbe8e7642c13afeb1840aded4639a7c1cb0927ab54d42d2eb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ab080401f519490145f82e018fc9fff6a1a17f4927154de999400df4a9210f7b" semantic="afdee792de0a93c473a35f85f3a8f99814e3aea95f29aa8a60a83b5c63fadd5f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** Default (`0`)

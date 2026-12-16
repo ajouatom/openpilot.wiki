@@ -13,10 +13,10 @@
 
 `LatMpcJerkCost`
 
-(车道模式) 值越低允许越快的转向 — 会降低平滑度
+车道模式下，值越小转向越快，平顺性越低。
 
 <!-- CARROT:AUTO:BEGIN LatMpcJerkCost -->
-<!-- CARROT:AUTO:SOURCE facts="75fff2eebfc2562b0ac59f761417f225eb0bf5f7c45fb91da6154edf258b9f05" semantic="b03aeed762639a7ad9e574bc0a93999bce2ccf72dd07f737014001472e26b1fb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="27b515dd470747ae64781671d96487ba10189bb85944508a635e8d445f1af12b" semantic="7e76d0a31de1247dde51f738c17415b970eea036bb40eb9918c7de15e79531f1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `1`

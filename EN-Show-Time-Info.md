@@ -13,10 +13,10 @@
 
 `ShowDateTime`
 
-0:None, 1:Time/Date, 2:Time, 3:Date
+0: Hide 1: Time and date 2: Time only 3: Date only
 
 <!-- CARROT:AUTO:BEGIN ShowDateTime -->
-<!-- CARROT:AUTO:SOURCE facts="c0339d655dc3ec6f64eb9fd1a4a5a3cc6e0371253c293da7ebe5089e74a4f765" semantic="8a8a68471ac48ff4050425e0bbfaa30b75d9672c261cc13c269e729cc3d39c41" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a780066f19999eac717b18dad2a6d3514a122b70361cd4c00e5f438bc20c626c" semantic="5bbacd31ae41bb4f1361663612660642ec0e8c964ea72e3dd8237ad8ca796c6d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`

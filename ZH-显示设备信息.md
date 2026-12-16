@@ -13,10 +13,10 @@
 
 `ShowDeviceState`
 
-显示设备信息
+在行驶画面显示设备状态。
 
 <!-- CARROT:AUTO:BEGIN ShowDeviceState -->
-<!-- CARROT:AUTO:SOURCE facts="41c9be48fa5e9fc8c5d4e38f776e1c26cd3b8341a04eadf9166a57386955a1d7" semantic="8a73859d7671881ac742cd8ff077a0351b890d70d1b91e02acafa07a24cebf7a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3200f9ed159a11b7916d7889117d12baadb76976459431417c32608864cbb396" semantic="be7bd397b84c0727d3bf1c47e2269a6a3308f5839f929906adc3df48564fcfb9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

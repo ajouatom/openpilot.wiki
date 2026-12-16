@@ -13,10 +13,10 @@
 
 `AutoGasTokSpeed`
 
-Operates only above the set speed — GasTab : Tap the accelerator pedal for 0.6 seconds
+Minimum speed for a quick accelerator tap.
 
 <!-- CARROT:AUTO:BEGIN AutoGasTokSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="e46dac74d00d24cc5c243852d7f2bb81ab43426ba63f916aed474a6c63a4f955" semantic="ae769754e777b27a749c1e0be9cdeff0c0eca782acf3e7e945a1d27b023e3bd7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="02f0abff9be7e78288ea1f2431f825e22bb19d335056d67f7b0a3aa4013d7a2e" semantic="ceedd23fea4306f29c028edf2472f973201d72fba82f419859b71c69af485ff5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h / mph (IsMetric)`

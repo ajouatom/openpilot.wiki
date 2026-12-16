@@ -13,10 +13,10 @@
 
 `ClusterHudCameraViewMode`
 
-0: 기본 1: 모드1(하단뷰) 2: 일반 전방 카메라 3: 광각 전방 카메라 4: 속도에 따라 일반/광각 자동 전환
+0: 기본 1: 하단 보기 2: 일반 전방 카메라 3: 광각 전방 카메라 4: 속도에 따라 일반·광각 자동 전환
 
 <!-- CARROT:AUTO:BEGIN ClusterHudCameraViewMode -->
-<!-- CARROT:AUTO:SOURCE facts="03b6410d8ceec12cd6c0a5986af900ca94c837b488ecafa1056502f7ad8ef57f" semantic="35d781e68c05fc9dbe8e7642c13afeb1840aded4639a7c1cb0927ab54d42d2eb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="7b9ea64238b588c53f135c11de56f1035b227b634ae7026768306f8992afeb58" semantic="afdee792de0a93c473a35f85f3a8f99814e3aea95f29aa8a60a83b5c63fadd5f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 기본 (`0`)

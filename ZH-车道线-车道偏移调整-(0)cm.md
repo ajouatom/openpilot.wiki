@@ -13,10 +13,10 @@
 
 `AdjustLaneOffset`
 
-向路缘/弯道内侧修正
+向道路边缘或弯道内侧偏移。
 
 <!-- CARROT:AUTO:BEGIN AdjustLaneOffset -->
-<!-- CARROT:AUTO:SOURCE facts="afdcf1897788a9fe91231a4f781f3246bd3c2949d991e5b04b4005a56e993eb9" semantic="919b501dd31d3d3f258b212892e8fb3d2436b4872e6787e10d4fb65765fa6cfb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9f319c4875bf36085c548c7152c93ac9dca4ffc1aaa0950455fd3b685961ddd4" semantic="02b3cb212e6937750958ff1e8fbe8155ec0491ad101f6efda37a21825a45dad6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0cm`

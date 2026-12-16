@@ -13,10 +13,10 @@
 
 `ShowPathEnd`
 
-显示路径终点
+显示行驶路径终点。
 
 <!-- CARROT:AUTO:BEGIN ShowPathEnd -->
-<!-- CARROT:AUTO:SOURCE facts="4b9839aef3561f37dfc587c43cf5602631f685beb3b3324f143fba3a4b20d9d7" semantic="a72c4e5da2bc71ee049e4e83859174c53aa6f7766f56dfe8d3c7c81912b764ba" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a4ebc6da26afd6d3b76f7951232ca70d8a3148e9e4bbd1d59fc8294b2ff7fce9" semantic="d3eee671383be38f5fb0bf3da75d67ef349dae3613fa958a697aa6491286b9b8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

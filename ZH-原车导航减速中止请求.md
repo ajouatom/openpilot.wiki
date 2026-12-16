@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancel`
 
-仅在外部导航未连接时应用（原车导航 CAN）。启用后，在 openpilot 启用（约 18km/h 以上）且下方已启用的类型正在减速时，按一次巡航 + 键或轻踩油门（踩下不足 0.4 秒后松开）即中止该处减速。此输入不会提高设定速度（+1 和轻踩油门 +10 均不生效）。中止只适用于该摄像头或减速带，下一个仍会减速。闯红灯、后向摄像头和区间测速不能中止；固定摄像头仅在其详细项单独开启时可中止。在详细项中按类型（箱式摄像头、移动区间、减速带、固定摄像头）分别开关。
+原车导航减速时，按 + 或轻点油门仅取消当前地点的减速。 外部导航未连接且车速约 18 km/h 以上时生效。 在详细设置中选择类型。信号灯、后向和区间测速除外。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancel -->
-<!-- CARROT:AUTO:SOURCE facts="719bb2d045605c4021a1affac82222b1e6e061f9ed1ecf7b1c29aaa2e9c1acff" semantic="b4932756ef27f4ad90176e3da43004bb00e3808dc92ffd2bff98e1c48d5fe10f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="812c182724e8c521dae44e913682760179cb7dced45b3fcc5ce13dd3718377c2" semantic="ba510fdaa5c8cb8083045a8b57dd9d2e32a0f7e283988ebc4efd809e50b8cdbb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

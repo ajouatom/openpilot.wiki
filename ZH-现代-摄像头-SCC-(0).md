@@ -13,10 +13,10 @@
 
 `HyundaiCameraSCC`
 
-1: 纵向控制车辆, 2: 巡航状态同步 (CAN-FD 车辆), 3: 原厂巡航 (CANFD 纵向线束) 关闭时，若在摄像头总线上检测到 SCC，发生 CAN 错误时会提示启用此设置。已配置摄像头 SCC 的车型除外。 CAN-FD CameraSCC 使用 openpilot 纵向控制并启用角雷达时，在 CAN 有效、D 挡、松开制动且车速超过 10.8 km/h 的条件下，会周期性请求开启原厂 SCC MAIN。此功能独立于 AutoEngage 和 Carrot 巡航激活状态，MAIN 开启后停止该请求。SET 和停车后恢复请求仍要求 Carrot 巡航处于激活状态。 CAN-FD CameraSCC 使用 openpilot 纵向控制时，用于仪表显示的原厂 SCC MAIN 状态与 Carrot 激活意图分别处理。转向激活遵循 AutoEngage 初始设置及现有驾驶员按键设置。
+0: 关闭 1: openpilot 纵向控制 2: 同步巡航状态 3: 原车巡航（CAN-FD 纵向控制线束） 须与车辆及线束匹配。
 
 <!-- CARROT:AUTO:BEGIN HyundaiCameraSCC -->
-<!-- CARROT:AUTO:SOURCE facts="cca3f0c59d4c217787d0ddf59f36d13f62fa9092b36de216387c44e5f0e9ae41" semantic="287a1e4a7254a0c59acf4e381efa7c629c34796276cbd8584241a52c4a779f28" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d25fe74405db410cc5153ea822427e5940779563dacf6fbdd714ba85fc102e31" semantic="13793f5cc19acf229426eb24d37ff82fea08d7aa8e226f4501b9e134349a48d7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

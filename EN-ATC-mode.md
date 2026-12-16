@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcMode`
 
-0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Set the right lane-change distance in details. Zero metres disables it. The add-on operates with mode 1 or 2.
+0: Off 1: Lane changes and turns 2: Lane changes, turns and speed control 3: Speed control only
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMode -->
-<!-- CARROT:AUTO:SOURCE facts="af9a2a8a6ddb94465befd9c50b56573df0ffd4dafcc69eea75e89d2a4e35a230" semantic="a3105cd4cb4a10cceb09c3b58188ae6caae49c33a47a277bfc79bdf0a8ec1199" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4675cc7f37a60c6e6659c7d1b36d5386e334019aa0d75688a9728b883e616af5" semantic="45eb06587589ad80e139785024152a7d4b2132f0c32f8b33eb45120e8d95c808" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

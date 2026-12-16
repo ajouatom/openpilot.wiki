@@ -13,10 +13,10 @@
 
 `LateralTorqueAccelFactor`
 
-随着值减小，力矩会增强到某一点然后变弱 — 请使用力矩最强点的值。
+降低数值时，转向扭矩先增大后减小。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueAccelFactor -->
-<!-- CARROT:AUTO:SOURCE facts="1de86284cc0b18f419b7ff53c2fe43daefec0d3bb0f827245b5ce6b46efe480f" semantic="746c0daa75a2f8c2391948cd47d2956c33436ee89b75ae1080fe4a6a40d6d552" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="da24a47f6374758c505f61c1b519909cef3f7b842ffa21c6902367674854ed7a" semantic="7ff55210e8b6f192f44b2689ea4ed6f0ed9ef984b76113959464074639eb8823" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `2500`

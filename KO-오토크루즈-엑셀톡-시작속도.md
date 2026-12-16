@@ -13,10 +13,10 @@
 
 `AutoGasTokSpeed`
 
-엑셀톡기능:가속페달을 톡 밟았다가 뗌 설정속도 이상에서 작동
+설정속도 이상에서 가속페달을 짧게 밟았다 놓으면 작동함.
 
 <!-- CARROT:AUTO:BEGIN AutoGasTokSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="e5e479e5fa4dd05172f1aaf73beb1ea6270acad094c7aa69adc86fb85dae4e53" semantic="ae769754e777b27a749c1e0be9cdeff0c0eca782acf3e7e945a1d27b023e3bd7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="86bcc183798368fa1406233ea4cc71e5c4d6906f0ddd1415f14f97dec39caa27" semantic="ceedd23fea4306f29c028edf2472f973201d72fba82f419859b71c69af485ff5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h / mph (IsMetric)`

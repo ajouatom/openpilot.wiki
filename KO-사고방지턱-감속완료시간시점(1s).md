@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpTime`
 
-사고방지턱 감속완료시간시점(1s)
+방지턱에 도달하기 몇 초 전까지 감속을 마칠지 정함.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpTime -->
-<!-- CARROT:AUTO:SOURCE facts="3b7076e6ddca7de213a882a62f2284cb26e35364bd9d64d07b9dce67258ef663" semantic="7de62e4b1a3ae2d0795b55f526653d5513f930033333ce979280f28bc6580ffc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="15a67a84ea757196fef5c7d7c772e83fceca95f3c191277d257678e72d591c4e" semantic="e95479fdada61ccc4e166c8f0670b5ee088d8787246eb0c2aa77ecbbd5b69c57" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `1s`

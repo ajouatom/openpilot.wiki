@@ -13,10 +13,10 @@
 
 `CommaPedalEnabled`
 
-Allows longitudinal control through a Comma Pedal device in vehicles without ACC. Requires CC\_ONLY\_CAR and the vehicle's Cruise ready state to be off. When Cruise ready is on, OEM cruise control takes priority and Comma Pedal control is unavailable.
+Use Comma Pedal for longitudinal control on non-ACC vehicles (CC\_ONLY\_CAR). Stock cruise takes priority when Cruise ready is on.
 
 <!-- CARROT:AUTO:BEGIN CommaPedalEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="f63c5b14b9d98e7bfdb1bf35e44c6e7b88ae795752eb99b3502f55f03b56e822" semantic="5cbde9f56254e3cc6a7304e4b3cf2da6b07f9ec7b1a494bfc3889cd0e17da671" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9b8cf98f147737597e4bdadee954c95e4e8e804d2e4ecd8392d4a598141898fd" semantic="0a4a9e75fb1b2130c42884ea3a5a734199baf7dc48d60c0ebda546ccb4991af1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

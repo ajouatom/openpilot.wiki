@@ -13,10 +13,10 @@
 
 `CcncTrafficBackground`
 
-0: Off (default, background as before), 1: On. 0 turns off only this item (for the cluster fixes that always apply see CCNC cluster stock-style display). When openpilot detects a traffic light, changes the CCNC cluster background: red while a red light is detected, green for only 2 s after it turns green. Uses the same detection as the device's traffic-light display (longitudinalPlan.trafficState). The light background takes priority over the cruise and turn backgrounds. - Applies to the same cars as CCNC cluster stock-style display (Hyundai/Kia/Genesis CAN-FD cars on camera SCC with openpilot longitudinal control (HyundaiCameraSCC 1 or 2) once the camera's CCNC cluster frame 0x161 has been received), within about 1 s. - The background values 5 (red) and 8 (green) are not in the DBC; they were checked on an IONIQ 5 PE cluster.
+Match the CCNC background to the traffic light. Red: While detected Green: 2 seconds after the change
 
 <!-- CARROT:AUTO:BEGIN CcncTrafficBackground -->
-<!-- CARROT:AUTO:SOURCE facts="49d22ec245a4d4ee543d757934a4fadb9513a7a8bd0f69579453911fb9ad7c8e" semantic="a384d27d552cb1006f160c4f53c1c2198356bc1f61e0b307e0a7710e03354404" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e16cc1b332c298179cfbf26d9e65e1235d50a297c49ebdfcef9c8c643d905ca7" semantic="931f6e853bb0f727ff24c2e3621a2674e4cfd7e9fcb0031b09af945c48511fda" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

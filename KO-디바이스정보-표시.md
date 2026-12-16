@@ -13,10 +13,10 @@
 
 `ShowDeviceState`
 
-디바이스정보 표시
+주행 화면에 기기 상태를 표시함.
 
 <!-- CARROT:AUTO:BEGIN ShowDeviceState -->
-<!-- CARROT:AUTO:SOURCE facts="1b0205182858eaf6bd853e046a0d4112c44e3dfde6ef90ec634f5cad6a9a35d9" semantic="8a73859d7671881ac742cd8ff077a0351b890d70d1b91e02acafa07a24cebf7a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8991c4ae79039631a9a277ac339df09f266b491cf246dd3c944026dba6145482" semantic="be7bd397b84c0727d3bf1c47e2269a6a3308f5839f929906adc3df48564fcfb9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

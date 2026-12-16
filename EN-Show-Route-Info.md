@@ -13,10 +13,10 @@
 
 `ShowRouteInfo`
 
-Operates only when connected to APN. 0: Off, 1: On
+Show the AR route when connected to APN.
 
 <!-- CARROT:AUTO:BEGIN ShowRouteInfo -->
-<!-- CARROT:AUTO:SOURCE facts="3076c5ab3a876fa847569082ca433629d71d7a041fbe132edea6954b84418b23" semantic="d6624b9f6b4c43ab8c8df641e79f08306b4f0a603d2f3e19ef6508dcf38b41b0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2cedc195aca2caaa6da062e6d47511e2a32a99810292dd1bec17679c104d24f8" semantic="d2e43d33803b6cbbbc7554178ff66fbb6e33ec02d0037f35e2d559d791001d31" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

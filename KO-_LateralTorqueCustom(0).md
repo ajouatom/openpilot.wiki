@@ -13,10 +13,10 @@
 
 `LateralTorqueCustom`
 
-커스텀 토크 사용 (TorqueAccelFactor, FrictionFactor 사용을 위해서 켜기)
+토크 계수와 마찰 보정값을 직접 설정함.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueCustom -->
-<!-- CARROT:AUTO:SOURCE facts="c32eb8e649ecb62ca52830d062c74762f41cc27e25e94d7d11ee079c94fedeee" semantic="931515b55fa1df2997b5da0e909ee948b8e957adb02298be36935346c8429d94" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="041f43759941c7111254024bdd291fbae73216caf7b8fc8f1bba90b613731364" semantic="50fc2bd0f2a641260e0c5a8c48d42200ad25bb3bddf002f18358bd6fce472f30" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

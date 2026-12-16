@@ -13,10 +13,10 @@
 
 `ClusterHudRadarInfo`
 
-0: 표시 안함 1: 속도(차량만) 2: 속도,거리(차량만) 3: 속도(모두) 4: 속도,거리(모두)
+0: 표시 안 함 1: 차량 속도 2: 차량 속도·거리 3: 모든 대상의 속도 4: 모든 대상의 속도·거리
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarInfo -->
-<!-- CARROT:AUTO:SOURCE facts="4a361e7317f949f45d5f7efc8d6d9249d11d09d2874a02e2b845231a7c540c4b" semantic="05cc3268420daab3de56e5bbd791d233fe6c5cccda542fd4688e6a5bd63dfa2a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7a9e4031ca0d90c945eb8e48bd50738f83d739c41bf64870bc060e705e8722d1" semantic="138611c47e7babec06801ad33004629e9410b32923eda2f9316610d832aa396d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `4`

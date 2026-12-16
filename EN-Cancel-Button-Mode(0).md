@@ -13,10 +13,10 @@
 
 `CancelButtonMode`
 
-0:Long control, 1: Long + Lateral
+0: Cancel speed control 1: Cancel speed control and steering
 
 <!-- CARROT:AUTO:BEGIN CancelButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="9ac6bf0e755de788314e059e62589f19442860f0f51e224323d59e5336acb0ed" semantic="3a5b61a8a0ff59fd0ac9cd4cb53b19b9c3f8b4e3a4a5aaae74449a4c4e87df04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6c4118c9511501c0171987017f2bad02ea76f7611df4d81769ddb54a6bad6af2" semantic="b9fb5cb773aed3ae5bb7da13b740b3445f0062e552cc6771be6b88534b15cbf0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

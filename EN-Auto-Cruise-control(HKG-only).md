@@ -13,10 +13,10 @@
 
 `AutoCruiseControl`
 
-1:Softhold + Auto Cruise, 2:if softhold error
+0: Off 1: Auto cruise with Soft Hold 2–3: Vehicles with Soft Hold errors
 
 <!-- CARROT:AUTO:BEGIN AutoCruiseControl -->
-<!-- CARROT:AUTO:SOURCE facts="c0213b38a929b3d92d65a07d9ea812e849bf90bdf17dff447106eeef92a0ef82" semantic="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d08461bb2741c2d6a7cfd6e77c6802bf00049dbd025a94898ea6ec6c809da51c" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

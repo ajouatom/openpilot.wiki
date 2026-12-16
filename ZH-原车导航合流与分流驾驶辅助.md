@@ -13,10 +13,10 @@
 
 `VehicleNaviJunctionAssist`
 
-外部导航未连接且原车导航确认的分流或合流点在300米以内时，车速超过36公里/小时则将最大加速度限制为0.8米/秒²。踩加速踏板解除，不增加换道或自动超车功能。
+仅使用原车导航时，距分岔或合流点 300 米内且车速超过 36 km/h，将加速度限制为 0.8 m/s²。 踩油门解除。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:AUTO:SOURCE facts="b4483b3dc5ad9ed97986ee73534c17e6c2c16d4263d1609e5e73f3fe8630ed61" semantic="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5b534fcd62557320895d8401ddad63d704c2c60d4e83745d1364269186057567" semantic="28948a6923ce5cbc5cec879d56916d9d44ab24cc438baa6e1fb468770579b110" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

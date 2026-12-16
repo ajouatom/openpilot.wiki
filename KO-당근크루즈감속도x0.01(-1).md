@@ -13,10 +13,10 @@
 
 `CarrotCruiseDecel`
 
-당근크루즈 감속도 지정 -1:크루즈OFF
+당근크루즈 감속도를 설정함. -1: 당근크루즈 끔
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseDecel -->
-<!-- CARROT:AUTO:SOURCE facts="0e98ade5308b8dfdd47c215c58fb7099f902218cd77ccbd235138122f2f0fd69" semantic="ba7e233d65895feac8118c77053f75720240197ed3ffa0ecf87ea2f953e899d2" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2b9796b9f1152c5c0ab4fc9038ed1cb3fbaa2df524037013cef1d2904b495763" semantic="48bea43ad36b1bb1cc2a771296fefcaa768a2625eaa82005739b0c1d9d72f0f3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-1`

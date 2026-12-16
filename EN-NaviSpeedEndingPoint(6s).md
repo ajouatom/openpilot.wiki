@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedCtrlEnd`
 
-Time until decel completes, based on speed x time
+Seconds before reaching a speed camera to finish slowing.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="dde42662f579dbd3a44aa6c8d3cff598e14b8d5b4821ebff840408c289f67ba4" semantic="310d348eaca8548ab5ee44af0a5126ab993dcc4265cbb669485438b669022d38" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fa40c1028d41ffd1fffeded2789b2f896fdf649036e7328ced8d884fd415357f" semantic="6194dd7ec7657ba2d8f64dfbcfd9294de3d8aab805caa50b8d89b62afe1406fa" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `6s`

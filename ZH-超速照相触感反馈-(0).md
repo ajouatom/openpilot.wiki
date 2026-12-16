@@ -13,10 +13,10 @@
 
 `HapticFeedbackWhenSpeedCamera`
 
-0: 禁用, 1: 振动, 2: 仪表盘, 3: HUD 显示
+0: 关闭 1: 方向盘振动 2: 仪表显示 3: HUD 显示
 
 <!-- CARROT:AUTO:BEGIN HapticFeedbackWhenSpeedCamera -->
-<!-- CARROT:AUTO:SOURCE facts="3bdb600f0928d6e869fe60df614236643b41969ae80832f18fe30f0bc7f2cfc6" semantic="e9e7ad9d957bc03d8cb260062ab40a0f6d2de683d9c3d9106ea39f476072aad3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="188acaa57d09c5fd36c58a0ebdce57fb713a54a56ca78742077c1d9a1bed1a8c" semantic="c02c677d44877c46a8c2c180826ac30ef0fcd61a4eacfda98535e4a1d4991b78" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

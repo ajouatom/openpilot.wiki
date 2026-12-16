@@ -13,10 +13,10 @@
 
 `DisableMinSteerSpeed`
 
-저속조향이 안되는 차량 제한해제(SMDPS장착차량): 1
+SMDPS 장착 차량의 저속 조향 제한을 해제함.
 
 <!-- CARROT:AUTO:BEGIN DisableMinSteerSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="ac2bc13a20a3c8650d6460b46744669d06c6088f13b9d8fba48bbdd2b66344a7" semantic="1e8fdd77dce60e211fb436b62a63f37b43a57d55ab7b465a438ac1459fdc1ca3" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="99cf34d0e28e545679f74bc6ce09f504d41ca46debe2486cdb5bbef8da1b2340" semantic="f3705a4fc4609f2c5712ae3398973c24112e600c9faa436ee877bcb5a48a614c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

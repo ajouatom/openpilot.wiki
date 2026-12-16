@@ -13,10 +13,10 @@
 
 `LateralTorqueAccelFactor`
 
-낮을수록 토크가 강해지다가 어느순간 약해짐 가장 강한 지점의 값 사용
+값을 낮추면 조향 토크가 커지다가 일정 지점부터 약해짐.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueAccelFactor -->
-<!-- CARROT:AUTO:SOURCE facts="a9a20638424e5cd06423d209aef967811d280bbebe15391d5b5abf0be5a4a807" semantic="746c0daa75a2f8c2391948cd47d2956c33436ee89b75ae1080fe4a6a40d6d552" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f40c192bc9dbabd3548f3c3b86a2c6dc9509817344bfc66a16cfbf8ad9b11503" semantic="7ff55210e8b6f192f44b2689ea4ed6f0ed9ef984b76113959464074639eb8823" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `2500`

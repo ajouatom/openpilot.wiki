@@ -13,10 +13,10 @@
 
 `PathOffset`
 
-LaneMode only — (-)Left / (+)Right
+Lane mode offset. Negative moves left, positive moves right.
 
 <!-- CARROT:AUTO:BEGIN PathOffset -->
-<!-- CARROT:AUTO:SOURCE facts="16243acd6c26080f63be4388c47a94547fdb2d7f734a7f34015a3e88271068f1" semantic="81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b17e7b7e2c192887c27595625437928c9340e94f3b3d22b79e0756988ee1d812" semantic="a94ffafdfd937475ef6d7cb454e38ca5709d47c383554cc8dee9bee3fdfb2d5a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0cm`

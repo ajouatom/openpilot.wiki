@@ -13,10 +13,10 @@
 
 `OnnxLaneThreshold`
 
-Minimum confidence required to accept a solid or dashed lane candidate.
+Minimum confidence for solid or dashed lines.
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="3d83b08609039d2756ef1d11c0729af05db2de8b1bd45af6ab66a19135f97160" semantic="9b6f0e804d5db37092712a2e6f8da749a11d144884d9d3e3ab707e7f49372c32" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1c0bf833cfe96809dc8f8c123cc0f71417263cc7bcc32c84ac319bd1336cecc1" semantic="12bf204afba06c87dfc64f62fc32e0fbd0c3f9343ab0e6516dd1e3f5fab8553d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `25%`

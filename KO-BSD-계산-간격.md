@@ -13,10 +13,10 @@
 
 `OnnxBsdIntervalMs`
 
-와이드 카메라에서 BSD ONNX 추론을 다시 실행하는 기본 간격입니다.
+광각 카메라로 사각지대를 다시 확인하는 간격.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdIntervalMs -->
-<!-- CARROT:AUTO:SOURCE facts="46d1e0d6366154bd9a216d0475d9f2eb7cce4a9229a3cd7408cc30571ee65347" semantic="8156f300015b69311234a92f46c5392b9dad5625ed97a7a4df3397baa69dbb41" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="24042874d4c906b22c24d32e85e99f8674282fe3d410db7e4caeb69e1f5a3817" semantic="aa19a1f83446252ad9cb207017e5e4eacd7a1953d579c11abbd76a47e96fafb3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `250ms`

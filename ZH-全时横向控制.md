@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-即使巡航未激活，也允许横向控制。 系统启动后，首次确认所需输入就绪前不执行转向。一旦通过，此启动检查不再阻断；现有行驶中安全处理保持不变。 Tesla 在实际静止时可以转向；低速移动时仍遵守最低转向速度限制。 有车辆 CAN 扩展的 Tesla，每次独立三指触屏立即切换此设置，不再切换实验模式。关闭不等于解除已激活巡航中的转向控制。 确认持续的 CAN 控制器错误或反复出现的 Casper 前方安全系统故障时，会发出警报并停止全时转向；故障解除前不能重新启用。 0: 关闭, 1: 开启
+巡航关闭时仍允许辅助转向。关闭此项不影响巡航中的转向。 特斯拉停车时也可能转向。
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="845d4b65e451d5d89f2dc265f9ed474701538fb234f4ddd9b24c3a97472a0c01" semantic="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="563974e7b2d05715a14f8fbb40920bfd953035c2bda035df999f2f3f6fe03e33" semantic="0925a3be0509be17ade01d8845d109f092deaa5019a5f34fffa91336207a2cf9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

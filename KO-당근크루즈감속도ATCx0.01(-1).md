@@ -13,10 +13,10 @@
 
 `CarrotCruiseAtcDecel`
 
-당근크루즈 ATC 감속도 지정 -1:변경안함
+ATC 작동 중 당근크루즈 감속도를 설정함. -1: 기존 값 유지
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseAtcDecel -->
-<!-- CARROT:AUTO:SOURCE facts="041eb64678c5636ffcdeb90c4e4eb42a674321eb664d6d4e61efca808cddf98b" semantic="a6733fcd86fb76d04b17b6518d26eb29a1989d9fad23e0faca06bbe22b4919a0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="71ad8b88f24dcb40d454ab0dada67bf0356a15a90574951b09517f10e209700c" semantic="b7d616cf6c9daee94e74ce6807eab2eb7ec35a1790d3fe8de078c1bbef96d314" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `-1`

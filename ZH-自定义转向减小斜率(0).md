@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaDown`
 
-力矩控制车辆 — 值越高方向盘回正速度越快
+扭矩控制时，值越大回正越快。
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaDown -->
-<!-- CARROT:AUTO:SOURCE facts="bb679de797d55582925f21d65ac2e7ef7665960f5c64d0e1d25b37780d055bd9" semantic="3a4631b4c069572270462f11246712d178942f087b84cb31aae626aefbbeb3b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c1cb827b2fd2434c26d7d757ac558926f803a98c8231044ba0ec600ea47f2d7b" semantic="4cc82c938fd0069c6fe93584095be400d707435b23a49a60f8fefaeca1f50a4e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

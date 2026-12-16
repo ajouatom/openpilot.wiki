@@ -13,10 +13,10 @@
 
 `LatMpcMotionCost`
 
-(车道模式) 航向权重
+车道模式下的航向权重。
 
 <!-- CARROT:AUTO:BEGIN LatMpcMotionCost -->
-<!-- CARROT:AUTO:SOURCE facts="ba67bf2d8c2c9d77f58f43ac7245475d7e51e8e76d85d0c32ea001b5ede50cf5" semantic="1bdf8d77309360a95334d5df9779a59844b5330500ee823a8f43986ad8d5667f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e8edbf8c327bff9d431f0d10d063e55950800c000d12c9b3906aed93db1df761" semantic="770e4012a880d42e35d37eadb472235aeab1cab9a2dff60375522ed64d61b383" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `7`

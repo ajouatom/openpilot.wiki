@@ -13,10 +13,10 @@
 
 `SoundLanguageSetting`
 
-Select the language used for voice prompts. Auto follows the device language.
+Auto follows the device language.
 
 <!-- CARROT:AUTO:BEGIN SoundLanguageSetting -->
-<!-- CARROT:AUTO:SOURCE facts="b1a9a6427671c9340e69eac08f316089604209fc2d2b8fff95791c9b70097472" semantic="e8353a1e741bf71c2729229e8e681ce88a49651279e82e6caad385a353f63560" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d395f0635c6422eedddb66b6d527f000034e74e07231d0a26cfe327ea60ab503" semantic="3d8a87b0c353d2abc665c7ee069ebde7e4dab827e459c0890d4a7a01fccf22c6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `auto`

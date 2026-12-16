@@ -13,10 +13,10 @@
 
 `LaneChangeLeverWait`
 
-Hyundai CAN-FD only (0x3C1 lever signal). When a one-touch lever press is not approved at once (BSD, side vehicle, lane lines: the existing checks), the turn signal is held and the request waits for 5 flashes (about 4 s) from the press. If it clears in time the lane change starts; otherwise the request is dropped and the remaining flashes do not start it. A latched lever keeps waiting as before.
+After a tap, wait up to five flashes (about 4 s) for lane-change conditions, then cancel. Supported Hyundai CAN-FD only.
 
 <!-- CARROT:AUTO:BEGIN LaneChangeLeverWait -->
-<!-- CARROT:AUTO:SOURCE facts="e4f0a9fce7cee4ce05397d6f7798b796e8d02ca3ae902b23c7a15f8e868ac7da" semantic="ea223332818ad995bfa4b772614a0e20f4c64f676f70ec1be8afd5eb871ae2db" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6b487a87b31b8bc4021dccb7f10f5a7dc724c5a9d7670ad4b81eee8db8ef7ea9" semantic="ae33831bc0e5141171b75224bf864786e7903e5addc1ddf98a8150add9c62d6d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

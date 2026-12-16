@@ -13,10 +13,10 @@
 
 `CruiseButtonTest1`
 
-For Non-Long Vehicle Only, Speed Button Signal Send Restriction Time
+Maximum speed-button transmission time for stock cruise.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonTest1 -->
-<!-- CARROT:AUTO:SOURCE facts="0c4c62c1e9ef06a4343db839f4f37d93fa38da68c6675b0658bdcbb5ea9c22e3" semantic="b76fc3c2fedf34451067daab249e5a3933c4cbbe94d61cbb0fd5198798b31a2f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4349a4bc559d1a5e651235a2f9d84a68c86524421fe05e00b266793ad6cf5bc4" semantic="6774c423bf43d4ba67f2fa969c6e5d6f1dbb9fdac16e55cfbf6b2bfed02a8f40" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

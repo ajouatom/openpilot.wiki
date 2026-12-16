@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpTime`
 
-SpeedBumpEndingPoint(1s)
+Seconds before reaching a speed bump to finish slowing.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpTime -->
-<!-- CARROT:AUTO:SOURCE facts="44f608750f69bb09da4846b30d0334745b2959df13e974fd3e08e4f38ae8b9cf" semantic="7de62e4b1a3ae2d0795b55f526653d5513f930033333ce979280f28bc6580ffc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9be97143d3d27c71afef33fa7554565bc7819e96d7ac7d734efbaef1ef806a9e" semantic="e95479fdada61ccc4e166c8f0670b5ee088d8787246eb0c2aa77ecbbd5b69c57" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `1s`

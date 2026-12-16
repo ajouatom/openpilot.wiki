@@ -13,10 +13,10 @@
 
 `TeslaModelDesireSignals`
 
-独立且默认关闭的变道预测灯：需特斯拉自动转向灯、数据共享、横向控制激活、30km/h 以上、连续模型变道概率及新鲜 ONNX 虚线和相邻车道证据。可能提前或错误亮灯，不使用导航转弯预告，不实现掉头，也不增加转向权限。修改后重启，需封闭场地验证。
+辅助转向且车速达到 30 km/h 时，按变道预测仅亮灯。 可能误亮。需重启。仅限封闭场地测试。
 
 <!-- CARROT:AUTO:BEGIN TeslaModelDesireSignals -->
-<!-- CARROT:AUTO:SOURCE facts="68265c2efff1d618091747f7fa513d22c587822d2fc1198ee3d359f0713e6add" semantic="bca04977c235f3a14fba9b7ea53e0b0d380d401a15291409e8f45d1bfb0bedc7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="64660f7b9c438dacdb89df50b930ca05ed1343370e3e584ebc218c0863db426c" semantic="50a6690c89a9f47ec95413c075bca2a714e1bc55f9bc71d5fa5b9afbfa568640" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

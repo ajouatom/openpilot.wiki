@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0:General, 1:Decel&Stop, leadCar ready, 2:CarrotCruise
+0: Standard 1: Slow to a stop and wait 2: Carrot Cruise
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="f2b4837e8446407a66418112c70ee144577c67819002c4bdaeb9e58b85c42211" semantic="9c4b44838ae0dcff4397e38c706817d14778d81d616a5617a32fbc5b2d88e8ff" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="93654557db1e419279f79c002affc28f84497b5a311b380fce96d8de2b2c414c" semantic="b6b9e2e684b84d08af60a09272d33f95cafd7e3c8bfefa28bd184eebc6d48c91" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

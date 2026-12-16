@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaDown`
 
-Torque Vehicle — Higher values increase steering wheel release speed
+Higher values unwind the wheel faster with torque control.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaDown -->
-<!-- CARROT:AUTO:SOURCE facts="43272be40a4b7c5236f9ebb66cbc7448fb59f42981ac04dea33f9b02aa03200d" semantic="3a4631b4c069572270462f11246712d178942f087b84cb31aae626aefbbeb3b8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ec67da0d4ccac110171b74a3443be6f6561e89c7823bee26b8d3eb64d6136341" semantic="4cc82c938fd0069c6fe93584095be400d707435b23a49a60f8fefaeca1f50a4e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

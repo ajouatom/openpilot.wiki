@@ -13,10 +13,10 @@
 
 `TeslaAutoTurnSignals`
 
-Model 3/Y with vehicle CAN and a physical stalk: no turn pre-signalling; measured heading/wheel return complete turns. Only confirmed turns may wait at standstill under fresh permission. Lane-change preparation lamps remain. Driver priority and steering/departure permissions are unchanged. Default OFF; reboot required. Validate in a closed course before road use.
+Signal turns on Model 3/Y with vehicle CAN and a physical stalk. Driver input takes priority. Reboot required. No public-road use before validation.
 
 <!-- CARROT:AUTO:BEGIN TeslaAutoTurnSignals -->
-<!-- CARROT:AUTO:SOURCE facts="9af96d5636abbc71788d451dcc318d4cbcce49611677b9e2541800021b38cc11" semantic="8b6946fdb18666d41bbb517905b3d386b2941ffcbbf16b84ab7bf6f7eb3920a6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fd43a667e81dcf6d73469c1eab7ede775ed3bf61951500684323601b28a5c252" semantic="4748771695899b94da6af780038fede04d1da91adfdaf2a1d88f1eadf8302417" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

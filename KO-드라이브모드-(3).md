@@ -13,10 +13,10 @@
 
 `MyDrivingMode`
 
-1: 에코 - 최대 가속도 ×0.9, 시간 차간 ×1.1, 앞차 반응 최대 2. 2: 안전 - 최대 가속도 ×0.8, 시간 차간 ×1.2, 앞차 반응 최대 3. 멀리서부터 천천히 감속하도록 제동 여유를 둡니다. 3: 일반 - 기본 가속·차간과 선택한 앞차 반응을 사용합니다. 4: 고속 - 최대 가속도 ×1.2, 선택한 앞차 반응 유지. 신호등 자동 정지는 사용하지 않습니다. 모드별 별도 저크 보정은 없으며 모드 차간 여유는 복귀 때 서서히 줄어듭니다. 낮은 반응 설정과 0은 올리지 않습니다.
+1: 에코(가속 완화·차간 확대) 2: 안전(차간을 더 넓히고 멀리서부터 천천히 감속) 3: 일반(기본 가속·차간) 4: 고속(가속 강화·신호등 자동 정지 끔)
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="ceac82c00bbd85e9ee6c6f138b543d39ccc5dc1ff8167f9bd675a7f1a4a8c103" semantic="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1cb836868d61394d2786b6c232c6842cbf9c8eae3292aa0aea5d9bb0e1b14753" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `3`

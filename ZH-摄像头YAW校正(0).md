@@ -13,10 +13,10 @@
 
 `CameraYawTrimDeg`
 
-微调摄像头左右(YAW)值(+: right)
+微调摄像头偏航角。负值向左，正值向右。
 
 <!-- CARROT:AUTO:BEGIN CameraYawTrimDeg -->
-<!-- CARROT:AUTO:SOURCE facts="d6c63db9563da452252d1e15c48eefb7bd0c7b966f617d354ee26204915b132d" semantic="290906bf88c0f6a12d995faeea4c0ab18dad803aefe18bf89e349b3a45474f4a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fc7fc66d49d10bc9a683148b047e50f635391d4dcb50f985031eae7dc294237a" semantic="c7171cc8941a16d6e614db7ba7609e907440701724ef430a8a5c9845ef772b9e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

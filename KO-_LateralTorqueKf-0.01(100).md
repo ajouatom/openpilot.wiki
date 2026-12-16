@@ -13,10 +13,10 @@
 
 `LateralTorqueKf`
 
-조향 예측 기반 보정 85 권장
+예측값으로 조향을 미리 보정함.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKf -->
-<!-- CARROT:AUTO:SOURCE facts="bbfb1a446dbd71779234c427630221414f8f04d1678b49531a0984c83113d845" semantic="ea6d27099c3e8610130f74384cd9fe8bee6c2a22a6291c942b50541fc25fcd81" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="bc38443ef13921a2ff490b53568ea543ad51ea1cb5902356e1b72278535c62f3" semantic="fe865620bb3e739e8b828236527c57ce37214511277e1a71379d85dc3a041d8e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

@@ -13,10 +13,10 @@
 
 `AutoGasSyncSpeed`
 
-If accelerator is pressed and speed exceeds set speed, update set speed
+Update set speed when accelerating past it with the pedal.
 
 <!-- CARROT:AUTO:BEGIN AutoGasSyncSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="32853013eb45fefaab3838f9d3da87fff0b32d0c5feb3e6a8de136380ed31822" semantic="b7d50e021ae02dfaf5a91c4919bed99b902eecbb6a56c177e5cbdc093c729db0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="868b868477f029078775f7c7d36d906b7b90818338f509634cb419d27f056229" semantic="4933a220534a0fb1b00709a5f7d60cca8b0b9127760288d720dea4b64bf4ca94" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

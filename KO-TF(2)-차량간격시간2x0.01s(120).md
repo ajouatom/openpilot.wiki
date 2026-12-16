@@ -13,10 +13,10 @@
 
 `TFollowGap2`
 
-크루즈갭 2단계의 기본 차간시간입니다. 50=0.50초. 속도별 TF 배율과 주행·감속 보정이 적용됩니다.
+갭 2단계의 기본 차간 시간. 50은 0.50초에 해당함.
 
 <!-- CARROT:AUTO:BEGIN TFollowGap2 -->
-<!-- CARROT:AUTO:SOURCE facts="3c8ffa320c7c2e612e7e783040e8e1866f31a54060797c610602d490f4eb1ca5" semantic="4352d22a167ac26fa0a74811c302d3a719e21aaf91e7e7767b23e77fec61b555" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c560a121cb4c089000bb6befcbefc38bda35e9f409145f8ca985f6adf95a204b" semantic="c97db9db14fe078a249201cf20556612033c208dc3f464647af6de927bd6e6bf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `120`

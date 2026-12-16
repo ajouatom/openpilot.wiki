@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaUpLC`
 
-(토크차량) 차선변경 시 일시적용 SteerDeltaUp
+차선변경 중 핸들을 감는 속도에만 적용함.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaUpLC -->
-<!-- CARROT:AUTO:SOURCE facts="78c72a8f981b6bfc8ec31111e7b7179c2b309db5b9bb95088eefe59d26699bdf" semantic="4c4f646026bac5f61b4baffbdf4b28f1bd790783dd022d744209c74a30c33e3e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="55f245b53d01749b3b7ad9bee1b706974709f958b5996903fd7f41947766ed40" semantic="a88fc0c466774086ef35de69d1a39ed81918a433dd8f0708fa5bf9e9d921a39f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

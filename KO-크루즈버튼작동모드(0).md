@@ -13,10 +13,10 @@
 
 `CruiseButtonMode`
 
-0:일반 1:사용자1 2:사용자2 3:사용자3(속도 테이블 사용)
+0: 일반 1: 사용자 1 2: 사용자 2 3: 사용자 3(속도표 사용)
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="6a6d5ada9d52579c6f48d887b4d70df0f32a9733d20b1a9f6ead6afaf46d902f" semantic="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="17b757ed3c9db66b6474a10775b7e25f2c743dba685445adbed97fef553a1712" semantic="f56c7d9286256f2037f38a46f7f4eb766c9277456b2ae3256dae9e648ee62edc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

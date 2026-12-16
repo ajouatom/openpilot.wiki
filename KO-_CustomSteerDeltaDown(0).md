@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaDown`
 
-(토크차량) 높을수록 핸들 푸는속도 빨라짐
+높을수록 핸들을 더 빨리 풀어 줌. 토크 제어 차량에 적용함.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaDown -->
-<!-- CARROT:AUTO:SOURCE facts="85244235de50eb0348aec4ef04e4ca218b955c50ded99f0bb99211b771e7ac51" semantic="3a4631b4c069572270462f11246712d178942f087b84cb31aae626aefbbeb3b8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="553dcb724a81095b84e121acb64fa8c023c550c9e9d4275fffff9749f653d521" semantic="4cc82c938fd0069c6fe93584095be400d707435b23a49a60f8fefaeca1f50a4e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

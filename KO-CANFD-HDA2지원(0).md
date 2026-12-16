@@ -13,10 +13,10 @@
 
 `CanfdHDA2`
 
-0: HDA1, 1: HDA2. CameraSCC가 0이면 순정 HDA2 SCC 연결을 사용하며, CameraSCC 개조 설정을 켰으면 그 설정을 유지합니다. 차량·하네스에 맞게 선택하고 변경 후 재시작하세요.
+0: HDA1 1: HDA2 차량과 배선에 맞게 선택한 뒤 재시작 필요.
 
 <!-- CARROT:AUTO:BEGIN CanfdHDA2 -->
-<!-- CARROT:AUTO:SOURCE facts="175c0a3c6560fbe90786017bbad6af5ae7327ab543d596ddbb5c2929269980aa" semantic="6b24754cbac58c945701508b8f8fc96985d82ba760a595087dd33c95e6210b76" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="82f992228087212414acb546b8692470127265f3730c3419b520efa6800b26dc" semantic="4d48ab935c4f73b1ab396d29bcaa69ab68418c16e4c07fbbdce9ac392b7b246c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

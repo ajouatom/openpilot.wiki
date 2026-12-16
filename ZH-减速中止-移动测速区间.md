@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelMobileZone`
 
-减速中止请求开启时，允许用巡航 + 键或轻踩油门中止移动测速区间（导航蓝色圆圈）的减速。导航减速模式（AutoNaviSpeedCtrlMode）为 3 时移动区间才会减速，模式 2 及以下不生效。
+允许取消流动测速区减速。仅在导航减速模式 3 下生效。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelMobileZone -->
-<!-- CARROT:AUTO:SOURCE facts="6dfdc34d45251adf81841f97156d8183c494732a9f34c3ac43fa7ff8efa55ca5" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ee37be7ec05064f93a227f2f9f21dc7f948b106d9cdb283830fd05c0e03f0de9" semantic="804d562c9fab72cc386cd9325d30599f902f61999c905d5de69afa99a747b78c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

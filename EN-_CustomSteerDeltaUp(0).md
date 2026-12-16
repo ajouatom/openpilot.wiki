@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaUp`
 
-Torque Vehicle — Higher values increase steering wheel turn speed
+Higher values turn the wheel faster with torque control.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaUp -->
-<!-- CARROT:AUTO:SOURCE facts="e95315163fe3d65994ece1be0ec7281357a262a959cdaa22c99ff165eec7bb48" semantic="22505d7f9d2fdc5441ecca4890ef75dd0dd73869c71f0347effa2d7f6d892664" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="64145898cb8d5e1b0f2a71cd67f781e8b23b0b3a45d44f192dd5cccdf65b01b2" semantic="ec48a32afe7af0748ff2ebfa2a20f958fef7a7cf6a7fa741614abe2cb1ea8957" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

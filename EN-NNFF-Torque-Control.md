@@ -13,10 +13,10 @@
 
 `NNFF`
 
-Neural-network feedforward for torque steering. Enabling selects torque-controller tuning on vehicles without angle control and uses NNFF when a matching model is available. Vehicles supported by comma's own NNFF retain that path's precedence. Disabling turns off this NNFF option without changing NNFFLite. Defaults to off and appears only in Carrot Web search. Changes apply at the next onroad start or after a device reboot. Does not apply to angle-control vehicles.
+Neural feedforward for supported torque steering systems. Excludes angle control. Applies on the next drive or reboot.
 
 <!-- CARROT:AUTO:BEGIN NNFF -->
-<!-- CARROT:AUTO:SOURCE facts="5d317497fa6933398a05feb2649f404ccc54f2e9823006487693daf11df44d09" semantic="bf1b67050f021288a3be062698bf0689878aedc8c326f0f30176feec716d40f2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2d748a41404ba258e45660210b705d9801df67afaf56fc43c15e1a7c2c7b06b1" semantic="ba43e769dab296d8b7f8d67c7747ef89782f082e6eb1acf22181388f0b6a8805" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

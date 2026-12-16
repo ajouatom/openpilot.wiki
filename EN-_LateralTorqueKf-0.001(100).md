@@ -13,10 +13,10 @@
 
 `LateralTorqueKf`
 
-Steering Feedforward Correction — 85 Recommended
+Anticipate steering demand with feedforward.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKf -->
-<!-- CARROT:AUTO:SOURCE facts="dfdc64375132ae1d5b99da2e46fca03b3bf92c247880c96e7620f7876e7ac736" semantic="ea6d27099c3e8610130f74384cd9fe8bee6c2a22a6291c942b50541fc25fcd81" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="96ce6248c339ec9eb23c91c533b4b921ce85799ad253d5ef759356de7da6b1a0" semantic="fe865620bb3e739e8b828236527c57ce37214511277e1a71379d85dc3a041d8e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

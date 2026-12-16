@@ -13,10 +13,10 @@
 
 `ClusterHudPanelLayout`
 
-0: Driving view left / information panel right 1: Information panel left / driving view right Changes apply automatically while the HUD is running.
+0: 左侧驾驶、右侧信息 1: 左侧信息、右侧驾驶
 
 <!-- CARROT:AUTO:BEGIN ClusterHudPanelLayout -->
-<!-- CARROT:AUTO:SOURCE facts="f6621723c75594ee019f0bdf688146678c124f9b6384bb8fe687e50a52409d7b" semantic="58f4a889106edccede3e6f9085942e8a24f81532c94b684b10cb5a33ee34bbd0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6beccca38a6cd56c850dacf1680fcddd84d4c7abddb801fb2254c027cd904006" semantic="f60b71509c81f472f21a716df84c7e7d2c452e2217b31d8807006104219ccc1f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** Driving left / info right (`0`)

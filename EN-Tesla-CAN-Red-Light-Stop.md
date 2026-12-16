@@ -13,10 +13,10 @@
 
 `TeslaCanTrafficStop`
 
-Default OFF; restart required. Tesla Model 3/Y with active openpilot longitudinal control only: fresh APP\_trafficControl red and a stop line below 126 m supplement existing stops. Supports only the 8-byte, metre-scale, vision-backed profile; rejects 6-byte DAS\_road. Green releases only this constraint. Late red may exceed braking capability; lost/inconsistent signals request takeover and the existing soft-disable. Other obstacles and manual stops remain. Verify the vehicle protocol/distance reference and validate on a closed course; not road acceptance.
+Use Model 3/Y red-light data to assist stopping under openpilot speed control. Late detection may prevent stopping. Restart required. Closed-course testing only.
 
 <!-- CARROT:AUTO:BEGIN TeslaCanTrafficStop -->
-<!-- CARROT:AUTO:SOURCE facts="7b83dcffe906a21c4a95aa38449c876881cb43655b2d68295361cc8b4795b8ef" semantic="046215718bed37d52f0c6633e5d551de2ff163be2a341b1cb647fab8b5f803dc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7865ab6aa069d58eb5f8af2e4dd60662fb9db4c5bbe78274f2e370c01276292e" semantic="85322a5b42a11c81b9852dc1ab18cd46af4078b24083d7ef6cca599c577a5342" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

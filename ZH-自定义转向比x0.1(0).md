@@ -13,10 +13,10 @@
 
 `CustomSR`
 
-转向比 (参考车辆参数)，0: 使用实时转向比
+0: 自动学习转向比 其他值: 固定转向比
 
 <!-- CARROT:AUTO:BEGIN CustomSR -->
-<!-- CARROT:AUTO:SOURCE facts="31ffad234e6ebcdbff0a9a89791a70123d6c17e3042590afa6a4a221b2b32e36" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="261aa9e383394a75708d5f3b5598ff35238ef2776b846895f22f5c27624b70b0" semantic="e95c3e19466ade8e5622cd9507274e703259cd910707e7cf59921c682a870cc4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

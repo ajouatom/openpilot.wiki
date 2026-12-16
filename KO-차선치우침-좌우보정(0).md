@@ -13,10 +13,10 @@
 
 `PathOffset`
 
-(레인모드) (-)좌측 / (+)우측
+레인 모드에서 주행 위치를 좌우로 보정함. −: 왼쪽 / +: 오른쪽
 
 <!-- CARROT:AUTO:BEGIN PathOffset -->
-<!-- CARROT:AUTO:SOURCE facts="1709dfe1bdb5b9cc4e3d02a925a5108a6540afeed0a382a1140848a94aa6e502" semantic="81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="813e5ce20f17df89ae4803e7004ed829037cdd5fa2976fb4c3d6e06a81af7a7e" semantic="a94ffafdfd937475ef6d7cb454e38ca5709d47c383554cc8dee9bee3fdfb2d5a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0cm`

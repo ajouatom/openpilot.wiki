@@ -13,10 +13,10 @@
 
 `RadarTrackFlip`
 
-Corrects the lateral orientation of front radar tracks. 0: Normal (default) 1: Invert lateral position and velocity Does not apply to SCC, corner radar or vision. Affects both lead selection and radar display. No vehicle is inverted automatically; select only after confirming a left/right mismatch. Restart the vehicle or reboot the device after changing this setting.
+0: Normal 1: Reverse front radar lateral position and velocity Use only for confirmed left/right errors. Restart the vehicle or reboot the device.
 
 <!-- CARROT:AUTO:BEGIN RadarTrackFlip -->
-<!-- CARROT:AUTO:SOURCE facts="d442e9fe61d1499a37e6b43c98b3354784d0f49e4dcf3a9dcfd009af0b5c39e7" semantic="bd236f17fd9177f84d830907b23c61d75e1e8216aac4ca4dfb3cc9e3d4460cb8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d22b23a845ec60f18c6f45f563b1e344a17d99df272f66dde741bf138a2473a6" semantic="95d0921c5a8de861dcb887164c7a9209b975adf4ccea1ee1961b179baed93ebc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Normal (`0`)

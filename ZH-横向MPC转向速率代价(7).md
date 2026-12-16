@@ -13,10 +13,10 @@
 
 `LatMpcSteeringRateCost`
 
-(车道模式) 转向速率限制 — 值越低转向越激进
+车道模式下，值越小转向变化越快。
 
 <!-- CARROT:AUTO:BEGIN LatMpcSteeringRateCost -->
-<!-- CARROT:AUTO:SOURCE facts="5e341eb3c07c5e93e12aa2c395863fc48faf864db537ebf244aa9e164eb81e21" semantic="abb62754276e8852ac2b76df32326edddc868ac4e65e04789efd359aa48f1f74" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="914fa4c6b441b729d5a52a94713ef1a1c4550f1b613c5f2150d48bffcb2687e4" semantic="a75f1053494678b7263e6877628141ed45ecb41d58b15d7020da1ffe6ced25d6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `7`

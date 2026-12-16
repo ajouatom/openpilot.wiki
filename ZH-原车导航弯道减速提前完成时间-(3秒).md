@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveCtrlEnd`
 
-在到达弯道点前完成减速至目标速度的提前时间。数值越高越早完成，与摄像头减速提前时间独立。
+到达弯道前提前几秒完成减速。值越大，完成越早。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="9488880f7cd55d46f7525622a9823f2b060339be552aa2d2dcd19a42fe655872" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="dcc3a06e27cd9fb411e56ebafa8d5e198df5e4b7ca71e310db34cffc9b8868c3" semantic="885467ab3f081bcc84fde4172ea3593aca09e20a61d6da1d4a04d4967f0522f0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `3`

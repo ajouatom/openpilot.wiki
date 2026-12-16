@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF2`
 
-크루즈갭 2단계의 추종응답성입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다. 추가 여유의 유지 조건은 TF 거리(속도×TF＋정지거리)의 1.2배까지 적용하고, 1.2~1.5배에서 점차 해제합니다. 1.5배 이상에서는 앞차 속도와 관계없이 여유를 회수합니다. 감속 시작 거리를 별도로 기억하거나 정차 후 유지하지 않습니다.
+-1: 공통값 사용 0~5: 갭 2단계에만 적용. 높을수록 앞차에 빠르게 반응함.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF2 -->
-<!-- CARROT:AUTO:SOURCE facts="be99d12d0f1ad2624bb215fc83cc8b7a039c43b4f8a6efd35b36706ab286c639" semantic="e7b5d6467513a5455d313c5f73ed622adce9cb614a41e57a2d603bf6dd5c5619" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4b2bc1d8d58f206b6af6f55287b14503cf28130b3cdb0e31e49fabb43111695d" semantic="fcca22ea0acd4aefafb756511219dbe134c6edc82030ffb1e2ae59479137037b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

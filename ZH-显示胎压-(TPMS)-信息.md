@@ -13,10 +13,10 @@
 
 `ShowTpms`
 
-0: 无, 1: 上方, 2: 下方, 3: 两侧 ※ 不适用于 C4 (MICI)
+0: 隐藏 1: 上方 2: 下方 3: 上下均显示 不适用于 C4（MICI）。
 
 <!-- CARROT:AUTO:BEGIN ShowTpms -->
-<!-- CARROT:AUTO:SOURCE facts="781e4f2a99e0e1191f79e0565b169dc0fa79d913a2c0deac9d1a66fb73362b16" semantic="fd79f1bf1968efdfc0592e51e5336d2ab76734d8ffd69c233cc4444a22b4c036" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fe543487cf306791a96ead2537c1f82038a6b92b6093eb4ddca0d3dbd65194c4" semantic="120b740387d9f80c67f94a9df6dd257871c9be722233ab16e4ec28e9509cd8f7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `1`

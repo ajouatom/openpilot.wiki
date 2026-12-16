@@ -13,10 +13,10 @@
 
 `MyDrivingMode`
 
-1: 节能 - 最大加速度×0.9，时间车距×1.1，前车响应最高2。 2: 安全 - 最大加速度×0.8，时间车距×1.2，前车响应最高3，并保留提前平缓减速的余量。 3: 普通 - 基本加速和车距，使用所选响应。 4: 高速 - 最大加速度×1.2，保留所选响应，禁用红绿灯停车。 不再叠加模式专用的加加速度调整，模式车距余量逐渐释放。较低响应值和0不会提高。
+1: 经济（缓加速、加大车距） 2: 安全（进一步加大车距、提前缓慢减速） 3: 普通（标准加速和车距） 4: 高速（增强加速、关闭信号灯自动停车）
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="5335778b6201df72ae3a866c83a16bd6c106449cf9fce68781431cc7179ddbaf" semantic="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="26d51d0d4abd7b1d6a5869862bb6dba851885ae978b2f1071b1db2235f4bc17a" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `3`

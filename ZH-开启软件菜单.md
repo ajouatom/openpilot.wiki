@@ -13,10 +13,10 @@
 
 `SoftwareMenu`
 
-内存错误时关闭
+发生内存错误时关闭。
 
 <!-- CARROT:AUTO:BEGIN SoftwareMenu -->
-<!-- CARROT:AUTO:SOURCE facts="d97afba8945387451de991597b8eba767aec5bbc9f9a0f80f15eee80bf796bfd" semantic="faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f40f9225dc3e1cecc1e0a79e2cdbc9c4d0786ce71daf414d3e015a4051b5f3bb" semantic="3c1467d73d6743db5954c9be282689b26d438695eadab4601a402cf0d1c9f455" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

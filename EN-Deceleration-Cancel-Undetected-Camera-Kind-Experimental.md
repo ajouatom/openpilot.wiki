@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelUnknown`
 
-With the deceleration cancel request on, lets cruise + or a gas tap cancel the deceleration for a stock-navigation enforcement warning whose camera kind preview was not received or not understood (experimental). Because the kind is unknown it can include signal or speed cameras that send no preview, so this is off by default and must be turned on separately even with the master on. Not applied to warnings at 30 km/h or below (school and senior zones) or inside a section. If a signal, rear or fixed preview is matched after the cancel, that kind's rule applies.
+Allow cancellation for unidentified cameras. These may include traffic lights or speed cameras. Excludes limits of 30 km/h or less and average-speed zones.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelUnknown -->
-<!-- CARROT:AUTO:SOURCE facts="9d99ca7be20792316753e4ea481e09a2467e64b6f762671e1b4c87080c8eedfe" semantic="bc790dfd91a22232bbc47f0077d136baa937beae69d660870e3b370ffa0052a7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d4f11edae50e2fa0f9a180cce855055fdb9132478afded5f2f2bd1409a307030" semantic="132817d0e31174d5c98d11777bcff6e0726943515c2ff1edb2fc73694a3d43fc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

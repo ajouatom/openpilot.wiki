@@ -13,10 +13,10 @@
 
 `CancelButtonMode`
 
-0: 纵向控制, 1: 纵向 + 横向
+0: 取消纵向控制 1: 取消纵向和转向控制
 
 <!-- CARROT:AUTO:BEGIN CancelButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="75389c72220a2de8bab3c193ecea6bc18c216b09f5033c8372c8cd2884af266c" semantic="3a5b61a8a0ff59fd0ac9cd4cb53b19b9c3f8b4e3a4a5aaae74449a4c4e87df04" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="762baadac6fd8cb530eb010f6e781710603b6b2c0db07b5200f772ed485f2390" semantic="b9fb5cb773aed3ae5bb7da13b740b3445f0062e552cc6771be6b88534b15cbf0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

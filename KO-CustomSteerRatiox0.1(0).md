@@ -13,10 +13,10 @@
 
 `CustomSR`
 
-조향비(차량제원 참고) 0: LiveSteerRatio 사용
+0: 자동 학습값(LiveSteerRatio) 그 외: 직접 지정한 조향비
 
 <!-- CARROT:AUTO:BEGIN CustomSR -->
-<!-- CARROT:AUTO:SOURCE facts="585e690b39fa3e5e36ceac374096fcf034d9df941375dda0319f8021e45949fd" semantic="ac448bdc0d0511e23b7beef678bc36d35b02b4610877afe79699ea4a590e9210" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="8f6fabb384b917beda52b5d734488fd6090feac150b44fc7495df2372555852f" semantic="e95c3e19466ade8e5622cd9507274e703259cd910707e7cf59921c682a870cc4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

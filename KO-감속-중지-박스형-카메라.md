@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelBox`
 
-감속 중지 요청이 켜져 있을 때, 순정 내비가 박스형(이동식 카메라 함, 예고 종류 2)으로 알린 카메라의 감속을 + 버튼·악셀톡으로 중지할 수 있게 합니다.
+박스형 카메라 감속 중지를 허용함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBox -->
-<!-- CARROT:AUTO:SOURCE facts="a7c7fec96758387454d7419f713d32ac18fff071c8506725b97816b343abc921" semantic="42f846ee76666e7420105b1833d0fa4ff8f300b9c3d5efc820cd0fdc3d3d1eef" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fd4a5a5cc61ffda97ffcaec0907f0d7f55879d61c0bffbb4d0e5c48aa1ba4fd9" semantic="146679f637845b8bbfe10bf30cba51cb18f3c897c5fd9d90a283a5ed5db540f2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

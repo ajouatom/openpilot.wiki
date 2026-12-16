@@ -13,10 +13,10 @@
 
 `AutoTurnControlRightLaneChange`
 
-Zero metres disables the add-on; the maximum setting is 2000m. Fresh, explicit motorway/expressway navigation uses the selected distance. Other roads, unknown or expired road information use the smaller of the setting and 500m. Selecting 2000m gives 500m on local roads and 2000m on highways. Lane count alone does not identify a highway. Existing stored values are preserved. The former ON setting migrates to 250m at startup. Adds to existing ATC modes 1 and 2. At 10km/h or above and within the configured distance of a TBT right turn or right fork, requests the right indicator until the turn starts. Requires the protocol-matched USB2CAN, BLE or Panda/SPAS setup, AutoBlinkerControl=2 and LaneChangeNeedTorque=0. Rear admission uses fresh OEM BSD warnings only, without corner distances. Every detected right-lane front target must be at least 5m away now and after a three-second constant-relative-speed projection. Radar errors or stale input block initiation. Steering before a request resets confirmation; driver intervention after a request cancels it. Signals started below 30km/h remain indication-only until they end; only starts at or above 30km/h enter ordinary lane-change handling. Requires at least 2.5m beyond the right boundary to the road edge. Native Kick also passes the physical lamp of an admitted ATC request started at or above 30km/h to ordinary lane-change admission. Display-only signals and remaining flashes after cancellation stay excluded from automatic steering. The four-second start wait and existing cancellation conditions remain; no minimum flash count is guaranteed.
+0 m: Off ATC 1 or 2, before a right turn or right fork. Motorways and expressways: Set distance Other or unknown roads: Up to 500 m Lane changes require a start speed of at least 30 km/h and safety checks. Signals follow their own settings.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="1a712e2eb8cbc39a25d5300ac83132997366ca7805103af12bd964148f1aa425" semantic="8f6ea81a2e1d5cb313724bec122b94e8c060249fe1c4b7163989ef304bb0fb96" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c770dd53b49c829814e313a44d35c44330c3689268690ae14f896807c418acee" semantic="3a3551b1dd35fcad6ebc49edb3446726db8eb12dd9172625658da4c778654e50" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0m`

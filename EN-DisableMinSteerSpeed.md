@@ -13,10 +13,10 @@
 
 `DisableMinSteerSpeed`
 
-smdps equiped: 1
+Remove the low-speed steering limit on SMDPS vehicles.
 
 <!-- CARROT:AUTO:BEGIN DisableMinSteerSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="08d464ada9a9f7e396b22dce0324ca9cbdd554f90ad54a533a96a268b07ad8a0" semantic="1e8fdd77dce60e211fb436b62a63f37b43a57d55ab7b465a438ac1459fdc1ca3" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ece348db52e08aedfb35e07cec58b32ab817451c7a37a5e9672ea7f4c312f6df" semantic="f3705a4fc4609f2c5712ae3398973c24112e600c9faa436ee877bcb5a48a614c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

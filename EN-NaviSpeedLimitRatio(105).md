@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedSafetyFactor`
 
-Reduce speed to the road speed limit\*set value at the speed camera
+Camera target speed equals the road limit × this percentage.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedSafetyFactor -->
-<!-- CARROT:AUTO:SOURCE facts="e51a7d0d140551cf553193598ea927587656cd60115ebb775feec587fbf815ad" semantic="eea3adb6e5ca418ecba31e8c96f61079f384473b7d7680324d8217bbc831c7c7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f9f0e5e7d106fc095bd42dd682502079d5b52ca65e0e5d41504d685401908ede" semantic="c142c1521b30dd2b76c06ae7c8a07c34cd7ab82d17d1371c51ed721b7d06c89f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `105%`

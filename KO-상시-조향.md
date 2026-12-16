@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-크루즈가 켜져있지 않아도 조향제어를 허용합니다. 시스템 시작 후 최초 입력 준비 확인 전에는 조향하지 않습니다. 한 번 통과하면 이 검사는 다시 차단하지 않으며 기존 주행 중 안전 처리는 유지됩니다. Tesla는 실제 정차 시에도 조향할 수 있으며, 저속 이동 중 조향 제한은 유지됩니다. 차량 CAN 확장이 있는 Tesla는 화면의 세 손가락 접촉마다 이 설정을 즉시 전환합니다. 실험 모드는 바뀌지 않습니다. 끄더라도 활성 크루즈의 조향까지 해제하지는 않습니다. 지속적인 CAN 제어기 오류 또는 반복되는 캐스퍼 전방 안전 시스템 오류가 확인되면 경고와 함께 상시 조향도 해제되며, 오류가 해소되기 전에는 다시 켤 수 없습니다. 0: 끄기, 1: 켜기
+크루즈가 꺼져 있어도 자동 조향을 허용함. 이 설정을 꺼도 작동 중인 크루즈의 조향은 유지됨. Tesla는 정차 중에도 조향할 수 있음.
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="a12e05b19d05c7b0de5acfa20761d44df70a871dcf252ccf594a596c44f001a7" semantic="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7e54be44579ad9f5bfa7d26a0f77c278ea4741cda8366a1906947c18aecabb04" semantic="0925a3be0509be17ade01d8845d109f092deaa5019a5f34fffa91336207a2cf9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

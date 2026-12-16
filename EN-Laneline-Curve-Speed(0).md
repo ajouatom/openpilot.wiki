@@ -13,10 +13,10 @@
 
 `UseLaneLineCurveSpeed`
 
-LaneMode is not used below the set speed
+Disable lane mode at or below this curve speed.
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineCurveSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="6966e389a5e0e3a77c728a8efcb8935bba3fee9f3fbd599e38861075d8174c96" semantic="ba0eea8757a1b91d43653961d6c80ce6c8384ba9524d5ee91a71df24e30beb5e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3c9790103ece7bec9bbb4ef361b7eb5d598d80b7f88a9e72d18a7551a77e3b43" semantic="24d897c5c14d954e75af75fdbbcf0f1de3906b533e0e1effa4e6966059a9dab5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h`

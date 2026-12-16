@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF3`
 
-巡航车距3级的跟车响应性。-1使用通用值，0～5仅应用于此车距级别。可设置相同的基本TF和不同的响应。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。 额外余量保持条件在TF距离（车速×TF＋停车距离）的1.2倍以内适用，在1.2至1.5倍之间逐步解除，达到1.5倍后无论前车速度如何都会回收余量。 不单独记忆制动开始时的车距，也不在停车后保持该距离。
+-1: 使用通用值 0–5: 仅对第 3 档生效。值越大，跟车响应越快。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:AUTO:SOURCE facts="eb72334ddb1bbe37c057644932f039523823b0a3770a90558197d17c3f5cfd30" semantic="617501c2c26b581e9a4cc61d05c13b2a12622b2e882e4bd1d6302ab0b22b84b8" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="002fd622ba0c914109be2a2d466fa139d21c5df3c4f258e407a6295a459b4c1c" semantic="15ea397bfe27ba4f1d21087ea62cff99a3841bbc45f9991daa5ea1a8e14111b2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 使用通用值 (`-1`)

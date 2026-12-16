@@ -13,10 +13,10 @@
 
 `LeadAccelResponseTF4`
 
-크루즈갭 4단계의 추종응답성입니다. -1은 공통값 사용, 0~5는 이 단계에만 적용합니다. 기본 TF가 같아도 반응을 다르게 설정할 수 있습니다. 공통값 또는 TF별 선택값을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 더 낮은 값과 0은 올리지 않습니다. 저장값은 바꾸지 않습니다. 추가 여유의 유지 조건은 TF 거리(속도×TF＋정지거리)의 1.2배까지 적용하고, 1.2~1.5배에서 점차 해제합니다. 1.5배 이상에서는 앞차 속도와 관계없이 여유를 회수합니다. 감속 시작 거리를 별도로 기억하거나 정차 후 유지하지 않습니다.
+-1: 공통값 사용 0~5: 갭 4단계에만 적용. 높을수록 앞차에 빠르게 반응함.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF4 -->
-<!-- CARROT:AUTO:SOURCE facts="93182dab265ca35e85f6e17a47f9458ff7e6a411623b2122d91504a801127e10" semantic="1ba75908085b9f26e5d53b7dc81d6a62affb9d3d2f28ba0d3b586f36056ba154" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0c9e5ffa10cbc862f8f41acaf947d5f10bc889e1c9562661bcd0d2b71b10dc6b" semantic="34f61560068be631c04efe8ca5da664b673b14e77926ab917ddc738302f4a65a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

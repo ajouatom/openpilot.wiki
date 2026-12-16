@@ -13,10 +13,10 @@
 
 `LatMpcSteeringRateCost`
 
-(레인모드) 조향변화율제한 낮추면 조향이 적극적
+낮을수록 레인 모드에서 조향을 더 빠르게 바꿈.
 
 <!-- CARROT:AUTO:BEGIN LatMpcSteeringRateCost -->
-<!-- CARROT:AUTO:SOURCE facts="7e8b3a8023363166b16deaa87a75d2abca9f72cd6decc0283e3968a96acedf0a" semantic="abb62754276e8852ac2b76df32326edddc868ac4e65e04789efd359aa48f1f74" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="72917bfab8fb1a8fd7d28472b6855f0d761bed18fa05594b833611080bc6383e" semantic="a75f1053494678b7263e6877628141ed45ecb41d58b15d7020da1ffe6ced25d6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `7`

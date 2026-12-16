@@ -13,10 +13,10 @@
 
 `ModelPathIndicator`
 
-At 30km/h or above, indicates a model path crossing the curved boundary within 1–3 seconds while commanded curvature agrees. Requires target-line confidence of at least 10%, continuous geometry and repeated observations. Applies left centre-line and right road-edge exclusions; adds no steering request. Default OFF; protocol-matched USB2CAN, BLE or Panda/SPAS outputs and AutoBlinkerControl 1 or 2. Physical lamp and road validation remain separate. The supported Panda/SPAS output uses these same settings and decisions. It is available on camera-SCC CAN-FD with ECAN SPAS 0x165 (24 bytes), 0x16A (32 bytes) and stalk 0x3C1 (8 bytes), without a model-name restriction.
+Signal when the predicted path crosses a lane line in the steering direction at 30 km/h or more. Signals only. False activations possible.
 
 <!-- CARROT:AUTO:BEGIN ModelPathIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="34e6d786cc400a189c3fcc04c95f721350c069868cd2c66832ded367d4eea249" semantic="105411b81dff89e278f6afa169b10277120a014e25f7acdff01a72283332cd68" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9c79eb622ccf7fa42eceb7750dcd5ab16ef8f3895553fb51b28b0805a7166b50" semantic="e7f3fe2bfd1e84872a0bb7ae8a09b4b88331bdff7043333a11396bafea9f5192" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

@@ -13,10 +13,10 @@
 
 `BlinkerLatchedTurn`
 
-Hyundai CAN-FD only (0x3C1 lever signal). 0 = off. At or below the set speed a one-touch (half) press, then latching the lever after the lamp has lit, gone dark and lit again, means a left/right turn; a plain latch or a one-touch press means a lane change; no lane change starts while the lever is still in the one-touch position (a latch passes through it for about 0.1 s). Above the set speed any lever input, latched included, is a lane change.
+0: Off Up to this speed, latch the stalk after two tap flashes to indicate a turn. Otherwise treated as a lane change. Supported Hyundai CAN-FD only.
 
 <!-- CARROT:AUTO:BEGIN BlinkerLatchedTurn -->
-<!-- CARROT:AUTO:SOURCE facts="90245a3c3dc12a0dba0da6e6ad73987f74a74e8cdb0f6b429b831d9b116f0ace" semantic="76514ada656e4e01d74e337bcc01f3dc8948509aca88bc57278eade000b25502" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b1152170c7215316f7b570d2dfbe6dca0a8de89487d86e590a31d232802d2664" semantic="deb60f74d520e0d4a00b8d3120d23d6918e9ed0d9e53ee22c1d8c04447846804" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0km/h`

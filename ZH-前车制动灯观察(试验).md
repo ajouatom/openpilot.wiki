@@ -13,10 +13,10 @@
 
 `LeadBrakeLights`
 
-默认关闭。开启后仅在信号辅助模式1/2中显示并记录前车中央制动灯候选，不参与减速或起步控制。未检测到不代表灯已关闭。模式0关闭所有辅助处理。
+信号辅助模式 1、2 下，用 BRAKE? 标记并记录疑似前车制动灯。 未确认实际制动，不参与控速。
 
 <!-- CARROT:AUTO:BEGIN LeadBrakeLights -->
-<!-- CARROT:AUTO:SOURCE facts="af87df5b1b719ee89bf9b0032481ec19f7c68e8b17a72ba46323544e93a6c2e9" semantic="1c52b548b46d979bac0118c3daafe7304a87141b48ac8f9662b240448cd8289a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fa948bab09d84c239ec725ab60a89c684c8c3caeab89489cbddfd3403afe002c" semantic="0b44b5f7aec6490767918e690155712c3534d901854b5c09e8270e4a7b7abe42" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcMapChange`
 
-ATC 작동시 자동맵전환
+ATC 작동 시 지도로 자동 전환함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="9d1f14e6f5ae9f45d6573a9a772fcebc7204728fffa97cfc7eeac654cce6894a" semantic="32820db617dd772645bc3efd3816db50b157350fd7a06db7d4aa3b38f4736e4e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="58b1a71bef7f80a6cd3502ada9a1b808ab858af9dce5f45fb7c68a0a34d6127a" semantic="e1041c74abefddc4c5aff32303494b8f5d38590906ef16871523d0c52eeaafca" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

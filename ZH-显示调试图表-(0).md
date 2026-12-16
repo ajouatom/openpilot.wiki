@@ -13,10 +13,10 @@
 
 `ShowPlotMode`
 
-0:关, 1:加速度, 2:速度+加速度, 3:模型, 4:前车加速度/相对速度, 5:前车加速度/加加速度, 6:转向, 7:转角, 8:曲率
+0: 关闭 1: 加速度 2: 速度和加速度 3: 模型 4: 前车加速度和相对速度 5: 前车加速度和加加速度 6: Steer 7: SteerA 8: 曲率
 
 <!-- CARROT:AUTO:BEGIN ShowPlotMode -->
-<!-- CARROT:AUTO:SOURCE facts="874915921c61d82a1ec1b5f905d18069a379d8f53a4cdf7ae2e2bc2505ef725f" semantic="7f2319fa7171e1573948b028f5354f0764f43be979f51b1511cabb15ab889343" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4fdf524a3a43fb6e537745f2493f9301cafc4080c618b9e9ee63bd3a6ec90570" semantic="fb6d92c6362d3a1dfe912aca3c319321a0f79769c3e26c2cb9edb2b2b22809f5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `0`

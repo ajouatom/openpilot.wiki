@@ -13,10 +13,10 @@
 
 `SoftHoldOnCancel`
 
-0:巡航取消状态下禁用软驻车 1:巡航取消状态下停车后允许软驻车
+关闭: 取消巡航后禁用软驻车 开启: 取消巡航后停车仍可软驻车
 
 <!-- CARROT:AUTO:BEGIN SoftHoldOnCancel -->
-<!-- CARROT:AUTO:SOURCE facts="e24b96d050f91991b1f41abd09ae9562566b39efa397d1e78568674189985094" semantic="590e616f0e81ff032f8354026f245e4155c562a634079ab0b9f8939b1043bc20" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3f17496ac76aad7f018aebde17075ed71e89f66104fa4e5cc92a11e22858f509" semantic="1042ef198f5ce9ec4fbfa6ac409fddebdc6c8d07498a58c42d4c714e8fdcfa5a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

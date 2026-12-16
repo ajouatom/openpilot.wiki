@@ -13,10 +13,10 @@
 
 `AlwaysLateral`
 
-Allow lateral control even when cruise is not active. Steering waits for initial input readiness after system startup. Once passed, this check does not block again; existing runtime safety handling remains unchanged. Tesla can steer at true standstill; minimum steering-speed limits still apply while moving. On Tesla with the vehicle CAN extension, each distinct three-finger screen contact toggles this setting live, not Experimental Mode. OFF does not disengage steering under active cruise. Confirmed persistent CAN-controller errors or recurring Casper front-safety-system faults trigger an alert and disable always-on steering too; re-engagement is blocked until the fault clears. 0: OFF, 1: ON
+Allow steering with cruise off. Disabling keeps steering during active cruise. Tesla may steer at a standstill.
 
 <!-- CARROT:AUTO:BEGIN AlwaysLateral -->
-<!-- CARROT:AUTO:SOURCE facts="58bac5b7ae7b433fb1127b814ed884efdbf9068bef65be3d4b54feffdc6a06d7" semantic="3f6deea9c6bbfe6632488bcb5dfc98a7d569ea9227268d6d99cf4f6fc8019ea0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f67fd53be1113e9aac7de4a4e48669ff05dd8f6a5d7fcb49ec2c38ebe2eeb41b" semantic="0925a3be0509be17ade01d8845d109f092deaa5019a5f34fffa91336207a2cf9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

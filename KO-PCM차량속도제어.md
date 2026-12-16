@@ -13,10 +13,10 @@
 
 `SpeedFromPCM`
 
-PCM 차량의 속도 제어 방식 0:커브/카메라 감속+롱컨 1:순정 설정속도 사용·버튼스패밍 안 함 2:커브/카메라 감속 3:Honda/Toyota (토요타·렉서스는 순정 설정속도 사용, 가감속 모드 전환 아님)
+0: 커브·카메라 감속 + 종제어 1: 순정 설정속도 유지(버튼 자동 입력 끔) 2: 커브·카메라 감속 3: 혼다·토요타용(토요타·렉서스는 순정 설정속도 사용)
 
 <!-- CARROT:AUTO:BEGIN SpeedFromPCM -->
-<!-- CARROT:AUTO:SOURCE facts="4ecf0822287341163f431b103e6facadaa4663d80a4df0b13d03263d6d1eb6aa" semantic="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1b5b8eb89e2d279dcbda25146132ba9c84dc4526cc61413282d66ac385888f15" semantic="2d87cdfe684853ea3e43c21adb112f0f6438130f7bdb505c94f70f0d2796cee3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `2`

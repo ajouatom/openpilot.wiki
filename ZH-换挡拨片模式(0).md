@@ -13,10 +13,10 @@
 
 `PaddleMode`
 
-动能回收拨片后, 0: 巡航开启, 1: 巡航就绪, 2: 减速并巡航就绪, 3: 胡萝卜巡航
+0: 开启巡航 1: 巡航待命 2: 自动减速 3: Carrot 巡航
 
 <!-- CARROT:AUTO:BEGIN PaddleMode -->
-<!-- CARROT:AUTO:SOURCE facts="b31ed84fc8b3b57ee25e2f804a8192fc676c03d9f81a210f69c68bb48999d657" semantic="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="02f01f0108a6984d52637abcb8973c74b5a1acb9949fe79e22ad536052dc24ed" semantic="20e3fa0c8147c4451e52559a3be006ce6f0cd092d62a3520680ca63ce6a893f7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `1`

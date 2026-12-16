@@ -13,10 +13,10 @@
 
 `TrafficLightDetectMode`
 
-0:신호감지안함 1:신호정지만 감지 2:신호정지/출발 모두
+0: 사용 안 함 1: 정지 신호만 감지 2: 정지·출발 신호 모두 감지
 
 <!-- CARROT:AUTO:BEGIN TrafficLightDetectMode -->
-<!-- CARROT:AUTO:SOURCE facts="8e6470e97f1bec4d039f79ad0a010a13095d2b5c21a5fb509e4170e05cf2859c" semantic="fd5f942d148667ec255b07cf1ad246adcea8b41be25a134af644d9c7d0792e99" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9335167f77587bee6431be971f451a13b7a4c3899b17f9e69225eab7f597c3f3" semantic="1fd94d056486995f8163f87c420777c17d12f45647e2790b6d9c8596ecfbdee3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `2`

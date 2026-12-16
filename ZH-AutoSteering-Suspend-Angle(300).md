@@ -13,10 +13,10 @@
 
 `LatSuspendAngleDeg`
 
-Auto steering pauses at large steering angles and resumes when it returns within 15.
+达到设定角度时暂停自动转向，回正至 15° 以内恢复。
 
 <!-- CARROT:AUTO:BEGIN LatSuspendAngleDeg -->
-<!-- CARROT:AUTO:SOURCE facts="e67f96f43f83aaa17f7700bafe4b9883fac525636c1f1a7c879438d90e1241b9" semantic="6a5eddcf99410a800bf67cddd5eed9ce00f5be22d98b8e33bcfaec45e132a42b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e2e966937a6536487fb76388f5baee4258b0a116eac62ff4a1b79f298e9f981f" semantic="2a60bcf23bddd25e2b2397d67adf3e7b8ae93e9272da71351f603d8a125f7b0e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `300`

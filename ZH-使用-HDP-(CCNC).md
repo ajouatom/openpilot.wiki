@@ -13,10 +13,10 @@
 
 `HDPuse`
 
-1: 使用 APN 时, 2: 始终
+0: 关闭 1: 使用 APN 时 2: 始终
 
 <!-- CARROT:AUTO:BEGIN HDPuse -->
-<!-- CARROT:AUTO:SOURCE facts="9bbfe51be6ba3d011d2a3c8047f6805a50ee71d17b8c9b69800cd9786ec7c8a6" semantic="81f1a1ef230e556daa86169f16be0dde67d63f336598dd28620fff74b35b9139" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="41617f6e73f64904c689e7d7dc22f59979b4b09abf5a8fb6522fa561c6c73849" semantic="2c9b4396e441ef0ff1241e7e9b94fa0914268200ad0bdba8baa1cd920a46a24f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

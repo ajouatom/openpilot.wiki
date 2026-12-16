@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcTurnEnd`
 
-(APN) NOO 完成时间距离 (速度 × 时间)
+减速完成距离为车速 × 设定时间。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="22cbe46f0b958d3188cf2038b3550025c39c40b3cc2e9f52cef04f3823013d5a" semantic="f89d0e30a1a4cc50918448fc738c5aeb4fd663adc5060e25a1416b829629c3bb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="26fdd6d1fe1ac38ea79a067e3f20550fe98f60f23adb01b0cb03ba29a22b0efa" semantic="f57bda380fefe508ecae64ee71977dda9a2f04abd436fcf2f4f29f08af53c406" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `6`

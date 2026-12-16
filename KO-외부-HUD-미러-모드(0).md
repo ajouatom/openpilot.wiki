@@ -16,7 +16,7 @@
 0: 기본 1: 좌우 반전
 
 <!-- CARROT:AUTO:BEGIN ClusterHudMirror -->
-<!-- CARROT:AUTO:SOURCE facts="94bcb7cc9848ae7d62e603ad9be0b24b490719aaf82569276cdccf1be85e9399" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d0c55ae79784b92d3abdecc9b97e5e86d8180f82343b9391ac41c1b33787e3e0" semantic="0cedaebe9dc882bec69191703915633ab151eb37d02349639c61699755148323" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

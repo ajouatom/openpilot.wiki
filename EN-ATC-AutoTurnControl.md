@@ -13,10 +13,10 @@
 
 `AutoTurnControl`
 
-0: off, 1: lane change/turn, 2: lane change/turn + speed, 3: speed. Set the right lane-change distance in details. Zero metres disables it. The add-on operates with mode 1 or 2. When the driver steers against an ATC lane change, the system cancels both the lane change and the automatic indicator request. The vehicle may finish flashing briefly.
+0: Off 1: Lane changes and turns 2: Lane changes, turns and speed control 3: Speed control only
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="d12ffee51d839ef51ed60a7ec89b619fe493ee082e15e08903c48d63d5635093" semantic="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6195793949b2816d9575ca54afa233458cf003777cd766260121250cdc284045" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

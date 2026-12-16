@@ -13,10 +13,10 @@
 
 `ClusterHudRadarInfo`
 
-0: 关闭 1: 速度(仅车辆) 2: 速度,距离(仅车辆) 3: 速度(全部) 4: 速度,距离(全部)
+0: 隐藏 1: 车辆速度 2: 车辆速度和距离 3: 全部目标速度 4: 全部目标速度和距离
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarInfo -->
-<!-- CARROT:AUTO:SOURCE facts="93e141c10d1b66e03ad317b81fd21937138205e9d317262263bfaf0e2d78ebb2" semantic="05cc3268420daab3de56e5bbd791d233fe6c5cccda542fd4688e6a5bd63dfa2a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5e165888f189457e57eab40e49074bb981da2a899dfd79406ea62f8d2244b0c9" semantic="138611c47e7babec06801ad33004629e9410b32923eda2f9316610d832aa396d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** `4`

@@ -13,10 +13,10 @@
 
 `CruiseSpeedUnit`
 
-SET/DECEL up/down speed unit(mode1,2,3, GasTok)
+Speed step for user modes and accelerator taps.
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeedUnit -->
-<!-- CARROT:AUTO:SOURCE facts="502d95ca34bb724a4f5db00810ec732cdc8d280f6d74bf8155a65ce2e1fad225" semantic="8da0c6b85bebcba9dae1c8bf3dd0e9aef9d3d9a2bc865b3414fd3ac3a6eb0453" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ae67878d8f10c5aedb5baf34fc395bca96f316214a4fde1c945964d7f2595929" semantic="5de30c48e69be4a4eb197fa6ddd91fb9486bf850b2f77d868d0f848877883f36" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10km/h / mph (IsMetric)`

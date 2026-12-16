@@ -13,10 +13,10 @@
 
 `LatMpcJerkCost`
 
-(레인모드) 낮추면 빠른조향허용 부드러움 감소
+낮을수록 레인 모드에서 조향이 빨라지지만 부드러움이 줄어듦.
 
 <!-- CARROT:AUTO:BEGIN LatMpcJerkCost -->
-<!-- CARROT:AUTO:SOURCE facts="6428d93722e8df0356d319536555316a85f3a7c2d48a3becf9101af3a73fe062" semantic="b03aeed762639a7ad9e574bc0a93999bce2ccf72dd07f737014001472e26b1fb" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="93e36a4d456a4aac6ed5c89658a024b4f0792d446d53c8d316eb7199c5df15cd" semantic="7e76d0a31de1247dde51f738c17415b970eea036bb40eb9918c7de15e79531f1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `1`

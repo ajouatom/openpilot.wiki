@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedCtrlMode`
 
-0: 감속안함 1: 과속카메라 2: 과속카메라+과속방지턱 3: 과속카메라+과속방지턱+이동식카메라 순정 내비 CAN(VehicleNaviCanControl)의 이동식 단속 구간(내비 파란 원)도 이 값을 따릅니다. 3이면 감속하고, 2 이하이면 이동식 구간 경고를 무시합니다. 같은 경고에 고정식·신호·후면 카메라가 함께 있으면 항상 감속합니다.
+0: 감속 안 함 1: 과속카메라 2: 과속카메라 + 방지턱 3: 과속카메라 + 방지턱 + 이동식 단속 구간 순정 내비의 이동식 단속 구간에도 적용함.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedCtrlMode -->
-<!-- CARROT:AUTO:SOURCE facts="2a733038713a757b84b0f56dbf7431ab71f7a1a2669b4292e2f27c1e2eeef817" semantic="5b13349929a99c31fde786817313f0a97c7480cf55cdbce1da21739b3610e6d5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2d4fd81ea9f6c0431eaa00aea269b54d9e7d5a4c1007f174930ab72865e7ac5e" semantic="24cc01702c81dfdb03f9062ee039caf74a9b600572d5286821deb97d5b008bf5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `2`

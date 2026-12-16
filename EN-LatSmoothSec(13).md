@@ -13,10 +13,10 @@
 
 `LatSmoothSec`
 
-Lat smoothing values — Higher values smoother
+Higher values smooth steering.
 
 <!-- CARROT:AUTO:BEGIN LatSmoothSec -->
-<!-- CARROT:AUTO:SOURCE facts="e679e0b71375d0862ace1398270b92edc5b7f893c5415453ebded4f778d57e23" semantic="42a46c7c6b551635f61326eed6731f5eccaa1f0669f7bb23fa20a4f8626c95c2" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b0d2901ccfcc15b3dd6dae9262389f93e6b421b551ac0695bf03f18e3adbb981" semantic="a0d55c02d8b9477c4620e5a0c1681480c0f3d7ecbf7ed3b1e9ba014a8e1b2735" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `13`

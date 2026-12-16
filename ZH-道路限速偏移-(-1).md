@@ -13,10 +13,10 @@
 
 `AutoRoadSpeedLimitOffset`
 
-道路限速 + 设定值, -1: 不使用
+-1: 关闭 0 及以上: 在道路限速上加设定值
 
 <!-- CARROT:AUTO:BEGIN AutoRoadSpeedLimitOffset -->
-<!-- CARROT:AUTO:SOURCE facts="e549c6a5202fbf2d640170cf0a84443e9a53da6bf9b609706ffc6ed004a83c02" semantic="4e35d5a4d2ce2702b10b336d7e982781e60ea48724b8f97f29540fa36a14137d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="646d508364efba9514bb62581c996567d5e4912b26160e72011e76afc1591b77" semantic="fad9e9c0c4ec5d230a18a4b6c806137bdd721167d55f0c74cd227d83d3ac7afc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-1km/h`

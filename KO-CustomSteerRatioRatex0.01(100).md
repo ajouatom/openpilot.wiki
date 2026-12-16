@@ -13,10 +13,10 @@
 
 `SteerRatioRate`
 
-LiveSteerRatio 반영비율 (CustomSR 0으로 설정해야 함)
+자동 학습한 조향비에 적용할 비율. CustomSR이 0일 때만 적용함.
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="40581abc61c961fd27c3f2b1225608a7e62f398b396d79ce060564d8f433a005" semantic="3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="75471073023d78cb981a12b8a769c491f845f8ce084903ef32dc7f9b8319e92d" semantic="4a7d78f28019d08ce7f9382b1e7c23d080b06315dda78091bf45024e08e3c0b2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100%`

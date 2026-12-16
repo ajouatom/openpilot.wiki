@@ -13,10 +13,10 @@
 
 `UseWideCamera`
 
-默认开启。仅在广角前置摄像头故障的设备上关闭。关闭后，camerad 会将广角摄像头排除在同步之外，modeld 会将普通前置摄像头画面复用于两个模型输入。摄像范围和模型性能可能会变化。更改后请重启设备。
+仅在广角摄像头故障时关闭，改用普通摄像头。 视野和模型性能可能改变。需重启。
 
 <!-- CARROT:AUTO:BEGIN UseWideCamera -->
-<!-- CARROT:AUTO:SOURCE facts="89bf2275fc0668c17a336c1ffcd87d825352f96506e03a74f7860860bea435a5" semantic="98f6143429525738b1a1748e10af5089802e78c1eeeb632ec050ee74ca08fd18" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0495dbe9ac3cde2db47cc642618c347b36cf3af15b36a3caf25d09df4e51aabb" semantic="a3db286e52fcce64ed7a47c5d963ad103471010b3644f154bd5a1672c941c0b3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

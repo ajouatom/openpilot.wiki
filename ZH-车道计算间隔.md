@@ -13,10 +13,10 @@
 
 `OnnxLaneIntervalMs`
 
-从道路摄像头再次执行 ONNX 车道推理的最短间隔。
+车道线识别的最短间隔。
 
 <!-- CARROT:AUTO:BEGIN OnnxLaneIntervalMs -->
-<!-- CARROT:AUTO:SOURCE facts="927ec146eb3a0675d8f1d06e88d137025029d36367f79b9442f19dc592bbbd7e" semantic="a6072f5036c55f60ab02c7512948ef310595ab36ffe4ce34cabca4fa94f95de1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="869cf6ec5cee1bcd1d45b81ea0a6f72542bff5fa7eced3e1b75768a601a4551c" semantic="5e4da60a7cc15093621d046b1e6dd5de25fc4751e26a8ef4db231a9e40201fc9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `400ms`

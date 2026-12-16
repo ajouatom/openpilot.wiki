@@ -13,10 +13,10 @@
 
 `MuteSeatbelt`
 
-MuteSeatbelt
+Ignore unfastened seat belts. Seat belt warnings may be suppressed.
 
 <!-- CARROT:AUTO:BEGIN MuteSeatbelt -->
-<!-- CARROT:AUTO:SOURCE facts="7dc96e7cb90fac9c890b7058ed77ce941189c033032cb0fc6063ad1ec7c914a5" semantic="1ebf5b7d58dbd61bfd90f74ebd2f43ac41e416f817f1109e30249922d3cd775e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="30cd6934860ccdba316c59e132b1ce8ca49c363d61884b2e52caa340b5b247fd" semantic="2cb0eb12fec314f8a4930a0b3b4bdce3108a51229079742298d5026d1fc4247b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

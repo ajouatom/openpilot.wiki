@@ -13,10 +13,10 @@
 
 `LatMpcInputOffset`
 
-(LaneMode) MPC Input Compensation — Higher values enter curves earlier
+Higher values start turns earlier in lane mode.
 
 <!-- CARROT:AUTO:BEGIN LatMpcInputOffset -->
-<!-- CARROT:AUTO:SOURCE facts="f4da4b08afddceba309abe73b42c7df2bb22559541641758e39a4fafc86470e8" semantic="efc63caea6708ae570390d3c639d780d27edaa7d333175c03cd31e82d16b81cf" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2168e16403d0085f50af0639098d22676faafb0a16e5af421cda70699066afe3" semantic="76d9f695ad6e857d949852ec687c61fecdf378afbca141c5109de4dcf937d521" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `4`

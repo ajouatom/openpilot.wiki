@@ -13,10 +13,10 @@
 
 `CustomSteerMax`
 
-최대조향토크 270/384/409 중 오류가 안나는 가장 큰 값 사용
+차량의 최대 조향 토크를 설정함. 허용 범위 확인 필요.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerMax -->
-<!-- CARROT:AUTO:SOURCE facts="f38a1f13f1c7576540a483e156cbe7059b800e19f6051da785c1ad975b370cd8" semantic="669ef6b96724cee684584bacd4c6c1cce990b4de53df8969d58d5f175dc0e1ed" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="60bb6632e15785dee906802aef35fb056665f2ab3f26240f57141315e6ab4066" semantic="dc3b1e060ba86f806a1344614509de4315f5cb88a826c8fb20ad1812e50ffbe8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

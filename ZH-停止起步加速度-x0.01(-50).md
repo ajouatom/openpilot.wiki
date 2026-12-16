@@ -13,10 +13,10 @@
 
 `StoppingAccel`
 
-调整停止控制的加速度进入阈值和减速目标。仅可设置-100至-50；-50代表-0.50m/s²。数值越负，减速目标越强。已有更强的制动请求保持不变，软保持使用车型的停车保持加速度。修改约一秒内生效，行驶中也适用。 现代/起亚 CANFD 的 openpilot 纵向控制从 StopReq 首帧起将 aReqRaw 和 aReqValue 置零，因此保持 StopReq 时本设置不改变发送的加速度。已移除自动释放和重试。
+进入停车控制时的减速度。 -50 表示 -0.50 m/s²。越接近 -100，制动越强。
 
 <!-- CARROT:AUTO:BEGIN StoppingAccel -->
-<!-- CARROT:AUTO:SOURCE facts="21b87831ceaf67a1b6a3f4376c5afe3862919526b26a62417ed9184ed6ba8398" semantic="804fd76b953b107e414ad27b3ef47d2d75140f0fd06273972f700c8ec2f23490" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="86186bdfc187e2909a92508b253061ea7b10940cbb5c0ca8acbb9ea9c2edf368" semantic="d4114abf7f1596a74c3bc3332a6cb5893c1798dc528cea705ee80094d08c0378" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-50`

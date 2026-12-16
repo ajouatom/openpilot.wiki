@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcHighwaySpeed`
 
-확인된 고속도로·자동차전용도로에서 ATC 회전·분기 목표속도에 적용합니다. 0은 기존 속도 설정을 따릅니다.
+고속도로·자동차전용도로의 회전·분기 목표속도를 설정함. 0: 기존 속도 설정 사용
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcHighwaySpeed -->
-<!-- CARROT:AUTO:SOURCE facts="fcab9f2d53a73746b1cd8a0f1ce1cd252939d8c55c7baea34d1845c92b0c0785" semantic="ecf917dc8b785c71270d8fd2076707ec3705c1e74c2c8cda7a4e9e6b5fb20cc0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="46d1c17a076374e0e9083cc0afbaaf4553393c0452f2cd21eea063aab4a6f5bf" semantic="19e25737b4a157711c33243e83328d8b50c94c2874bee060dea58347af988956" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h`

@@ -13,10 +13,10 @@
 
 `SteerRatioRate`
 
-实时转向比应用比例 (需要 CustomSR 设置为 0)
+调整学习转向比的倍率。仅在 CustomSR 为 0 时生效。
 
 <!-- CARROT:AUTO:BEGIN SteerRatioRate -->
-<!-- CARROT:AUTO:SOURCE facts="fde8643232dc0f4e20a90cf3fdd0038f7add3d7ada29fbec3f0a204801909877" semantic="3dcdc5b26050ba384382fe8733f365d2de9ff1bc73e56b23703f73b6dce4381b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="45ed641bea036a2265e4ff1710dbc6da32b5130c544ba80880bbdc27b1e5936b" semantic="4a7d78f28019d08ce7f9382b1e7c23d080b06315dda78091bf45024e08e3c0b2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100%`

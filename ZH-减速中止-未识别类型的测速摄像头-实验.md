@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelUnknown`
 
-减速中止请求开启时，允许用巡航 + 键或轻踩油门中止原车导航测速警告中未收到或无法解析摄像头类型预告（CAN 未接收/未处理）的警告的减速（实验功能）。由于类型未知，可能包含无预告的闯红灯或测速摄像头，因此默认关闭，即使开启上级也需单独开启。30km/h 及以下的警告（儿童·老人保护区等）和区间测速中不适用。中止后若匹配到闯红灯、后向或固定预告，则遵循该类型的规则。
+允许取消未知类型摄像头的减速，可能包括信号灯或测速摄像头。 限速不超过 30 km/h 或区间测速时除外。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelUnknown -->
-<!-- CARROT:AUTO:SOURCE facts="3822ffc41f19927a6d57a59543bf619f2a1b6e9d3833dca1bea09dca9da6b187" semantic="bc790dfd91a22232bbc47f0077d136baa937beae69d660870e3b370ffa0052a7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5af40aa61dddaed0c6998f99fa3082f1534aa1eb97277a8fcad6614b7a9541a5" semantic="132817d0e31174d5c98d11777bcff6e0726943515c2ff1edb2fc73694a3d43fc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

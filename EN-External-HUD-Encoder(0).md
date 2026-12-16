@@ -13,10 +13,10 @@
 
 `ClusterHudEncoder`
 
-0: Auto (Hardware H264 -\> Software H264 -\> JPEG) 1: JPEG 2: Hardware H264 3: Software H264 (ffmpeg/libx264)
+0: Auto (hardware H.264 → software H.264 → JPEG) 1: JPEG 2: Hardware H.264 3: Software H.264
 
 <!-- CARROT:AUTO:BEGIN ClusterHudEncoder -->
-<!-- CARROT:AUTO:SOURCE facts="650a65c989300d5a59656f501b61f9dca6b7ea606470280c2f3e6419339ad6c6" semantic="e7f0467150d4fda3feb1928b6ea87dac5141cb3e8bea9565855221b17bb9f0e6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="227cff820900a996cca36aca8ec5a8daaaa2dbb77f32bac53ef8490390eef42f" semantic="9705637097b3f08fb4158124a1ab77903ee40840d8144b81d4afc5ffbd038ad1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

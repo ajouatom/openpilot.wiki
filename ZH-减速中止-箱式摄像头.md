@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelBox`
 
-减速中止请求开启时，允许用巡航 + 键或轻踩油门中止箱式（移动摄像头箱，预告类型 2）摄像头的减速。
+允许取消固定箱体式移动测速摄像头的减速。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBox -->
-<!-- CARROT:AUTO:SOURCE facts="686256a00791029707f835c0690b7414d892b5e95b506faa36503412f833834d" semantic="42f846ee76666e7420105b1833d0fa4ff8f300b9c3d5efc820cd0fdc3d3d1eef" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f2f7465d5c0d26fc14ee72ac25d35d7bc97ecc7b52ce635c5365c2d79b58826b" semantic="146679f637845b8bbfe10bf30cba51cb18f3c897c5fd9d90a283a5ed5db540f2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

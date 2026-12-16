@@ -13,10 +13,10 @@
 
 `HardwareC3xLite`
 
-C3X Lite에서만 켜세요. 스피커·앰프 대신 GPIO 부저를 사용하며 오디오·로그 기록 프로세스를 끕니다. 변경 후 기기를 재부팅하세요.
+C3X Lite 전용. 스피커 대신 부저를 사용하고 오디오·로그 기록을 끔. 변경 후 재부팅 필요.
 
 <!-- CARROT:AUTO:BEGIN HardwareC3xLite -->
-<!-- CARROT:AUTO:SOURCE facts="6841aa6611662e1e618c4bba5ca28caf6d552074949c5e11a38c7b94058ea3f1" semantic="1d1f4a2f5d6f90a2445f2e04e4f643f09e565be8708d71ac3d2190980ba0455c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c3f2b53a752e78552635b0f1ca8933d30674f16ead647e2ffe7df59a39d89165" semantic="d23eebde3122f45231cebb233f1993329b36a092e18104e84c0fbbc56a2da4d9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

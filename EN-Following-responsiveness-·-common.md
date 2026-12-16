@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-Used when a gap response is set to Use common. Lower levels follow more gradually; higher levels respond faster. 0 disables acceleration boost; 5 is maximum response. Speed TF applies at every response level. After resolving the common or gap-specific choice, Eco applies at most 2 and Safe at most 3. Normal and High retain the selected value. Lower values and 0 are never raised; stored settings are unchanged. Extra-headroom hold conditions apply up to 1.2 times TF distance (speed × TF + stopping distance), ease progressively from 1.2 to 1.5 times, and no longer pause recovery at or above 1.5 times regardless of lead speed. Braking-onset distance is not separately remembered or held after stopping.
+0: No acceleration boost 1–5: Higher values follow more quickly Capped at 2 in Eco and 3 in Safe mode.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="d964ae3777d7eb32253006b6b6f418987f05ea74dec09c30817bb48483d1aff7" semantic="07d3c663fc7463fdac399391e889179c17d15057d43123197d07d16380e0ac36" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3455675b4416e0a6e7484678121763b3e7b9bf441031bf05b7aa16cbadad1634" semantic="f871996335a6eb53de6afcb9d5904b0df4193d4c347b841da23678cdec6ef883" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Relaxed recovery (`0`)

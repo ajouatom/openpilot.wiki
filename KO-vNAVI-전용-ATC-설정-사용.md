@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcSeparateSettings`
 
-켜면 아래 TBT·ATC 섹션의 vNAVI 전용 값을 사용합니다. 끄면 당근내비의 ATC 설정을 따릅니다. 순정 내비 경로 사용 여부는 vNAVI 경로주행에서 조절합니다.
+끔: 당근내비 ATC 설정 사용 켬: 순정 내비 전용 ATC 설정 사용
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcSeparateSettings -->
-<!-- CARROT:AUTO:SOURCE facts="8033220791f7d883f63bd5deedfc41d1482c26f9a3a543d2a09062021b319ba6" semantic="c01f523b5c5a9a93dec28b6031752d3b25edd0cdce0ea8ee56ff812fe5924779" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="29edf76e63057aa8e11505f26fec051a016ddb1b1ebee9dd334e28358267a06d" semantic="9402d47c4d5df20bc034d024d4d0b30d18bb7dd67f4171470c0a505c62c8342c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

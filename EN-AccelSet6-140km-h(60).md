@@ -13,10 +13,10 @@
 
 `CruiseMaxVals6`
 
-Acceleration from 140 km/h
+Acceleration at 140+ km/h.
 
 <!-- CARROT:AUTO:BEGIN CruiseMaxVals6 -->
-<!-- CARROT:AUTO:SOURCE facts="5ab6dbe844a938f277d6643b81525c9f72b2b26204dab75bb726efcc0e83ead3" semantic="2ef3b0ff9376edca155222806f33b84fd52d4ac09bcf4b0887d38f856e800145" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="adb5e6e7b701f74603fe48a32cb34e560951baa476ec9b9f6a5dff6adc094c7b" semantic="c2b8dd9d307b509ea7e5c008211c950276996409d9026f9c3d3d67a43de608c1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `60`

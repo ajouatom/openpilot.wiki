@@ -13,10 +13,10 @@
 
 `HardwareC3xLite`
 
-Enable only on C3X Lite. Uses the GPIO buzzer instead of the speaker/amplifier and disables audio and logging processes. Reboot the device after changing.
+C3X Lite only. Use a buzzer and disable audio and log recording. Reboot required.
 
 <!-- CARROT:AUTO:BEGIN HardwareC3xLite -->
-<!-- CARROT:AUTO:SOURCE facts="43ccb404f8034b15e4b388ebcd38fdd1387ba669050ddb0b4fd812a417bff575" semantic="1d1f4a2f5d6f90a2445f2e04e4f643f09e565be8708d71ac3d2190980ba0455c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="156b0cd4b16c0385fb6d89d708213fe13709d42a6ae89314566daff5722bfe0f" semantic="d23eebde3122f45231cebb233f1993329b36a092e18104e84c0fbbc56a2da4d9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

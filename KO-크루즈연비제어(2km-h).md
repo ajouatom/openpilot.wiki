@@ -13,10 +13,10 @@
 
 `CruiseEcoControl`
 
-HEV 차량의 EV모드 개입을 위해 일시적으로 목표 속도를 증가시킵니다.
+하이브리드 차량의 EV 모드 진입을 위해 목표속도를 잠시 높임.
 
 <!-- CARROT:AUTO:BEGIN CruiseEcoControl -->
-<!-- CARROT:AUTO:SOURCE facts="b168d938e8d92eff46cac6909d320408820384d7dfec8f45cdbe3423ed99cb5f" semantic="246d47bc61ed89bbb5fb72086ee161e3d96147de49d94b9b9459f285b9fc06e3" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ac843ab89e9b26f4c370d14ff58aee039ff2c63ba3f2109a66c69d4cee255c76" semantic="904cc51fb49f0b8f7be1a526ecde0b3ae973c383943c31922bba25f267f33b65" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `2km/h`

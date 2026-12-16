@@ -13,10 +13,10 @@
 
 `HyundaiCanfdClusterDirectTx`
 
-For Hyundai/Kia/Genesis CAN-FD CameraSCC vehicles with intermittent cluster warnings, enable this to compare the original direct-send method for cluster messages. Defaults to OFF for every vehicle. Reboot the device after changing it.
+Send cluster messages directly to diagnose intermittent warnings on Hyundai/Kia/Genesis CAN-FD CameraSCC vehicles. Reboot required.
 
 <!-- CARROT:AUTO:BEGIN HyundaiCanfdClusterDirectTx -->
-<!-- CARROT:AUTO:SOURCE facts="da416d0528787eb6f5c439a4d818383a442fda69be85f2a5f7edfe024db4f2e8" semantic="73de8556350bb983167823ea8dc96c661c0f36cb4141529c766cb4262b74517b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d8881cc9e163ac2d63dd84b2319764c5c13f32736fdfdaf3714a0f0e823c48a3" semantic="51516da84cd7dcd1cc6afc78fd3173b12072714f844f4392c07713dcdfb7fd42" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

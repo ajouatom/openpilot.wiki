@@ -13,10 +13,10 @@
 
 `AutoNaviRearCameraHoldDistance`
 
-外部导航报告后向测速或后向闯红灯及测速摄像头（TMAP 75/76）时，通过摄像头后继续在此距离内保持目标速度上限。在最后50米记录位置，即使提示消失或切换到下一项目，仍按行驶距离跟踪。单位为米；0关闭额外保持。增大数值会保持更远，停车不消耗距离。断开连接、偏离路线或导航会话变化时清除。原车CAN无法识别后向类型，因此此距离不适用于原车警告。倒计时结束不代表保持结束。
+外部导航提示后向抓拍时，通过后继续限速指定距离。 0 米: 不延长
 
 <!-- CARROT:AUTO:BEGIN AutoNaviRearCameraHoldDistance -->
-<!-- CARROT:AUTO:SOURCE facts="7b4ef3bbe740e1c5b9e25fa5449038825f5b1ae4b278037014237d4e789f9e8b" semantic="dd3bce6a935a476d8b4677157550799b48abb73be3d7dfed2188ceed509fde7f" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="df66362db76f7efb92e183585f8a2b233e7f42f396b4a375da02d97540956daa" semantic="a2e579bbec3d9e22929aa84837e1318825372586d87c8aa322ce8ea956c9f881" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100m`

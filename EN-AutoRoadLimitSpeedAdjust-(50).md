@@ -13,10 +13,10 @@
 
 `AutoRoadSpeedAdjust`
 
--1: set roadlimitspeed, 100: new road speed, 50: median, 0: not change
+-1: Always use road limit 0: Keep current speed 50: Midpoint between old and new speeds 100: Use new speed
 
 <!-- CARROT:AUTO:BEGIN AutoRoadSpeedAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="f18aae93bc45f89f0d9b8c492adc8ef7aa5f41c4898eed9d4094727b02349bd8" semantic="c5639d7240a075f5e1e1594a87177824bc3d8bf0192fbf8b3dc2b51a26ea762a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d2279f84dea62db1de77dedbaeaeeff2e3f37dcafcab44815bef4d558d02f469" semantic="474eb04272003b898ccb8cb578a7f5d9ec201030a10ab29b37eee174168443f7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

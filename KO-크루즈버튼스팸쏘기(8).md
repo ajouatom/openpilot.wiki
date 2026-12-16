@@ -13,10 +13,10 @@
 
 `CruiseButtonTest1`
 
-(비롱컨 전용) 속도버튼신호 발송제한시간
+순정 크루즈 속도 버튼 신호의 최대 전송 시간.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonTest1 -->
-<!-- CARROT:AUTO:SOURCE facts="22a92d598fcb640873059d0f3530853d653df9f1cea0d75488295987214211ec" semantic="b76fc3c2fedf34451067daab249e5a3933c4cbbe94d61cbb0fd5198798b31a2f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e9e9f8858a5204732f0e8e56725af9f88ef705a9fc4543334eeb9c07b6359204" semantic="6774c423bf43d4ba67f2fa969c6e5d6f1dbb9fdac16e55cfbf6b2bfed02a8f40" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

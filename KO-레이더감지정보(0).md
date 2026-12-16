@@ -13,10 +13,10 @@
 
 `ShowRadarInfo`
 
-0: 안함 1: 표시함 2: 상대위치 3: 정지차량
+0: 표시 안 함 1: 레이더 정보 2: 상대 위치 3: 정지 차량
 
 <!-- CARROT:AUTO:BEGIN ShowRadarInfo -->
-<!-- CARROT:AUTO:SOURCE facts="3e6b83b8e70b9654fe7b3ed3b52b4755089a2366a449d3b2061fbd64e5cb21b9" semantic="fb6304349c3a0b1cfa84b4b40b7437938cd0f850a9949f10e2c90253a72c5c3d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="224efcbcc694c4ce20a5890115cdc5955cc3deae4b5934ad57a3de2df3bc1302" semantic="bb2beea6b7629849745e55beb3009d004c4ba9b1dd7eb6292f8885995441357d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

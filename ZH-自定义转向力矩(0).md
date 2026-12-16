@@ -13,10 +13,10 @@
 
 `LateralTorqueCustom`
 
-使用自定义力矩 (TorqueAccelFactor, FrictionFactor)
+使用自定义扭矩系数和摩擦补偿。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueCustom -->
-<!-- CARROT:AUTO:SOURCE facts="fdca0912191ac4a2b7e0cd90246514a691e6c9651376bf7ce9e3466c795e43a1" semantic="931515b55fa1df2997b5da0e909ee948b8e957adb02298be36935346c8429d94" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="14c7e7d9992ae77ffd2d74cc62fe505e66acc650f14221246d2af661497cdf25" semantic="50fc2bd0f2a641260e0c5a8c48d42200ad25bb3bddf002f18358bd6fce472f30" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

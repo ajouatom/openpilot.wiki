@@ -13,10 +13,10 @@
 
 `ClusterNaviMapTheme`
 
-0: 自动 1: 深色 2: 浅色 更改后外部导航应用会自动重新连接。
+0: 自动 1: 深色 2: 浅色 更改后重新连接外部导航。
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:AUTO:SOURCE facts="d2c8d61149f65dd2ec257515aa066ad423f5897c1a90a5119cd9c0f364dc96c0" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="44f8cd814544aecad4bcb4253c6e223912699840592b69d7548c923e5b186582" semantic="8ec06949a361ee6c9eb85b19bd46e552c09667ebfb0c8f31df07bc5308a8c652" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 深色 (`1`)

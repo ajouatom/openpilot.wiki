@@ -13,10 +13,10 @@
 
 `ShowPlotMode`
 
-0: 끄기, 1: 가속도, 2: 속도+가속도, 3: 모델, 4: 앞차 가속도·상대속도, 5: 앞차 가속도·저크, 6: Steer, 7: SteerA, 8: Curvature
+0: 표시 안 함 1: 가속도 2: 속도 + 가속도 3: 모델 4: 앞차 가속도 + 상대속도 5: 앞차 가속도 + 저크 6: Steer 7: SteerA 8: 곡률
 
 <!-- CARROT:AUTO:BEGIN ShowPlotMode -->
-<!-- CARROT:AUTO:SOURCE facts="0912c897bad4a854f631e764a130775c6706b25d9d7374687d375bb241e0b227" semantic="7f2319fa7171e1573948b028f5354f0764f43be979f51b1511cabb15ab889343" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="655bb2de146426271204e382a2abd7796adefcdea6768ab245d604584ebfae9b" semantic="fb6d92c6362d3a1dfe912aca3c319321a0f79769c3e26c2cb9edb2b2b22809f5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `0`

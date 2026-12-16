@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaUp`
 
-(토크차량) 높을수록 핸들 감는속도 빨라짐
+높을수록 핸들을 더 빨리 감음. 토크 제어 차량에 적용함.
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaUp -->
-<!-- CARROT:AUTO:SOURCE facts="1a46cae0a2cbe97f8c05ce7eb3b16312f199d47359d360664aafe69e46b3c3af" semantic="22505d7f9d2fdc5441ecca4890ef75dd0dd73869c71f0347effa2d7f6d892664" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="24bb228f2227b6f4b9825d5232b2374226d9736737e5f4671e6372428c4440cc" semantic="ec48a32afe7af0748ff2ebfa2a20f958fef7a7cf6a7fa741614abe2cb1ea8957" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

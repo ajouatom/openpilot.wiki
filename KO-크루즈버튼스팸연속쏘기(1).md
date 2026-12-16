@@ -13,10 +13,10 @@
 
 `CruiseButtonTest3`
 
-(비롱컨 전용) 속도버튼신호 연속회수
+순정 크루즈 속도 버튼 신호의 연속 전송 횟수.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonTest3 -->
-<!-- CARROT:AUTO:SOURCE facts="0e3c2044351e6b273584ed3701e719eabb470951744cda03f1be5ff33095be9e" semantic="af261696361d69a11ca78c75dec91ea37bd659d2db7fd9b1cb1ba1a8c17aa391" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="dc0cef7a45e792f955219d5a1bd9ab1d07f7d2e2125478d4c60287f539b69e90" semantic="8cc2e7ba70b27633571f74d4085e39c693dc0324bc2932fabf5c4c22389cb0e8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

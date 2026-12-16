@@ -13,10 +13,10 @@
 
 `TeslaModelDesireSignals`
 
-Independent default-OFF lane-change prediction lamps: requires Tesla Automatic Turn Signals, Share Data, active lateral control, 30 km/h, repeated model lane-change probability and fresh ONNX dashed/adjacent-lane evidence. May light before an actual maneuver or falsely. Does not use navigation turn announcements, predict U-turns or authorize steering. Reboot and closed-course validation required.
+Signal predicted lane changes during assisted steering from 30 km/h. False signals possible. Reboot required. Closed-course testing only.
 
 <!-- CARROT:AUTO:BEGIN TeslaModelDesireSignals -->
-<!-- CARROT:AUTO:SOURCE facts="f332dbb7c1e0b2412f1ce60f150b35bd47e32bd2b8fa8588952b19b0e8a266b5" semantic="bca04977c235f3a14fba9b7ea53e0b0d380d401a15291409e8f45d1bfb0bedc7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="94c74224807f9fa68f82a4747661109fe251974ad66d900a92dc54840db63f04" semantic="50a6690c89a9f47ec95413c075bca2a714e1bc55f9bc71d5fa5b9afbfa568640" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

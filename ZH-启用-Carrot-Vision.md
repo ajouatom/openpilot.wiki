@@ -13,10 +13,10 @@
 
 `CarrotVisionEnabled`
 
-独立于驾驶员监控启用网页道路视频，可与外部HUD同时使用。同时使用视频可能增加设备负载。
+向网页传输路况视频。与外接 HUD 同时使用可能增加设备负载。
 
 <!-- CARROT:AUTO:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="b41a063661f93803d0d13a827f778544d7ebc82f4a4b3272afac1893712f2de6" semantic="e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="823217f940aea983744d424b835d943816603c94b221818ccdd6080083ab7585" semantic="074eff17184d96218ee30a4c3cac0d952dd8e1ab7bd17e40369ce0ac0d1f2481" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 关闭 (`0`)

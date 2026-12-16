@@ -13,10 +13,10 @@
 
 `AutoGasSyncSpeed`
 
-액셀을 밟아 속도가 설정속도보다 빨라지면 설정속도 변경
+가속페달로 설정속도를 넘으면 현재 속도로 설정속도를 갱신함.
 
 <!-- CARROT:AUTO:BEGIN AutoGasSyncSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="f36a8fb280e9bd471274b4f18190f36eade1a3e7d47385d771f9388c54aa7452" semantic="b7d50e021ae02dfaf5a91c4919bed99b902eecbb6a56c177e5cbdc093c729db0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="002615357a8c58a5b62b4cdce01f2cc123600efde7dd0175ecc65b1a19f2c1ec" semantic="4933a220534a0fb1b00709a5f7d60cca8b0b9127760288d720dea4b64bf4ca94" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

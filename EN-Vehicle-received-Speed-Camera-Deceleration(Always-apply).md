@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraControlMode`
 
-Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Select how speed-camera enforcement speeds received over vehicle CAN are used for automatic deceleration. This does not affect speed-camera information received from Carrot Navi. 0: Disabled 1: Always apply regardless of accelerator input 2: Once vehicle-received camera deceleration has begun, a new accelerator press overrides the current event and keeps the highest speed reached during the override as its lower bound 3: Suspend vehicle-received speed-camera deceleration while the accelerator is pressed
+Apply vehicle camera limits only when external navigation is disconnected. 0: Off 1: Always apply 2: After slowing starts, a new pedal press sets the peak speed reached as the minimum 3: Suspend while pressing the accelerator
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraControlMode -->
-<!-- CARROT:AUTO:SOURCE facts="86a47ba0fdd1806d97e1840c14a3da0da7bde14c9e9972c40eb3f22585f52da2" semantic="9b48b9341a4ad5213f5220c933fa0f581110bf68f4e799917977eb831c1e67bd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3cf018e27752011570dea5c94539e65b3c53c6a8bf9d4d7cb769a2e2dae8c8b8" semantic="361edd1dde0822772ceb0a2e5332a9ba78b7e2d996518ba8a1aa2f41bb839542" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Always apply (`1`)

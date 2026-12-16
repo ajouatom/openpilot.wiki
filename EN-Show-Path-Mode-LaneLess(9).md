@@ -13,10 +13,10 @@
 
 `ShowPathMode`
 
-0:stock,1,2:REC,3,4:^^,5,6:REC,7,8:^^,9,10,11:smooth^^,12:smooth2^^,13:3lines,14:2lines,15:1lines
+0: Standard 1–2, 5–6: Blocks 3–4, 7–8: Chevrons 9–11: Smooth chevrons 12: Smooth chevrons 2 13–15: Three, two or one line
 
 <!-- CARROT:AUTO:BEGIN ShowPathMode -->
-<!-- CARROT:AUTO:SOURCE facts="73d56f537a4a516fa0aeb26e84150c64da678014509b107242c3890eac3febeb" semantic="d31a5fd649594fe0f0ac8dc0f4999b3002731d1ad199cfccd1b0230368c0bd76" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1b09cd995152758e97ff995451c70748480bf9252b1809e31b3c48c3f3516836" semantic="983760db83a33532ba004422de3b36de85c3cb13eadb9b5a3195c4551e7f72fd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `9`

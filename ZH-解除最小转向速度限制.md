@@ -13,10 +13,10 @@
 
 `DisableMinSteerSpeed`
 
-配备 smdps: 1
+解除 SMDPS 车辆的低速转向限制。
 
 <!-- CARROT:AUTO:BEGIN DisableMinSteerSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="6330d5f931d92ca09b61ac4844e7832bf736f759c09c5f82cf1720e71ef0c7de" semantic="1e8fdd77dce60e211fb436b62a63f37b43a57d55ab7b465a438ac1459fdc1ca3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4eec71e1a99f26a381c1862358ceb49e69907d49114b67063100c3e260d757dd" semantic="f3705a4fc4609f2c5712ae3398973c24112e600c9faa436ee877bcb5a48a614c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

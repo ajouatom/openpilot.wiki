@@ -13,10 +13,10 @@
 
 `TrafficStopDistanceAdjust`
 
-交通信号停止距离调整
+调整信号灯停车位置。停车点前有静止车辆时，按车距修正。
 
 <!-- CARROT:AUTO:BEGIN TrafficStopDistanceAdjust -->
-<!-- CARROT:AUTO:SOURCE facts="e2095555b297810d18c13a612e2179caf7fe2f88adbf536d40a36f48350aa07d" semantic="2c0307757de5931be931759240b41c4dbfa911d065c2e58f09356222e3b41eaa" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d5579a66ae12c5dc9d46608c7e8954553254f0464cb4d65980ff4ae63b51d5d4" semantic="df0da5054332eca0408b74696ffef613d9444a700a7c10674b5b5cdc0daaa6a3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-150cm`

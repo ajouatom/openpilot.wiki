@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpSpeed`
 
-减速带速度 (35km/h)
+通过减速带时的目标车速。
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="adc3691b07a0b515d42be4e749414ae263ddb5d2f9d3b252fb29ec5c6d7ec4c6" semantic="f2f0361ff03c1cf9dab3e3e9dbbd9e6353118fe6de59f64759f708d81ec23587" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6f4343dc1a2fa6fb4c64102bd73a069d45ff60e6dcca75d4cca7c8dffb8def65" semantic="9493c5581ef0557ef5378f2a68e73297235bb2cbb551fc51426d550288754c34" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `35km/h`

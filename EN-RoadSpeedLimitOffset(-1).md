@@ -13,10 +13,10 @@
 
 `AutoRoadSpeedLimitOffset`
 
-RoadLimitSpeed+Set Value, -1:Not Use
+-1: Off 0 or more: Add to the road speed limit
 
 <!-- CARROT:AUTO:BEGIN AutoRoadSpeedLimitOffset -->
-<!-- CARROT:AUTO:SOURCE facts="5e188808669952844a5f9f1025e2cf2f1d2d58ca7807b9f7650dc4ad44745428" semantic="4e35d5a4d2ce2702b10b336d7e982781e60ea48724b8f97f29540fa36a14137d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f9f10493b1cfcbbeeebd62ec756f65e225899e49eccba800c03df9de42ec6690" semantic="fad9e9c0c4ec5d230a18a4b6c806137bdd721167d55f0c74cd227d83d3ac7afc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `-1km/h`

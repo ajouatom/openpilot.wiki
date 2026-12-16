@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraDistanceTime`
 
-Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Creates a virtual deceleration distance when the vehicle sends only a speed-camera enforcement speed without distance. The stored value uses 0.1-second units: 60 means 6.0 s and 62 means 6.2 s. Virtual distance (m) = enforcement speed (km/h) × configured time (s), so 62 produces 310 m at 50 km/h. A smaller value shortens the virtual distance, so deceleration may begin earlier or more strongly. Changes take effect within about one second while driving. Also applies on supported CAN-FD vehicles when no nearby distance matches the current warning. A new warning or limit change restarts the distance; once exhausted, the cap remains while the warning is active without repeatedly extending the virtual distance.
+Estimate missing stock camera distance in meters as limit (km/h) × time (s). 60: 6 s
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:AUTO:SOURCE facts="3b52b160064756c3a6e4c894382b07d89ad9406bfe50e1dc5c72cbd2c267d748" semantic="b3ca6436f7051d2fd82ae24a9dc3974abf6b5ee32c633d085c3eb4bee630c364" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c57ea44c41d81bbdd00cea8b8aab086a3596f7aae784ead297caa778e77fac94" semantic="3c51de295b20b3cf0eebaa02e3e216f995e32d7e642afe37d3f6fb14a1ad16bf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `60`

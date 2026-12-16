@@ -13,10 +13,10 @@
 
 `CarrotVisionEnabled`
 
-Enables web road-camera streaming independently of driver monitoring, including while the external HUD is enabled. Simultaneous video use may increase device load.
+Stream road video to the web. Using an external HUD at the same time may increase load.
 
 <!-- CARROT:AUTO:BEGIN CarrotVisionEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="e6e69daf703e90f5a161d8710b40cd2c955e2f12240b2318ab03b1b99697c461" semantic="e44548dcc33c5c03136a6ec755ff93c32d4a8becacf30be976f2bcd36f1a52e1" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1855f4bbf6726a9d6240b9b1561984a672f900a4f7ffa858200f30b901265091" semantic="074eff17184d96218ee30a4c3cac0d952dd8e1ab7bd17e40369ce0ac0d1f2481" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Off (`0`)

@@ -13,10 +13,10 @@
 
 `ShowRouteInfo`
 
-仅在连接 APN 时运行。0: 关闭, 1: 开启
+连接 APN 时显示 AR 路线。
 
 <!-- CARROT:AUTO:BEGIN ShowRouteInfo -->
-<!-- CARROT:AUTO:SOURCE facts="fdb37372821ba2dba68e23b655e14907db2cc9f4180a483b6b4cfd7a5568e1fa" semantic="d6624b9f6b4c43ab8c8df641e79f08306b4f0a603d2f3e19ef6508dcf38b41b0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a583a330a7ef95875afa6dcb2eb31f877e2dd4088245319da15aa9280e658a13" semantic="d2e43d33803b6cbbbc7554178ff66fbb6e33ec02d0037f35e2d559d791001d31" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `ClusterHudRadarDisplay`
 
-0: 기본(가까운 레이더 포인트 병합) 1: 상세(레이더 포인트 병합 안함)
+0: 가까운 레이더 지점을 합쳐 표시함. 1: 각 지점을 따로 표시함.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarDisplay -->
-<!-- CARROT:AUTO:SOURCE facts="f51e48354baf70f7c3098808476513a53a971674bccfad11ce7b6355185efc45" semantic="c0542f70ce7ff639693facf6fed2c23f3d14b8dd10885a9e546818549e5afdce" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="212838f7826ae5be66a12814923d267e18ee2352191d1068602701af36b1f0a2" semantic="eb33ca3b68ec0c725d985d0bab1c5895017e51a3df473a66c2ae77fb95c8a669" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

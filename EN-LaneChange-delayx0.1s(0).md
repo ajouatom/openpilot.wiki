@@ -13,10 +13,10 @@
 
 `LaneChangeDelay`
 
-Changes lanes after the set time once the turn signal is activated
+Delay between signaling and starting a lane change.
 
 <!-- CARROT:AUTO:BEGIN LaneChangeDelay -->
-<!-- CARROT:AUTO:SOURCE facts="4950a16f6e86f91ab299fdbfc2ee40aa0ea7621c4d32cb9a145f0ea1ae28ba8a" semantic="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="910c25ebd035fbc41ccb49bf7b58b567124cb99c297a90781aa7bd82959a6f9f" semantic="d7035fe3c68181f759f8f70fa9aa8146f6b2e600b1c0e7084042b9487151fe12" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

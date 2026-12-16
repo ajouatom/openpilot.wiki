@@ -13,10 +13,10 @@
 
 `ClusterNaviMapType`
 
-0: Normal map 1: Satellite map The external navigation app reconnects automatically when changed.
+0: Standard map 1: Satellite map Reconnects external navigation after changes.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapType -->
-<!-- CARROT:AUTO:SOURCE facts="0c0e344b80d4e05cf4765fd52629115e8e10c5dbfb9fcf329c2cbeccf69f7919" semantic="cecc953658fa7976938bc4de62a707ed52b4d1c7a0755356e26cbb8c2f7e090e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="964fa3f1b399327a15c1ada40afc69bf98a5fea1078a9d119653ba68254d666a" semantic="69ddf30fac4bb1ad7dba03533c751c72128fa8895dc16d7e0e700a054924ede1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Normal map (`0`)

@@ -13,10 +13,10 @@
 
 `ShowPathEnd`
 
-패스끝표시
+주행 경로의 끝 지점 표시 여부를 정함.
 
 <!-- CARROT:AUTO:BEGIN ShowPathEnd -->
-<!-- CARROT:AUTO:SOURCE facts="a8a85c9e0521c35caa82374b3ddb95dd58e19de390aedda7481a9a2edbd87ba1" semantic="a72c4e5da2bc71ee049e4e83859174c53aa6f7766f56dfe8d3c7c81912b764ba" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7701681d0a018815ca62e673bc3c0a4a2394bb1a901bb14edeb5bf268b262a1e" semantic="d3eee671383be38f5fb0bf3da75d67ef349dae3613fa958a697aa6491286b9b8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

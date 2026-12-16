@@ -13,10 +13,10 @@
 
 `ShowPathColor`
 
-(+10:stroke)0(R),1(O),2(Y),3(B),5(N),6(V),7(K),8(W),9(B),20:Auto
+0–4: Red, orange, yellow, green, blue 5–9: Navy, violet, brown, white, black 10–19: Same colors with outline 20: Auto
 
 <!-- CARROT:AUTO:BEGIN ShowPathColor -->
-<!-- CARROT:AUTO:SOURCE facts="966ab2f241aa80e630980fa2cca3a186b079c73db864948bb320fe414b3f0bbc" semantic="fb7730745b0900682cd27aff93d72dbb7d8d94329f9989bc2022c096a6e257db" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="317ec41e8f00b4630fcc65ae4cff6cf557e9a45dc1bb8542baabbb89f25b4f1b" semantic="d7d240882ad99552bcdb3eaa12b244c18697de3bc1716dbc0ad728ec3ee26733" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `12`

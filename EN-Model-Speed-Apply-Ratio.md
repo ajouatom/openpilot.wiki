@@ -13,10 +13,10 @@
 
 `ApplyModelSpeed`
 
-Applies the model-calculated driving speed by the set ratio.
+Scale the speed calculated by the model.
 
 <!-- CARROT:AUTO:BEGIN ApplyModelSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="6891e5d6f7d7baf2195a0e8e9a59c7f3c6e8a8fdbd13e4daca55bfe29a8a96db" semantic="8039edb57e0c4c2bb0d6e9911d247c64a6f0c42f2e912402bc572f0a4701f388" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="568c802c541fff00c06d1834054e929d15e50c737b708a1f41daaff17c9fd809" semantic="ea0d65db86f32deb6812a62405bc50ed13ab1248d573204781f0cd82ed0f5b60" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

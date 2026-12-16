@@ -13,10 +13,10 @@
 
 `CruiseSpeed4`
 
-Button Mode User 3, Fourth Speed
+User 3 speed preset 4.
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeed4 -->
-<!-- CARROT:AUTO:SOURCE facts="756756e57418173f78b8f4fb2764fc2abe599d53945b05359d89cf96f1f4f3a4" semantic="891c17d78cb52e6352b8111f5c3b31dee9faa81724578e0a166784ac6e9dc885" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ac9a1fb69dd89393ca367f84ef0de96ece3c5e87fcaee5c20831263d7e400564" semantic="fc0266bc631599981037ece718e6ee2c4d1e47e2caef2319ff8e9fce0d8dfe7d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10km/h / mph (IsMetric)`

@@ -13,10 +13,10 @@
 
 `CruiseSpeed2`
 
-Button Mode User 3, Second Speed
+User 3 speed preset 2.
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeed2 -->
-<!-- CARROT:AUTO:SOURCE facts="856be113f2254f4685dfd528a0928b080bc3a49284ca8b895c52bcaae37b2315" semantic="1880f53dc07417527b99f5acc75cd27d137d12ab8f9499ee88274dc1aa81036b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="63de1407aebc8a7114f29f0b3a3c3434489fab4a82be5a31a97b03e003f5f977" semantic="5d8a66dbe58118dd85a217f9beaadd87fe26bb7ca2b2de4999ea915094f19bc4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10km/h / mph (IsMetric)`

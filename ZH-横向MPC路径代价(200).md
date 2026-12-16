@@ -13,10 +13,10 @@
 
 `LatMpcPathCost`
 
-(车道模式) 路径跟随权重 — 值越高越优先考虑路径
+车道模式下，值越大越优先跟随目标路径。
 
 <!-- CARROT:AUTO:BEGIN LatMpcPathCost -->
-<!-- CARROT:AUTO:SOURCE facts="8430defd51e781270e5f77edd1baa1f9d37a12b9bc4c6d9e2b39e27519d0ce48" semantic="b83cc299182908b4d8c01ed9a897df4983bc1c8e59c535005d5f9ddde372c233" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ef0db10c75db8571a457cc93b14e7590c64fd24dda35c816766d3b4e784da06a" semantic="7d5ec0e9b7a7d32c60751e70b2551c33d87d7a3a04eb68f712ebefdc10d64cc3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `200`

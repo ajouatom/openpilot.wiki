@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedCtrlEnd`
 
-감속종료시점을 설정합니다.
+카메라에 도달하기 몇 초 전까지 감속을 마칠지 정함.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="fa51616be3368923c7b9a9974c2de89afcba0f9e7e8f835dd9c82c1b1dc885bc" semantic="310d348eaca8548ab5ee44af0a5126ab993dcc4265cbb669485438b669022d38" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="736f60975b722cf18a4525026f24393f9dbf2b21efeaa782f77f70b8fa9c2580" semantic="6194dd7ec7657ba2d8f64dfbcfd9294de3d8aab805caa50b8d89b62afe1406fa" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `6s`

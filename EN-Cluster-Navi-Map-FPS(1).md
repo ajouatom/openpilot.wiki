@@ -13,10 +13,10 @@
 
 `ClusterNaviMapFps`
 
-0: 5 FPS 1: 10 FPS (default) 2: 20 FPS 3: 30 FPS This is independent of HUD FPS and map bitrate is selected automatically. The external navigation app reconnects automatically when changed.
+0: 5 FPS 1: 10 FPS 2: 20 FPS 3: 30 FPS Map only. Reconnects external navigation after changes.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapFps -->
-<!-- CARROT:AUTO:SOURCE facts="6cbcc1b52bdf6427de93c35d01f2a79c9221217b04cd2f1ac3096584b0b75504" semantic="60a988eea43a59afc28a79f8db4eb165d0c12f35d06be7d5355a8d51c79c7451" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="cdd1ddb9b938924675de578ed9d656cb1acd687c123993577c52b00785bf4ac2" semantic="897d1815e8f30fb0aed14add86ebab1a996ee135a40d53add0088eeca5f49cc6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** 10 FPS (`1`)

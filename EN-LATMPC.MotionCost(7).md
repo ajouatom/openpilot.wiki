@@ -13,10 +13,10 @@
 
 `LatMpcMotionCost`
 
-(LaneMode) Heading Weight
+Heading weight in lane mode.
 
 <!-- CARROT:AUTO:BEGIN LatMpcMotionCost -->
-<!-- CARROT:AUTO:SOURCE facts="818aa45e59d1a028d0770ec52be212c65866660167ee7e8bfcc1a22f5f307498" semantic="1bdf8d77309360a95334d5df9779a59844b5330500ee823a8f43986ad8d5667f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fe270eddede44feccf88f2a7802c9a568fa36a0a836ec604b2c18caefb38340c" semantic="770e4012a880d42e35d37eadb472235aeab1cab9a2dff60375522ed64d61b383" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `7`

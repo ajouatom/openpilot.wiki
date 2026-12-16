@@ -13,10 +13,10 @@
 
 `CruiseButtonMode`
 
-0:General, 1:User1, 2:User2, 3:User3(Use Speed Tables)
+0: Standard 1: User 1 2: User 2 3: User 3 (speed table)
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="205051a0b48c589da79c28675c5900307ec2d0eb122983e625874d1712676ff7" semantic="f106c313d9301e43d396835fadab742302d3dc37007a00554bf7f574204238c1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="91af5ac3867bc1a8d14d7398b710f49cb450ab7ec1dbd62fa51a4463c108f5cb" semantic="f56c7d9286256f2037f38a46f7f4eb766c9277456b2ae3256dae9e648ee62edc" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

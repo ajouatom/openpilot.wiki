@@ -13,10 +13,10 @@
 
 `LateralTorqueFriction`
 
-值越高微操越多 — 推荐 0-50
+值越大，微调转向越频繁。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueFriction -->
-<!-- CARROT:AUTO:SOURCE facts="5747f802e141819b09f137365a2e457d07eaf12b6988d68c7d7e7cb5acba0448" semantic="bcb493a10728312a73f302531a0693387e121c32f1573d25390eaa2d30c5454a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d97833a6a159e9375d4216f5d9e2e5949daac809fefc115c0eae97902138f7fd" semantic="68f9f6048c70a3da3b2aa526f2d99ccd17fd9d8589f9add3123a6bbca6562df1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

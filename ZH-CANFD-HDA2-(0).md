@@ -13,10 +13,10 @@
 
 `CanfdHDA2`
 
-0：HDA1，1：HDA2。CameraSCC为0时使用原厂HDA2 SCC连接；启用CameraSCC改线设置时保留该设置。请按车辆和线束选择，修改后重启。
+0: HDA1 1: HDA2 须与车辆及线束匹配。需重启。
 
 <!-- CARROT:AUTO:BEGIN CanfdHDA2 -->
-<!-- CARROT:AUTO:SOURCE facts="356fb558e683c174f89566d0557b265917185666898c41d49562727c635da552" semantic="6b24754cbac58c945701508b8f8fc96985d82ba760a595087dd33c95e6210b76" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="10ef57aadb97f69c0d8efb483c42c92d7e48f0bccf555dcd1b64927fbabf3d25" semantic="4d48ab935c4f73b1ab396d29bcaa69ab68418c16e4c07fbbdce9ac392b7b246c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `CenterToFrontRatio`
 
-0=vehicle default. Otherwise 31–69%=wheelbase×ratio. Changes apply smoothly without restarting. Defaults: Hyundai/Kia/Genesis 40%, Toyota/Lexus 44%, Mazda 41%, Volkswagen 45%; Honda varies by model. Compare a small increase for late entry or a decrease for cutting inside. Effects depend on lane mode and vehicle. Keep SAD and SR unchanged. Revert to the previous value or 0 if worse.
+0: Vehicle default 31–69: Front axle to center of mass as a percentage of wheelbase Applies gradually without restarting.
 
 <!-- CARROT:AUTO:BEGIN CenterToFrontRatio -->
-<!-- CARROT:AUTO:SOURCE facts="0c8945826d8c4764c3d876bbb2cce1a21f8517cc8cbe65a66cd742c661b3afd4" semantic="ffcefcd7552894afdf0dbf200567b02117bac3fdd8a60a8f29a28907d3976f52" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d7ec2276ba379b7d23be95f9fa08f39479365e56e0fe7ded1087fc84e43d7e80" semantic="5511fa48d872a88dc1ff8bdcc5188f645b6fe402c2569e634a299184b0b807e0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

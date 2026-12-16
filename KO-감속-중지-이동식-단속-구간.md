@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelMobileZone`
 
-감속 중지 요청이 켜져 있을 때, 이동식 단속 구간(내비 파란 원)의 감속을 + 버튼·악셀톡으로 중지할 수 있게 합니다. 네비게이션감속모드(AutoNaviSpeedCtrlMode)가 3일 때만 이동식 구간에서 감속하므로, 모드 2 이하에서는 쓰이지 않습니다.
+이동식 단속 구간의 감속 중지를 허용함. 내비 감속 모드 3에서만 적용함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelMobileZone -->
-<!-- CARROT:AUTO:SOURCE facts="9c72ce1ec3f830515d92350d04f9e4ba7533fa00d99d648c6c948a43c1eea933" semantic="570b00e282ceb2973c52e7d7121aea5fd059e453aac9b714b972da032891c62e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e372e431af330e8612efd9d4b22ba4f2bee51f4975bb5772fab822b0e3a49e08" semantic="804d562c9fab72cc386cd9325d30599f902f61999c905d5de69afa99a747b78c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

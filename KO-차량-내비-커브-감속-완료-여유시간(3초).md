@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveCtrlEnd`
 
-커브 지점 도달 전에 목표속도까지 감속을 마칠 여유시간입니다. 높이면 더 일찍 감속을 완료하며 카메라 감속 완료 시간과 별도로 적용됩니다.
+커브에 도달하기 몇 초 전까지 감속을 마칠지 정함. 높을수록 일찍 완료함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="6c3193ff990680c6e78d92701f6216b6b1e938ebcfc264ea461d5ce59dda194b" semantic="7c5f3d2cce67d600548d092cac14e0ee32567c9cb7f9947adbe038aad336a3c8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a84d9ffca5bad4d2fbff9a25a506f229db4691c4ef1f1981639f13c9393a5ba2" semantic="885467ab3f081bcc84fde4172ea3593aca09e20a61d6da1d4a04d4967f0522f0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `3`

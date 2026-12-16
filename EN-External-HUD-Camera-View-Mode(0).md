@@ -13,10 +13,10 @@
 
 `ClusterHudCameraViewMode`
 
-0: Default 1: Mode 1 (bottom view) 2: Narrow road camera 3: Wide road camera 4: Automatic narrow/wide camera by speed
+0: Default 1: Lower view 2: Standard front camera 3: Wide front camera 4: Switch cameras by speed
 
 <!-- CARROT:AUTO:BEGIN ClusterHudCameraViewMode -->
-<!-- CARROT:AUTO:SOURCE facts="199d96556b5c900fee6efa688f514e6d40283d35837f643d62852bbb6a495fd6" semantic="35d781e68c05fc9dbe8e7642c13afeb1840aded4639a7c1cb0927ab54d42d2eb" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="735b425790b9c2d90d802d6c6f896f595e6b81a3afb283550c8e66e33010cc60" semantic="afdee792de0a93c473a35f85f3a8f99814e3aea95f29aa8a60a83b5c63fadd5f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Default (`0`)

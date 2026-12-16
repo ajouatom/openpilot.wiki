@@ -13,10 +13,10 @@
 
 `CruiseCoastingPercent`
 
-0%는 기존 제어를 유지합니다. 설정속도 초과 구간에서 크루즈 감속만 완화하고, 여유 상한에 가까워지면 감속을 복원합니다. 설정속도를 높이거나 SCC를 끄지 않습니다. 앞차·정지·외부 속도제어가 없는 일반 크루즈에서만 적용됩니다.
+0%: 기존 제어 유지 설정속도를 넘을 때 감속을 완화함. 여유 한도에 가까워지면 복원함. 앞차 추종·정지·외부 속도 제어 중에는 제외함.
 
 <!-- CARROT:AUTO:BEGIN CruiseCoastingPercent -->
-<!-- CARROT:AUTO:SOURCE facts="94ad6fda8bf2b23bb8b124e52df359b017b3f03c16215bbee4a47d319f43f6dd" semantic="9e7ec0cc19d4be87699aad493790df42abd5125510f4ee68a4722b620c403b7a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="af9a59c101cfedad78fbbacb2d2a0f50ddfb58b63cf3ffbfb57ae79aa7dc78a9" semantic="08b8e385c570cbad2dc6ed19c017a0d1d45ac7d8d9950310b4e4ac7449a0a8a7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0%`

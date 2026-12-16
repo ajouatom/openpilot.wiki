@@ -13,10 +13,10 @@
 
 `ShareData`
 
-켜면 comma 장치에서 차선 종류를 인식합니다. 시각 BSD는 별도 OnnxBsdEnabled 설정을 켠 경우에만 실행되며 기본값은 꺼짐입니다. BSD는 모델이 추정한 차로 폭이 2m 이상인 설정된 좌우 영역을 번갈아 검사합니다. 끄면 비전 서비스가 중지되며 차량 자체 BSD는 유지됩니다. 켜져 있어도 onroad 초기화와 모델·CAN·Panda 준비가 완료되어 주행 준비 상태가 0.5초 유지된 뒤 시작합니다. 실제 크루즈 활성화는 필요하지 않습니다. Offroad에서는 종료하고 다음 onroad에서도 다시 기다립니다.
+주행 준비 후 카메라로 차선 종류를 인식함. 시각 BSD는 별도로 켬. 차량 자체 BSD는 유지함.
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="425f6bc25fcb56aa0d4c8f1f6bab986d07228718b22acf17e1d3e68e8d83ebd9" semantic="0ea20987779bff6e6de29f186065d105a554022ef87fd4b93b59b42d499ee336" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="50296f0591cd0fbc4fd5bea134e77ecce67f105d611383e709893ae1f89c8ebb" semantic="f6da8a8d9df54bd4702269d8c95c6482d35325f171ab6034705e0df2bf4903e0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelBox`
 
-With the deceleration cancel request on, lets cruise + or a gas tap cancel the deceleration for a box-type (mobile camera housing, preview kind 2) camera.
+Allow cancellation of slowing for boxed cameras.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBox -->
-<!-- CARROT:AUTO:SOURCE facts="30cec6fba8c7435a4bb04b4fc7926145b92c306b6c4b710af5abf585f8b62d12" semantic="42f846ee76666e7420105b1833d0fa4ff8f300b9c3d5efc820cd0fdc3d3d1eef" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4818a9ce216edf991d1a8a04b76b13aa5cd1ac67ee3fe99744125c9373c640a3" semantic="146679f637845b8bbfe10bf30cba51cb18f3c897c5fd9d90a283a5ed5db540f2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

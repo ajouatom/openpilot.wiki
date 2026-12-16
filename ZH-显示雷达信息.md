@@ -13,10 +13,10 @@
 
 `ShowRadarInfo`
 
-0: 无, 1: 显示, 2: + 相对位置, 3: 停止的障碍物
+0: 隐藏 1: 雷达信息 2: 相对位置 3: 静止车辆
 
 <!-- CARROT:AUTO:BEGIN ShowRadarInfo -->
-<!-- CARROT:AUTO:SOURCE facts="36b96ef44dcced9084fd18f960227374ed631cd37898782462096ab2ec9fe8b6" semantic="fb6304349c3a0b1cfa84b4b40b7437938cd0f850a9949f10e2c90253a72c5c3d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9992a0d43e3a732791232b15b1c697ca34904f07f1861efac423783d73f0eebd" semantic="bb2beea6b7629849745e55beb3009d004c4ba9b1dd7eb6292f8885995441357d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

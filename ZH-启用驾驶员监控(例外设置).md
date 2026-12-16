@@ -13,10 +13,10 @@
 
 `DriverMonitoringEnabled`
 
-默认开启，建议保持开启。此例外选项仅供未安装 DM 摄像头，或 DM 摄像头故障而无法正常进行驾驶员监控的设备使用。关闭后，正常行驶时的 DM 模型与警告、监控触发的强制减速及锁定都会停用。未启用驾驶员监控时驾驶，可能违反所在地法律、车辆要求或使用条件；请仅在确认适用要求并承担安全责任后关闭。
+仅在驾驶员监控摄像头缺失或故障时关闭。 将停用驾驶员监控、警告、强制减速和使用限制。 须先确认安全要求及当地法规。
 
 <!-- CARROT:AUTO:BEGIN DriverMonitoringEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="440a07ede7117a4b7c7f4f611aea1e17fa202eb493f853debe32700a3c05693d" semantic="75de16e159e826f4dfe20f040bbaada4fc65960b24b5d45781569bb9bb118027" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="edbbddc252324d38311f87cc228fa9a387c20f57b6954e6c2cc9795484f9bb1a" semantic="4530032406fbb00a33a266a7927f26e28700eef540a2f03bdf25cb11c3752fd1" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

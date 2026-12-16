@@ -13,10 +13,10 @@
 
 `ClusterHudPanelLayout`
 
-0: 주행 화면 왼쪽 / 정보 패널 오른쪽 1: 정보 패널 왼쪽 / 주행 화면 오른쪽 변경 사항은 실행 중인 HUD에 자동으로 적용됩니다.
+0: 왼쪽 주행 화면 / 오른쪽 정보 패널 1: 왼쪽 정보 패널 / 오른쪽 주행 화면
 
 <!-- CARROT:AUTO:BEGIN ClusterHudPanelLayout -->
-<!-- CARROT:AUTO:SOURCE facts="03a9e6b537b2a9da1a328d24b7dbabfa8706ca3f01df255f6043042070bf35b2" semantic="58f4a889106edccede3e6f9085942e8a24f81532c94b684b10cb5a33ee34bbd0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ceb3faa1d1ec2ac415b06604ae36a9819276306887e1f46f8e9d104643ea91c2" semantic="f60b71509c81f472f21a716df84c7e7d2c452e2217b31d8807006104219ccc1f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 주행 왼쪽 / 정보 오른쪽 (`0`)

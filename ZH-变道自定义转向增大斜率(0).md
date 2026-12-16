@@ -13,10 +13,10 @@
 
 `CustomSteerDeltaUpLC`
 
-力矩控制车辆 — 变道期间临时应用转向增大斜率
+仅调整变道时的转向速度。
 
 <!-- CARROT:AUTO:BEGIN CustomSteerDeltaUpLC -->
-<!-- CARROT:AUTO:SOURCE facts="f0de79326c21e1492aa5fa6a79181d6890ff306af667133b2faaddbac0c39e3f" semantic="4c4f646026bac5f61b4baffbdf4b28f1bd790783dd022d744209c74a30c33e3e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a8558ae03d5a19f6ac5ac0bd4f8fae1d82a650ba46df5b49840e00e7a163bd45" semantic="a88fc0c466774086ef35de69d1a39ed81918a433dd8f0708fa5bf9e9d921a39f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

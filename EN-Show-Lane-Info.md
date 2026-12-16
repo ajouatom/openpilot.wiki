@@ -13,10 +13,10 @@
 
 `ShowLaneInfo`
 
--1:None, 0:Path, 1:Path+Lane, 2:Path+Lane+RoadEdge
+-1: Hide 0: Path only 1: Add lane lines 2: Add road edges
 
 <!-- CARROT:AUTO:BEGIN ShowLaneInfo -->
-<!-- CARROT:AUTO:SOURCE facts="3963d0f2170aaa6243f0fe2f6377b4f5013607718e468c98cfc335fd57cc9efc" semantic="7c35ba7d1d497e19a704752026f79ad2d1e535149cf588d95bce85285926322b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="951d2a0719ac90dba635553efc8676202e73155634c6d6d42d15520b8c6dc2ed" semantic="a0dd76f310ef6ae98e2694c4c1cfc5f6f6743136701457e045ff593c3be56be0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`

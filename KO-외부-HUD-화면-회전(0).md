@@ -13,10 +13,10 @@
 
 `ClusterHudOrientation`
 
-변경하면 TURZX 화면에 즉시 적용됩니다. 0: 0도 1: X 2: 180도 3: X
+0: 0도 1: 미지원 2: 180도 3: 미지원
 
 <!-- CARROT:AUTO:BEGIN ClusterHudOrientation -->
-<!-- CARROT:AUTO:SOURCE facts="4f02fd156c7008c7e25cfca22e1f2c6f2a6905f81088c993d246d3218d4ef556" semantic="4492491970308674d7756fa8c88a58818c90269c4b55397be3460bf61adcc0f2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="53190a5e3f9461e91911c440531dcd1c354f7d90539e261a888feae1c4a7b09b" semantic="8b9a92dfb8505337b93d917bd24f1bbc0a2120ddd870a4ca671a4774138ee0f9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 0도 (`0`)

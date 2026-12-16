@@ -13,10 +13,10 @@
 
 `PathOffset`
 
-仅限车道模式 — (-)左侧 / (+)右侧
+车道模式下的横向偏移。负值偏左，正值偏右。
 
 <!-- CARROT:AUTO:BEGIN PathOffset -->
-<!-- CARROT:AUTO:SOURCE facts="e0c03dd582dfd6d187e22b8bb168abc3acc984fe32f11635676f88ba7c6b6eb5" semantic="81aef93bf00308504aceb19384c7229c79421ee80c58f4397de30e222059d1d7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d2a37cd04111b708534b077a21f2566c3851d7d450ec7a88c898ce7190045edb" semantic="a94ffafdfd937475ef6d7cb454e38ca5709d47c383554cc8dee9bee3fdfb2d5a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0cm`

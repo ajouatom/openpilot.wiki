@@ -13,10 +13,10 @@
 
 `CarrotTireTrajectory`
 
-在预测路径上以渐变色(绿→红)显示车道偏离程度, 并在底部显示偏移量(L/R/C, m)。 0:关, 1:开
+轮胎轨迹由绿到红表示车道偏离程度。下方显示横向偏差（米）。
 
 <!-- CARROT:AUTO:BEGIN CarrotTireTrajectory -->
-<!-- CARROT:AUTO:SOURCE facts="eca5884b2b1abb5c148362376c5cde3984396406baa8820c0aa67bf720599267" semantic="5a96ee68d440c85103f4c4ff1d0ac55cc74ac347d5e3536e424bbf25810c2a34" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="140b38737e616c86a2840180e059b7d261e1c41c9dbf9f16509fc871f0f76e75" semantic="be456312d8763011d17bdf6a392505fb2a2327ccfbc4c93e0bb65a1b7d751d05" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `ShareData`
 
-开启后在 comma 设备上识别车道类型。仅在单独开启 OnnxBsdEnabled 后运行摄像头 BSD；该开关默认关闭，并在已配置且模型估算宽度至少 2m 的左右区域间轮流检查。关闭本设置会停止视觉服务并保留车辆原有 BSD。即使已开启，也会等待 onroad 初始化及模型、CAN、Panda 就绪并稳定 0.5 秒后启动，无需启用巡航。Offroad 时停止，下次 onroad 重新等待。
+行驶准备就绪后用摄像头识别车道线类型。 视觉盲区监测需单独开启。原车盲区监测不受影响。
 
 <!-- CARROT:AUTO:BEGIN ShareData -->
-<!-- CARROT:AUTO:SOURCE facts="459450eb0e36fa5aa24a48b8b62eabaa54b52dc5fec9b1b224933a9042a38ed2" semantic="0ea20987779bff6e6de29f186065d105a554022ef87fd4b93b59b42d499ee336" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="13aebca918c54ba58f342aa983a9840b6a1b476cdca82408b48d62c59740ce17" semantic="f6da8a8d9df54bd4702269d8c95c6482d35325f171ab6034705e0df2bf4903e0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

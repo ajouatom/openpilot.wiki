@@ -13,10 +13,10 @@
 
 `LateralTorqueKd`
 
-조향 미분 계수(급격한 변화에 저항) 0 권장
+조향 오차의 급격한 변화를 억제함.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKd -->
-<!-- CARROT:AUTO:SOURCE facts="4ef7c871d22a9038a233fe38623bb803f5edc8cba981d4cfd241bf689052a485" semantic="f4b07835f8d82647a8e9661e9116ca1f5478c8d37cdf844014eb000c7d90ea9a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5efb71f7566ca09ef9f9ab9a73ce2c407d1b51b91846b8be30a6a5c2506d0e1d" semantic="d6afa5e4011bcbc746c8e8ea11af06af4f683cf2d7e74c4406dcc0dd1b2ca4cb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

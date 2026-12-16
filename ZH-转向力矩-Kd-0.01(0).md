@@ -13,10 +13,10 @@
 
 `LateralTorqueKd`
 
-转向微分增益，推荐 0
+抑制转向误差的突变。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKd -->
-<!-- CARROT:AUTO:SOURCE facts="8a3816d1dcfc057b3e9701d1607aa8a12402d9967e4f75df2fb1a25e6c3c4a9d" semantic="f4b07835f8d82647a8e9661e9116ca1f5478c8d37cdf844014eb000c7d90ea9a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4315b047bb2a3a52efa004ff751cae8744825b709ba6a7b932ca21b549136614" semantic="d6afa5e4011bcbc746c8e8ea11af06af4f683cf2d7e74c4406dcc0dd1b2ca4cb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0`

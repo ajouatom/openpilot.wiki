@@ -13,10 +13,10 @@
 
 `CarrotTireTrajectory`
 
-Display tire paths with a lane-departure gradient (green-\>red) over the predicted path, plus an L/R/C offset indicator. 0:Off, 1:On
+Show lane departure on tire tracks in green to red. Show lateral offset in meters below.
 
 <!-- CARROT:AUTO:BEGIN CarrotTireTrajectory -->
-<!-- CARROT:AUTO:SOURCE facts="8116e41de3f91246d98a09dc84cec5abecb2e9908fa1019e352080492cab3500" semantic="5a96ee68d440c85103f4c4ff1d0ac55cc74ac347d5e3536e424bbf25810c2a34" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9d6e300439f4ef04cac5e605d567b2ce6ddca8eac012be2194282b8b625324de" semantic="be456312d8763011d17bdf6a392505fb2a2327ccfbc4c93e0bb65a1b7d751d05" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

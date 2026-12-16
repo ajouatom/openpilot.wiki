@@ -13,10 +13,10 @@
 
 `PaddleMode`
 
-After Regen paddle, 0:Cruise ON, 1:Cruise Ready, 2: decel & cruise ready, 3: CarrotCruise
+0: Cruise on 1: Cruise standby 2: Automatic slowing 3: Carrot Cruise
 
 <!-- CARROT:AUTO:BEGIN PaddleMode -->
-<!-- CARROT:AUTO:SOURCE facts="7a9ce0415bab3acedb975bab8ce019fc113541533237561a3cff8b73595a4ae9" semantic="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9ad5560c584e4b596f4c5a518cbd4c29e337c0a898439f808ac76bab41daa50b" semantic="20e3fa0c8147c4451e52559a3be006ce6f0cd092d62a3520680ca63ce6a893f7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `1`

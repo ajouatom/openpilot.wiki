@@ -13,10 +13,10 @@
 
 `LateralTorqueCustom`
 
-Use Custom Torque(TorqueAccelFactor, FrictionFactor)
+Use custom torque and friction values.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueCustom -->
-<!-- CARROT:AUTO:SOURCE facts="5b10ab71a039a23a17d8d86842841795a63874cebc963b80a49552eca8335384" semantic="931515b55fa1df2997b5da0e909ee948b8e957adb02298be36935346c8429d94" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a1a3db4331d9df73d1c3c4397fa0ee79ae0230f19a1b8b03555592feac8daa54" semantic="50fc2bd0f2a641260e0c5a8c48d42200ad25bb3bddf002f18358bd6fce472f30" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

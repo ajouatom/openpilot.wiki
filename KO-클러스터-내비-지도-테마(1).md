@@ -13,10 +13,10 @@
 
 `ClusterNaviMapTheme`
 
-0: 자동 1: 다크 2: 라이트 변경하면 외부 내비가 자동으로 다시 연결됩니다.
+0: 자동 1: 다크 2: 라이트 변경 시 외부 내비를 다시 연결함.
 
 <!-- CARROT:AUTO:BEGIN ClusterNaviMapTheme -->
-<!-- CARROT:AUTO:SOURCE facts="01ed7b222216424871673f812165970e23f430c905026bd215043c553ed8d2bb" semantic="87294e7f3ad7b929ada06c18c8a6c0c4690b9fd5ce3b8f3faf54c31dffd43ba4" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="44a71fd8f0f9a23c300d0fafbd984a1bbe87e13a369267021b322058d136f4e6" semantic="8ec06949a361ee6c9eb85b19bd46e552c09667ebfb0c8f31df07bc5308a8c652" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 다크 (`1`)

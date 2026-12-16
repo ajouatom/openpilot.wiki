@@ -13,10 +13,10 @@
 
 `UseLaneLineCurveSpeed`
 
-低于设定速度时不使用车道模式
+弯道车速不高于设定值时退出车道模式。
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineCurveSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="accb74924e15a4ad65937a044d25ff0e0b0802ae09412b4b261a2f155a53e5f2" semantic="ba0eea8757a1b91d43653961d6c80ce6c8384ba9524d5ee91a71df24e30beb5e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8942c07dc3bc1f1d1372488fc6f34029963ac61b3b4ea6ce647e7b07c6ca1582" semantic="24d897c5c14d954e75af75fdbbcf0f1de3906b533e0e1effa4e6966059a9dab5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0km/h`

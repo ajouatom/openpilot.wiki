@@ -13,10 +13,10 @@
 
 `LaneChangeDelay`
 
-방향지시등을 켜고 설정시간 후 차선변경합니다.
+깜박이를 켠 뒤 차선변경을 시작하기까지의 대기 시간.
 
 <!-- CARROT:AUTO:BEGIN LaneChangeDelay -->
-<!-- CARROT:AUTO:SOURCE facts="d6047cf8a1366a93029c00499a6c6f63b402c56fa52495d73512a2c33d7544ff" semantic="6740c9942977f73420ed5c963b1d5773b4d958e0c8fb4bb8e03d397a45348792" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="323514465f3eec89d80aa958c0dcefa7ccbb7983c77be3107c3fd65824b921df" semantic="d7035fe3c68181f759f8f70fa9aa8146f6b2e600b1c0e7084042b9487151fe12" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

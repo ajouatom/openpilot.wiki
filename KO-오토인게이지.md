@@ -13,10 +13,10 @@
 
 `AutoEngage`
 
-주행시작시 자동 시작 1:조향ON, 2:조향ON + 크루즈 대기
+주행 시작 시 자동으로 켤 기능을 선택함. 0: 사용 안 함 1: 조향 2: 조향 + 크루즈 대기
 
 <!-- CARROT:AUTO:BEGIN AutoEngage -->
-<!-- CARROT:AUTO:SOURCE facts="f03382159d276206806a5bbe259e5c4fcf6cd9ea9a50e955bd3bc9f5ffe006a1" semantic="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="c10a2b375c82aae183e78cdbb1a13229192945d50626835ba639d3e63049b6a7" semantic="6971d97e5c0875acfb35557754d3e6d5fcbf728d2a03b3043d4303e1cc481ea2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

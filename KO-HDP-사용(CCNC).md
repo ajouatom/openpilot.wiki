@@ -13,10 +13,10 @@
 
 `HDPuse`
 
-1:APN사용시 2:항상
+0: 사용 안 함 1: APN 사용 시 2: 항상
 
 <!-- CARROT:AUTO:BEGIN HDPuse -->
-<!-- CARROT:AUTO:SOURCE facts="3a9fed1d0a13bdfd7946356a816a8159b4083bc8ac08a452fe91468fc6af3439" semantic="81f1a1ef230e556daa86169f16be0dde67d63f336598dd28620fff74b35b9139" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="288dc7e9e377c0af261c88fd1e13dcbee694bcd9ff6aa5de0e013618288e3faa" semantic="2c9b4396e441ef0ff1241e7e9b94fa0914268200ad0bdba8baa1cd920a46a24f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

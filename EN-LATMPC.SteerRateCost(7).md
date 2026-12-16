@@ -13,10 +13,10 @@
 
 `LatMpcSteeringRateCost`
 
-(LaneMode) Steering Rate Limit — Lower values make steering more aggressive
+Lower values allow faster steering changes in lane mode.
 
 <!-- CARROT:AUTO:BEGIN LatMpcSteeringRateCost -->
-<!-- CARROT:AUTO:SOURCE facts="63d86f29132607ca3c976ff87b439cd5b3fe2b95eb3a06a68afe5da62013af87" semantic="abb62754276e8852ac2b76df32326edddc868ac4e65e04789efd359aa48f1f74" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1518c8cd1779718b14f192d4218fdc39363554c1f58a99f4e5ddbdb97f9560f5" semantic="a75f1053494678b7263e6877628141ed45ecb41d58b15d7020da1ffe6ced25d6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `7`

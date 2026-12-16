@@ -13,10 +13,10 @@
 
 `LateralTorqueKpV`
 
-Steering Response Speed (Instant Reaction) — 140 Recommended
+Correct steering in proportion to the current error.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKpV -->
-<!-- CARROT:AUTO:SOURCE facts="0d81a1ea1b56529a4b31847b8497d7dc928d91ba28f7e210e4d4616c5cb5b989" semantic="03a3a5b716a1a1c2a0bb05b45da9e8adcadcf2e1c1a3232e2fbc606fc1ab928a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5780b71e4a9afe2d366afd366fc5ba298e64a2f94f6da87aaa685af57aed5d5f" semantic="55ace653c2d06ee77b686b85ef8ef67dfb3035c5daf6307171e0473d3d6e990f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

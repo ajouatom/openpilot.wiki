@@ -13,10 +13,10 @@
 
 `TeslaAutoSpeedLimit`
 
-Default OFF; full restart required. On supported Tesla with additional vehicle CAN and alpha longitudinal control, follows the vehicle DAS speed limit while cruise and carrotpilot are engaged, adjusting set speed by 1 km/h or 1 mph per step. OFF omits automatic wheel output and its Panda permission; manual scrolling remains. Previously automatic activation now also requires this switch. Set-speed adjustment continues during navigation/Carrot speed control; existing navigation slowdown limits still constrain the actual driving target. Manual scrolling pauses it; scroll in opposite directions within one second or disengage/re-engage to resume. Existing braking, stale-input and missing-feedback protections remain. Not vehicle or road acceptance.
+Adjust cruise one step at a time to the vehicle speed limit. Manual wheel input pauses adjustment. Requires extra CAN and alpha longitudinal control. Full restart required. Unverified on vehicle.
 
 <!-- CARROT:AUTO:BEGIN TeslaAutoSpeedLimit -->
-<!-- CARROT:AUTO:SOURCE facts="1e6cb2e58b6fd205490f9ec79fc287367fc6ed21a33740959e8b9a06bbdcc370" semantic="7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="754e3ae1d018aae934ab1b451e640eae9728692b0d13704d937bd4bbad399a6b" semantic="83e3a059d8559b6c78cd8686c0aa2105a4c8f47ed43f0380812d8cc837edbadb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

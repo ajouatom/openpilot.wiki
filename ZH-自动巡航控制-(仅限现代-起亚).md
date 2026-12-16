@@ -13,10 +13,10 @@
 
 `AutoCruiseControl`
 
-1: 软驻车 + 自动巡航, 2: 如果软驻车报错
+0: 关闭 1: 自动巡航和软驻车 2–3: 适用于软驻车报错的车辆
 
 <!-- CARROT:AUTO:BEGIN AutoCruiseControl -->
-<!-- CARROT:AUTO:SOURCE facts="40981ce727e0a7ee532f856866332ca8cc0ba5cf064f1690cccc60a035633f0b" semantic="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="012887afa68481e448931cd9afc4f05d721e15e4bdb39dec010628e211ece4d2" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

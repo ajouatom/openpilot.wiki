@@ -13,10 +13,10 @@
 
 `ClusterHudScreenMode`
 
--1: 3D 전체화면 0: 기본(내비/주행 리포트) 1: 디버그 2: 디버그(시스템) 3: 디버그(그래프1) 4: 디버그(그래프2) 5: 주행 리포트 6: 외부 내비 전체화면 7: 주행화면 + 오른쪽 Nav 지도 Onroad P에서는 주차 화면, R에서는 EV6 제원의 후진 참고 화면을 우선 표시합니다. 다른 기어 또는 offroad에서는 기존 화면 모드로 돌아갑니다.
+-1: 3D 전체화면 0: 기본(내비/주행 리포트) 1: 디버그 2: 시스템 디버그 3·4: 디버그 그래프 1·2 5: 주행 리포트 6: 외부 내비 전체화면 7: 주행 화면 + 오른쪽 지도 P·R에서는 주차·후진 참고 화면을 우선함.
 
 <!-- CARROT:AUTO:BEGIN ClusterHudScreenMode -->
-<!-- CARROT:AUTO:SOURCE facts="a2ad8adce229b5c5c9e2f5b76ff97b4b0c00fafd71130984a33c62308cb53ce4" semantic="4454f6bc7bf3c1b0d27dc7adfae91475bc67670dc85dee7fee357a165b54433d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1f09f05d904cd78925a81f0a4c2d02bc06338fc51e13f81ad3e82c9af1de50c7" semantic="b707c5e551b5242f77cc1b42164a74506113e58180b81b2a55d7a3e514ce0384" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `0`

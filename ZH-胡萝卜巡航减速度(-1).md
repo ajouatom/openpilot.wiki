@@ -13,10 +13,10 @@
 
 `CarrotCruiseDecel`
 
-胡萝卜巡航减速度设置，-1: 巡航关闭
+设置 Carrot 巡航减速度。 -1: 关闭巡航
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseDecel -->
-<!-- CARROT:AUTO:SOURCE facts="3adcbf94a1106d0fd76c9ef4f58f69a81e03e7b7c1b75c3f34b04b0a3d52ca5e" semantic="ba7e233d65895feac8118c77053f75720240197ed3ffa0ecf87ea2f953e899d2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3f4727409ac66a5cf4d62aaae324bfb656de8ba94d7043d8d201e4b94bcfb1eb" semantic="48bea43ad36b1bb1cc2a771296fefcaa768a2625eaa82005739b0c1d9d72f0f3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `-1`

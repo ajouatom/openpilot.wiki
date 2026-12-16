@@ -13,10 +13,10 @@
 
 `HardwareC3xLite`
 
-仅在 C3X Lite 上启用。使用 GPIO 蜂鸣器代替扬声器/功放，并停用音频和日志记录进程。更改后请重启设备。
+仅限 C3X Lite。使用蜂鸣器，停用音频和日志记录。 需重启。
 
 <!-- CARROT:AUTO:BEGIN HardwareC3xLite -->
-<!-- CARROT:AUTO:SOURCE facts="d67f09474019f7d6f8e63a9b6fa2e8456d8977b52b755bbb7dcdaa74063c5554" semantic="1d1f4a2f5d6f90a2445f2e04e4f643f09e565be8708d71ac3d2190980ba0455c" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="57b065471ca0c0b2182b562fe87a37b8d300deb98ab9b9ece45fb1d4dd294af2" semantic="d23eebde3122f45231cebb233f1993329b36a092e18104e84c0fbbc56a2da4d9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

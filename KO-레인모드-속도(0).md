@@ -13,10 +13,10 @@
 
 `UseLaneLineSpeed`
 
-설정 속도 이상일 때 레인모드를 사용합니다. 모델 속도 궤적의 시작값이 실제 차속의 70% 미만이거나 끝값이 시작값의 70% 미만이면 레인리스로 전환하며, 약 1초간 정상 조건을 확인한 뒤 복귀합니다.
+설정속도 이상에서 레인 모드를 사용함. 모델의 예측 속도가 크게 떨어지면 일시적으로 레인리스로 전환함.
 
 <!-- CARROT:AUTO:BEGIN UseLaneLineSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="f40e95e9f9c85ebed97748ebb0488ecc83d73f3dce2a01bf5f4352659061abd9" semantic="99c296c031c61df53b18bbfcef0c5db0bb95fafb95720e93c5f828e70748c267" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="81c52c05da35f922cd39a989f7b6026fb34e0862d861368f4f8e26c971492c8a" semantic="49badd7f3ba6a4f227590679d1f016ad4091854dd92900c6c5cf71983ae053d4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0km/h / mph (IsMetric)`

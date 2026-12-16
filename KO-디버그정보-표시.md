@@ -13,10 +13,10 @@
 
 `ShowDebugUI`
 
-디버그정보 표시
+0: 표시 안 함 1·2: 디버그 정보 표시
 
 <!-- CARROT:AUTO:BEGIN ShowDebugUI -->
-<!-- CARROT:AUTO:SOURCE facts="cc17ce8fab5c14f95108a0b6d572ab52ef2afd7df89861b99e09cdd861fb57e4" semantic="5427f7c6ad263c8644a81441bc61043f741eccdf5c7938a34fb92f7a0320090d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="6bad6506a7c46b874b28f516feaf23fd3f743a37457af23dbdc6e92d13a885b5" semantic="7e044c864c08b7504e1bc53a50b893a40f0cc220de7ae9bffaaa917446a26198" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `1`

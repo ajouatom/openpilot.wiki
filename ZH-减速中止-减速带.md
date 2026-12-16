@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelBump`
 
-减速中止请求开启时，允许用巡航 + 键或轻踩油门中止原车导航减速带减速。仅在减速带目标速度（由 AutoNaviSpeedBumpSpeed、AutoNaviSpeedBumpTime、AutoNaviSpeedDecelRate 计算）低于设定速度、即实际减速时才使用该输入。中止只适用于最近的一个减速带。
+仅允许取消最近一个减速带的减速。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBump -->
-<!-- CARROT:AUTO:SOURCE facts="d7156c90d6565a06ebbee386336b68cbb4375748a4fdb4f1e7416cacc0cec1b0" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6025c2314393f46d1bb97c8a8853fb8c04daa2c84f835a00dbf79a99c0545b0e" semantic="2c13a72b74889741eb6e385ecc8b906ea14701c227c089aef56c648dc189a05a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

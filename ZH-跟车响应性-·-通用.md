@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-车距级别选择使用通用值时应用。级别越低越从容，越高响应越快。0关闭加速增强，5为最大响应。所有响应级别均应用速度TF。 先确定通用值或车距专用值，再应用模式限制：节能最高2，安全最高3，普通和高速保留所选值。较低值和0不会提高，也不会改写保存的设置。 额外余量保持条件在TF距离（车速×TF＋停车距离）的1.2倍以内适用，在1.2至1.5倍之间逐步解除，达到1.5倍后无论前车速度如何都会回收余量。 不单独记忆制动开始时的车距，也不在停车后保持该距离。
+0: 不增强加速 1–5: 值越大，跟车响应越快 经济模式最高 2，安全模式最高 3。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="96dad32a91819da86008c0f01687670b561c8578d8b1d12891c94da646439469" semantic="07d3c663fc7463fdac399391e889179c17d15057d43123197d07d16380e0ac36" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="8416fe0173352177d807ce1f40b8f5ce2c756911b5f9a378a76fc22f2f90f520" semantic="f871996335a6eb53de6afcb9d5904b0df4193d4c347b841da23678cdec6ef883" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 从容跟随 (`0`)

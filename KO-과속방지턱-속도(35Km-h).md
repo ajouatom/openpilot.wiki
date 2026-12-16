@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpSpeed`
 
-과속방지턱 속도(35Km/h)
+방지턱을 통과할 때의 목표속도를 설정함.
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="39e4bbf2a21e4a93eae69d3d3b7ae5e25c1957e402abf260912afa5bb38113c7" semantic="f2f0361ff03c1cf9dab3e3e9dbbd9e6353118fe6de59f64759f708d81ec23587" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="a398608456720cb5d9d5fb22fe94688bca370889a3a577bede916082c15655bc" semantic="9493c5581ef0557ef5378f2a68e73297235bb2cbb551fc51426d550288754c34" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `35km/h`

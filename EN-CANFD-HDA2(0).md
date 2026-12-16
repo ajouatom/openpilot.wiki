@@ -13,10 +13,10 @@
 
 `CanfdHDA2`
 
-0: HDA1, 1: HDA2. With CameraSCC at 0, use the stock HDA2 SCC connection; an explicit CameraSCC wiring setting takes precedence. Match the vehicle and harness, then restart after changing.
+0: HDA1 1: HDA2 Match the vehicle and harness. Restart required.
 
 <!-- CARROT:AUTO:BEGIN CanfdHDA2 -->
-<!-- CARROT:AUTO:SOURCE facts="23f0cbfbeeae634664af7d5269c688a9f2def7d20d274b54eb4e15a6b16748d1" semantic="6b24754cbac58c945701508b8f8fc96985d82ba760a595087dd33c95e6210b76" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="243b5c6d9dbe70e14c5540273452bb62e3ee6a22b9526415ca5949a6ac61e812" semantic="4d48ab935c4f73b1ab396d29bcaa69ab68418c16e4c07fbbdce9ac392b7b246c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

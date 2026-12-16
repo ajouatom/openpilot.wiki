@@ -13,10 +13,10 @@
 
 `OnnxBsdThreshold`
 
-将在检测区域内的车辆判定为摄像头盲区警告所需的最低置信度。
+摄像头盲区报警的最低置信度。
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdThreshold -->
-<!-- CARROT:AUTO:SOURCE facts="594780b0e097502140d82910454a871e3c8262def0ef84e50df16dd4c443b5d5" semantic="93b3cd562cb2ac377453782fc4a8fb383aa6da0af1741171fc90eac4b5696e07" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5df82ca25045815d9bfa2a41e46217208f83b15d2c1338985b3968fd8b381b19" semantic="3be161f7f629f88ceff51ac0aaec70ed3e79d28de81fdc6bc073d54935b31a7a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `94%`

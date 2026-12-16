@@ -13,10 +13,10 @@
 
 `UseWideCamera`
 
-Enabled by default. Turn this off only on a device with a failed wide road camera. When off, camerad excludes the wide camera from synchronization and modeld reuses the narrow road image for both model inputs. Camera coverage and model performance may change. Reboot the device after changing.
+Disable only if the wide camera fails. The standard camera replaces it. Field of view and model performance may change. Reboot required.
 
 <!-- CARROT:AUTO:BEGIN UseWideCamera -->
-<!-- CARROT:AUTO:SOURCE facts="90df3f1573d165b6970e3a78a959d6d6c94822f732a3e3aac992c6e5c4e5ab28" semantic="98f6143429525738b1a1748e10af5089802e78c1eeeb632ec050ee74ca08fd18" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1c66c98b9fecaa4d39571be4cdd41f437483c1ebc28e7fea2ab1fb5cf530ebf8" semantic="a3db286e52fcce64ed7a47c5d963ad103471010b3644f154bd5a1672c941c0b3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

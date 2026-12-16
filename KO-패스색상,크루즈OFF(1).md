@@ -13,10 +13,10 @@
 
 `ShowPathColorCruiseOff`
 
-(+10:띠)0:빨,1:주,2:노,3:초,4:파,5:남,6:보,7:고,8:흰,9:검
+0~4: 빨강·주황·노랑·초록·파랑 5~9: 남색·보라·고동색·흰색·검정 10~19: 같은 색에 띠 추가
 
 <!-- CARROT:AUTO:BEGIN ShowPathColorCruiseOff -->
-<!-- CARROT:AUTO:SOURCE facts="47e8a55d0f15c8bbda4e3ddcb1e961af7d7576d7c5055119fc6c920566d3ca96" semantic="a49ee2ac59951411b6a5ff92f21e37706f20d0ab78df06c01f21fdaff8b23119" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="09643a0edd71011e62387fa6be2a6ec99989a81157fbc40756f83d8147db9dde" semantic="37ea33febf5f02da00603b8c8b98f9bcefe44b82c569ba43d3439b8cc07c9fc4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `1`

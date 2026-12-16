@@ -13,10 +13,10 @@
 
 `AutoNaviCountDownMode`
 
-外部导航连接期间仅使用外部导航距离，否则使用原车导航距离。连接状态变化时重置之前的倒计时。 0: 不使用, 1: 转向点 + 速度, 2: 转向点 + 速度 + 减速带
+0: 关闭 1: 转弯和车速 2: 转弯、车速和减速带
 
 <!-- CARROT:AUTO:BEGIN AutoNaviCountDownMode -->
-<!-- CARROT:AUTO:SOURCE facts="f247027461b6ac07dc493f1eb4076a6b10da9611f5b9193ea7430e0ed3e2e099" semantic="164adc98b3573e2f4d0ea6aa380a9920ed4d56a1dc37b6bdf056a7ae5f0de063" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e70b7a998856ca8850dedf9c6dd798095a3192439608391afcd388c94797394f" semantic="f535576ee13f33f4484be74db2ce4992de7e5c670ffcc8f8eefee97ee211a17f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `2`

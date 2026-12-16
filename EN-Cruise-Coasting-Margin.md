@@ -13,10 +13,10 @@
 
 `CruiseCoastingPercent`
 
-0% keeps existing control. Relaxes cruise braking above the set speed and restores it near the margin ceiling, without raising the set speed or disabling SCC. Applies only to ordinary cruise without leads, stopping, or external speed control.
+0%: Standard control Ease deceleration above set speed until near the margin. Excludes following, stops and external speed control.
 
 <!-- CARROT:AUTO:BEGIN CruiseCoastingPercent -->
-<!-- CARROT:AUTO:SOURCE facts="fff1bc9589632162b69ea7e5f987cfce217be4db14eb9026e021b97e18923fca" semantic="9e7ec0cc19d4be87699aad493790df42abd5125510f4ee68a4722b620c403b7a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4d9c89fc563f79370ff4c5ebd1fcc0c283530b697e1631be5e7968df5a2e368d" semantic="08b8e385c570cbad2dc6ed19c017a0d1d45ac7d8d9950310b4e4ac7449a0a8a7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0%`

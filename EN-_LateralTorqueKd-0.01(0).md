@@ -13,10 +13,10 @@
 
 `LateralTorqueKd`
 
-Steering Derivative Gain, 0 Recommended
+Dampen sudden changes in steering error.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKd -->
-<!-- CARROT:AUTO:SOURCE facts="b64141994e286697239c5c8125635ca3d49c80602b06368c0064b0fee57e98e8" semantic="f4b07835f8d82647a8e9661e9116ca1f5478c8d37cdf844014eb000c7d90ea9a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="997c43419e16c34672bd90af9e63e52deeb5e4b6aef17861b44c16ae02988c4d" semantic="d6afa5e4011bcbc746c8e8ea11af06af4f683cf2d7e74c4406dcc0dd1b2ca4cb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

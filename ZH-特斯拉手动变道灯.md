@@ -13,10 +13,10 @@
 
 `TeslaManualLaneSignals`
 
-需开启特斯拉自动转向灯和数据共享。30km/h 以上结合驾驶员转向意图、持续接近车道线、连续 ONNX 虚线分类与相邻车道几何，仅请求左右灯，巡航未激活也可使用。实线、未知或过期结果禁止新自动请求，不限制真实拨杆。不能证明车道线颜色或同向车流，不增加转向权限。默认关闭，修改后重启，需封闭场地实车验证。
+车速达到 30 km/h 时，手动变道仅亮灯。 无法判断车道线颜色或行驶方向。需重启。仅限封闭场地测试。
 
 <!-- CARROT:AUTO:BEGIN TeslaManualLaneSignals -->
-<!-- CARROT:AUTO:SOURCE facts="7caf39b6e360889cee2c73f0a02fcf683149be9065542a1babe169387e286a09" semantic="669db437b176b1b2fdb9d4effef75f18f63f9ba24fa2385698d782ce9d784aec" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="09a5e21ae55c2637f0a97ba8d619515afc1dbf7c37411ce5c1472e98a402dae1" semantic="129e8167347696aa5cd1461e5e05ba7b682d78363db159cec58d5938f132c88d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

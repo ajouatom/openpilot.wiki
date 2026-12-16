@@ -13,10 +13,10 @@
 
 `LongTuningKiV`
 
-Longitudinal integral gain for accumulated error correction. Standard Hyundai, Kia, and Genesis longitudinal control is fixed at Ki 0, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Ki=0 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored. An identified Ray EV Comma Pedal configuration exposes this setting and applies the saved value to speed PID within approximately one second. Actual Ki is the stored value multiplied by 0.001.
+Correct accumulated speed error. Hidden and ignored on Hyundai/Kia/Genesis and Toyota/Lexus (0). Ray EV with Comma Pedal uses the saved value.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKiV -->
-<!-- CARROT:AUTO:SOURCE facts="afa4f04878a1aa65031d580537a083fd34bfdd1294fc64cefadf7e5611af1cb7" semantic="408a16f2cac3b273bfca7a6a8fe50a70b9f2aed1b3ad6042d70f49451eb04700" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="17bf8eeca6e13fa86396d268356c4b030db71f7e9e576f1469f0363c48a6b009" semantic="c7a9acac8baac9bf7974c1546306414eff8a86d2a6c8cb0e48ed9e54b6b92126" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

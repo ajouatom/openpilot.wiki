@@ -13,10 +13,10 @@
 
 `AutoTurnControlTurnEnd`
 
-(APN) NOO 完成时间距离 (速度 × 时间)
+减速完成距离为车速 × 设定时间。
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControlTurnEnd -->
-<!-- CARROT:AUTO:SOURCE facts="f2f9e6e26f7425eadf4ac186fe62067502841e04c8f8256e61220417ca9c3dc1" semantic="55ebb6f698365577e35dd91320b04f3f559583fa75f0b6bffd5f11af27bea89d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="907a51f4628fe67342511f6bfc8bf0794dbda53cfdee1b303215c3fdcef1d93e" semantic="adeb1e3215ec88cbf663fbb6e6dcb06b8253ce06e625de9a2317bf5fa872eb81" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `6`

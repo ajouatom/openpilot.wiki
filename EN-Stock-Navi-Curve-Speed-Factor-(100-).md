@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveSpeedFactor`
 
-Dedicated stock-navigation scale factor applied to the same curvature-speed table (V\_CURVE\_LOOKUP) used by external navigation. Lower values slow down more in curves; higher values pass faster. The curve minimum-speed setting also applies.
+Lower values reduce the stock navigation curve target. The minimum curve speed still applies.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveSpeedFactor -->
-<!-- CARROT:AUTO:SOURCE facts="b97965c3c9184cf4aad295620c567124ae8d739ef236696102b0c1b2790e7dd7" semantic="aaad3ab906d8e70da6c5f7a2a7b281dc69775ae082e04462c02597a3b1b0fdd7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="274b6655f7f81f92a7b528618f8498bc26d23072581e3c9dac900cdf4a09db83" semantic="a28b989e6b3d8e5787a6344e8831da97f310af5be21f61ffaff9c10c9ff990a2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100%`

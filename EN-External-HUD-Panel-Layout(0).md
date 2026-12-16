@@ -13,10 +13,10 @@
 
 `ClusterHudPanelLayout`
 
-0: Driving view left / information panel right 1: Information panel left / driving view right Changes apply automatically while the HUD is running.
+0: Drive left, info right 1: Info left, drive right
 
 <!-- CARROT:AUTO:BEGIN ClusterHudPanelLayout -->
-<!-- CARROT:AUTO:SOURCE facts="187d76c23790287eb73a0162bc7e8d9bcc47fb3ecd419f80b414fe35c22a3d9e" semantic="58f4a889106edccede3e6f9085942e8a24f81532c94b684b10cb5a33ee34bbd0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5c78a0fe9f345fe95896818ef03f7dd2f3e2664c6fddb781f41b1658ec601d95" semantic="f60b71509c81f472f21a716df84c7e7d2c452e2217b31d8807006104219ccc1f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Driving left / info right (`0`)

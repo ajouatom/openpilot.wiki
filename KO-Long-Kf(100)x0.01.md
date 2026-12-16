@@ -13,10 +13,10 @@
 
 `LongTuningKf`
 
-목표 가속도를 가속과 감속 양쪽에 미리 반영하는 피드포워드입니다. 현대·기아·제네시스의 일반 종방향 제어는 Kf 1.0으로 고정되며 이 설정이 표시되거나 적용되지 않습니다. 토요타·렉서스는 전용 제어기의 보정을 중복하지 않도록 공통 Kf=1으로 고정되며 이 설정을 숨기고 저장값을 적용하지 않습니다. 레이 EV 콤마페달 제어가 차량 식별에서 확인되면 이 설정을 표시하고 저장값을 속도 PID에 적용합니다. 저장 후 약 1초 이내에 반영됩니다.
+목표 가속도를 가감속에 미리 반영함. 현대·기아·제네시스와 토요타·렉서스는 1로 고정함. 레이 EV 콤마페달은 설정값 적용.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="1c75de1b22ca04b40520f972a5abf39644934451c108b7daba3ee5fc8409298b" semantic="b3ec7b2deffaf3c3c23388c2c4847d52984e1061625b5bb1cf8f304f7afcd1e5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ca1cfa5dc571bc61ef0eab22ab19ab285e57047e263c5e091b15eda54366bc44" semantic="11f57976d11e83f4b1783fcfc6eace7b4bcdb7505792488a7eb6a91c33362128" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `100`

@@ -13,10 +13,10 @@
 
 `VehicleNaviRampCurveControl`
 
-开启原车导航弯道减速后，仅在确认附近出口及方向且只开启对应转向灯时允许出口匝道减速。方向不明、双闪或无关分支路径不使用。
+附近出口方向与转向灯一致时，提前为匝道弯道减速。 双闪时不生效。
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviRampCurveControl -->
-<!-- CARROT:AUTO:SOURCE facts="769329dbe09c6fcbe8b102a04e84d2bac1ffe557ae5ab2e2bddbb84c07993f2d" semantic="ee2a52acd5305f6b3c38ac12c5f133dd2085dc76feb7bc0a29224bb86753cf1a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="0477cad48c2580298f86477b19a86e26448a99004e5f320ce638c1686dc9f3c0" semantic="97274fdee125f02cf4b4356aa9c231887c9ac326ca92996446ed86baa6082ad3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `1`

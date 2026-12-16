@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0: 常规, 1: 减速并停止/前车就绪, 2: 胡萝卜巡航
+0: 普通 1: 减速停车后待命 2: Carrot 巡航
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="7f27126346c187613e7779f4e443c8e7f46b4bfc4828d5e7872973c146cd813e" semantic="9c4b44838ae0dcff4397e38c706817d14778d81d616a5617a32fbc5b2d88e8ff" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="407c4cfb147055c694671ffcaade2e140e26a44b226c8fc09422b3bd24cd33a7" semantic="b6b9e2e684b84d08af60a09272d33f95cafd7e3c8bfefa28bd184eebc6d48c91" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

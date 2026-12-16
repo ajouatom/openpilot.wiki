@@ -13,10 +13,10 @@
 
 `CruiseButtonTest2`
 
-For Non-Long Vehicle Only — Speed Button Signal Send Pause Time
+Pause between speed-button transmissions for stock cruise.
 
 <!-- CARROT:AUTO:BEGIN CruiseButtonTest2 -->
-<!-- CARROT:AUTO:SOURCE facts="30900215ac5529b39c3edc8a7210668e7bb6da0330defa4a07fe79f7b7113946" semantic="d83180f0cb164cd36f0798b100d121a6667671fb0f64ae29c2fac426182f3c6f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="555c727e78532fe7196e0004577d5210312c9f8a190ff8fa8122662a087925f9" semantic="49244ef8e8feb17b71bf18b51dddbc57e2c0b2c78c5c55eb2b4c83220315d0f2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

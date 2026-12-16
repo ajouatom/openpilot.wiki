@@ -13,10 +13,10 @@
 
 `ClusterHudRadarSourceColor`
 
-0: 기본(모든 차량 회색) 1: 켜짐(SCC=R, HDA=B, RADAR=O)
+0: 모든 차량을 회색으로 표시함. 1: SCC 빨강·HDA 파랑·레이더 주황
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarSourceColor -->
-<!-- CARROT:AUTO:SOURCE facts="00a32ad90b3fa801a7e48a88fe61cf6cd86df9381ffcd9da989959b650452b5e" semantic="e1a4577beb594b1aee54203a64b4d871bb2dcc847004a709ddfd411c1a3f15b9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e115f8c0b9fbb934ed74274e8346f9e20ee08ec7c416858a95614c05ee6a86b6" semantic="67ce545510934b1301696e4e79b02d096bdf5d5b65f86a78e8641bc3dcd77bb2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

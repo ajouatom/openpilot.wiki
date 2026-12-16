@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelBump`
 
-With the deceleration cancel request on, lets cruise + or a gas tap cancel a stock-navigation speed-bump deceleration. The input is used only while the bump target (from AutoNaviSpeedBumpSpeed, AutoNaviSpeedBumpTime and AutoNaviSpeedDecelRate) is below the set speed, i.e. actually decelerating. The cancel applies to the nearest bump only.
+Allow cancellation for the nearest speed bump only.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelBump -->
-<!-- CARROT:AUTO:SOURCE facts="210c071d5a733289bb40f5fc5ab034b7ae0e6a8ec11ab43e15920d55a495a784" semantic="ab15a94879c1067db343091913a6b8ee055f955c0564f0b44795d843826bedfd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="37617c4ab0b2aed9879370e7eeaab6e93d2da36a617e9b0713fbaef4bbf1c037" semantic="2c13a72b74889741eb6e385ecc8b906ea14701c227c089aef56c648dc189a05a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

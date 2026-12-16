@@ -13,10 +13,10 @@
 
 `CruiseSpeed1`
 
-Button Mode User 3, Stepwise Speed, 0: Road Speed Limit + Auto Speed Increase Offset
+First speed in User 3. 0: Road limit plus automatic speed offset
 
 <!-- CARROT:AUTO:BEGIN CruiseSpeed1 -->
-<!-- CARROT:AUTO:SOURCE facts="938762a38604b9c8b9a28bcefa91b67c45b62c392d30eab731162ded9771d3fe" semantic="2db6cc2656983ead4fe84283c8259d8661b044d20ef840b63c3fe2ac020e3f7d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f13e70e4d21cdf4fe080a2f3c5c501c42b507293076a9cf34eadb44dbc2b02d0" semantic="0455d9258e3dcef4867590318e687b4c8f3b76f72c7accb5e4676e6bc236d72c" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `10km/h / mph (IsMetric)`

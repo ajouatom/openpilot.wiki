@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-Manual lane-change indication no longer excludes OEM left marking colours or centre-line classifications, or right road-edge clearance. The 5km/h minimum, driver intent, measured boundary approach, valid lane width, continuity and recent target-line confidence remain required. It never requests automatic steering. After a boundary attempt ends within two seconds, an independently confirmed same-side manual turn can create a new request; a fresh opposite boundary approach can rearm after one continuous dark second. Driver lever, opposite lamps, invalid inputs and cancellation retain priority; steering-feedback isolation remains. Centre-line approaches and movements beyond the road can also indicate. During an existing manual indication, a boundary observed within 0.5m in the last 0.25s can bridge up to 0.25s of retreat. A confirmed paired lane reassignment on Panda/SPAS uses the existing two-second minimum from first submission, with rearm measured from the confirmed crossing. Opposite driver steering, stalk intervention and invalid inputs still cancel immediately.
+Signal only when steering toward a lane line at 5 km/h or more. May also trigger near the centerline or road edge.
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="f5ded1a079cbcaa4a1086eb504dbab127acb03bec8ce8dd09ea79a1f9dc2b358" semantic="b20f7293ec5aebfb73acb10a2c894d56e823e18bc090ba76856aa580eb14c3b4" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ad9ddea88b631d0d732eee8044330c87e3022cc71527c7090456d47c4770251b" semantic="d1a5cd600fad9a64d3fa5fc802517e9ca9fae2bee17119fe90500de940b36c25" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

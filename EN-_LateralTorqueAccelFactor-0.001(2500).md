@@ -13,10 +13,10 @@
 
 `LateralTorqueAccelFactor`
 
-As the value decreases, the torque becomes stronger up to a point, then weakens — Uses the value at the strongest point.
+Lower values increase steering torque up to a peak, then reduce it.
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueAccelFactor -->
-<!-- CARROT:AUTO:SOURCE facts="f9748716e58b422239b1164f5cbb5f8c9c1abdc6b74690d3e4f36c5042e1fb59" semantic="746c0daa75a2f8c2391948cd47d2956c33436ee89b75ae1080fe4a6a40d6d552" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="86ebe4853453ce8331eef0f5122ef536a163167a468e16ab0b26e2f6d1e73f79" semantic="7ff55210e8b6f192f44b2689ea4ed6f0ed9ef984b76113959464074639eb8823" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `2500`

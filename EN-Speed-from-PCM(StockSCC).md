@@ -13,10 +13,10 @@
 
 `SpeedFromPCM`
 
-PCM vehicle speed control. 0: Curve/Camera Deceleration + Long, 1: Stock set speed without button spamming, 2: Curve/Camera Decel, 3: Honda/Toyota (Toyota/Lexus use stock set speed; does not switch longitudinal mode)
+0: Curve and camera slowing with longitudinal control 1: Stock set speed, no automatic button input 2: Curve and camera slowing 3: Honda/Toyota mode (stock set speed on Toyota/Lexus)
 
 <!-- CARROT:AUTO:BEGIN SpeedFromPCM -->
-<!-- CARROT:AUTO:SOURCE facts="5536472dcfb6e5b296339113ca1bb5b5fe2dc31dd50c48a23fde1a3e3b181c33" semantic="826f2d40ddf5f91d56d0f427bee488abab5c3cb4e0d0c3487843d985b45560cc" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="82a32d9b650807ed5a66cf2b09bac9ca2e0137e7efcf94534a6ed4a46c1e68f8" semantic="2d87cdfe684853ea3e43c21adb112f0f6438130f7bdb505c94f70f0d2796cee3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `2`

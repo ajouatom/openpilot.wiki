@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedBumpTime`
 
-减速带结束点 (1秒)
+到达减速带前提前几秒完成减速。
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedBumpTime -->
-<!-- CARROT:AUTO:SOURCE facts="58fb48edf0fcaef963c095294cd30fa4342e53dad4ae492229e28ed5f7ab2032" semantic="7de62e4b1a3ae2d0795b55f526653d5513f930033333ce979280f28bc6580ffc" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ac3889563eeb694da6490ad54170ea7c5369f1d20d3487c8bca3664639568522" semantic="e95479fdada61ccc4e166c8f0670b5ee088d8787246eb0c2aa77ecbbd5b69c57" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `1s`

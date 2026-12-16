@@ -13,10 +13,10 @@
 
 `AutoEngage`
 
-1: Steering Only, 2: Steering ON + Cruise Standby
+At the start of a drive: 0: Off 1: Steering 2: Steering and cruise standby
 
 <!-- CARROT:AUTO:BEGIN AutoEngage -->
-<!-- CARROT:AUTO:SOURCE facts="c26423c838844400959dc0b36f4341e20b568e603699154464a6e38facc73671" semantic="5d795f951b628b849d1157749c4b492dddea109419cdb315856d2246614b812e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4b538eacb6840fe25aeed071b05efc58d01231617437855511768c35267b37f8" semantic="6971d97e5c0875acfb35557754d3e6d5fcbf728d2a03b3043d4303e1cc481ea2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

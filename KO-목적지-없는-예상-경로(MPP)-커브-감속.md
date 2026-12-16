@@ -13,10 +13,10 @@
 
 `VehicleNaviCurveMppControl`
 
-차량 내비 커브 감속을 켠 상태에서 목적지가 없는 예상 경로에도 감속을 허용합니다. 끄면 목적지 안내 경로에만 적용합니다. 고속도로·램프 및 경로 유효 조건은 계속 적용됩니다.
+끔: 목적지 안내 경로에서만 감속함. 켬: 목적지 없는 예상 경로에서도 감속함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCurveMppControl -->
-<!-- CARROT:AUTO:SOURCE facts="b6ea79664f8f553743a6189b79f53966a71e61ed869d9c0ba9f8b3a0ea986f5f" semantic="f2bc892c64eb962d067a221b6525848640d49c1862ae2671480f736fcd7770e8" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7a2ce1d0dfe26adfe708904e7386a55fb69904b2913386eb5c1f72b41f1dbf78" semantic="28898aac253a0b468498f2e73bd64d693173f6391a82ce20b5b0c610ed0230d6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`

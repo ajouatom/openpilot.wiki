@@ -13,10 +13,10 @@
 
 `LongTuningKpV`
 
-纵向控制比例增益。现代、起亚和捷尼赛思的一般纵向控制固定为 Kp 1.0，因此不会显示或应用此设置。 丰田/雷克萨斯的通用 Kp=0 固定，以避免与专用控制器重复补偿；此设置隐藏且不应用保存值。 已识别为 Ray EV Comma Pedal 控制时显示此设置，并在约一秒内将保存值应用于速度 PID。
+按当前车速误差修正。 现代、起亚、捷尼赛思固定为 1，丰田、雷克萨斯固定为 0。 配备 Comma Pedal 的 Ray EV 使用设定值。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="f069b8b5780d90d17026d832211c4423c95a51b5cd09698e65690ea9fe57403c" semantic="da83b19cd7c1eaed65e221d1571b66a8f33f00b0c83097c2f56007bccd5323c1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2afa5116b0b112d1ae6c8a21d4e9f5f7ffffb6a13d4d6faadc7e2de722e0c8bb" semantic="2a76ec2dbb7a236ce14257c4d6d30e479f421c5f4d382b604c3a84e656cad09a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

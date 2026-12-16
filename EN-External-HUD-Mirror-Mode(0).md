@@ -13,10 +13,10 @@
 
 `ClusterHudMirror`
 
-0: Normal 1: Horizontal
+0: Normal 1: Mirror horizontally
 
 <!-- CARROT:AUTO:BEGIN ClusterHudMirror -->
-<!-- CARROT:AUTO:SOURCE facts="6c1816f361abb62bff41a064dd85dd3ed238a7b09627ed6c10e098ed164961c8" semantic="591d55f02b6dbdaf866198924167c142a95da2c9458a92c2a83fc9171d9dcd05" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3e1f118cb3c644f121f9a648014d9f7d284c29a3ececb91a024a8839df3b7377" semantic="0cedaebe9dc882bec69191703915633ab151eb37d02349639c61699755148323" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

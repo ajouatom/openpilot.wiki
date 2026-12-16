@@ -13,10 +13,10 @@
 
 `SoftHoldOnCancel`
 
-0:Disable soft hold while cruise is canceled 1:Allow soft hold to engage after stopping in the canceled state
+Off: Block Soft Hold after cancel On: Allow Soft Hold at a stop after cancel
 
 <!-- CARROT:AUTO:BEGIN SoftHoldOnCancel -->
-<!-- CARROT:AUTO:SOURCE facts="4094656e1ebd49fd8c2fa09a9047313faf9d08858ecc861cffa5a7bbeab75b62" semantic="590e616f0e81ff032f8354026f245e4155c562a634079ab0b9f8939b1043bc20" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b942ef7cb163e6a37c50defd66294ac5d7bc67291428a2fe67ef39769b3bdaef" semantic="1042ef198f5ce9ec4fbfa6ac409fddebdc6c8d07498a58c42d4c714e8fdcfa5a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

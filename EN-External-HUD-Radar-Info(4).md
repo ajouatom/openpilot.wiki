@@ -13,10 +13,10 @@
 
 `ClusterHudRadarInfo`
 
-0: Off 1: Speed (vehicles only) 2: Speed, distance (vehicles only) 3: Speed (all) 4: Speed, distance (all)
+0: Hide 1: Vehicle speed 2: Vehicle speed and distance 3: Speed for all objects 4: Speed and distance for all objects
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarInfo -->
-<!-- CARROT:AUTO:SOURCE facts="4a6ce1e4e2c58d4144b2c5835e76807e317ad71645a72887e47b86031987fab7" semantic="05cc3268420daab3de56e5bbd791d233fe6c5cccda542fd4688e6a5bd63dfa2a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="866aebe46b708a724b1989576f0fcbdb5fb1b57f2ae312317141844aa8242e95" semantic="138611c47e7babec06801ad33004629e9410b32923eda2f9316610d832aa396d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** `4`

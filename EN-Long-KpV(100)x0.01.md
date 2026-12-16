@@ -13,10 +13,10 @@
 
 `LongTuningKpV`
 
-Longitudinal proportional gain for immediate error response. Standard Hyundai, Kia, and Genesis longitudinal control is fixed at Kp 1.0, so this setting is hidden and ignored on those vehicles. Toyota/Lexus fix the common Kp=0 to avoid duplicate correction before their dedicated controller; this setting is hidden and saved values are ignored. An identified Ray EV Comma Pedal configuration exposes this setting and applies the saved value to speed PID within approximately one second.
+Correct current speed error. Hidden and ignored on Hyundai/Kia/Genesis (1) and Toyota/Lexus (0). Ray EV with Comma Pedal uses the saved value.
 
 <!-- CARROT:AUTO:BEGIN LongTuningKpV -->
-<!-- CARROT:AUTO:SOURCE facts="c15cb741f3b432869213cc6589137983ce63573b17de7068872b1f4a3592f5d9" semantic="da83b19cd7c1eaed65e221d1571b66a8f33f00b0c83097c2f56007bccd5323c1" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="09b58b714c38e7299c2fc197421afd7cf8bcfc473cb43f3ba11c1d049da455b6" semantic="2a76ec2dbb7a236ce14257c4d6d30e479f421c5f4d382b604c3a84e656cad09a" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `100`

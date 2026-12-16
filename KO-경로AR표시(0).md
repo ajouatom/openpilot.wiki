@@ -13,10 +13,10 @@
 
 `ShowRouteInfo`
 
-APN 연결시에만 작동합니다. 0: 안함 1: 표시함
+APN 연결 시 주행 경로를 AR로 표시함.
 
 <!-- CARROT:AUTO:BEGIN ShowRouteInfo -->
-<!-- CARROT:AUTO:SOURCE facts="e9b64234e6aff691e84e4c359b8e96cdeb315b7ffe39bdbd91cf43c19c956808" semantic="d6624b9f6b4c43ab8c8df641e79f08306b4f0a603d2f3e19ef6508dcf38b41b0" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="57b66ab8694555eee9d0e19b6379e80384f2eb62a18dd035a5889be9f3f3f582" semantic="d2e43d33803b6cbbbc7554178ff66fbb6e33ec02d0037f35e2d559d791001d31" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

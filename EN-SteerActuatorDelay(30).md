@@ -13,10 +13,10 @@
 
 `SteerActuatorDelay`
 
-Steering response delay compensation: 30=0.30s, 0=LiveDelay. Higher values compensate earlier. Center of gravity ratio also affects corner entry. Keep SAD and SR unchanged when comparing that ratio.
+0: Learn automatically (LiveDelay) 30: 0.30 s Higher values start steering earlier.
 
 <!-- CARROT:AUTO:BEGIN SteerActuatorDelay -->
-<!-- CARROT:AUTO:SOURCE facts="5d58aebdfa0af0b883a55a69d06cf4be959fce6f109fa676c7a9a0221ed2abe9" semantic="2d1e59de8edc91af92b92e8bcb989bbc50e68cca9731d896bd7f990032ce4097" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="828ced2dc2ce1efc2b7e4c8798605d0327ad82ed8caa3517e58206bfbd045882" semantic="eb767a3a4cba0618d9702938dbc4938c5271ee0297e1e2d046d948e7acac206f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `30`

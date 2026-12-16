@@ -13,10 +13,10 @@
 
 `LaneChangeNeedTorque`
 
-0: 立即变道, 1: 需要力矩 (轻拨), -1: 自动变道关闭
+-1: 关闭自动变道 0: 无需驾驶员施加转向力矩 1: 需驾驶员施加转向力矩
 
 <!-- CARROT:AUTO:BEGIN LaneChangeNeedTorque -->
-<!-- CARROT:AUTO:SOURCE facts="d0f6bbd4ec90db8789fa71212c28e47861f16635f7185665ea5c5c6876b9e95c" semantic="70cb75233be32678e1cf5e9957be1e809887dca4e08053751f65ac6a2f29c189" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ead1ddaa482c8d9d2228ad57cd8a49b3b0ee7d5e727381f542bf5e038ffd6fa8" semantic="4aef038f8d1034fe52f8b95b63ba2be90e815fe284e12b3a4a93720f47b4fc52" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

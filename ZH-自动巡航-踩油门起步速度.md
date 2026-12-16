@@ -13,10 +13,10 @@
 
 `AutoGasTokSpeed`
 
-仅在设定速度以上运行 — GasTab: 踩油门 0.6 秒
+轻点油门功能的最低车速。
 
 <!-- CARROT:AUTO:BEGIN AutoGasTokSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="4faec0c6131c798403313269e0972b92e5ded141bfa16642e6a99e2312c008ab" semantic="ae769754e777b27a749c1e0be9cdeff0c0eca782acf3e7e945a1d27b023e3bd7" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c82d9148a5fcd7321f0412ef7d9227544b32426ddc09e5d9e5de9123208cda76" semantic="ceedd23fea4306f29c028edf2472f973201d72fba82f419859b71c69af485ff5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0km/h / mph (IsMetric)`

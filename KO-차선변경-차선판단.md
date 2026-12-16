@@ -13,10 +13,10 @@
 
 `LaneLineCheck`
 
-0: 색상+타입(노란선차단) 1: 타입만(점선/실선) 2: 타입만+실선토크override
+0: 색상·종류 확인(노란선 차단) 1: 실선·점선만 확인 2: 실선에서도 운전자 조향 토크로 차선변경 허용
 
 <!-- CARROT:AUTO:BEGIN LaneLineCheck -->
-<!-- CARROT:AUTO:SOURCE facts="b4ee2572938f35364b15568b3bc6d0ef02c90e29ca6d61b1f5267d33101c23fc" semantic="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ddd4ff82f107aa611ee63a4326894169b4cc3ef042f2703cdbfe7948d0386f3e" semantic="c969fb5e3b3dea8331deb5929d5333ed60be94fee2e28f77509e1a79f67921d2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

@@ -13,10 +13,10 @@
 
 `CanfdDebug`
 
-CANFD Debug(0)
+CAN-FD 진단용 설정.
 
 <!-- CARROT:AUTO:BEGIN CanfdDebug -->
-<!-- CARROT:AUTO:SOURCE facts="046ad302bb31bb3ac58f644e036febf34b7ebb66db318cbf09442f7154c05831" semantic="12eb933ab9caf967e2a49d1d4a6b0a39f236a64333398e155efc78871fd68181" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3cfbae9b87f51a7e4fb0f6b840058f115556c59c4fb5405e53e954e91827adc3" semantic="12ad4978f93c869aae80709cecbb3193cd06c56a9cb22a46541e74f15cc7fa19" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0`

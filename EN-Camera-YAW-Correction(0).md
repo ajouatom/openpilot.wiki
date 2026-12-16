@@ -13,10 +13,10 @@
 
 `CameraYawTrimDeg`
 
-Fine tunes camera yaw alignment.(+: right)
+Camera yaw trim. Negative turns left, positive turns right.
 
 <!-- CARROT:AUTO:BEGIN CameraYawTrimDeg -->
-<!-- CARROT:AUTO:SOURCE facts="398077f5299411ba6758f76364fe393322a8b86bfdc56210a7df9998c87bc0a2" semantic="290906bf88c0f6a12d995faeea4c0ab18dad803aefe18bf89e349b3a45474f4a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2414385b7acc376a53ea168340430bf3a95b262b5e05db6c2ee95fc859820afb" semantic="c7171cc8941a16d6e614db7ba7609e907440701724ef430a8a5c9845ef772b9e" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0`

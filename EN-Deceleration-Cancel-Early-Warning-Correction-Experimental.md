@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancelEarlyWarning`
 
-Experimental; works only with the deceleration cancel request on. A stock-navigation enforcement warning usually starts about 6.1 m x the limit (km/h) before its camera (about 366 m at 60 km/h), but on some roads/cars it starts earlier (about 460 m at 60 km/h), so box, fixed and mobile-zone previews are not matched and the warning is treated as an undetected kind. When on, the far end of the matching window grows up to 1.35x so these warnings find their kind. WARNING: the wider window can attach a nearby mobile-camera (mobile enforcement zone) preview to the wrong warning. If 'Deceleration Cancel: Mobile Zone' is on or AutoNaviSpeedCtrlMode is 2 or lower (mobile zones ignored), a real enforcement camera's deceleration may, with low probability, be skipped. Always verify the behaviour on the road after enabling.
+Extend the matching range for early warnings up to 1.35×. A wrong match may skip slowing for a real camera.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancelEarlyWarning -->
-<!-- CARROT:AUTO:SOURCE facts="ec401e5cafd2b37a1517b8d860c39d9c92d3ccfed87fcef0d92130b6c41196c3" semantic="ca6595f1bd5ba33a43b5c946ad4d3a7cb99440c06da4c111043f7d1654d3b7c6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f7cdb8936af6db773f21ca1ba23a5cb8ea0df2f75bcd6984d256837ec91c418f" semantic="b1dcad32caa722f04e385150b52182a3b37c19a74fc2692f4aabf4fc59b8b128" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

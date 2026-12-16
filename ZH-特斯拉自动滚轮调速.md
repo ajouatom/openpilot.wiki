@@ -13,10 +13,10 @@
 
 `TeslaAutoSpeedLimit`
 
-默认关闭，修改后需完整重启。支持的 Tesla 需额外车辆 CAN 及 alpha 纵向控制；巡航与 carrotpilot 已激活时，按原车 DAS 限速以每次1km/h或1mph调整巡航设定速度。关闭不配置自动滚轮发送及对应 Panda 权限，手动滚轮保留。此前自动启用的车辆现在也必须打开此开关。导航／Carrot 速度控制激活时仍调整设定速度，实际行驶目标仍受现有导航减速限制约束。手动滚轮暂停自动调速；1秒内先向一侧再向反侧滚动，或退出后重新激活可恢复。保留刹车、输入过期及无反馈保护；不代表实车或道路验收。
+按车辆限速逐档调整巡航车速。手动滚轮操作时暂停。 需额外 CAN 和试验版纵向控制。需完全重启。未经实车验证。
 
 <!-- CARROT:AUTO:BEGIN TeslaAutoSpeedLimit -->
-<!-- CARROT:AUTO:SOURCE facts="f767073f7c215b60d2c7e8afdeac25df5058a9a88de14e876cfe93190a422258" semantic="7cf8d68622e7057fffed9a2c92aaa4cf80e187ea9e0f2dde2386de259b6ef2ef" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7a37a13a26d41a2ef9baca64c09d595a8fc87dfa2393bae5e4bdc5330ec5ae84" semantic="83e3a059d8559b6c78cd8686c0aa2105a4c8f47ed43f0380812d8cc837edbadb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

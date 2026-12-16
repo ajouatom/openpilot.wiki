@@ -13,10 +13,10 @@
 
 `EnableCornerRadar`
 
-1:코너레이더활성화,2:끼어드는 차량 검출
+0: 사용 안 함 1: 코너 레이더 사용 2: 끼어드는 차량 감지
 
 <!-- CARROT:AUTO:BEGIN EnableCornerRadar -->
-<!-- CARROT:AUTO:SOURCE facts="6bb2b2249dddeeed0116b111f5781ae72f0e67b55f4afdfae950a73aa92db16a" semantic="f3344cc43f62d863ecb64a7db5ee5dc1890061598ea1a111001723780943390c" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="5115e8d6f87a56a82ecce90d7234be8364b9c5c21755d82d25a08415a237f60d" semantic="67f4b4a95ce12cb46b4b65c5a53093fc99ba83ff269d87c41cebe8078790b43d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

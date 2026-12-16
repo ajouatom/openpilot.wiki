@@ -13,10 +13,10 @@
 
 `ShowPathMode`
 
-0:일반,1,2:사각,3,4:^^,5,6:사각,7,8:^^,9,10,11:smooth^^,12:smooth2^^,13:3줄,14:2줄,15:1줄
+0: 일반 1·2·5·6: 사각형 3·4·7·8: 화살표 9~11: 부드러운 화살표 12: 부드러운 화살표 2 13·14·15: 각각 3줄·2줄·1줄
 
 <!-- CARROT:AUTO:BEGIN ShowPathMode -->
-<!-- CARROT:AUTO:SOURCE facts="f0830439eaf5c7cf76fd4c49ea18dd503e638cc01014a26464f91ba2c83736dd" semantic="d31a5fd649594fe0f0ac8dc0f4999b3002731d1ad199cfccd1b0230368c0bd76" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="833debaf6f8b66b4a4562251cab3f0fd33fe8aaf0110d1827aba96e12057b2ef" semantic="983760db83a33532ba004422de3b36de85c3cb13eadb9b5a3195c4551e7f72fd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** `9`

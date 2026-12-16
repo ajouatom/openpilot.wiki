@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0:일반 1:감속정지&Ready 2:당근크루즈
+0: 일반 1: 감속 정지 후 대기 2: 당근크루즈
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="557b6ee8c7cb92b2ab0c94856ba1e1e32acbfdb89b9caa1ada8328ae1367c6b6" semantic="9c4b44838ae0dcff4397e38c706817d14778d81d616a5617a32fbc5b2d88e8ff" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="03ed668b16406747f33e08f3f8dc306b3fb3cc0aef67dda0419df1f2970a12c9" semantic="b6b9e2e684b84d08af60a09272d33f95cafd7e3c8bfefa28bd184eebc6d48c91" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

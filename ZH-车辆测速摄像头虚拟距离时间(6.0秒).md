@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraDistanceTime`
 
-仅在外部导航未连接时应用。外部导航连接期间，即使没有当前引导项目也不使用原车导航。 当车辆仅发送测速摄像头执法速度而没有距离时，创建虚拟减速距离。保存值以0.1秒为单位：60表示6.0秒，62表示6.2秒。虚拟距离（米）= 执法速度（km/h）× 设置时间（秒），因此在50 km/h时，62会生成310米。设置值越小，虚拟距离越短，因此可能会更早或更强地开始减速。更改后的值会在行驶中约1秒内生效。 支持的CAN-FD车辆在没有与当前警告匹配的近处距离时也适用。新警告或限速变化会重新开始计算；距离耗尽后，只要警告仍有效就保持限速，不会反复延长虚拟距离。
+原车导航缺少摄像头距离时，估算距离（米）为限速（km/h）× 时间（秒）。 60: 6 秒
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:AUTO:SOURCE facts="ffe211305c2d34c3130cee028b8688715c16213e83c08182d47375c4b87ec66b" semantic="b3ca6436f7051d2fd82ae24a9dc3974abf6b5ee32c633d085c3eb4bee630c364" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="7fe3740f78ea4539a16e88f364e5d3d3df85c34b1c8036ab938586fdf5bdd9ab" semantic="3c51de295b20b3cf0eebaa02e3e216f995e32d7e642afe37d3f6fb14a1ad16bf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `60`

@@ -13,10 +13,10 @@
 
 `MuteDoor`
 
-屏蔽车门感应
+忽略车门开启状态，可能不再发出车门警告。
 
 <!-- CARROT:AUTO:BEGIN MuteDoor -->
-<!-- CARROT:AUTO:SOURCE facts="2904349834bf3d3caa51f546985a9466fb24c904d67bc78e93c23274bb9dfe76" semantic="2e4b627828fbc876d79a4469748d14cb1cd2ea8824c9f737817ecc770bcaf8db" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a66da901deae2ceb6d7f78edcd50c7425d15b05bdc8486a222f55ccc01e0973a" semantic="5eee0d498ce2932a332f8fbf21d49814c465a0c6eb2f8a8b925f8e556bf10b92" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

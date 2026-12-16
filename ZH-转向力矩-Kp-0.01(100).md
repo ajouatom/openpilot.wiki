@@ -13,10 +13,10 @@
 
 `LateralTorqueKpV`
 
-转向响应速度 (瞬时反应) — 推荐 140
+按当前转向误差进行比例修正。
 
 <!-- CARROT:AUTO:BEGIN LateralTorqueKpV -->
-<!-- CARROT:AUTO:SOURCE facts="7a1ce552c242a233fd28874f63635bbe7a160fdcd70f975c5449fdf46c2a4e0f" semantic="03a3a5b716a1a1c2a0bb05b45da9e8adcadcf2e1c1a3232e2fbc606fc1ab928a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3a77ce745e8b1f9bfd7ae738095ded8e67cfee10a692aa6429905e4c458c169b" semantic="55ace653c2d06ee77b686b85ef8ef67dfb3035c5daf6307171e0473d3d6e990f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

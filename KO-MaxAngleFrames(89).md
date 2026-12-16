@@ -13,10 +13,10 @@
 
 `MaxAngleFrames`
 
-89 권장
+큰 조향각을 유지할 수 있는 최대 프레임 수. 권장값 89.
 
 <!-- CARROT:AUTO:BEGIN MaxAngleFrames -->
-<!-- CARROT:AUTO:SOURCE facts="9424d9f101db6e32704e7fcba55f38568cdc6d2178988594ebded61fb3cff6b5" semantic="c21f5b2f6d919fcc7d07af6ad5fe3f43c01fc42b1a190dd097bbd44f74ebad29" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1398da20252d5515c5a508172b0a2c731d034e3193423005287671ab78ed56af" semantic="3ff4bcd2e149ee915bc9f8c419b47cd7846e0074c1066f9e3a3a2d234312de81" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `89`

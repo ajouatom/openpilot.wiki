@@ -13,10 +13,10 @@
 
 `SignalAssistMode`
 
-0:关闭识别、显示及控制。1:行驶中持续显示识别结果，提供提醒及停车时红灯起步限制。2:在1的基础上增加行驶中减速准备；确认有效红灯且50米以内没有前车时逐渐请求约-0.5m/s²。任一跟踪前车进入50米以内则取消辅助减速，保留原有跟车。停车后与模式1相同，辅助减速不直接要求停车。停车红灯起步限制仅在5km/h及以下保留，超过该速度后清除此前的停车记忆。夜间需要两个红灯及道路方向支持；红灯证据消失或绿灯冲突时取消准备。显示与控制介入独立，旧结果最多暗显2秒后转为未知。与主模型独立，试验功能仍可能误检或漏检。
+0: 关闭 1: 显示、提醒和停车时红灯限制起步 2: 模式 1 加行驶中红灯预减速 可能误检或漏检，仅靠辅助减速无法停车。
 
 <!-- CARROT:AUTO:BEGIN SignalAssistMode -->
-<!-- CARROT:AUTO:SOURCE facts="6cb3695ccc37add6ce4a5eac832f3193d32637a0def9f2fdbf20841d1b2e7803" semantic="ba8119151eab7971db5323d2e70e29e83140178360a67bae13fb690b0084d730" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9ee385623e277347346ed97b6a6da62188730a0136c20d4b98e110f1683e4e56" semantic="751367546a4df7e7d2a89f2639eba4c45e6ce153f7bb92e0208aaed1e76f9a27" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

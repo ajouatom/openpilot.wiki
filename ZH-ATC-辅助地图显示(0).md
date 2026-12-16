@@ -13,10 +13,10 @@
 
 `AutoTurnMapChange`
 
-(APN) ATC 激活时开启地图
+ATC 工作时自动切换到地图。
 
 <!-- CARROT:AUTO:BEGIN AutoTurnMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="bd51f8762e63e1497f6f1ad8299504bfeebde2500d90139fc30ff2a5701faf7c" semantic="e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="932623390b64a77f1a2e08004e4f3ca13a13d4f34692f2d18ca22e893445d04a" semantic="f1041068c715faeecdca6c95a58d0b4e590c0eeeb6caa32b2b54ec8376b4ede4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

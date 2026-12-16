@@ -13,10 +13,10 @@
 
 `ShowPathEnd`
 
-Show Path End
+Show the end of the driving path.
 
 <!-- CARROT:AUTO:BEGIN ShowPathEnd -->
-<!-- CARROT:AUTO:SOURCE facts="63bc2cca8a69748f4ca7d7f07df448b8e2b669bc0b3faa32addffef7cc5a966b" semantic="a72c4e5da2bc71ee049e4e83859174c53aa6f7766f56dfe8d3c7c81912b764ba" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="34e43b3a8e27723d1d3ad87aa20730a01fe51acda8bd0100c426cc3905a22c65" semantic="d3eee671383be38f5fb0bf3da75d67ef349dae3613fa958a697aa6491286b9b8" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

@@ -13,10 +13,10 @@
 
 `VehicleNaviJunctionAssist`
 
-외부 내비가 연결되지 않고 순정 내비가 확인한 분기·합류 지점이 300m 이내일 때, 36km/h를 넘으면 최대 가속을 0.8m/s²로 제한합니다. 가속 페달을 밟으면 해제합니다. 차로변경이나 자동 추월 기능은 추가하지 않습니다.
+외부 내비 미연결 시 순정 내비 분기·합류부 300m 이내에서 작동함. 36km/h 초과 시 가속을 0.8m/s²로 제한함. 가속페달을 밟으면 해제함.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviJunctionAssist -->
-<!-- CARROT:AUTO:SOURCE facts="1f31c71dafbd9b19e89bf00a0af41921dc387b05efd096f96ecc5f5f592f1368" semantic="af8d63142093f468ba2da5049bd36818d6ccbb3f8111c7ec479ab8db3f336aa5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="b412d0654fdfa571a6001d28084a62d821c3ecf948b80668586a11bd69ad486d" semantic="28948a6923ce5cbc5cec879d56916d9d44ab24cc438baa6e1fb468770579b110" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

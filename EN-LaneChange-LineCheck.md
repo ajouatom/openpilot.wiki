@@ -13,10 +13,10 @@
 
 `LaneLineCheck`
 
-0: Color+Type(block yellow), 1: Type only, 2: Type+torque override solid
+0: Check color and type (block yellow lines) 1: Check solid or dashed only 2: Allow a steering nudge across solid lines
 
 <!-- CARROT:AUTO:BEGIN LaneLineCheck -->
-<!-- CARROT:AUTO:SOURCE facts="da670266388011497484de4d7ec0b6b5c17e8b472c43720ee6288b112f62bad1" semantic="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f4490639dfde0d8ea46985d85ca2babd7e30a941abdb1b25d0148c40feefbe7b" semantic="c969fb5e3b3dea8331deb5929d5333ed60be94fee2e28f77509e1a79f67921d2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

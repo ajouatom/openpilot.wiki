@@ -13,10 +13,10 @@
 
 `VehicleNaviDecelCancel`
 
-Applies only when external navigation is disconnected (stock-navigation CAN). When enabled, while engaged (above about 18 km/h) and one of the kinds enabled below is decelerating, one press of cruise + or a gas tap (accelerator pressed for under 0.4 s) cancels that deceleration. The input does not raise the set speed (neither +1 nor the gas-tap +10). The cancel applies to that one camera or bump; the next one decelerates again. Signal and rear cameras and section enforcement cannot be cancelled; fixed cameras only when their own detail toggle is on. Turn each kind (box camera, mobile zone, speed bump, fixed camera) on or off in the details.
+During stock navigation slowing, press + or tap the accelerator to cancel only the current event. Requires no external navigation and about 18 km/h or more. Choose types in details. Excludes signal, rear and average-speed cameras.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviDecelCancel -->
-<!-- CARROT:AUTO:SOURCE facts="7b6480224091f15ecd8949a4277e4300b6585e2f19b36e1538072fdf9cb1fab5" semantic="b4932756ef27f4ad90176e3da43004bb00e3808dc92ffd2bff98e1c48d5fe10f" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f90f2ee70cbaa8ed717ab659451d924e2006392729cf745cc51517ffaa1e390b" semantic="ba510fdaa5c8cb8083045a8b57dd9d2e32a0f7e283988ebc4efd809e50b8cdbb" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

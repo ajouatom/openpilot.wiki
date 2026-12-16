@@ -13,10 +13,10 @@
 
 `SteerActuatorDelay`
 
-조향 반응 지연 보상: 30=0.30초, 0=자동 학습(LiveDelay). 높을수록 미리 조향합니다. 커브 진입은 무게중심 비율의 영향도 받습니다. 비교할 때 SAD·SR은 유지하세요.
+0: 자동 학습(LiveDelay) 30: 0.30초 높을수록 조향을 일찍 시작함.
 
 <!-- CARROT:AUTO:BEGIN SteerActuatorDelay -->
-<!-- CARROT:AUTO:SOURCE facts="d56cdd215544cbb7e34e24cfd0de0366e0f26de0482f5cfdf35b424c440a5334" semantic="2d1e59de8edc91af92b92e8bcb989bbc50e68cca9731d896bd7f990032ce4097" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6b8734e695631497b6cfaa7912f9ab3e24f390160fef3609317960c5f0233402" semantic="eb767a3a4cba0618d9702938dbc4938c5271ee0297e1e2d046d948e7acac206f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `30`

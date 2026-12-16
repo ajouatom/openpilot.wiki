@@ -13,10 +13,10 @@
 
 `ClusterHudOrientation`
 
-Applied to the TURZX screen immediately when changed. 0: 0 degrees 1: Unsupported 2: 180 degrees 3: Unsupported
+0: 0° 1: Unsupported 2: 180° 3: Unsupported
 
 <!-- CARROT:AUTO:BEGIN ClusterHudOrientation -->
-<!-- CARROT:AUTO:SOURCE facts="7bb73f28c53963de5b97099dfe202f188b3745da40b8a4e897f77aa0495a8914" semantic="4492491970308674d7756fa8c88a58818c90269c4b55397be3460bf61adcc0f2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2dcd8ae7ca462a7289ea511bf2916000307e40ddbdd422e42abfb7d65b2228c2" semantic="8b9a92dfb8505337b93d917bd24f1bbc0a2120ddd870a4ca671a4774138ee0f9" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 degrees (`0`)

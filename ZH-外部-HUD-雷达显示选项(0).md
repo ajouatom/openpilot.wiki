@@ -13,10 +13,10 @@
 
 `ClusterHudRadarDisplay`
 
-0: 默认(合并相近雷达点) 1: 详细(不合并雷达点)
+0: 合并相邻雷达点 1: 分别显示各雷达点
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarDisplay -->
-<!-- CARROT:AUTO:SOURCE facts="aa2f49ed9289a2387e55a3f0441f70203e9d402cae9a76df96280f8e840c06f3" semantic="c0542f70ce7ff639693facf6fed2c23f3d14b8dd10885a9e546818549e5afdce" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="4a9281f8ec962dc1437f7b2f5c98bb3f1b515776dff2572bf1dde278bfdddc0c" semantic="eb33ca3b68ec0c725d985d0bab1c5895017e51a3df473a66c2ae77fb95c8a669" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

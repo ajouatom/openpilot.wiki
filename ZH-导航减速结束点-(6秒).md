@@ -13,10 +13,10 @@
 
 `AutoNaviSpeedCtrlEnd`
 
-基于 速度 x 时间 的减速完成时间
+到达测速摄像头前提前几秒完成减速。
 
 <!-- CARROT:AUTO:BEGIN AutoNaviSpeedCtrlEnd -->
-<!-- CARROT:AUTO:SOURCE facts="bf2ad379d7561f7b9d2dfc41d34bfc2088738837cd2123a61910513268b73984" semantic="310d348eaca8548ab5ee44af0a5126ab993dcc4265cbb669485438b669022d38" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5e2429eb134ebab1a07c7181341fc4af001485ecc1e2b440cf34751fe1547a74" semantic="6194dd7ec7657ba2d8f64dfbcfd9294de3d8aab805caa50b8d89b62afe1406fa" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `6s`

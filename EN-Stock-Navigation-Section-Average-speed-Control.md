@@ -13,10 +13,10 @@
 
 `VehicleNaviSectionAvgControl`
 
-Applies when external navigation is disconnected. The section limit multiplied by the safety factor is the target average speed. Time gained by driving below the target can automatically be used up to the cruise set speed. When the time runs out, the section cap applies again. Leaving the section resets the calculation. Cruise and accelerator inputs retain their normal behavior. Point-camera deceleration also applies at the start, intermediate and end cameras.
+With stock navigation only, target the section limit × safety factor. Allow up to cruise set speed when the average leaves time to spare.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviSectionAvgControl -->
-<!-- CARROT:AUTO:SOURCE facts="2dfc3ec5bcecb625eb2149d3abfde05de2fa131c64dee4a3502b94221e8c9732" semantic="f92e02f1453bb5f67d0ed5bd91b502a028d80f4bf726eb3f6b635e25b42a445e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2be8722af27771f80e36ee088784271bc4fceac7b2e06950a0c6436eec2d612b" semantic="d80e22cc579e3f477859a0b168a0d9b018cdb0ae4cdb1c2e1e99cfdd28406e1d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

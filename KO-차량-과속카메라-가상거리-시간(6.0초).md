@@ -13,10 +13,10 @@
 
 `VehicleSpeedCameraDistanceTime`
 
-외부 내비가 연결되지 않았을 때만 적용합니다. 외부 내비 연결 중에는 안내 항목이 없어도 순정 내비를 사용하지 않습니다. 차량이 과속카메라 거리 없이 단속속도만 보낼 때 가상 감속거리를 만듭니다. 저장값은 0.1초 단위이며 60은 6.0초, 62는 6.2초입니다. 가상거리(m) = 단속속도(km/h) × 설정시간(초)으로 계산하므로 50 km/h에서 62는 310 m입니다. 설정값이 작을수록 가상거리가 짧아져 감속을 더 일찍 또는 더 강하게 시작할 수 있습니다. 변경값은 주행 중 약 1초 이내에 적용됩니다. 지원 CAN-FD 차량에서 현재 경고와 일치하는 가까운 거리가 없을 때도 적용합니다. 새 경고나 제한속도 변경 시 다시 시작하며, 거리가 소진되어도 경고가 유지되는 동안에는 감속 제한을 유지하고 가상거리를 반복 연장하지 않습니다.
+순정 내비의 카메라 거리가 없을 때 가상거리를 계산함. 가상거리(m) = 단속속도(km/h) × 설정 시간(초) 60: 6초
 
 <!-- CARROT:AUTO:BEGIN VehicleSpeedCameraDistanceTime -->
-<!-- CARROT:AUTO:SOURCE facts="f1c95014da9c944253f736a30ab8a207656ce6c806468f24a402c5956e9cd9a1" semantic="b3ca6436f7051d2fd82ae24a9dc3974abf6b5ee32c633d085c3eb4bee630c364" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e40d9bb113acbb19d869d0db2aa1b17c250a7bcf027960830e6eda32d136370b" semantic="3c51de295b20b3cf0eebaa02e3e216f995e32d7e642afe37d3f6fb14a1ad16bf" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `60`

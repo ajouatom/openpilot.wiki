@@ -13,10 +13,10 @@
 
 `IsLdwsCar`
 
-LDWS ONLY CAR
+Enable on vehicles with lane departure warning only.
 
 <!-- CARROT:AUTO:BEGIN IsLdwsCar -->
-<!-- CARROT:AUTO:SOURCE facts="fdd08d4f282365ec09939acba7ffd20a2a5e37e145f893a5bfcc39fbe444c087" semantic="34f98ba7f7fd321a9bdd1b0e97bda0d45664cf5d320a3024bcfddb0784f5c889" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="f9214486f28e617144f11e2a0ce943f202a56bee748720b2ac8a2c5c808ba199" semantic="ac6f044ae95121e9e5d9875bde962a3fe04d0e8720d8c69ab81d03ecfac3dcfd" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

@@ -13,10 +13,10 @@
 
 `TeslaModelDesireSignals`
 
-Tesla 자동 방향지시등·데이터 공유가 필요합니다. 횡제어 활성·30km/h 이상에서 반복된 모델 차로변경 예측과 ONNX 점선·인접 차로 형상으로 램프만 미리 요청합니다. 수동 램프와 독립적인 기본 꺼짐 옵션입니다. 회전 내비 안내·유턴은 대상이 아닙니다. 예측 오점등 가능, 조향 권한 불변. 변경 후 재부팅·폐쇄 시험장 검증 필요.
+자동 조향 중 모델의 차선변경 예측에 따라 깜박이만 켬. 30km/h 이상. 오점등 가능. 재부팅 필요. 폐쇄 시험장 전용.
 
 <!-- CARROT:AUTO:BEGIN TeslaModelDesireSignals -->
-<!-- CARROT:AUTO:SOURCE facts="6c05691bec7a82d235e1d0f90248001c3c3390530eeff658e1f4c099e5ddc54c" semantic="bca04977c235f3a14fba9b7ea53e0b0d380d401a15291409e8f45d1bfb0bedc7" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d7842db3c0cde83b744cf166e1868f3f5f0939b511927fc97ed0a5578f61b25c" semantic="50a6690c89a9f47ec95413c075bca2a714e1bc55f9bc71d5fa5b9afbfa568640" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

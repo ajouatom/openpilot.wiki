@@ -13,10 +13,10 @@
 
 `OnnxBsdEnabled`
 
-Enable ONNX camera-based vehicle-side BSD inference from the wide camera. This is independent of lane recognition and defaults to off. It does not affect vehicle-provided BSD.
+Detect vehicles in blind spots with the wide camera. Stock BSD is unaffected.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="52fb469bebb401c799eff1f3850dc6b6b2f2349bc300fb1508a9cf3fef4d4675" semantic="96272d6cd431cbf5a7da6b15e4a4e61a939dbe4357ffcbbc432c06e64be4efbd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4573ac22c2d085fa2bc7cea7b4105f9936ea5cd40eb4a76693a07fdfd1c3baa9" semantic="e84bc3f8697a244bf2e8f26aedd32a66020c12f36f60f7245366c281fc9dcf24" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

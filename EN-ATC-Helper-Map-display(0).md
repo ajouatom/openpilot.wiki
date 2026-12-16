@@ -13,10 +13,10 @@
 
 `AutoTurnMapChange`
 
-(APN) Turn On Map When ATC
+Switch to the map automatically during ATC.
 
 <!-- CARROT:AUTO:BEGIN AutoTurnMapChange -->
-<!-- CARROT:AUTO:SOURCE facts="25147a03711decd82effb9c3c2548d440331c02af09b4424a9def234b65008e1" semantic="e5a6acf262e3326cb0dab44709ee7c0a63122f628c93714fdb9143510beeead6" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="fbb7aaaf5a3949571c03f1b891539ac4e16dfb700b661d727cdadcb3d34093cd" semantic="f1041068c715faeecdca6c95a58d0b4e590c0eeeb6caa32b2b54ec8376b4ede4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

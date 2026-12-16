@@ -13,10 +13,10 @@
 
 `PaddleMode`
 
-0:크루즈ON, 1:크루즈대기, 2:자동감속, 3:CarrotCruise
+0: 크루즈 켬 1: 크루즈 대기 2: 자동 감속 3: 당근크루즈
 
 <!-- CARROT:AUTO:BEGIN PaddleMode -->
-<!-- CARROT:AUTO:SOURCE facts="ee87e875ac1514c9e901cdbc2c69f72f2eb4c24509da17e471239a8102aa0e50" semantic="513264e6a1d57186ce13925ba169f9b25c61b0d5d02385d078e00fd84cb40d9d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1eb79a15eb905dd55d55bc5892389576665841b315d48c1691b6d65ef806479b" semantic="20e3fa0c8147c4451e52559a3be006ce6f0cd092d62a3520680ca63ce6a893f7" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `1`

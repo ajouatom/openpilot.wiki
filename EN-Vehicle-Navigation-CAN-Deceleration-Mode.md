@@ -13,10 +13,10 @@
 
 `VehicleNaviCanControl`
 
-Applies only when external navigation is disconnected. While external navigation is connected, stock navigation is excluded even without a current guidance item. Select when exact stock-navigation CAN camera and bump distances are used for deceleration. Route match means the vNAVI future event matches the currently calculated route and path. 0: Disabled 1: Always use cameras and bumps 2: Always use cameras; use bumps only on the calculated route 3: Use cameras and bumps only on the calculated route Route data older than two seconds is treated as no route. Current camera states confirmed directly by the vehicle are controlled separately by VehicleSpeedCameraControlMode. A directly confirmed PV5 section remains active in modes 1–3. Experimental; use only on a validated vehicle. A current camera warning uses only a nearby distance candidate with the same limit; if only a distant same-speed camera exists, it uses the current warning's own virtual distance. Kia EV4 camera and speed-bump distances and route information are supported. Section average-speed integration is undergoing validation. Route-dependent modes require valid current-route information. Hyundai/Kia/Genesis CAN-FD vehicles receiving the same stock-navigation distance format use this support regardless of model name. The alternate address confirmed on the GV80 shares the existing policy, including route requirements and the PV5 current-warning requirement.
+Use stock navigation distances only when external navigation is disconnected. 0: Off 1: All cameras and bumps 2: All cameras, bumps on the calculated route only 3: Both on the calculated route only Use only on verified vehicles.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviCanControl -->
-<!-- CARROT:AUTO:SOURCE facts="378a10c1e2394943e2c2cffb12aa42b958f22674c2a42c33d9dfcbf67fd051e8" semantic="46e04cbdffbabf1736dc81abe725d729e44ac49079375472dd29d8b6f632238a" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="046de522a0b7f015c52538339366c013e5228551a5f0149f7b8896d0f8618d56" semantic="ab0053024f8489c67734cce1b51faebf2afdf9f00a84f1e2d17df9ca097ac441" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Disabled (`0`)

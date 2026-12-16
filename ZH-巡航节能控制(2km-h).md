@@ -13,10 +13,10 @@
 
 `CruiseEcoControl`
 
-为提高燃油效率临时提高目标速度
+短暂提高目标车速，帮助混动车进入纯电模式。
 
 <!-- CARROT:AUTO:BEGIN CruiseEcoControl -->
-<!-- CARROT:AUTO:SOURCE facts="268db4b36f6620ed2947f1c7853a47c871176021a836ddf5e4f03de50dbdcddd" semantic="246d47bc61ed89bbb5fb72086ee161e3d96147de49d94b9b9459f285b9fc06e3" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5305b59907a7c1e55799e9caa4081856d029f30c29aefc8f8f3ce074d218c141" semantic="904cc51fb49f0b8f7be1a526ecde0b3ae973c383943c31922bba25f267f33b65" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `2km/h`

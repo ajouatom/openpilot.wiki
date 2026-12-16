@@ -13,10 +13,10 @@
 
 `HapticFeedbackWhenSpeedCamera`
 
-0: Disabled, 1: Vibration, 2: Instrument Cluster, 3: HUD Display
+0: Off 1: Steering wheel vibration 2: Instrument cluster 3: HUD
 
 <!-- CARROT:AUTO:BEGIN HapticFeedbackWhenSpeedCamera -->
-<!-- CARROT:AUTO:SOURCE facts="f1c6656b7bd9775832eba35dda8f652a8df3d951bd6cba1fee86ce57f589245e" semantic="e9e7ad9d957bc03d8cb260062ab40a0f6d2de683d9c3d9106ea39f476072aad3" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9ea47e58c323c062c0d878a1f95efb688bcff4b3611a9997c685926f0934cd1f" semantic="c02c677d44877c46a8c2c180826ac30ef0fcd61a4eacfda98535e4a1d4991b78" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

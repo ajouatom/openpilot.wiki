@@ -13,10 +13,10 @@
 
 `OnnxBsdEnabled`
 
-와이드 카메라의 ONNX 차량 측면 BSD 인식을 켭니다. 차선 인식과 별도로 동작하며 기본값은 꺼짐입니다. 차량 자체 BSD에는 영향을 주지 않습니다.
+광각 카메라로 사각지대 차량을 감지함. 차량 자체 BSD에는 영향 없음.
 
 <!-- CARROT:AUTO:BEGIN OnnxBsdEnabled -->
-<!-- CARROT:AUTO:SOURCE facts="bc8bcfd6a30a7696066997e0cb64ea8924df57f58f1ddc8b33c1414d64868fb9" semantic="96272d6cd431cbf5a7da6b15e4a4e61a939dbe4357ffcbbc432c06e64be4efbd" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4c9bf151be79f23686d37b886eb2c505596ad6b014a1fdaf84d297688f0a4506" semantic="e84bc3f8697a244bf2e8f26aedd32a66020c12f36f60f7245366c281fc9dcf24" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

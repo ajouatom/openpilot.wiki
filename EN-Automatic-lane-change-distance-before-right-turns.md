@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcRightLaneChange`
 
-Zero metres disables this feature. The selected distance applies on confirmed highways, capped at 500m otherwise. Existing ATC lane-change conditions apply.
+0 m: Off ATC 1 or 2, before a right turn or right fork. Motorways and expressways: Set distance Other or unknown roads: Up to 500 m Lane changes require a start speed of at least 30 km/h and safety checks. Signals follow their own settings.
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcRightLaneChange -->
-<!-- CARROT:AUTO:SOURCE facts="97196534ec796c570deb3b28b653909acd43437c075f9db4add5c731c7fea382" semantic="435e5e28e5fb045828d6c77be2cd1115e5a5ca99734fce80b19f33000354fc04" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="16bf64ec543ef1058dca06305b730147ab73353d17c8724924f3450995694caf" semantic="a15064f8b83fc20450fe46e835c3d152094e746fb891a36e579b0aa5f632a68b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0m`

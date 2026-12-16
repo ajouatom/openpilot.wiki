@@ -13,10 +13,10 @@
 
 `ClusterHudRadarSourceColor`
 
-0: Default (all vehicles gray) 1: On (SCC=R, HDA=B, RADAR=O)
+0: All vehicles gray 1: SCC red, HDA blue, radar orange
 
 <!-- CARROT:AUTO:BEGIN ClusterHudRadarSourceColor -->
-<!-- CARROT:AUTO:SOURCE facts="aa07073840f9752c2f88b49d085edc74ce6a277677dd723728e74c5e62a7b10b" semantic="e1a4577beb594b1aee54203a64b4d871bb2dcc847004a709ddfd411c1a3f15b9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="d4edff7c5e542f05081b4f93c9c77ee688906cd020f2e95ffe3654ed70a0b7dc" semantic="67ce545510934b1301696e4e79b02d096bdf5d5b65f86a78e8641bc3dcd77bb2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

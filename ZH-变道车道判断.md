@@ -13,10 +13,10 @@
 
 `LaneLineCheck`
 
-0: 颜色+类型(黄线阻止), 1: 仅类型(虚线/实线), 2: 仅类型+实线扭矩override
+0: 检查颜色和线型（禁止跨黄线） 1: 仅检查实线和虚线 2: 允许驾驶员施加转向力矩跨实线
 
 <!-- CARROT:AUTO:BEGIN LaneLineCheck -->
-<!-- CARROT:AUTO:SOURCE facts="57d34f5557fec502f525dac6f666167891478cae9f800d96c322bea3a3ac53b8" semantic="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="9ddec0bb1c3fc471b79b5ffee48bc2d6fbf628aab801e4cc62a63d6aff656dc4" semantic="c969fb5e3b3dea8331deb5929d5333ed60be94fee2e28f77509e1a79f67921d2" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

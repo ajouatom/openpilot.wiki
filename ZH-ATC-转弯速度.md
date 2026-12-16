@@ -13,10 +13,10 @@
 
 `VehicleNaviAtcTurnSpeed`
 
-(APN) 0: 不使用, 转向速度
+转弯目标车速。 0: 关闭
 
 <!-- CARROT:AUTO:BEGIN VehicleNaviAtcTurnSpeed -->
-<!-- CARROT:AUTO:SOURCE facts="9b58cc9f7200ad4bf2e2b2ccce7a6c012fd5b4d0936ec9a1c3fea536143ae513" semantic="57eb983725480aec4a10f3c177f8a0945723bb9905cbdbbdfd08c671e37a68d9" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="104a941deccabd4f0e057d80e39c338cbc857021fcc289f12aeac9fad6e4d2f9" semantic="d1f1bac7c9ea51d0d1e57b6891e5330fcb0b701c4a3c283f52cd7261b19daba6" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `20km/h`

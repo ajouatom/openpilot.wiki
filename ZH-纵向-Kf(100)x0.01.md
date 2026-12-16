@@ -13,10 +13,10 @@
 
 `LongTuningKf`
 
-在加速和制动方向预先应用目标加速度。现代、起亚和捷尼赛思的一般纵向控制固定为 Kf 1.0，因此不会显示或应用此设置。 丰田/雷克萨斯的通用 Kf=1 固定，以避免与专用控制器重复补偿；此设置隐藏且不应用保存值。 已识别为 Ray EV Comma Pedal 控制时显示此设置，并在约一秒内将保存值应用于速度 PID。
+提前补偿加速和减速。 现代、起亚、捷尼赛思及丰田、雷克萨斯固定为 1。 配备 Comma Pedal 的 Ray EV 使用设定值。
 
 <!-- CARROT:AUTO:BEGIN LongTuningKf -->
-<!-- CARROT:AUTO:SOURCE facts="535d30707981a06baa12dd365790808d7d74152b80a4793aa23e05d775536257" semantic="b3ec7b2deffaf3c3c23388c2c4847d52984e1061625b5bb1cf8f304f7afcd1e5" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="15e08f80774c150957b83036c2563ab38e171f4bc551eb7a077b455e4a829b01" semantic="11f57976d11e83f4b1783fcfc6eace7b4bcdb7505792488a7eb6a91c33362128" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `100`

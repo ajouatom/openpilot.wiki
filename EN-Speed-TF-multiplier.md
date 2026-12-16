@@ -13,10 +13,10 @@
 
 `SpeedTFFactor`
 
-TF multiplier at 100 km/h: 10=1.0x (unchanged), 20=2.0x. Starts at 1.0x when stopped and increases linearly with speed. Does not change following responsiveness.
+Time gap multiplier at 100 km/h. Scales from 1× at rest. 10: 1× 20: 2×
 
 <!-- CARROT:AUTO:BEGIN SpeedTFFactor -->
-<!-- CARROT:AUTO:SOURCE facts="21d23deff11dadde71ee3461bf353d305e703f3d8327ca098be7895aa05d11b6" semantic="30e6f810d7c848cee9d2cd1418a796be2fceb37cc490d986d4fc0ca93177a33d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9979adaf44ce240109b95cc0452d2398210c445b92bf9e56bafa95b23eec50ad" semantic="4114cbdd929129edc5647188395f0816669d7658c09341cb9e1c7fa1b92eb1e5" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** 1.0× (`10`)
