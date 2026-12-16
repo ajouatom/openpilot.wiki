@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "fc3d9d1468bbacfa382dd3c6aa38692d06c25110",
-  "contentHash": "6276ce7ab72c36a7fb94241567d0d74f10bb86c625b4a905acb3f357fc5ee267",
-  "generatedAt": "2026-12-13T01:50:05Z",
+  "catalogCommit": "c05440c4f45ce72fc77c1cca6fdf06f3070c8807",
+  "contentHash": "22e82cb8c217c8b86c538fa8fab46e3901b384a21062a9f67519c6f91dc0601f",
+  "generatedAt": "2026-12-16T12:28:43Z",
   "locales": [
     "ko",
     "en",
@@ -465,8 +465,8 @@
       "hash": "e90b200a3866a6cdefd68f408311c4d9348994bc81781c2fc06647d7f220cd57"
     },
     "EN-LaneChange-LineCheck.md": {
-      "bytes": 2056,
-      "hash": "75feb928bcbdbe6af0e7dc22e1745a4006b806628cbe5a7ba7386c68ef250d9b"
+      "bytes": 2468,
+      "hash": "12ec44629eb50cb24f3fc44e789eb31cdbd65d8ab10ba7f31686e78f9719462a"
     },
     "EN-LaneChange-delayx0.1s(0).md": {
       "bytes": 2073,
@@ -1689,8 +1689,8 @@
       "hash": "be909b681e50484c1243a1304d30db9ee29128436ed17ed3698982b4fb3b8e25"
     },
     "KO-차선변경-차선판단.md": {
-      "bytes": 2167,
-      "hash": "ab101ca06d2fb4e1f8cfb184996fba3d8a525f9bf5530de075186fde78eb954f"
+      "bytes": 2648,
+      "hash": "6c818bac53210aa3e263704b6ef169154b4479cf34fbb1767173f2717f32c80a"
     },
     "KO-차선정보.md": {
       "bytes": 1651,
@@ -2169,8 +2169,8 @@
       "hash": "cc4996b67cdaa0677e1378bce9502b946dbedf10281cb49285b4f46a56d4d58a"
     },
     "ZH-变道车道判断.md": {
-      "bytes": 1198,
-      "hash": "e16d62ecf07826fd2362296b03cc55f79d4ae9096e346d7a3c2972df3ddd1332"
+      "bytes": 2109,
+      "hash": "272ba26fe78a8c71d3a4016e8dd92270c673cdc0c4a8cf0bf8e882820df68ea4"
     },
     "ZH-右转前自动变道距离(米).md": {
       "bytes": 4358,
@@ -2774,8 +2774,8 @@
     }
   },
   "review": {
-    "current": 68,
-    "needs_review": 162
+    "current": 69,
+    "needs_review": 161
   },
   "schemaVersion": 1,
   "settings": {
@@ -5448,10 +5448,10 @@
           "anchor": "LaneLineCheck",
           "factsHash": "57d34f5557fec502f525dac6f666167891478cae9f800d96c322bea3a3ac53b8",
           "page": "ZH-变道车道判断.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e"
     },
     "LatMpcAccelCost": {

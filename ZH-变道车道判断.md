@@ -16,7 +16,7 @@
 0: 颜色+类型(黄线阻止), 1: 仅类型(虚线/实线), 2: 仅类型+实线扭矩override
 
 <!-- CARROT:AUTO:BEGIN LaneLineCheck -->
-<!-- CARROT:AUTO:SOURCE facts="57d34f5557fec502f525dac6f666167891478cae9f800d96c322bea3a3ac53b8" semantic="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="57d34f5557fec502f525dac6f666167891478cae9f800d96c322bea3a3ac53b8" semantic="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
