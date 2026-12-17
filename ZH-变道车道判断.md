@@ -27,11 +27,13 @@
 <!-- CARROT:AUTO:END LaneLineCheck -->
 
 <!-- CARROT:MANUAL:BEGIN LaneLineCheck -->
-<!-- CARROT:REVIEW reviewed-for="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" reviewed-at="2026-12-16T21:25:56+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="5977a88be710cace4de2e0c770c5dc27e274c2c55f3693f68730b76f98956e5e" reviewed-at="2026-12-17T10:00:31+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 工作方式
 
 ATC 检测到实线后不再额外等待 1 秒。右侧出现新车道时，`0` 会阻止跨越黄线，但遇到白色实线或颜色未知的标线时，如果其他条件满足，仍可能自动开始变道。`1` 和 `2` 均禁止在实线处自动开始变道。标线变为虚线后，ATC 仍会持续约 0.2 秒确认标线和周围车辆等条件。
+
+ATC 连续向右变道时，新出现的车道也遵循相同设置。系统须确认上一次已越过车道线并完成变道，重新识别到最右侧车道，在新车道出现时再次检查周围车辆和盲区。上一次变道时出现的车道即使仍然可见，也不会被当作新车道。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
