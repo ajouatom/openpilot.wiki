@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "d5f168dbeb0c7dc57a488f8c09ba6ed2416e721b",
-  "contentHash": "ba5890d33f60c248a6d7f0be554cabfb0a627c214cc6249dace372296ff45ad5",
-  "generatedAt": "2026-12-16T13:57:26Z",
+  "catalogCommit": "44540dd5ed94dcbe01160fea35f08ee7e219cb37",
+  "contentHash": "508f9ae54ad722dd2b546f544085e1f00d35ba4a6950b6522329091483fea8f1",
+  "generatedAt": "2026-12-17T01:03:30Z",
   "locales": [
     "ko",
     "en",
@@ -465,8 +465,8 @@
       "hash": "21c305ee9ff5f8f580ddd65a5479d4de1c5b86ec985661014153a1843f73da49"
     },
     "EN-LaneChange-LineCheck.md": {
-      "bytes": 2520,
-      "hash": "2a84de92c69b18ac36aab1059b1b0e9131342cfad28ec8e7a0103cc20d5a2ccc"
+      "bytes": 2836,
+      "hash": "2913174e536b99f2f69cf0401e77bfc02ccd05e5e4ca6d0439ce1e2fe531ffbf"
     },
     "EN-LaneChange-delayx0.1s(0).md": {
       "bytes": 2063,
@@ -1689,8 +1689,8 @@
       "hash": "47f6b6dff317979b955551be7be7f8bd37ef239eeb38bf40d9bc15475546906f"
     },
     "KO-차선변경-차선판단.md": {
-      "bytes": 2694,
-      "hash": "a3be70945010a2966a13c4201c8a3d5b46086a2aa45bb7bce536304b1833d501"
+      "bytes": 3122,
+      "hash": "cc0775e2327b99d4ac27840d04a764d01feabb58262bf3ea3e9fbad2e18d6f0b"
     },
     "KO-차선정보.md": {
       "bytes": 1669,
@@ -2169,8 +2169,8 @@
       "hash": "976ad8a47cff6d606641ea9f8d45c842ddd18496d56c377db81e539c606927d5"
     },
     "ZH-变道车道判断.md": {
-      "bytes": 2139,
-      "hash": "a917472ee27d62b3c58a6422fedd106de056d772fb9635bb6c3d0cf91b5f92c6"
+      "bytes": 2445,
+      "hash": "9ba5918b10ebcd144f0a1eb9caaccbc2860054b164ed7dad8d2db8e3b68ff5aa"
     },
     "ZH-右转前自动变道距离(米).md": {
       "bytes": 3270,
