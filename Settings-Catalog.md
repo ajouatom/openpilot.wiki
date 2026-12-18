@@ -195,6 +195,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [TrafficStopDistanceAdjust(-150)](https://github.com/ajouatom/openpilot/wiki/KO-TrafficStopDistanceAdjust%28-150%29) — `TrafficStopDistanceAdjust`
 - [앞차 브레이크등 관찰 (실험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%95%9E%EC%B0%A8-%EB%B8%8C%EB%A0%88%EC%9D%B4%ED%81%AC%EB%93%B1-%EA%B4%80%EC%B0%B0-%28%EC%8B%A4%ED%97%98%29) — `LeadBrakeLights`
 - [신호보조 모드 (시험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8B%A0%ED%98%B8%EB%B3%B4%EC%A1%B0-%EB%AA%A8%EB%93%9C-%28%EC%8B%9C%ED%97%98%29) — `SignalAssistMode`
+- [모델 속도 감속 보조 (시험)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%AA%A8%EB%8D%B8-%EC%86%8D%EB%8F%84-%EA%B0%90%EC%86%8D-%EB%B3%B4%EC%A1%B0-%28%EC%8B%9C%ED%97%98%29) — `ModelVSignalDecel`
 - [신호감지 기능](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8B%A0%ED%98%B8%EA%B0%90%EC%A7%80-%EA%B8%B0%EB%8A%A5) — `TrafficLightDetectMode`
 
 #### 순정 내비 (vNAVI)
@@ -618,6 +619,7 @@ Per-setting pages generated from the current settings catalog.
 - [TrafficStopDistanceAdjust](https://github.com/ajouatom/openpilot/wiki/EN-TrafficStopDistanceAdjust) — `TrafficStopDistanceAdjust`
 - [Lead Brake Lamp Observation (Trial)](https://github.com/ajouatom/openpilot/wiki/EN-Lead-Brake-Lamp-Observation-%28Trial%29) — `LeadBrakeLights`
 - [Signal Assistance Mode (Trial)](https://github.com/ajouatom/openpilot/wiki/EN-Signal-Assistance-Mode-%28Trial%29) — `SignalAssistMode`
+- [Model Speed Deceleration Assist (Trial)](https://github.com/ajouatom/openpilot/wiki/EN-Model-Speed-Deceleration-Assist-%28Trial%29) — `ModelVSignalDecel`
 - [TrafficLightDetectMode](https://github.com/ajouatom/openpilot/wiki/EN-TrafficLightDetectMode) — `TrafficLightDetectMode`
 
 #### Stock Navi (vNAVI)
@@ -1041,6 +1043,7 @@ Per-setting pages generated from the current settings catalog.
 - [交通信号停止距离调整](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BA%A4%E9%80%9A%E4%BF%A1%E5%8F%B7%E5%81%9C%E6%AD%A2%E8%B7%9D%E7%A6%BB%E8%B0%83%E6%95%B4) — `TrafficStopDistanceAdjust`
 - [前车制动灯观察（试验）](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%89%8D%E8%BD%A6%E5%88%B6%E5%8A%A8%E7%81%AF%E8%A7%82%E5%AF%9F%28%E8%AF%95%E9%AA%8C%29) — `LeadBrakeLights`
 - [信号辅助模式（试验）](https://github.com/ajouatom/openpilot/wiki/ZH-%E4%BF%A1%E5%8F%B7%E8%BE%85%E5%8A%A9%E6%A8%A1%E5%BC%8F%28%E8%AF%95%E9%AA%8C%29) — `SignalAssistMode`
+- [模型车速减速辅助（试验）](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%A8%A1%E5%9E%8B%E8%BD%A6%E9%80%9F%E5%87%8F%E9%80%9F%E8%BE%85%E5%8A%A9%28%E8%AF%95%E9%AA%8C%29) — `ModelVSignalDecel`
 - [红绿灯检测模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%BA%A2%E7%BB%BF%E7%81%AF%E6%A3%80%E6%B5%8B%E6%A8%A1%E5%BC%8F) — `TrafficLightDetectMode`
 
 #### 原车导航 (vNAVI)

@@ -1,0 +1,49 @@
+<!-- CARROT:GENERATED schema="1" locale="ko" group="SPEED_TRAFFIC" param="ModelVSignalDecel" -->
+<!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
+# 모델 속도 감속 보조 (시험)
+
+**메뉴:** 주행 제어 \> 속도·감속 \> 신호감지
+
+---
+
+<!-- CARROT:SETTING:BEGIN ModelVSignalDecel -->
+<a id="ModelVSignalDecel"></a>
+
+## 모델 속도 감속 보조 (시험)
+
+`ModelVSignalDecel`
+
+커브에서 적색 신호와 모델 감속 예측이 겹치면 최대 3초 감속 보조. 아이오닉 5 PE 폐쇄 코스 전용. 신호보조 2와 신호감지 켜기 필요. 오감속 가능. 정지는 직접 제동 필요. 주행 종료 시 꺼짐.
+
+<!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
+<!-- CARROT:AUTO:SOURCE facts="e5ac9e4053d3e05806807cb90c1809f5d020ba6d0934c2ad13a5fd915b2c4062" semantic="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" review="current" -->
+<!-- CARROT:SECTION:BEGIN OVERVIEW -->
+- **종류:** 토글
+- **기본값:** `0`
+- **범위:** `0` ~ `1`
+- **메뉴:** 주행 제어 \> 속도·감속 \> 신호감지
+<!-- CARROT:SECTION:END OVERVIEW -->
+<!-- CARROT:AUTO:END ModelVSignalDecel -->
+
+<!-- CARROT:MANUAL:BEGIN ModelVSignalDecel -->
+<!-- CARROT:REVIEW reviewed-for="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" reviewed-at="2026-12-18T04:08:17.960977+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 동작
+
+켜면 D단 일반 ACC 주행 중 25km/h 이상 82km/h 미만에서 전방 적색과 커브 징후, 모델의 감속 예측이 0.5초 이상 함께 이어질 때 감속을 돕습니다. 끄면 기존 신호보조만 설정대로 작동합니다.
+<!-- CARROT:SECTION:END BEHAVIOR -->
+
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 사용
+
+openpilot이 가감속을 제어하는 아이오닉 5 PE의 폐쇄 코스 시험에서만 사용하세요. 신호보조 모드 2와 신호감지 기능 1 또는 2가 필요합니다.
+<!-- CARROT:SECTION:END USAGE -->
+
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 참고
+
+다른 차로의 적색에도 감속할 수 있고, 최대 3초 뒤 보조가 끝나면 다시 가속할 수 있습니다. 정지가 필요하면 보조를 기다리지 말고 직접 제동하세요.
+<!-- CARROT:SECTION:END REFERENCE -->
+<!-- CARROT:MANUAL:END ModelVSignalDecel -->
+
+<!-- CARROT:SETTING:END ModelVSignalDecel -->
