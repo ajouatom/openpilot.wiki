@@ -13,10 +13,10 @@
 
 `ModelVSignalDecel`
 
-Helps slow for up to 3 seconds on bends when a red light and predicted slowing coincide. IONIQ 5 PE on closed courses only. Requires Signal Assist 2 and traffic light detection. May slow unnecessarily. Brake to stop. Turns off at the end of the drive.
+Helps slow for up to 3 seconds on bends when a red light and predicted slowing coincide. Closed courses only. Requires openpilot longitudinal control, Signal Assist 2 and traffic light detection. May slow unnecessarily. Brake to stop. Turns off at the end of the drive.
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="0bbc67e58d13e7db680ed71b9ce9030c8da9c0fc5b36b5fe7cce4662f21d35bd" semantic="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="2db180081b9808a756967a2d7a0715cc995b6fa6e79275a4e15eceb5dffa71a6" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`

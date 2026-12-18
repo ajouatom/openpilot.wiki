@@ -13,10 +13,10 @@
 
 `ModelVSignalDecel`
 
-弯道上同时检测到红灯且模型预测减速时，辅助减速最多 3 秒。 仅限 IONIQ 5 PE 在封闭场地试用。需开启信号辅助模式 2 和红绿灯检测。 可能误减速，停车需自行制动。行程结束后自动关闭。
+弯道上同时检测到红灯且模型预测减速时，辅助减速最多 3 秒。 仅限封闭场地试用。需由 openpilot 控制加减速，并开启信号辅助模式 2 和红绿灯检测。 可能误减速，停车需自行制动。行程结束后自动关闭。
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="5a4cd739905df15262ecddd7dc4e5c7ee8e6e3c732d8044e4597f10d6cd29a84" semantic="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="78cf4a180a59d954a2e3263a5ef9b2c3f8cad94aab42cf72ce3eafcfd83dcc53" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
