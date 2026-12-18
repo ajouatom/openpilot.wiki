@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-5km/h 이상에서 운전자 조향과 차선 접근을 감지해 깜박이만 켬. 중앙선이나 도로 가장자리에서도 켜질 수 있음.
+5km/h 이상에서 운전자 조향과 차선 접근을 감지해 깜박이만 켬. 우측은 차선 밖 도로 가장자리까지 2.5m 이상 필요. 좌측은 중앙선에서도 켜질 수 있음.
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="c3fe55a284daa78060bc6dc1a1c3566c7a94fc7d6274a350b0d1e67920973165" semantic="d1a5cd600fad9a64d3fa5fc802517e9ca9fae2bee17119fe90500de940b36c25" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0d4e66b7df5a5676a7a0fcaf0cb1c35aa064719fa67100ef7147cf6260b35523" semantic="f91b1cd9cd447f87149cf31b1981a8323638db8d66ec03e2465214525366d8cb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

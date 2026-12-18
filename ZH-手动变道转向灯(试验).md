@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-车速达到 5 km/h 且驾驶员转向靠近车道线时，仅亮灯。 靠近中心线或路缘时也可能触发。
+车速达到 5 km/h 且驾驶员转向靠近车道线时，仅亮灯。 右侧车道线到道路边缘至少需 2.5 米。 靠近中央线时也可能亮左转向灯。
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="f9fd1ba330d353a6d2c08d2b3ccec27bbd4168a0e7b31d590f17ac8f7df29a64" semantic="d1a5cd600fad9a64d3fa5fc802517e9ca9fae2bee17119fe90500de940b36c25" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b67286a3435c03fbb62a53428a6c2de0e1bcf07206ada6742610a18a335f9c88" semantic="f91b1cd9cd447f87149cf31b1981a8323638db8d66ec03e2465214525366d8cb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

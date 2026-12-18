@@ -13,10 +13,10 @@
 
 `ManualLaneChangeIndicator`
 
-Signal only when steering toward a lane line at 5 km/h or more. May also trigger near the centerline or road edge.
+Signal only when steering toward a lane line at 5 km/h or more. Right signals require at least 2.5 m from the right lane line to the road edge. Left signals may activate at the centerline.
 
 <!-- CARROT:AUTO:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:AUTO:SOURCE facts="ad9ddea88b631d0d732eee8044330c87e3022cc71527c7090456d47c4770251b" semantic="d1a5cd600fad9a64d3fa5fc802517e9ca9fae2bee17119fe90500de940b36c25" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="c3f61a72a3a994c6d6fc5c1091b6742f1fd14a877f9f67fdd11facea288526e8" semantic="f91b1cd9cd447f87149cf31b1981a8323638db8d66ec03e2465214525366d8cb" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
