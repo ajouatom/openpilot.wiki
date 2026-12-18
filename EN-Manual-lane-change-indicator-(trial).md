@@ -26,13 +26,13 @@ Signal only when steering toward a lane line at 5 km/h or more. May also trigger
 <!-- CARROT:AUTO:END ManualLaneChangeIndicator -->
 
 <!-- CARROT:MANUAL:BEGIN ManualLaneChangeIndicator -->
-<!-- CARROT:REVIEW reviewed-for="b20f7293ec5aebfb73acb10a2c894d56e823e18bc090ba76856aa580eb14c3b4" reviewed-at="2026-11-29T08:09:01.556531+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="f91b1cd9cd447f87149cf31b1981a8323638db8d66ec03e2465214525366d8cb" reviewed-at="2026-12-18T03:23:26.074304+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 When enabled, observes driver steering and boundary approach to request an indicator. Disabling it stops this manual lane detector; manual turns and ATC keep their separate settings.
 
-Manual lane-change indication no longer excludes OEM left marking colours or centre-line classifications, or right road-edge clearance. The 5km/h minimum, driver intent, measured boundary approach, valid lane width, continuity and recent target-line confidence remain required. It never requests automatic steering. After a boundary attempt ends within two seconds, an independently confirmed same-side manual turn can create a new request; a fresh opposite boundary approach can rearm after one continuous dark second. Driver lever, opposite lamps, invalid inputs and cancellation retain priority; steering-feedback isolation remains. Centre-line approaches and movements beyond the road can also indicate.
+A right manual lane-change signal cannot start if any of three estimated gaps from the right lane line to the road edge is missing or below 2.5 m. The detector checks again during a continuing approach. This check does not end an active signal or apply to manual right turns. The 5km/h minimum, driver intent, measured boundary approach, valid lane width, continuity and recent target-line confidence remain required. It never requests automatic steering. After a boundary attempt ends within two seconds, an independently confirmed same-side manual turn can create a new request; a fresh opposite boundary approach can rearm after one continuous dark second. Driver lever, opposite lamps, invalid inputs and cancellation retain priority; steering-feedback isolation remains. Left signals can still activate at a centerline and right signals at a wide shoulder. Underestimated clearance may delay or suppress a signal even if a lane exists.
 During an existing manual indication, a boundary observed within 0.5m in the last 0.25s can bridge up to 0.25s of retreat. A confirmed paired lane reassignment on Panda/SPAS uses the existing two-second minimum from first submission, with rearm measured from the confirmed crossing. Opposite driver steering, stalk intervention and invalid inputs still cancel immediately.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END ManualLaneChangeIndicator -->
