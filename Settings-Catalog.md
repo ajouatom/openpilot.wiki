@@ -276,6 +276,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [크루즈연비제어(2km/h)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%97%B0%EB%B9%84%EC%A0%9C%EC%96%B4%282km-h%29) — `CruiseEcoControl`
 - [크루즈 코스팅 여유](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88-%EC%BD%94%EC%8A%A4%ED%8C%85-%EC%97%AC%EC%9C%A0) — `CruiseCoastingPercent`
+- [당근크루즈모드](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%ED%81%AC%EB%A3%A8%EC%A6%88%EB%AA%A8%EB%93%9C) — `CarrotCruiseMode`
 - [당근크루즈감속도x0.01(-1)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%ED%81%AC%EB%A3%A8%EC%A6%88%EA%B0%90%EC%86%8D%EB%8F%84x0.01%28-1%29) — `CarrotCruiseDecel`
 - [당근크루즈감속도ATCx0.01(-1)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%8B%B9%EA%B7%BC%ED%81%AC%EB%A3%A8%EC%A6%88%EA%B0%90%EC%86%8D%EB%8F%84ATCx0.01%28-1%29) — `CarrotCruiseAtcDecel`
 
@@ -700,6 +701,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [CruiseEcoControl(2km/h)](https://github.com/ajouatom/openpilot/wiki/EN-CruiseEcoControl%282km-h%29) — `CruiseEcoControl`
 - [Cruise Coasting Margin](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Coasting-Margin) — `CruiseCoastingPercent`
+- [Carrot Cruise Mode](https://github.com/ajouatom/openpilot/wiki/EN-Carrot-Cruise-Mode) — `CarrotCruiseMode`
 - [CarrotCruiseDecel(-1)](https://github.com/ajouatom/openpilot/wiki/EN-CarrotCruiseDecel%28-1%29) — `CarrotCruiseDecel`
 - [CarrotCruiseDecelATCx0.01(-1)](https://github.com/ajouatom/openpilot/wiki/EN-CarrotCruiseDecelATCx0.01%28-1%29) — `CarrotCruiseAtcDecel`
 
@@ -1124,6 +1126,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [巡航节能控制(2km/h)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E8%8A%82%E8%83%BD%E6%8E%A7%E5%88%B6%282km-h%29) — `CruiseEcoControl`
 - [巡航滑行余量](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%BB%91%E8%A1%8C%E4%BD%99%E9%87%8F) — `CruiseCoastingPercent`
+- [胡萝卜巡航模式](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%83%A1%E8%90%9D%E5%8D%9C%E5%B7%A1%E8%88%AA%E6%A8%A1%E5%BC%8F) — `CarrotCruiseMode`
 - [胡萝卜巡航减速度(-1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%83%A1%E8%90%9D%E5%8D%9C%E5%B7%A1%E8%88%AA%E5%87%8F%E9%80%9F%E5%BA%A6%28-1%29) — `CarrotCruiseDecel`
 - [胡萝卜巡航 ATC 减速度(-1)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%83%A1%E8%90%9D%E5%8D%9C%E5%B7%A1%E8%88%AA-ATC-%E5%87%8F%E9%80%9F%E5%BA%A6%28-1%29) — `CarrotCruiseAtcDecel`
 
