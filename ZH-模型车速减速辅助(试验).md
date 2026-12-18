@@ -16,7 +16,7 @@
 弯道上同时检测到红灯且模型预测减速时，辅助减速最多 3 秒。 仅限封闭场地试用。需由 openpilot 控制加减速，并开启信号辅助模式 2 和红绿灯检测。 可能误减速，停车需自行制动。行程结束后自动关闭。
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="78cf4a180a59d954a2e3263a5ef9b2c3f8cad94aab42cf72ce3eafcfd83dcc53" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="78cf4a180a59d954a2e3263a5ef9b2c3f8cad94aab42cf72ce3eafcfd83dcc53" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ModelVSignalDecel -->
 
 <!-- CARROT:MANUAL:BEGIN ModelVSignalDecel -->
-<!-- CARROT:REVIEW reviewed-for="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" reviewed-at="2026-12-18T04:08:17.966493+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" reviewed-at="2026-12-18T04:14:20.283691+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 运行方式
 
@@ -36,7 +36,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-仅限由 openpilot 控制加减速的 IONIQ 5 PE 在封闭场地试用。请选择信号辅助模式 2，并将红绿灯检测设为 1 或 2。
+所有由 openpilot 控制加减速的车型均可在封闭场地试用。仅使用原厂巡航或处于被动模式时不会生效。请选择信号辅助模式 2，并将红绿灯检测设为 1 或 2。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

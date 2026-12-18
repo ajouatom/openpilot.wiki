@@ -16,7 +16,7 @@
 커브에서 적색 신호와 모델 감속 예측이 겹치면 최대 3초 감속 보조. 폐쇄 코스 전용. openpilot 가감속 제어, 신호보조 2, 신호감지 켜기 필요. 오감속 가능. 정지는 직접 제동 필요. 주행 종료 시 꺼짐.
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="2ead8803ef80cea69a99ef9468d1c257f5b3b52efa6dfe20fc72d4607f348b62" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2ead8803ef80cea69a99ef9468d1c257f5b3b52efa6dfe20fc72d4607f348b62" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ModelVSignalDecel -->
 
 <!-- CARROT:MANUAL:BEGIN ModelVSignalDecel -->
-<!-- CARROT:REVIEW reviewed-for="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" reviewed-at="2026-12-18T04:08:17.960977+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" reviewed-at="2026-12-18T04:14:20.279188+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -36,7 +36,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-openpilot이 가감속을 제어하는 아이오닉 5 PE의 폐쇄 코스 시험에서만 사용하세요. 신호보조 모드 2와 신호감지 기능 1 또는 2가 필요합니다.
+차종과 관계없이 openpilot이 가감속을 제어하는 경우에만 폐쇄 코스에서 시험하세요. 순정 크루즈만 쓰는 차량과 관찰 모드에서는 작동하지 않습니다. 신호보조 모드 2와 신호감지 기능 1 또는 2가 필요합니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

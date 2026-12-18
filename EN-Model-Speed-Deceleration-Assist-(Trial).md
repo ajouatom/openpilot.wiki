@@ -16,7 +16,7 @@
 Helps slow for up to 3 seconds on bends when a red light and predicted slowing coincide. Closed courses only. Requires openpilot longitudinal control, Signal Assist 2 and traffic light detection. May slow unnecessarily. Brake to stop. Turns off at the end of the drive.
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="2db180081b9808a756967a2d7a0715cc995b6fa6e79275a4e15eceb5dffa71a6" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2db180081b9808a756967a2d7a0715cc995b6fa6e79275a4e15eceb5dffa71a6" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Helps slow for up to 3 seconds on bends when a red light and predicted slowing c
 <!-- CARROT:AUTO:END ModelVSignalDecel -->
 
 <!-- CARROT:MANUAL:BEGIN ModelVSignalDecel -->
-<!-- CARROT:REVIEW reviewed-for="432d1fff1f20db08786b1e2b8219a0fd303ecfb78ae7b344a38a53772bc1f00d" reviewed-at="2026-12-18T04:08:17.955853+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" reviewed-at="2026-12-18T04:14:20.279188+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -36,7 +36,7 @@ In D with normal ACC at 25 to under 82 km/h, assistance requires a forward red l
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Use only on a closed course in an IONIQ 5 PE with openpilot longitudinal control. Select Signal Assistance Mode 2 and traffic light detection 1 or 2.
+Use only on closed courses with openpilot longitudinal control, regardless of vehicle model. Stock cruise alone and passive mode are unsupported. Select Signal Assistance Mode 2 and traffic light detection 1 or 2.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
