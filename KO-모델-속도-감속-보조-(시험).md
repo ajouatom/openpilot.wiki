@@ -13,10 +13,10 @@
 
 `ModelVSignalDecel`
 
-커브에서 적색 신호와 모델 감속 예측이 겹치면 최대 3초 감속 보조. 폐쇄 코스 전용. openpilot 가감속 제어, 신호보조 2, 신호감지 켜기 필요. 오감속 가능. 정지는 직접 제동 필요. 주행 종료 시 꺼짐.
+커브에서 적색 신호와 모델 감속 예측이 겹치면 최대 3초 감속 보조. 폐쇄 코스 전용. openpilot 가감속 제어, 신호보조 2, 신호감지 켜기 필요. 직접 끌 때까지 다음 주행에도 유지. 공도 진입 전 끄기. 오감속 가능. 정지는 직접 제동 필요.
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="2ead8803ef80cea69a99ef9468d1c257f5b3b52efa6dfe20fc72d4607f348b62" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="3592a3397d68d8b02776f33cdf2ef78f667f573b4634ba4f34f2335da4d08f48" semantic="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `0`

@@ -13,10 +13,10 @@
 
 `ModelVSignalDecel`
 
-Helps slow for up to 3 seconds on bends when a red light and predicted slowing coincide. Closed courses only. Requires openpilot longitudinal control, Signal Assist 2 and traffic light detection. May slow unnecessarily. Brake to stop. Turns off at the end of the drive.
+Helps slow for up to 3 seconds on bends when a red light and predicted slowing coincide. Closed courses only. Requires openpilot longitudinal control, Signal Assist 2 and traffic light detection. Stays on across drives until switched off. Turn off before public roads. May slow unnecessarily. Brake to stop.
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="2db180081b9808a756967a2d7a0715cc995b6fa6e79275a4e15eceb5dffa71a6" semantic="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ed932fe8dbe98118ddf3ed06c12b63a5787ed486ceabe24ddb293c071eb75b77" semantic="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
