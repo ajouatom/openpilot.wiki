@@ -1,7 +1,7 @@
 {
   "catalogCommit": "490c2fa881d807f740adcc9b337711dc78301854",
-  "contentHash": "4ce229c4030dbeedef71e7323982069b4d1ac3a81f5bb93b116fb055998a2783",
-  "generatedAt": "2026-12-18T04:25:26Z",
+  "contentHash": "bbd3d2598648751535801da743708db037e19d8834b026394309d8cf947f5f46",
+  "generatedAt": "2026-12-18T04:25:55Z",
   "locales": [
     "ko",
     "en",
@@ -537,8 +537,8 @@
       "hash": "342188fbd76b5b56520a4944f4003ff713b9e587c414fc4b90d32757cf54d178"
     },
     "EN-Model-Speed-Deceleration-Assist-(Trial).md": {
-      "bytes": 2457,
-      "hash": "8704d911d98be34ff131d75868ee0bf9f3c18c2bd72e63d52b650af93f475e6a"
+      "bytes": 2593,
+      "hash": "beca6e56bbb2242cc4312a14a03652b852195a36c2e4303a983afc35afc8a26e"
     },
     "EN-Model-desire-indicator-(trial).md": {
       "bytes": 3835,
@@ -1421,8 +1421,8 @@
       "hash": "b27d232f8964a9e066d36482f9522711a7583ecb2e7387cc65eab5bc47f0db50"
     },
     "KO-모델-속도-감속-보조-(시험).md": {
-      "bytes": 2582,
-      "hash": "9d65d179f1ffd69e6f5672b6114fbe75edd3113e9c323cecb6fc9b2f88dec63d"
+      "bytes": 2745,
+      "hash": "17b9ff141561283f31016347e0bab810c929e461bbe91ea9e4ba9479b533d7b4"
     },
     "KO-모델-주행속도-적용-비율.md": {
       "bytes": 2552,
@@ -2457,8 +2457,8 @@
       "hash": "fef3bf27220396bb6a5a3d08b591bb1c36e04efd50954e39356e144dec596e91"
     },
     "ZH-模型车速减速辅助(试验).md": {
-      "bytes": 2486,
-      "hash": "73f9a445693cda222310a3cd8eb0f2882d17f5da99c84d11587fe18990e3175d"
+      "bytes": 2615,
+      "hash": "eef2d7629326d9068bdf243323f47aa0f897f8b7bc9a41c4ebb848c4ae83c38b"
     },
     "ZH-模型车速应用比例.md": {
       "bytes": 1236,
@@ -2786,8 +2786,8 @@
     }
   },
   "review": {
-    "current": 1,
-    "needs_review": 230
+    "current": 2,
+    "needs_review": 229
   },
   "schemaVersion": 1,
   "settings": {
@@ -6323,22 +6323,22 @@
           "anchor": "ModelVSignalDecel",
           "factsHash": "ed932fe8dbe98118ddf3ed06c12b63a5787ed486ceabe24ddb293c071eb75b77",
           "page": "EN-Model-Speed-Deceleration-Assist-(Trial).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "ModelVSignalDecel",
           "factsHash": "3592a3397d68d8b02776f33cdf2ef78f667f573b4634ba4f34f2335da4d08f48",
           "page": "KO-모델-속도-감속-보조-(시험).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "ModelVSignalDecel",
           "factsHash": "328e6c88080db4f16f7dcc9d7b7e29d8bf6ea6fc37de260b78bb8d599a3e0f3c",
           "page": "ZH-模型车速减速辅助(试验).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d"
     },
     "MuteDoor": {

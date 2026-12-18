@@ -16,7 +16,7 @@
 Helps slow for up to 3 seconds on bends when a red light and predicted slowing coincide. Closed courses only. Requires openpilot longitudinal control, Signal Assist 2 and traffic light detection. Stays on across drives until switched off. Turn off before public roads. May slow unnecessarily. Brake to stop.
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="ed932fe8dbe98118ddf3ed06c12b63a5787ed486ceabe24ddb293c071eb75b77" semantic="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ed932fe8dbe98118ddf3ed06c12b63a5787ed486ceabe24ddb293c071eb75b77" semantic="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
@@ -26,7 +26,7 @@ Helps slow for up to 3 seconds on bends when a red light and predicted slowing c
 <!-- CARROT:AUTO:END ModelVSignalDecel -->
 
 <!-- CARROT:MANUAL:BEGIN ModelVSignalDecel -->
-<!-- CARROT:REVIEW reviewed-for="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" reviewed-at="2026-12-18T04:14:20.279188+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" reviewed-at="2026-12-18T04:25:24.693839+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,8 @@ In D with normal ACC at 25 to under 82 km/h, assistance requires a forward red l
 ### Usage
 
 Use only on closed courses with openpilot longitudinal control, regardless of vehicle model. Stock cruise alone and passive mode are unsupported. Select Signal Assistance Mode 2 and traffic light detection 1 or 2.
+
+Your choice persists across drives and restarts. The system cannot identify a closed course, so switch it off before entering public roads.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

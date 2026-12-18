@@ -16,7 +16,7 @@
 弯道上同时检测到红灯且模型预测减速时，辅助减速最多 3 秒。 仅限封闭场地试用。需由 openpilot 控制加减速，并开启信号辅助模式 2 和红绿灯检测。 下次行驶仍保持开启，直到手动关闭。驶入公共道路前请关闭。 可能误减速，停车需自行制动。
 
 <!-- CARROT:AUTO:BEGIN ModelVSignalDecel -->
-<!-- CARROT:AUTO:SOURCE facts="328e6c88080db4f16f7dcc9d7b7e29d8bf6ea6fc37de260b78bb8d599a3e0f3c" semantic="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="328e6c88080db4f16f7dcc9d7b7e29d8bf6ea6fc37de260b78bb8d599a3e0f3c" semantic="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`
@@ -26,7 +26,7 @@
 <!-- CARROT:AUTO:END ModelVSignalDecel -->
 
 <!-- CARROT:MANUAL:BEGIN ModelVSignalDecel -->
-<!-- CARROT:REVIEW reviewed-for="b92a6819042cfa2b9015d7596e9b7add08aba94bf115b9bebdd9e254211b357b" reviewed-at="2026-12-18T04:14:20.283691+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="519388e7216978d9002be93b7d283442f7d99c9fab0ff10c7c261e742c8cba9d" reviewed-at="2026-12-18T04:25:24.700881+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 运行方式
 
@@ -37,6 +37,8 @@
 ### 使用
 
 所有由 openpilot 控制加减速的车型均可在封闭场地试用。仅使用原厂巡航或处于被动模式时不会生效。请选择信号辅助模式 2，并将红绿灯检测设为 1 或 2。
+
+设置在行程结束或设备重启后仍会保留。系统无法自动识别封闭场地，驶入公共道路前请手动关闭。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
