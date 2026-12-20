@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "4b7f46aabe8598c0e1e4fb14a7da2e6fdf2a24fa",
-  "contentHash": "701c07f732fba06300f0f496297cbe1c3f058e2ac5dcc12cd5f481cfcd180239",
-  "generatedAt": "2026-12-20T07:25:45Z",
+  "catalogCommit": "0fc277c47c37bf0d72a3fc22802c5d2b0e8a4a20",
+  "contentHash": "d9e2633c92057cd2e14037314baeb9137659f87cc2d1ac9dfafeb6060d219777",
+  "generatedAt": "2026-12-20T12:37:57Z",
   "locales": [
     "ko",
     "en",
@@ -169,8 +169,8 @@
       "hash": "2ea5cce981431dcc5d1be8c7618b3f216b45fcb3a7a9f6409168a288d235ba13"
     },
     "EN-Carrot-Cruise-Mode.md": {
-      "bytes": 1635,
-      "hash": "533c05440c6f8eab88b9ad05e52b57e3555c9b67a7df431b20ec34823d335ae6"
+      "bytes": 1706,
+      "hash": "15cd827a8e1ffe24ef6106212a429c48118540e95a7ef9e575d8ab88f1b7c136"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -1361,8 +1361,8 @@
       "hash": "4237219940a0aea39c00ca61242dee80a3b7c8c540ca121c67dfa14fe1ca63c1"
     },
     "KO-당근크루즈모드.md": {
-      "bytes": 1773,
-      "hash": "72699bc48d65b5401f36a2145fe0229aa40e3f0adf23713dd23bd8504e16f7ef"
+      "bytes": 1798,
+      "hash": "6a10624025e1e74255e10ec5b93bcae6f6c5ba82c8fb8c36c0040371db62e4dc"
     },
     "KO-도로제한속도맞춤(-1).md": {
       "bytes": 2594,
@@ -2569,8 +2569,8 @@
       "hash": "4760d28ed7bfe202fa5d2dd5ad8092095c676e0f587f726021586c360b652b20"
     },
     "ZH-胡萝卜巡航模式.md": {
-      "bytes": 1661,
-      "hash": "64e660a50266fdbd3c654d1b94d9b129efc43e9b0aa40b5d6d8e009a493b0ce7"
+      "bytes": 1685,
+      "hash": "7c5acc33357f4e0caee9380dd78a1d69895231d2fead26fc35246a52e594c4fd"
     },
     "ZH-自动加速至-(100).md": {
       "bytes": 1338,
@@ -3758,25 +3758,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "5c1fa3c275328e0eb819060f754cf08e1de118bb792df1e03d2db6752a8de4bb",
+          "factsHash": "49d7ea2116f8bab6c036c2625d71b61d3368a2292fefaf19889ab345f3868d01",
           "page": "EN-Carrot-Cruise-Mode.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "3d55aed1161b821462fce5fecc72a42750487e2ae4ccefe8508947b98c032c4a",
+          "factsHash": "9fe361079946c68e77097a578931ed1461c8f4d934c639568fc9979cae65aa2e",
           "page": "KO-당근크루즈모드.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "937d633d6cb37a71533e8828a67dbf8e036b1ac06c2b45160f25992fb19b3da0",
+          "factsHash": "f2f0c0828f4f2764707b1ead76e7cc1467c40712e495c783115006497d961bcd",
           "page": "ZH-胡萝卜巡航模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "619543948ea39c8a1acbcc631e8edf5d0be18d413bc76e9bf5ecfeab27e1c156"
+      "semanticHash": "cdeddbf414e4aebceab04c6327b9d1defe896bcf20e43f439a74e86c712e0ae4"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
