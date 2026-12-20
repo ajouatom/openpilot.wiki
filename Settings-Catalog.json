@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "6ec7a87f9bee90da85bbe619f521b74f907f5927",
-  "contentHash": "8388e3f2715f2a5390f30d2f139ac5e933952800748ede8096df1509d48387fe",
-  "generatedAt": "2026-12-20T06:59:29Z",
+  "catalogCommit": "4b7f46aabe8598c0e1e4fb14a7da2e6fdf2a24fa",
+  "contentHash": "701c07f732fba06300f0f496297cbe1c3f058e2ac5dcc12cd5f481cfcd180239",
+  "generatedAt": "2026-12-20T07:25:45Z",
   "locales": [
     "ko",
     "en",
@@ -169,8 +169,8 @@
       "hash": "2ea5cce981431dcc5d1be8c7618b3f216b45fcb3a7a9f6409168a288d235ba13"
     },
     "EN-Carrot-Cruise-Mode.md": {
-      "bytes": 1557,
-      "hash": "68ae9dd5cb90f0ac423bdc7b62394277e54c2d58b6e756bc180dd29225f5211a"
+      "bytes": 1635,
+      "hash": "533c05440c6f8eab88b9ad05e52b57e3555c9b67a7df431b20ec34823d335ae6"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -856,10 +856,6 @@
       "bytes": 2061,
       "hash": "6826ad1ce7f54922c7218c6d92141ec0574f8d6a00830c43362fee586e4a8ed8"
     },
-    "EN-Use-Parallax-V4.0.2-(experimental).md": {
-      "bytes": 1414,
-      "hash": "819923716c6db582829fe37ad0b9ad646f5145ba290b1062ca2e57bc86bcd219"
-    },
     "EN-Use-Wide-Road-Camera.md": {
       "bytes": 1173,
       "hash": "dfb2c6db470612f5d10faa1cdc0838b7172e4badbb146c339f6f3e57c1d90640"
@@ -1111,10 +1107,6 @@
     "KO-Panda-SPAS-송신-방식.md": {
       "bytes": 2756,
       "hash": "1bf9b11392596454a3e5fc82432c45581254ab890010b5ce2e1e9bb06de8c7b4"
-    },
-    "KO-Parallax-V4.0.2-사용-(실험용).md": {
-      "bytes": 1476,
-      "hash": "b1a86ba2c931fcc3300f3dfa1ea74de2d59515860fbee965d19f108c32a096d9"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2020,
@@ -1369,8 +1361,8 @@
       "hash": "4237219940a0aea39c00ca61242dee80a3b7c8c540ca121c67dfa14fe1ca63c1"
     },
     "KO-당근크루즈모드.md": {
-      "bytes": 1666,
-      "hash": "28ee90dbe0fc77f49b8ad87dcc3bd1f7344e184345640600de5c1e2fb48ee62a"
+      "bytes": 1773,
+      "hash": "72699bc48d65b5401f36a2145fe0229aa40e3f0adf23713dd23bd8504e16f7ef"
     },
     "KO-도로제한속도맞춤(-1).md": {
       "bytes": 2594,
@@ -1873,8 +1865,8 @@
       "hash": "6a8f67afc6f1bfa29875664d755b97af94e1ee852b55a24296e8c02387ebdaef"
     },
     "Settings-Catalog.md": {
-      "bytes": 116844,
-      "hash": "ea2cbba2f9c9dbae9cfb78d3b6332cea00f6aabd5f4a823d151028de5309f5f9"
+      "bytes": 116326,
+      "hash": "e3554d6537c9f31cf353114a80cd995482a4d9e67156e10c438c09203350b44c"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2080,
@@ -2019,10 +2011,6 @@
     "ZH-使用-HDP-(CCNC).md": {
       "bytes": 1063,
       "hash": "0fa6b3c299ac053da158bfe5b57f7ada8735f442f8d929614e9462627035c289"
-    },
-    "ZH-使用-Parallax-V4.0.2(实验功能).md": {
-      "bytes": 1446,
-      "hash": "10d507e25c8ef148e3bef1406329dae89eb7f78c181d698353ac57b722322b4f"
     },
     "ZH-使用-vNAVI-专用-ATC-设置.md": {
       "bytes": 2203,
@@ -2581,8 +2569,8 @@
       "hash": "4760d28ed7bfe202fa5d2dd5ad8092095c676e0f587f726021586c360b652b20"
     },
     "ZH-胡萝卜巡航模式.md": {
-      "bytes": 1565,
-      "hash": "270a023fcda6575bab66e9c2dad7a3acf1fe1d28494b81e99848c71fd78b867d"
+      "bytes": 1661,
+      "hash": "64e660a50266fdbd3c654d1b94d9b129efc43e9b0aa40b5d6d8e009a493b0ce7"
     },
     "ZH-自动加速至-(100).md": {
       "bytes": 1338,
@@ -2811,7 +2799,7 @@
   },
   "review": {
     "current": 2,
-    "needs_review": 231
+    "needs_review": 230
   },
   "schemaVersion": 1,
   "settings": {
@@ -3770,50 +3758,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "cff91a58ca8cd758fc321e27e6563fa3d9b48c4f18d637f29b7ceab484947a7c",
+          "factsHash": "5c1fa3c275328e0eb819060f754cf08e1de118bb792df1e03d2db6752a8de4bb",
           "page": "EN-Carrot-Cruise-Mode.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "fec1934fb58a85f2ca7edbebb8bfa43e6b44e6da165548d49516efa607e7e1c6",
+          "factsHash": "3d55aed1161b821462fce5fecc72a42750487e2ae4ccefe8508947b98c032c4a",
           "page": "KO-당근크루즈모드.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "bc9a6aad6bca25e133dfe43c48543fd80d84a6385d40c1a40af4ca13ad9c8a17",
+          "factsHash": "937d633d6cb37a71533e8828a67dbf8e036b1ac06c2b45160f25992fb19b3da0",
           "page": "ZH-胡萝卜巡航模式.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "dce4276098a667fe38e6bcddf6cd1b886df7c048b247b0f27531e365a5f94174"
-    },
-    "CarrotParallaxV4": {
-      "group": "CRUISE_CARROT",
-      "locales": {
-        "en": {
-          "anchor": "CarrotParallaxV4",
-          "factsHash": "36708b980532014d80e917443f21142b0961ab8b47b4ab4c278b292a57d4da2b",
-          "page": "EN-Use-Parallax-V4.0.2-(experimental).md",
-          "reviewStatus": "needs_review"
-        },
-        "ko": {
-          "anchor": "CarrotParallaxV4",
-          "factsHash": "4c8c72c251919c4f5b088f8ed79d725ba29c32f4cfb1dd3f7f1282daa8373044",
-          "page": "KO-Parallax-V4.0.2-사용-(실험용).md",
-          "reviewStatus": "needs_review"
-        },
-        "zh": {
-          "anchor": "CarrotParallaxV4",
-          "factsHash": "5b81cb10265831327d5170f87d7b1079225ffea0561483ef9973a02ea059e60d",
-          "page": "ZH-使用-Parallax-V4.0.2(实验功能).md",
-          "reviewStatus": "needs_review"
-        }
-      },
-      "reviewStatus": "needs_review",
-      "semanticHash": "95e64b051e17536740eac13e693f135742eee5de91fb22e42d21c01680470f4d"
+      "semanticHash": "619543948ea39c8a1acbcc631e8edf5d0be18d413bc76e9bf5ecfeab27e1c156"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",

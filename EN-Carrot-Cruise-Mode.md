@@ -13,10 +13,10 @@
 
 `CarrotCruiseMode`
 
-Parallax while Carrot Cruise is active 0: Standard 1: Acceleration and braking only 2: Acceleration, braking and steering 3: Off at startup. Tap LFA (button mode 2) to toggle PX READY. While ready and cruising, use both axes at signal stops and near guided turns or forks. Select Springbock and reboot both the comma and Jetson. Internet required for first setup. Standard control during warm-up or errors. Experimental.
+Parallax while Carrot Cruise is active 0: Standard 1: Acceleration and braking only 2: Acceleration, braking and steering 3: Off at startup. Tap LFA (button mode 2) to toggle PX READY. While ready and cruising, use both axes at signal stops and near guided turns or forks. Modes 1–3 send microphone features to Jetson over USB. Works without audio. Select Springbock and reboot both the comma and Jetson. Internet required for first setup. Standard control during warm-up or errors. Experimental.
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseMode -->
-<!-- CARROT:AUTO:SOURCE facts="cff91a58ca8cd758fc321e27e6563fa3d9b48c4f18d637f29b7ceab484947a7c" semantic="dce4276098a667fe38e6bcddf6cd1b886df7c048b247b0f27531e365a5f94174" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="5c1fa3c275328e0eb819060f754cf08e1de118bb792df1e03d2db6752a8de4bb" semantic="619543948ea39c8a1acbcc631e8edf5d0be18d413bc76e9bf5ecfeab27e1c156" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
