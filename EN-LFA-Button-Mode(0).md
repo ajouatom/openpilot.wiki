@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0: Standard 1: Slow to a stop and wait 2: Carrot Cruise
+0: Standard 1: Slow to a stop and wait 2: Enable Carrot Cruise (short presses toggle it in Parallax modes 1 and 2, pause or resume automatic selection in mode 3)
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="93654557db1e419279f79c002affc28f84497b5a311b380fce96d8de2b2c414c" semantic="b6b9e2e684b84d08af60a09272d33f95cafd7e3c8bfefa28bd184eebc6d48c91" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e374fadbd7ae789b61a0e26afc99997cc7b6561457a944eaa21e0230add15680" semantic="04210d717284b213a7eb5201e49e3e073428ec81c971ba9c7d1efede9deef972" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

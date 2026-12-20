@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0: 일반 1: 감속 정지 후 대기 2: 당근크루즈
+0: 일반 1: 감속 정지 후 대기 2: 당근크루즈 켜기 (Parallax 모드 1·2는 짧게 누를 때마다 켜기·끄기, 3은 자동 전환 일시정지·재개)
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="03ed668b16406747f33e08f3f8dc306b3fb3cc0aef67dda0419df1f2970a12c9" semantic="b6b9e2e684b84d08af60a09272d33f95cafd7e3c8bfefa28bd184eebc6d48c91" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="58c58671a7232cf692dce8e49850517d72f9b35b3ed3b92ef0bb3ce51de0f8c7" semantic="04210d717284b213a7eb5201e49e3e073428ec81c971ba9c7d1efede9deef972" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
