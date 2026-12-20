@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0: 普通 1: 减速停车后待命 2: 开启 Carrot 巡航（Parallax 模式 1 和 2 下短按切换开关，模式 3 下暂停或恢复自动切换）
+0: 普通 1: 减速停车后待命 2: 开启 Carrot 巡航（Parallax 模式 1 和 2 下短按切换开关，模式 3 下切换待命，启动时关闭）
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="55bdae86a9818e380be1f9dfb7defe7382c794a8ed0249b714624a82051b96c1" semantic="04210d717284b213a7eb5201e49e3e073428ec81c971ba9c7d1efede9deef972" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0a3f8f4c04545613d47eb2eab007902354cf31ff17f22ec61f54f8add9c01899" semantic="64d5200729f175e78b3d53933abf273d123f7fa1c88a8b6b3d2b7e9c95848685" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
