@@ -352,6 +352,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 - [디바이스정보 표시](https://github.com/ajouatom/openpilot/wiki/KO-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4%EC%A0%95%EB%B3%B4-%ED%91%9C%EC%8B%9C) — `ShowDeviceState`
 - [차선정보](https://github.com/ajouatom/openpilot/wiki/KO-%EC%B0%A8%EC%84%A0%EC%A0%95%EB%B3%B4) — `ShowLaneInfo`
 - [레이더감지정보(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%A0%88%EC%9D%B4%EB%8D%94%EA%B0%90%EC%A7%80%EC%A0%95%EB%B3%B4%280%29) — `ShowRadarInfo`
+- [Parallax 경적 예측 표시(0)](https://github.com/ajouatom/openpilot/wiki/KO-Parallax-%EA%B2%BD%EC%A0%81-%EC%98%88%EC%B8%A1-%ED%91%9C%EC%8B%9C%280%29) — `ParallaxHorn`
 - [경로AR표시(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B2%BD%EB%A1%9CAR%ED%91%9C%EC%8B%9C%280%29) — `ShowRouteInfo`
 - [디버그플롯(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EB%94%94%EB%B2%84%EA%B7%B8%ED%94%8C%EB%A1%AF%280%29) — `ShowPlotMode`
 
@@ -777,6 +778,7 @@ Per-setting pages generated from the current settings catalog.
 - [Show Device Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Device-Info) — `ShowDeviceState`
 - [Show Lane Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Lane-Info) — `ShowLaneInfo`
 - [Show Radar Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Radar-Info) — `ShowRadarInfo`
+- [Parallax horn prediction](https://github.com/ajouatom/openpilot/wiki/EN-Parallax-horn-prediction) — `ParallaxHorn`
 - [Show Route Info](https://github.com/ajouatom/openpilot/wiki/EN-Show-Route-Info) — `ShowRouteInfo`
 - [Show Debug Plot(0)](https://github.com/ajouatom/openpilot/wiki/EN-Show-Debug-Plot%280%29) — `ShowPlotMode`
 
@@ -1202,6 +1204,7 @@ Per-setting pages generated from the current settings catalog.
 - [显示设备信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%AE%BE%E5%A4%87%E4%BF%A1%E6%81%AF) — `ShowDeviceState`
 - [显示车道信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%BD%A6%E9%81%93%E4%BF%A1%E6%81%AF) — `ShowLaneInfo`
 - [显示雷达信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E9%9B%B7%E8%BE%BE%E4%BF%A1%E6%81%AF) — `ShowRadarInfo`
+- [显示 Parallax 鸣笛预测](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA-Parallax-%E9%B8%A3%E7%AC%9B%E9%A2%84%E6%B5%8B) — `ParallaxHorn`
 - [显示路线信息](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B7%AF%E7%BA%BF%E4%BF%A1%E6%81%AF) — `ShowRouteInfo`
 - [显示调试图表 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E8%B0%83%E8%AF%95%E5%9B%BE%E8%A1%A8-%280%29) — `ShowPlotMode`
 

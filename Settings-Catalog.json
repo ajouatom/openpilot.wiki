@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "0fc277c47c37bf0d72a3fc22802c5d2b0e8a4a20",
-  "contentHash": "d9e2633c92057cd2e14037314baeb9137659f87cc2d1ac9dfafeb6060d219777",
-  "generatedAt": "2026-12-20T12:37:57Z",
+  "catalogCommit": "a38c6d6bf9c32a0257c0352ef6e393dbacb7c91c",
+  "contentHash": "b276c8a78dfe21b7958e9797f7b2b1f84022d47b981cdb6c40c325273ae2b5f9",
+  "generatedAt": "2026-12-20T19:17:31Z",
   "locales": [
     "ko",
     "en",
@@ -616,6 +616,10 @@
       "bytes": 2616,
       "hash": "06dd2e80d47ff9f621cac3e586c01a13f864722e92c5e1f64a40167865904e32"
     },
+    "EN-Parallax-horn-prediction.md": {
+      "bytes": 1202,
+      "hash": "956472f59b08f2f618336b6ce55c22d380db0100f0ffaff93042d38d15a1c0e7"
+    },
     "EN-PowerOffTime(min).md": {
       "bytes": 1814,
       "hash": "591e032a816b36dc8c9f0218231b0c9fa9cd344816f5ea1fb492c329b3efe578"
@@ -1107,6 +1111,10 @@
     "KO-Panda-SPAS-송신-방식.md": {
       "bytes": 2756,
       "hash": "1bf9b11392596454a3e5fc82432c45581254ab890010b5ce2e1e9bb06de8c7b4"
+    },
+    "KO-Parallax-경적-예측-표시(0).md": {
+      "bytes": 1254,
+      "hash": "40713c9d0d7d3b6ff16cffc424244d07465554bbe9ab75af72af0edacc4c4356"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2020,
@@ -1865,8 +1873,8 @@
       "hash": "6a8f67afc6f1bfa29875664d755b97af94e1ee852b55a24296e8c02387ebdaef"
     },
     "Settings-Catalog.md": {
-      "bytes": 116326,
-      "hash": "e3554d6537c9f31cf353114a80cd995482a4d9e67156e10c438c09203350b44c"
+      "bytes": 116786,
+      "hash": "99cc87d62ed666bea96007fe5b0443effbc231bc42d03d74934b8f26fadd5407"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2080,
@@ -2392,6 +2400,10 @@
       "bytes": 1201,
       "hash": "4f951079bd508e10fb7539b9156023fabe3d63da39487dcdc768b74d9fd313a6"
     },
+    "ZH-显示-Parallax-鸣笛预测.md": {
+      "bytes": 1197,
+      "hash": "1ab9b480d15100927c87ff2d1e0deb997ae2cb4ccdb70227f30288aa51a1a86f"
+    },
     "ZH-显示时间信息.md": {
       "bytes": 1124,
       "hash": "240215c5fed71f5756c49535a09e44f89bb07fc3027f4166cb6aac0d5f16251f"
@@ -2799,7 +2811,7 @@
   },
   "review": {
     "current": 2,
-    "needs_review": 230
+    "needs_review": 231
   },
   "schemaVersion": 1,
   "settings": {
@@ -6677,6 +6689,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "20e3fa0c8147c4451e52559a3be006ce6f0cd092d62a3520680ca63ce6a893f7"
+    },
+    "ParallaxHorn": {
+      "group": "DISP_SCREEN",
+      "locales": {
+        "en": {
+          "anchor": "ParallaxHorn",
+          "factsHash": "5882598c350afb563e149f499b161f3f6ad33c971131340265a1f75b1d64e124",
+          "page": "EN-Parallax-horn-prediction.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "ParallaxHorn",
+          "factsHash": "b3661895a26ffa40bf264b3d0b59cb76fc8224315c8bd6618d496a34f856e1c5",
+          "page": "KO-Parallax-경적-예측-표시(0).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "ParallaxHorn",
+          "factsHash": "319689b4bdec0b1bcb4622df3432fd38382756d6886fd884971f4be84c3e739b",
+          "page": "ZH-显示-Parallax-鸣笛预测.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "ff48b1a449258884c84e6e717ac6a662108be6630bd945d24ba35d9ae5521bab"
     },
     "PathOffset": {
       "group": "STEER_CENTER",
