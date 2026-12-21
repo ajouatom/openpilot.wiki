@@ -16,7 +16,7 @@
 0: 关闭 1: 变道和转弯 2: 变道、转弯和控速 3: 仅控速
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="6137214655232451237206275c9c3311b8de1f6a6ee585f0dcb84df79c2e83d4" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6137214655232451237206275c9c3311b8de1f6a6ee585f0dcb84df79c2e83d4" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

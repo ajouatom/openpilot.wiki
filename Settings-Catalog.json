@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "8adce924a8968d26c94d5cb555c18420a6b15082",
-  "contentHash": "2e79ed38dfe00c7c25d5a07a3e1bf0542b858d78e6c72ad77b782fc3fef0833a",
-  "generatedAt": "2026-12-21T05:02:15Z",
+  "catalogCommit": "b90ea9e312ef2e9cd72cd2319e738e596ce75eb8",
+  "contentHash": "e5f18b29323aa29478c1ca83eb241c34726abfa86dc55ac4efcc0bee8ef91dd1",
+  "generatedAt": "2026-12-21T06:34:16Z",
   "locales": [
     "ko",
     "en",
@@ -13,8 +13,8 @@
       "hash": "225e57ac8a9c107ab7c996676fc28dc91e76561a1a8f57240bcf642a5c5a3c8b"
     },
     "EN-ATC-AutoTurnControl.md": {
-      "bytes": 3683,
-      "hash": "27cc207b1ac77a35908b6a69dba55749406b59e12a947d9ce4952190e763ff15"
+      "bytes": 3909,
+      "hash": "4797b1a31811565bf166fd121d2b676571f910b08df555139e36c29696049204"
     },
     "EN-ATC-Helper-Map-display(0).md": {
       "bytes": 2014,
@@ -169,8 +169,8 @@
       "hash": "2ea5cce981431dcc5d1be8c7618b3f216b45fcb3a7a9f6409168a288d235ba13"
     },
     "EN-Carrot-Cruise-Mode.md": {
-      "bytes": 2738,
-      "hash": "2bc15b4e5b145b21283a13707af82a6a8ea879c22c50c498d0ccc2bb3035fdf1"
+      "bytes": 3212,
+      "hash": "ad98fa92981cab11fb74269bb33a32e7c34ea18532cccf49cc85d25a7d4d579e"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -945,8 +945,8 @@
       "hash": "c7935545474e9f40c7b9b69ff5c8b5cf27e79f582d994cd8f2df6c386bdce781"
     },
     "KO-ATC-AutoTurnControl(0).md": {
-      "bytes": 3949,
-      "hash": "c75c3e2b26b208ac14e17d6584c6be779f65211fc173144fc690b122ebc0ddc3"
+      "bytes": 4275,
+      "hash": "244c2d0b36a33051fb71281a72dd5eb668ac232bbcda556b9506ac78ae1ba7f4"
     },
     "KO-ATC-Helper-맵전환(0).md": {
       "bytes": 2080,
@@ -1369,8 +1369,8 @@
       "hash": "4237219940a0aea39c00ca61242dee80a3b7c8c540ca121c67dfa14fe1ca63c1"
     },
     "KO-당근크루즈모드.md": {
-      "bytes": 3029,
-      "hash": "5339fdddcad22560f1b886ddd3ca9dc3be2d3161aa53cc11a93bfeda37924fe7"
+      "bytes": 3652,
+      "hash": "a222d9bdded40e23cce3138ef7126bcf74dc5ee7bb55094d42174d83549f1add"
     },
     "KO-도로제한속도맞춤(-1).md": {
       "bytes": 2594,
@@ -1889,8 +1889,8 @@
       "hash": "01326f3f78d584749ed13e2af89a3b602dfa63879282e8fd2dc4f54e06cfbc18"
     },
     "ZH-ATC-自动转向控制.md": {
-      "bytes": 3326,
-      "hash": "123ab11ec6aad0409831d9675f0850260ceea66cdc579710d82c0ef2a17e91b9"
+      "bytes": 3534,
+      "hash": "6a392001e0356177e2268c4ae452334dd413290125ba4136184f03356a199d95"
     },
     "ZH-ATC-转向速度(20).md": {
       "bytes": 1580,
@@ -2581,8 +2581,8 @@
       "hash": "4760d28ed7bfe202fa5d2dd5ad8092095c676e0f587f726021586c360b652b20"
     },
     "ZH-胡萝卜巡航模式.md": {
-      "bytes": 2617,
-      "hash": "458cf2b498bafd31fc2047b256ebc2b34fe08ce6a002038a7fe4909c1c00399c"
+      "bytes": 3068,
+      "hash": "70ed5b4f6542c7761137d3c514e3edfcca8d29c19b622d53c6a7bd14733d0984"
     },
     "ZH-自动加速至-(100).md": {
       "bytes": 1338,
@@ -2810,8 +2810,8 @@
     }
   },
   "review": {
-    "current": 4,
-    "needs_review": 229
+    "current": 5,
+    "needs_review": 228
   },
   "schemaVersion": 1,
   "settings": {
@@ -3422,22 +3422,22 @@
           "anchor": "AutoTurnControl",
           "factsHash": "6195793949b2816d9575ca54afa233458cf003777cd766260121250cdc284045",
           "page": "EN-ATC-AutoTurnControl.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "AutoTurnControl",
           "factsHash": "b1b637f8eeddb73062a31542f653521823952f2d6945f95433d8ffaa4d574639",
           "page": "KO-ATC-AutoTurnControl(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "AutoTurnControl",
           "factsHash": "6137214655232451237206275c9c3311b8de1f6a6ee585f0dcb84df79c2e83d4",
           "page": "ZH-ATC-自动转向控制.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0"
     },
     "AutoTurnControlRightLaneChange": {
@@ -3770,25 +3770,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "d5691f11c3abc27f977d9009b4930fd80f9260c98597795339bc79d866fc12e5",
+          "factsHash": "a64a3db2a1c1782f61943e973a3591c91ba2512613b5fba44729ee4b0bac0673",
           "page": "EN-Carrot-Cruise-Mode.md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "2578277669a00534c5daec46943ccd7319912f06f8fdebed1e69834bdf36447d",
+          "factsHash": "9b56cd6bd209acade6171698053a4fdf3dc6b2c9cb96f6de24d784e5f83b2611",
           "page": "KO-당근크루즈모드.md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "e3fd16fd85579e7705d013cd426d1f1ec2957c753c61f38fa69dfb3ff6457989",
+          "factsHash": "926c067590733e24030017105a30dfba68c7629edc0720b2f21821b13963ca5e",
           "page": "ZH-胡萝卜巡航模式.md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80"
+      "semanticHash": "8846b8223ad8c3fc08625477d86e580ff1de7b13c89352b4ee5f624f0dbf2e00"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",

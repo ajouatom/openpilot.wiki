@@ -16,7 +16,7 @@
 0: 사용 안 함 1: 차선변경·턴 2: 차선변경·턴 + 속도 제어 3: 속도 제어만
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="b1b637f8eeddb73062a31542f653521823952f2d6945f95433d8ffaa4d574639" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="b1b637f8eeddb73062a31542f653521823952f2d6945f95433d8ffaa4d574639" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

@@ -16,7 +16,7 @@
 0: Off 1: Lane changes and turns 2: Lane changes, turns and speed control 3: Speed control only
 
 <!-- CARROT:AUTO:BEGIN AutoTurnControl -->
-<!-- CARROT:AUTO:SOURCE facts="6195793949b2816d9575ca54afa233458cf003777cd766260121250cdc284045" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="6195793949b2816d9575ca54afa233458cf003777cd766260121250cdc284045" semantic="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
