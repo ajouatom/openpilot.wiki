@@ -16,7 +16,7 @@
 Parallax 辅助范围 0: 原有方式 1: 仅加减速 2: 加减速和转向 3: 按条件自动切换，启动时关闭 模式 3 需将 LFA 按钮模式设为 2。短按并松开 LFA 进入待命，再按一次取消。普通巡航需单独开启。 comma four 上的 Carrot 灰色表示待命，绿色表示工作中。需由 CarrotPilot 控制车速，并满足信号灯停车、通过路口或导航转弯等条件。 模式 1–3 需使用 Jetson Springbock 或 NOO v8。首次设置后联网并重启两台设备。麦克风特征通过 USB 传输，无音频也可运行。实验功能。
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseMode -->
-<!-- CARROT:AUTO:SOURCE facts="e3fd16fd85579e7705d013cd426d1f1ec2957c753c61f38fa69dfb3ff6457989" semantic="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e3fd16fd85579e7705d013cd426d1f1ec2957c753c61f38fa69dfb3ff6457989" semantic="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`
@@ -27,7 +27,22 @@ Parallax 辅助范围 0: 原有方式 1: 仅加减速 2: 加减速和转向 3: �
 <!-- CARROT:AUTO:END CarrotCruiseMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotCruiseMode -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" reviewed-at="2026-12-21T01:09:40+00:00" -->
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 行为
+
+模式 0 保持原有控制，模式 1 辅助加减速，模式 2 增加转向辅助。模式 3 仅在普通巡航期间满足条件时提供辅助。
+<!-- CARROT:SECTION:END BEHAVIOR -->
+<!-- CARROT:SECTION:BEGIN USAGE -->
+### 使用
+
+模式 3 下将 LFA 按钮模式设为 2，短按并松开 LFA。comma four 车速上方的灰色 **Carrot** 表示待命，绿色表示正在辅助。再次短按取消待命并隐藏标记。
+<!-- CARROT:SECTION:END USAGE -->
+<!-- CARROT:SECTION:BEGIN REFERENCE -->
+### 参考
+
+LFA 不会启动普通巡航。需由 CarrotPilot 控制车速，并满足信号灯停车、导航转弯等条件。制动保持和软保持优先显示。
+<!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CarrotCruiseMode -->
 
 <!-- CARROT:SETTING:END CarrotCruiseMode -->

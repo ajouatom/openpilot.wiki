@@ -1,7 +1,7 @@
 {
   "catalogCommit": "7c8f85d45486c6494ba8334a997108d4856f71b9",
-  "contentHash": "a17fb8adf3200c3fa72d779ddf3e1986f2b3459276d28f473eb67b57ef9fa846",
-  "generatedAt": "2026-12-21T01:08:40Z",
+  "contentHash": "687e81bbfdc5b9eb8744a5b93167317641ac5496d84145443005e5b24d3e82a2",
+  "generatedAt": "2026-12-21T01:11:58Z",
   "locales": [
     "ko",
     "en",
@@ -169,8 +169,8 @@
       "hash": "2ea5cce981431dcc5d1be8c7618b3f216b45fcb3a7a9f6409168a288d235ba13"
     },
     "EN-Carrot-Cruise-Mode.md": {
-      "bytes": 1723,
-      "hash": "d5207d275f85367c0780478e7f2193e3178ad060ede62b3da6249eda3c27454e"
+      "bytes": 2738,
+      "hash": "2bc15b4e5b145b21283a13707af82a6a8ea879c22c50c498d0ccc2bb3035fdf1"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -445,8 +445,8 @@
       "hash": "42956f2f6d81356d4780bc5eac20cec0583fbf9a32ddfc0b607731fd592a924c"
     },
     "EN-LFA-Button-Mode(0).md": {
-      "bytes": 2112,
-      "hash": "dbaa4491a0a036da2b21682ff0213cebf61138caecbcc595bc584450c2b043c1"
+      "bytes": 2362,
+      "hash": "7a5acc7520ce5ceb3b1eabdc66ac7d269fe0698ebdb217dabb276c743170a5a8"
     },
     "EN-Lane-Change-Response-(100-).md": {
       "bytes": 2204,
@@ -1057,8 +1057,8 @@
       "hash": "6c5f39cde317865c8bb2d7b48d14cae347e9e6bce7fcdfaaf81b8c9d077bc849"
     },
     "KO-LFA버튼작동모드(0).md": {
-      "bytes": 2205,
-      "hash": "ad857931cae79ac43f7df4f95392854b532567567979f016aaf90c40aa58d18e"
+      "bytes": 2552,
+      "hash": "749f00ae6fbfe014351c6cacf9ec3eccc2dae8873769044dd6381c3683bb2a42"
     },
     "KO-LatSmoothSec(13)x0.01.md": {
       "bytes": 2171,
@@ -1361,8 +1361,8 @@
       "hash": "4237219940a0aea39c00ca61242dee80a3b7c8c540ca121c67dfa14fe1ca63c1"
     },
     "KO-당근크루즈모드.md": {
-      "bytes": 1878,
-      "hash": "f827cf486ae2effa0e4a06651ee1be46cbddf4ebe4a032db1338b935314a6fce"
+      "bytes": 3029,
+      "hash": "5339fdddcad22560f1b886ddd3ca9dc3be2d3161aa53cc11a93bfeda37924fe7"
     },
     "KO-도로제한속도맞춤(-1).md": {
       "bytes": 2594,
@@ -1941,8 +1941,8 @@
       "hash": "d2742bf1d08b57572df44c53870f6fb623937266198bb789a3d93e5c53455afd"
     },
     "ZH-LFA-按钮模式(0).md": {
-      "bytes": 1403,
-      "hash": "d90fd21319567dfc1d89a65495b780aa03aba568d4c0ea61cc45c333cd143abc"
+      "bytes": 2194,
+      "hash": "ee2f13c1a7b70c4899be5c4d7d6398e171bd722f0d5eee749f3f9012d66ce85f"
     },
     "ZH-Mapbox-样式.md": {
       "bytes": 1100,
@@ -2569,8 +2569,8 @@
       "hash": "4760d28ed7bfe202fa5d2dd5ad8092095c676e0f587f726021586c360b652b20"
     },
     "ZH-胡萝卜巡航模式.md": {
-      "bytes": 1757,
-      "hash": "1263066f9a39ad0b67ac92bd0573e8ee8c05871e7b78987eda1810b127d48085"
+      "bytes": 2617,
+      "hash": "458cf2b498bafd31fc2047b256ebc2b34fe08ce6a002038a7fe4909c1c00399c"
     },
     "ZH-自动加速至-(100).md": {
       "bytes": 1338,
@@ -2798,8 +2798,8 @@
     }
   },
   "review": {
-    "current": 2,
-    "needs_review": 230
+    "current": 4,
+    "needs_review": 228
   },
   "schemaVersion": 1,
   "settings": {
@@ -3760,22 +3760,22 @@
           "anchor": "CarrotCruiseMode",
           "factsHash": "d5691f11c3abc27f977d9009b4930fd80f9260c98597795339bc79d866fc12e5",
           "page": "EN-Carrot-Cruise-Mode.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CarrotCruiseMode",
           "factsHash": "2578277669a00534c5daec46943ccd7319912f06f8fdebed1e69834bdf36447d",
           "page": "KO-당근크루즈모드.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CarrotCruiseMode",
           "factsHash": "e3fd16fd85579e7705d013cd426d1f1ec2957c753c61f38fa69dfb3ff6457989",
           "page": "ZH-胡萝卜巡航模式.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80"
     },
     "CarrotTireTrajectory": {
@@ -6035,22 +6035,22 @@
           "anchor": "LfaButtonMode",
           "factsHash": "f7164c955a5e213726144321db55786f8c438b5890ba227880cb8bcc1a7344e7",
           "page": "EN-LFA-Button-Mode(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "LfaButtonMode",
           "factsHash": "1ee0084aa3b4e79db89b1b7ba1d650ee360de77580c3c5b93b6ca94d54b06d2d",
           "page": "KO-LFA버튼작동모드(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "LfaButtonMode",
           "factsHash": "d5145a6de363685e6b78c36516d990609c90acca6f3fd30ea9312c09f197c66b",
           "page": "ZH-LFA-按钮模式(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "1ec718c9319bd036a161d67b63e469fe930c82efd3bd025358a5decc94b2f9ba"
     },
     "LongActuatorDelay": {

@@ -16,7 +16,7 @@
 0: 조향 보조 켜기·끄기 1: 감속 정지 후 대기 2: 당근크루즈 버튼으로 사용 짧게 눌렀다 떼면 당근크루즈모드 0은 켜기, 1·2는 켜기·끄기, 3은 Carrot 대기·해제. 모드 3에서 일반 크루즈는 별도로 켜야 함. 길게 누르면 레인모드 속도 조건 전환.
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="1ee0084aa3b4e79db89b1b7ba1d650ee360de77580c3c5b93b6ca94d54b06d2d" semantic="1ec718c9319bd036a161d67b63e469fe930c82efd3bd025358a5decc94b2f9ba" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1ee0084aa3b4e79db89b1b7ba1d650ee360de77580c3c5b93b6ca94d54b06d2d" semantic="1ec718c9319bd036a161d67b63e469fe930c82efd3bd025358a5decc94b2f9ba" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
@@ -27,25 +27,21 @@
 <!-- CARROT:AUTO:END LfaButtonMode -->
 
 <!-- CARROT:MANUAL:BEGIN LfaButtonMode -->
-<!-- CARROT:REVIEW reviewed-for="9c4b44838ae0dcff4397e38c706817d14778d81d616a5617a32fbc5b2d88e8ff" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="1ec718c9319bd036a161d67b63e469fe930c82efd3bd025358a5decc94b2f9ba" reviewed-at="2026-12-21T01:09:40+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-선택값에 따라 다음과 같이 동작합니다.
-
-- `0` — 일반
-- `1` — 감속정지&Ready
-- `2` — 당근크루즈
+짧게 눌렀다 떼면 0은 조향 보조를 전환하고, 1은 감속 정지 대기를 선택하며, 2는 당근크루즈 버튼으로 사용합니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
-
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-정차 상태에서 모드를 선택한 뒤 짧게 누르기·길게 누르기·취소 동작을 각각 확인합니다.
+2를 선택하면 당근크루즈모드 0에서는 켜기, 1·2에서는 켜기와 끄기, 3에서는 대기와 해제를 전환합니다. 모드 3에서 회색 **Carrot**이 보이면 버튼이 인식된 상태입니다. 일반 크루즈는 별도로 켜세요.
 <!-- CARROT:SECTION:END USAGE -->
-
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 참고
+
+길게 누르면 레인모드 속도 조건이 바뀝니다. 짧게 눌러도 아무 표시가 없으면 홀드 표시와 해당 차종의 LFA 입력 지원 여부를 확인하세요.
 
 [관련 사용자 가이드](https://github.com/ajouatom/openpilot/blob/carrot-wip/docs/user/ko/buttons-presets.md)
 <!-- CARROT:SECTION:END REFERENCE -->
