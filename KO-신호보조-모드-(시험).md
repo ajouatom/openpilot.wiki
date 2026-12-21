@@ -13,10 +13,10 @@
 
 `SignalAssistMode`
 
-0: 사용 안 함 1: 신호 표시·알림 + 정차 중 적색 신호 출발 제한 2: 1번 + 주행 중 적색 신호 감속 준비 오인식·미감지 가능. 보조 감속만으로는 정지하지 않음.
+0: 사용 안 함 1: 신호 표시·알림 + 정차 중 적색 신호 출발 제한 2: 1번 + 주행 중 적색 신호 감속 준비 콤마3·3X(1928×1208)는 1·2 모두 신호색 표시만 지원 오인식·미감지 가능. 보조 감속만으로는 정지하지 않음.
 
 <!-- CARROT:AUTO:BEGIN SignalAssistMode -->
-<!-- CARROT:AUTO:SOURCE facts="92f93ca2762de4f1562b5e6b93ebb12ef2e4a9b8a8f1adb5ff369e5a9d468acc" semantic="751367546a4df7e7d2a89f2639eba4c45e6ce153f7bb92e0208aaed1e76f9a27" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="357e2591b4c6092dd4a5149db5766b70fb38dca30bc866bf4c32427dacdd725c" semantic="6bb04759f9ab8af0036b1b38d9bcafc7f8e1886adf8fa7664707bfd6420e5985" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

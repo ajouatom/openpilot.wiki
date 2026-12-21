@@ -13,10 +13,10 @@
 
 `SignalAssistMode`
 
-0: 关闭 1: 显示、提醒和停车时红灯限制起步 2: 模式 1 加行驶中红灯预减速 可能误检或漏检，仅靠辅助减速无法停车。
+0: 关闭 1: 显示、提醒和停车时红灯限制起步 2: 模式 1 加行驶中红灯预减速 comma 3 和 3X（1928×1208）的模式 1 和 2 均仅显示信号灯颜色。 可能误检或漏检，仅靠辅助减速无法停车。
 
 <!-- CARROT:AUTO:BEGIN SignalAssistMode -->
-<!-- CARROT:AUTO:SOURCE facts="9ee385623e277347346ed97b6a6da62188730a0136c20d4b98e110f1683e4e56" semantic="751367546a4df7e7d2a89f2639eba4c45e6ce153f7bb92e0208aaed1e76f9a27" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3b3f655aa1ae5e8a7c91f8442c3794ab0471f657a9124355a74463e1c00d4ed3" semantic="6bb04759f9ab8af0036b1b38d9bcafc7f8e1886adf8fa7664707bfd6420e5985" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

@@ -16,7 +16,7 @@
 When to use Parallax 0: Standard control 1: Speed only 2: Speed and steering 3: Automatic selection, off at startup During a lane change or detected driver steering, standard steering takes over. For mode 3, set LFA Button Mode to 2. Tap and release LFA to arm or disarm. Engage regular cruise separately. On comma four, gray Carrot means standby and green means active. CarrotPilot must control speed and a condition such as a signal stop, intersection crossing or guided turn must apply. Modes 1–3 require Jetson Springbock or NOO v8. Connect to the internet and restart both devices after setup. Microphone features travel over USB when available. Experimental.
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseMode -->
-<!-- CARROT:AUTO:SOURCE facts="a64a3db2a1c1782f61943e973a3591c91ba2512613b5fba44729ee4b0bac0673" semantic="8846b8223ad8c3fc08625477d86e580ff1de7b13c89352b4ee5f624f0dbf2e00" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="1342895698fcf5f88296c0f6aaa4fa8b0edfac7959744c2f02e215b3b14d2db2" semantic="967d834c29b96569042ca04a1176d9359e45379b967597d64896c0bb55f63ca4" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

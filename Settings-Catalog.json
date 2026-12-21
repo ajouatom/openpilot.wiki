@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b90ea9e312ef2e9cd72cd2319e738e596ce75eb8",
-  "contentHash": "e5f18b29323aa29478c1ca83eb241c34726abfa86dc55ac4efcc0bee8ef91dd1",
-  "generatedAt": "2026-12-21T06:34:16Z",
+  "catalogCommit": "67da04a7dbc353ac426201367fba5f39cc37b175",
+  "contentHash": "f639da434904beba728e869d002d8f9175bad153a2b047099408bab91c300368",
+  "generatedAt": "2026-12-21T12:29:16Z",
   "locales": [
     "ko",
     "en",
@@ -169,8 +169,8 @@
       "hash": "2ea5cce981431dcc5d1be8c7618b3f216b45fcb3a7a9f6409168a288d235ba13"
     },
     "EN-Carrot-Cruise-Mode.md": {
-      "bytes": 3212,
-      "hash": "ad98fa92981cab11fb74269bb33a32e7c34ea18532cccf49cc85d25a7d4d579e"
+      "bytes": 3217,
+      "hash": "e97d57e217d15afb39492fdd6a2a9e954c110f4f33508757401b5c2c76fc8410"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -701,8 +701,8 @@
       "hash": "aee271e0d6bee64a062b6c2e5bd638b044c5d67d31f0aa1d4593dd140098bd97"
     },
     "EN-Signal-Assistance-Mode-(Trial).md": {
-      "bytes": 1657,
-      "hash": "4b38119489dc4a5415fa5672ec2f194edaad5a7f3104345aad37506b8378b505"
+      "bytes": 1728,
+      "hash": "63e891a5b2150f3e96d1e28e76ec6037f1b86656cb190f4d5095d4e5b5728eb9"
     },
     "EN-Sound-Language.md": {
       "bytes": 1556,
@@ -1369,8 +1369,8 @@
       "hash": "4237219940a0aea39c00ca61242dee80a3b7c8c540ca121c67dfa14fe1ca63c1"
     },
     "KO-당근크루즈모드.md": {
-      "bytes": 3652,
-      "hash": "a222d9bdded40e23cce3138ef7126bcf74dc5ee7bb55094d42174d83549f1add"
+      "bytes": 3644,
+      "hash": "d98d86517917e8133db4d100b958ed4552b33c36ea60b5b0205ad358c3ab5bfa"
     },
     "KO-도로제한속도맞춤(-1).md": {
       "bytes": 2594,
@@ -1505,8 +1505,8 @@
       "hash": "3844faa663fa4c1089640dfe1f908693b2b29d1a3dc84897df37a7df343445f1"
     },
     "KO-신호보조-모드-(시험).md": {
-      "bytes": 1787,
-      "hash": "90e0651eb24548ed40cb4df69ad4f33143f81e3e170d663460ae0f5c25a26bd2"
+      "bytes": 1853,
+      "hash": "85f0738bce73b56d2d09884765131a988a26f44378fc09eb58608f5dca7c927d"
     },
     "KO-안전벨트감지안함.md": {
       "bytes": 2106,
@@ -2033,8 +2033,8 @@
       "hash": "1e294c209983d39ab862cbd4cfb6ba76c58d3f6961e56329eccf2b52c6b042dd"
     },
     "ZH-信号辅助模式(试验).md": {
-      "bytes": 1332,
-      "hash": "bd54a948e2b88f492f14354c37676f5006d86a508e30ac68ab4268a63f563c75"
+      "bytes": 1411,
+      "hash": "54a02ca3a1367ca4669604f5980f7d0b0548250493ce98a23b5ed814cd706408"
     },
     "ZH-停止-启动灵敏度(50)x0.01.md": {
       "bytes": 2486,
@@ -2581,8 +2581,8 @@
       "hash": "4760d28ed7bfe202fa5d2dd5ad8092095c676e0f587f726021586c360b652b20"
     },
     "ZH-胡萝卜巡航模式.md": {
-      "bytes": 3068,
-      "hash": "70ed5b4f6542c7761137d3c514e3edfcca8d29c19b622d53c6a7bd14733d0984"
+      "bytes": 3073,
+      "hash": "e2ab7b97b82717b4a2f41d2e3dac509b232e0d1b73fbb95b4d42d6bd7ed7d995"
     },
     "ZH-自动加速至-(100).md": {
       "bytes": 1338,
@@ -2810,8 +2810,8 @@
     }
   },
   "review": {
-    "current": 5,
-    "needs_review": 228
+    "current": 4,
+    "needs_review": 229
   },
   "schemaVersion": 1,
   "settings": {
@@ -3770,25 +3770,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "a64a3db2a1c1782f61943e973a3591c91ba2512613b5fba44729ee4b0bac0673",
+          "factsHash": "1342895698fcf5f88296c0f6aaa4fa8b0edfac7959744c2f02e215b3b14d2db2",
           "page": "EN-Carrot-Cruise-Mode.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "9b56cd6bd209acade6171698053a4fdf3dc6b2c9cb96f6de24d784e5f83b2611",
+          "factsHash": "31373686f8c65013d7738f587e65d3841b1bb3130fac878717373d764bfb1883",
           "page": "KO-당근크루즈모드.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CarrotCruiseMode",
-          "factsHash": "926c067590733e24030017105a30dfba68c7629edc0720b2f21821b13963ca5e",
+          "factsHash": "8b5f27166196201298fa5a834768973f960a18c5e97650f7dd593c8f58aef25c",
           "page": "ZH-胡萝卜巡航模式.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "8846b8223ad8c3fc08625477d86e580ff1de7b13c89352b4ee5f624f0dbf2e00"
+      "reviewStatus": "needs_review",
+      "semanticHash": "967d834c29b96569042ca04a1176d9359e45379b967597d64896c0bb55f63ca4"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
@@ -7245,25 +7245,25 @@
       "locales": {
         "en": {
           "anchor": "SignalAssistMode",
-          "factsHash": "e3471d0f5f495f14bb54590e88e7983c7bf858fd0c7a95750f7416b5c495b17d",
+          "factsHash": "feb78dc1af14f23ce8fd75f8792fb166bb6fb7eff634cb4498467c7cb546b4dc",
           "page": "EN-Signal-Assistance-Mode-(Trial).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "SignalAssistMode",
-          "factsHash": "92f93ca2762de4f1562b5e6b93ebb12ef2e4a9b8a8f1adb5ff369e5a9d468acc",
+          "factsHash": "357e2591b4c6092dd4a5149db5766b70fb38dca30bc866bf4c32427dacdd725c",
           "page": "KO-신호보조-모드-(시험).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "SignalAssistMode",
-          "factsHash": "9ee385623e277347346ed97b6a6da62188730a0136c20d4b98e110f1683e4e56",
+          "factsHash": "3b3f655aa1ae5e8a7c91f8442c3794ab0471f657a9124355a74463e1c00d4ed3",
           "page": "ZH-信号辅助模式(试验).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "751367546a4df7e7d2a89f2639eba4c45e6ce153f7bb92e0208aaed1e76f9a27"
+      "semanticHash": "6bb04759f9ab8af0036b1b38d9bcafc7f8e1886adf8fa7664707bfd6420e5985"
     },
     "SoftHoldOnCancel": {
       "group": "BASIC_AUTOCRUISE",
