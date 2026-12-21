@@ -13,10 +13,10 @@
 
 `CarrotCruiseMode`
 
-胡萝卜巡航启用时应用 Parallax 0: 原有方式 1: 仅加减速 2: 加减速和转向 3: 启动时关闭。短按 LFA（按键模式 2）切换 PX READY 待命。巡航时在信号灯停车、起步后直行、转弯或分岔时使用加减速和转向。弯道和静止前车仅辅助减速 模式 1–3 通过 USB 向 Jetson 发送麦克风声音特征。无声音输入也可运行。 选择 Springbock 后重启 comma 和 Jetson。首次准备需联网。预热或出错时使用原有方式。实验功能。
+Parallax 辅助范围 0: 原有方式 1: 仅加减速 2: 加减速和转向 3: 按条件自动切换，启动时关闭 模式 3 需将 LFA 按钮模式设为 2。短按并松开 LFA 进入待命，再按一次取消。普通巡航需单独开启。 comma four 上的 Carrot 灰色表示待命，绿色表示工作中。需由 CarrotPilot 控制车速，并满足信号灯停车、通过路口或导航转弯等条件。 模式 1–3 需使用 Jetson Springbock 或 NOO v8。首次设置后联网并重启两台设备。麦克风特征通过 USB 传输，无音频也可运行。实验功能。
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseMode -->
-<!-- CARROT:AUTO:SOURCE facts="f2f0c0828f4f2764707b1ead76e7cc1467c40712e495c783115006497d961bcd" semantic="cdeddbf414e4aebceab04c6327b9d1defe896bcf20e43f439a74e86c712e0ae4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e3fd16fd85579e7705d013cd426d1f1ec2957c753c61f38fa69dfb3ff6457989" semantic="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `0`

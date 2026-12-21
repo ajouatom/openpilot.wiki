@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0: Standard 1: Slow to a stop and wait 2: Enable Carrot Cruise (short presses toggle it in Parallax modes 1 and 2, toggle PX READY in mode 3, initially off)
+0: Toggle steering assistance 1: Slow to a stop and wait 2: Use LFA for Carrot Cruise Tap and release to enable Carrot Cruise in mode 0, toggle it in modes 1–2 or toggle Carrot standby in mode 3. Engage regular cruise separately in mode 3. A long press toggles the lane mode speed condition.
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="9e9824f59244376ef9823d17a9661eae67d953724700df5d8ef77a1dbe8e9154" semantic="64d5200729f175e78b3d53933abf273d123f7fa1c88a8b6b3d2b7e9c95848685" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="f7164c955a5e213726144321db55786f8c438b5890ba227880cb8bcc1a7344e7" semantic="1ec718c9319bd036a161d67b63e469fe930c82efd3bd025358a5decc94b2f9ba" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`

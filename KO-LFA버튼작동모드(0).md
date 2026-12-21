@@ -13,10 +13,10 @@
 
 `LfaButtonMode`
 
-0: 일반 1: 감속 정지 후 대기 2: 당근크루즈 켜기 (Parallax 모드 1·2는 짧게 누를 때마다 켜기·끄기, 3은 당크 레디 켜기·끄기, 부팅 시 꺼짐)
+0: 조향 보조 켜기·끄기 1: 감속 정지 후 대기 2: 당근크루즈 버튼으로 사용 짧게 눌렀다 떼면 당근크루즈모드 0은 켜기, 1·2는 켜기·끄기, 3은 Carrot 대기·해제. 모드 3에서 일반 크루즈는 별도로 켜야 함. 길게 누르면 레인모드 속도 조건 전환.
 
 <!-- CARROT:AUTO:BEGIN LfaButtonMode -->
-<!-- CARROT:AUTO:SOURCE facts="ee1d4bf34ae6736e2f423ef61743a2771c9819a6b6984373eeaebf68eeaec1ca" semantic="64d5200729f175e78b3d53933abf273d123f7fa1c88a8b6b3d2b7e9c95848685" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1ee0084aa3b4e79db89b1b7ba1d650ee360de77580c3c5b93b6ca94d54b06d2d" semantic="1ec718c9319bd036a161d67b63e469fe930c82efd3bd025358a5decc94b2f9ba" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

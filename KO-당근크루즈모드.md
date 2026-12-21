@@ -13,10 +13,10 @@
 
 `CarrotCruiseMode`
 
-당근크루즈 활성 중 Parallax 적용 범위 0: 기존 방식 1: 가감속만 2: 가감속과 조향 3: 부팅 시 꺼짐. LFA 버튼 모드 2에서 짧게 눌러 당크 레디 또는 해제. 크루즈 작동 중 신호 정지·출발 후 직진·회전·분기에서 가감속과 조향, 커브·정지차량 접근은 감속 보조만 모드 1~3은 마이크 소리의 특징값을 USB로 Jetson에 전송. 소리 입력 없이도 작동함. Springbock 선택 후 콤마와 Jetson 모두 재부팅 필요. 첫 준비 시 인터넷 필요. 준비 전과 오류 시 기존 방식으로 작동함. 실험용.
+Parallax가 도와주는 범위 0: 기존 방식 1: 가감속만 2: 가감속과 조향 3: 조건부 자동 전환. 부팅 시 꺼짐 모드 3은 LFA버튼작동모드 2로 설정 후 LFA를 짧게 눌렀다 떼면 대기. 다시 누르면 해제. 일반 크루즈는 별도로 켜야 함. 콤마4의 Carrot 표시가 회색이면 대기, 녹색이면 작동 중. 당근파일럿이 가감속을 제어할 때 신호 정지·교차로 통과·회전 안내 등 조건에 따라 작동. 모드 1~3은 Jetson Springbock 또는 NOO v8 필요. 처음 설정하면 인터넷 연결 후 두 기기 모두 재부팅. 마이크 소리 특징을 USB로 전송하며 소리 없이도 작동. 실험용.
 
 <!-- CARROT:AUTO:BEGIN CarrotCruiseMode -->
-<!-- CARROT:AUTO:SOURCE facts="9fe361079946c68e77097a578931ed1461c8f4d934c639568fc9979cae65aa2e" semantic="cdeddbf414e4aebceab04c6327b9d1defe896bcf20e43f439a74e86c712e0ae4" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2578277669a00534c5daec46943ccd7319912f06f8fdebed1e69834bdf36447d" semantic="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
