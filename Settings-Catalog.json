@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "1f86c3da5cad718d0c4236026dd183ee1fb98eeb",
-  "contentHash": "8d0c5e2e7efaeafb297b221b98f10995bf9cd163315ba953e16f0b41ccbb148e",
-  "generatedAt": "2026-12-21T01:13:36Z",
+  "catalogCommit": "8adce924a8968d26c94d5cb555c18420a6b15082",
+  "contentHash": "2e79ed38dfe00c7c25d5a07a3e1bf0542b858d78e6c72ad77b782fc3fef0833a",
+  "generatedAt": "2026-12-21T05:02:15Z",
   "locales": [
     "ko",
     "en",
@@ -616,6 +616,10 @@
       "bytes": 2616,
       "hash": "06dd2e80d47ff9f621cac3e586c01a13f864722e92c5e1f64a40167865904e32"
     },
+    "EN-Parallax-highway-lane-centering.md": {
+      "bytes": 1349,
+      "hash": "ee8b7307f5ac55b3c4cbd39f03bdfdec76ce98ce56199d42e6325a8f5939f3b7"
+    },
     "EN-PowerOffTime(min).md": {
       "bytes": 1814,
       "hash": "591e032a816b36dc8c9f0218231b0c9fa9cd344816f5ea1fb492c329b3efe578"
@@ -1107,6 +1111,10 @@
     "KO-Panda-SPAS-송신-방식.md": {
       "bytes": 2756,
       "hash": "1bf9b11392596454a3e5fc82432c45581254ab890010b5ce2e1e9bb06de8c7b4"
+    },
+    "KO-Parallax-고속-차로-중앙-보정.md": {
+      "bytes": 1407,
+      "hash": "97f323a400735ecb258acd7d71e28c373fae4aa58d51c393c87c071968ed6a93"
     },
     "KO-RoadCam녹화.md": {
       "bytes": 2020,
@@ -1865,8 +1873,8 @@
       "hash": "6a8f67afc6f1bfa29875664d755b97af94e1ee852b55a24296e8c02387ebdaef"
     },
     "Settings-Catalog.md": {
-      "bytes": 116326,
-      "hash": "e3554d6537c9f31cf353114a80cd995482a4d9e67156e10c438c09203350b44c"
+      "bytes": 116856,
+      "hash": "1df4b449cd0b9c722db2f2eaa046fedc8ff98a580645f47d8a03686e866f2069"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2080,
@@ -1967,6 +1975,10 @@
     "ZH-Panda-SPAS-转向灯输出.md": {
       "bytes": 4475,
       "hash": "971e5214e4e5f348c29b2d9e0cb7bce81125a16d92bc31133772dc7397ef1153"
+    },
+    "ZH-Parallax-高速车道居中修正.md": {
+      "bytes": 1327,
+      "hash": "41b65ff0d583992b91b3d3ffb7031cb583c5aa9a50724e45a04cc9c083cf1547"
     },
     "ZH-TF1-跟车响应性.md": {
       "bytes": 2709,
@@ -2799,7 +2811,7 @@
   },
   "review": {
     "current": 4,
-    "needs_review": 228
+    "needs_review": 229
   },
   "schemaVersion": 1,
   "settings": {
@@ -6677,6 +6689,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "20e3fa0c8147c4451e52559a3be006ce6f0cd092d62a3520680ca63ce6a893f7"
+    },
+    "ParallaxLaneAssist": {
+      "group": "CRUISE_CARROT",
+      "locales": {
+        "en": {
+          "anchor": "ParallaxLaneAssist",
+          "factsHash": "81a121bd08da27a29b6fcd826e5185ac2d6d5dbe2acd79f56dce810dfdedcce6",
+          "page": "EN-Parallax-highway-lane-centering.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "ParallaxLaneAssist",
+          "factsHash": "4dade3e4e83ffe9c36c7128972a5a9faad09a1e2ffd6d5461070df9edc59e479",
+          "page": "KO-Parallax-고속-차로-중앙-보정.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "ParallaxLaneAssist",
+          "factsHash": "d9d7a5eb6a296ab0566966b1a0b4a3e125ce02668bb23605b586359269ae06cd",
+          "page": "ZH-Parallax-高速车道居中修正.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "9f6b6187c8cd4645042b11a363e533f1041baf8830107a2969695362ead3ddf5"
     },
     "PathOffset": {
       "group": "STEER_CENTER",
