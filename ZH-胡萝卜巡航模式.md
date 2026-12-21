@@ -27,11 +27,13 @@ Parallax 辅助范围 0: 原有方式 1: 仅加减速 2: 加减速和转向 3: �
 <!-- CARROT:AUTO:END CarrotCruiseMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotCruiseMode -->
-<!-- CARROT:REVIEW reviewed-for="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" reviewed-at="2026-12-21T01:09:40+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="8846b8223ad8c3fc08625477d86e580ff1de7b13c89352b4ee5f624f0dbf2e00" reviewed-at="2026-12-21T15:30:47+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 模式 0 保持原有控制，模式 1 辅助加减速，模式 2 增加转向辅助。模式 3 仅在普通巡航期间满足条件时提供辅助。
+
+模式 2 和 3 在变道过程中或检测到驾驶员转向时恢复原有转向控制，并在结束后保持约 0.75 秒。刚转完弯时，如果原有路径已经回正或转向另一侧，而 Parallax 再次要求大幅向原方向转弯，也会使用原有转向控制。高速直行时会平滑细小的转向变化。绿色提示也可能表示仅辅助加减速。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用

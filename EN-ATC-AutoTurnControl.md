@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" reviewed-at="2026-12-13T10:48:43+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" reviewed-at="2026-12-21T15:30:46+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -40,6 +40,8 @@ While a right ATC lane change is waiting, white/blue ordinary dashed lines and c
 The lane-change announcement plays once when an ATC lane change actually starts, including each subsequent lane, instead of at the navigation preparation transition. Navigation countdown waits for the sentence to finish once; vehicle alerts, including urgent warnings, can still interrupt immediately. This announcement does not play for a lane change initiated by the driver's ordinary turn signal, even when navigation points in the same direction.
 
 When the driver steers against an ATC lane change, the system cancels both the lane change and the automatic indicator request. The vehicle may finish flashing briefly.
+
+When an explicit left or right turn is within 40 m, a pending automatic lane change waits for the turn conditions. Lane changes already underway and driver lever requests keep their existing behavior. Fork guidance is unaffected.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

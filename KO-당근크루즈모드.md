@@ -27,11 +27,13 @@ Parallax가 도와주는 범위 0: 기존 방식 1: 가감속만 2: 가감속과
 <!-- CARROT:AUTO:END CarrotCruiseMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotCruiseMode -->
-<!-- CARROT:REVIEW reviewed-for="84302b7c30102e949940f1003fedd10c04a8d3861013ff3f1b3f8f943dd24e80" reviewed-at="2026-12-21T01:09:40+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="8846b8223ad8c3fc08625477d86e580ff1de7b13c89352b4ee5f624f0dbf2e00" reviewed-at="2026-12-21T15:30:46+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 0은 기존 방식, 1은 가감속 보조, 2는 가감속과 조향 보조입니다. 3은 일반 크루즈 주행 중 필요한 구간에서만 자동으로 보조합니다.
+
+모드 2와 3에서 차로 변경이 시작되거나 운전자 조향이 감지되면 기본 조향으로 돌아갑니다. 마지막 감지 후에도 약 0.75초간 유지합니다. 회전 안내가 끝난 직후 기본 경로가 곧게 펴지거나 반대를 향하는데 Parallax가 다시 회전 쪽으로 강하게 조향하려는 경우에도 기본 조향을 사용합니다. 고속 직선에서는 작은 조향 변화를 부드럽게 처리합니다. 녹색 표시 중에도 가감속만 보조할 수 있습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용

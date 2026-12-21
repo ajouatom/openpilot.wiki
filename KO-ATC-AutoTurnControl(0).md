@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" reviewed-at="2026-12-13T10:48:43+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" reviewed-at="2026-12-21T15:30:46+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -40,6 +40,8 @@ Waze 제한속도·단속 정보를 받으면서 Mapbox 경로·회전 안내를
 “차선변경합니다” 음성은 내비 준비 단계가 끝날 때가 아니라 ATC 차선변경이 실제 시작할 때 한 번 나옵니다. 다음 차선변경도 시작할 때 다시 안내합니다. 숫자 카운트다운은 문장이 한 번 끝날 때까지 기다리며, 긴급 경고 등 차량 알림은 즉시 우선합니다. 같은 방향의 내비 안내가 있어도 운전자가 일반 깜박이로 시작한 차선변경에는 이 음성이 나오지 않습니다.
 
 ATC가 시작한 차선변경 중 운전자의 반대 조향이 감지되면 차선변경과 자동 깜박이 요청을 함께 취소합니다. 차량의 잔여 점멸은 잠시 이어질 수 있습니다.
+
+좌회전·우회전 안내가 40m 이내로 가까워졌을 때 자동 차로 변경이 아직 대기 중이면 새로 진입하지 않고 회전 조건을 확인합니다. 이미 진행 중인 차로 변경이나 운전자 레버 요청은 그대로 처리합니다. 분기 안내에는 이 규칙을 적용하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoTurnControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoTurnControl -->
-<!-- CARROT:REVIEW reviewed-for="edbda12d6a17563ef0617240bc6fe0c3d5cde841b47c9a808b6a3336b40873cb" reviewed-at="2026-12-13T10:48:43+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="efa6027fb90bc05e57e67185ddf79ecacbeedbe08cc10a129176f3ed8e3f31b0" reviewed-at="2026-12-21T15:30:47+09:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -40,6 +40,8 @@ ATC 可以同时使用 Mapbox 路线和转向指引，以及 Waze 限速和测�
 变道语音在 ATC 实际开始变道时播放一次，而不是在导航准备阶段结束时播放；后续每次变道开始时也会提示。导航倒计时会等待这句话播放完一次，紧急警告等车辆提示仍可立即打断。 即使导航指引方向相同，驾驶员通过普通转向灯发起变道时也不会播放此语音。
 
 ATC 自动变道时，如果检测到驾驶员反向转动方向盘，系统会同时取消变道和自动转向灯请求。车辆转向灯可能会短暂继续闪烁。
+
+明确的左转或右转指引进入 40 米范围时，尚未开始的自动变道会等待转弯条件。已经开始的变道和驾驶员的拨杆请求仍按原有方式处理。分岔口指引不受影响。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->
