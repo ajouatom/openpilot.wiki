@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END LeadAccelResponseTF2 -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF2 -->
-<!-- CARROT:REVIEW reviewed-for="6c52a6ff5396848fdd6754ca0d55c19af3cdecb66b6e99ff303fddc761f3010d" reviewed-at="2026-10-05T01:00:23.780778+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="fcca22ea0acd4aefafb756511219dbe134c6edc82030ffb1e2ae59479137037b" reviewed-at="2026-12-22T00:49:08.151080+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 크루즈갭 2단계에서 공통값 또는 별도로 선택한 반응을 사용합니다. 높이면 더 빠르게 따라가며, 낮추면 간격을 더 여유 있게 회복합니다.
 
-공통값 또는 TF별 반응을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 낮은 값과 0을 올리거나 저장값을 바꾸지 않습니다.
+공통값 또는 TF별 반응을 정한 뒤 에코만 최대 2로 제한합니다. 안전·일반·고속은 선택값을 유지하며 낮은 값과 0을 올리거나 저장값을 바꾸지 않습니다.
 
 0~4단계의 추가 여유 유지에는 거리 범위를 적용합니다. 기준 거리 D는 속도×기본 TF＋설정된 정지거리이며 추가 여유를 제외합니다.
 

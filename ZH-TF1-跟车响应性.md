@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END LeadAccelResponseTF1 -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF1 -->
-<!-- CARROT:REVIEW reviewed-for="92118c8853805bdcfe52a1837ccd9c3dd6925e1d8ee95a39b9ae408011a0f056" reviewed-at="2026-10-05T01:00:23.807350+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="48504bfde3cbd3b692701ba4c961d428a5251c6c2b42394c01127c19216242b0" reviewed-at="2026-12-22T00:49:08.201464+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 巡航车距1级使用通用响应或单独设置。级别越高跟随越快，越低恢复车距越从容。
 
-确定通用值或车距专用响应后，节能最高2，安全最高3。普通和高速保留所选值，不提高较低值和0，也不改写保存值。
+确定通用值或车距专用响应后，节能最高2。安全、普通和高速保留所选值，不提高较低值和0，也不改写保存值。
 
 0～4级的额外余量保持受距离范围限制。基准D为车速×基本TF＋设定停车距离，不包括额外余量。
 
@@ -43,6 +43,7 @@
 - 达到1.5D：即使前车正在远离或已经停止，也按所选级别的速度回收余量。
 
 不会立即清空余量或直接增加加速度。基本TF、停车距离、制动限制及5级不增加额外余量的规则保持不变。
+车距1级且响应为5时，持续低速跟随同一辆前车且有足够余量时，舒适跟车目标最多缩短0.5米。停车后该调整停用，仍保留信号灯起步限制。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

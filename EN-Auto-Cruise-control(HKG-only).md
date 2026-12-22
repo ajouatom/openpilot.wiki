@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoCruiseControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCruiseControl -->
-<!-- CARROT:REVIEW reviewed-for="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" reviewed-at="2026-08-23T10:46:56+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" reviewed-at="2026-12-22T00:49:08.326935+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -37,6 +37,8 @@ This setting automatically activates cruise acceleration and braking when its co
 - `1` — Enables automatic cruise with the standard soft-hold behavior.
 - `2` — Enables automatic cruise with the soft-hold behavior intended for vehicles that report an error with the standard mode.
 - `3` — The current control path uses the same automatic-cruise and soft-hold behavior as `2`.
+
+With 1 and a positive CruiseOnDist, cruise may resume earlier when crawling toward a slowing lead. At higher speeds, engagement timing stays unchanged. When openpilot resumes longitudinal control, it can reduce initial acceleration behind a slowing radar lead.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

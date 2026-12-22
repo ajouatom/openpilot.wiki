@@ -28,14 +28,13 @@ Engage cruise after pedal release when the lead vehicle is within range.
 <!-- CARROT:AUTO:END CruiseOnDist -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseOnDist -->
-<!-- CARROT:REVIEW reviewed-for="0c44a52dc53d02fb2b5c312b7ff88bdfab957c811fecd2c138ecd67868f032bb" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d6377d0568395e386b2687b8e95221b9c58002cf3060ea29d839fe64703a30b8" reviewed-at="2026-12-22T00:49:08.326935+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
-Cruise ON when releasing the pedal and the front car gets close.
+A higher value allows cruise to engage at a greater distance after pedal release. Zero disables this distance trigger and early low-speed engagement. Other automatic engagement conditions remain available.
 
-- **Higher:** Increases the applicable distance or gap.
-- **Lower:** Decreases the distance or gap.
+With Auto Cruise 1, lateral assistance active and both pedals released, cruise can engage beyond this distance when crawling toward a slowing lead. This requires openpilot to handle cruise engagement.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

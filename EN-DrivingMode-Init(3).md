@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" reviewed-at="2026-12-22T00:49:08.082636+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Eco uses maximum acceleration ×0.9 and time gap ×1.1. Safe uses maximum acceleration ×0.8, time gap ×1.2 and more allowance for gentle stopping. Normal uses the baseline; High applies maximum acceleration ×1.2 and disables traffic stop/go detection.
 
-After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
+After resolving the common or gap-specific response, Eco caps it at 2. Safe, Normal and High retain the selected level. Stored values remain unchanged.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

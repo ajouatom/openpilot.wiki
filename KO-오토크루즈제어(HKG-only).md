@@ -27,7 +27,7 @@
 <!-- CARROT:AUTO:END AutoCruiseControl -->
 
 <!-- CARROT:MANUAL:BEGIN AutoCruiseControl -->
-<!-- CARROT:REVIEW reviewed-for="686814b2afc5769591dcd6e77c8b4ea3b65cc4c23c4b4437b0e289a38f9273d5" reviewed-at="2026-08-23T10:46:56+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" reviewed-at="2026-12-22T00:49:08.326935+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -37,6 +37,8 @@
 - `1` — 자동 크루즈와 기본 소프트홀드를 사용합니다.
 - `2` — 자동 크루즈를 사용하며, 기본 소프트홀드에서 오류가 발생하는 차량용 방식을 사용합니다.
 - `3` — 현재 제어 코드에서는 `2`와 같은 자동 크루즈 및 소프트홀드 방식으로 동작합니다.
+
+1을 선택하고 크루즈ON거리가 0보다 크면 서행 중 감속하는 앞차에 접근할 때 더 일찍 복귀할 수 있습니다. 중고속에서는 기존 복귀 시점을 유지하고 openpilot 가감속 제어가 재개될 때 레이더 앞차가 감속하고 있으면 초기 가속을 줄일 수 있습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

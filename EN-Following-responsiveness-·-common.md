@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END LeadAccelResponse -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponse -->
-<!-- CARROT:REVIEW reviewed-for="c487c8bba8fd571071a19fdbed3ea96f03f2b4dcf735b9e796ae232b73870670" reviewed-at="2026-10-11T08:11:40.285060+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="70336c8ba64d5c4e9a26ab98144a6d12657a9fbbfac91488fd2370cc9fc12748" reviewed-at="2026-12-22T00:49:08.092148+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Applies to cruise gaps set to Use common. Lower levels recover spacing more gradually; higher levels follow faster. Controls acceleration boost and recovery of extra headroom.
 
-After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
+After resolving the common or gap-specific response, Eco caps it at 2. Safe, Normal and High retain the selected level. Stored values remain unchanged.
 
 Additional headroom at levels 0–4 has a distance-limited hold. Reference D is speed × base TF + configured stopping distance, excluding extra headroom.
 
@@ -42,9 +42,10 @@ Additional headroom at levels 0–4 has a distance-limited hold. Reference D is 
 - From 1.2D to 1.5D: the retained envelope and replenishment rate decrease while low-speed recovery restrictions ease.
 - At or above 1.5D: recover at the selected level’s rate even for a pulling-away or stopped lead.
 
-This does not erase the allowance instantly or directly add acceleration. Level 5 bypasses this opening-gap allowance. Separately, every level can retain a bounded braking-onset distance while both vehicles brake and close, then reduce it gradually as speed falls. Track replacement, invalid input or disengagement clears that memory.
+This does not erase the allowance instantly or directly add acceleration. Level 5 bypasses this opening-gap allowance. The controller does not store the gap at the onset of braking.
 
 With ample measured and predicted reserve, the comfort TF reference can temporarily decrease by up to 0.4 seconds with a 0.7-second reference floor. This automatic adjustment leaves saved settings and physical-obstacle constraints unchanged; it is not a brake cap or guaranteed safe headway. Actual vehicle clearance and comfort remain unvalidated.
+At gap 1 with response 5, sustained crawling behind the same lead can reduce the comfort reference by up to 0.5 m when clearance permits. This adjustment ends at standstill. Signal holds remain active.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

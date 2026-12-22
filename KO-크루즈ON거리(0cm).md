@@ -28,14 +28,13 @@
 <!-- CARROT:AUTO:END CruiseOnDist -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseOnDist -->
-<!-- CARROT:REVIEW reviewed-for="0c44a52dc53d02fb2b5c312b7ff88bdfab957c811fecd2c138ecd67868f032bb" reviewed-at="2026-07-24T16:44:29+09:00" -->
+<!-- CARROT:REVIEW reviewed-for="d6377d0568395e386b2687b8e95221b9c58002cf3060ea29d839fe64703a30b8" reviewed-at="2026-12-22T00:49:08.326935+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
-페달을 땠을 때, 앞차가 가까워지면 크루즈ON.
+값이 클수록 페달을 놓은 뒤 더 먼 거리에서도 크루즈가 켜질 수 있습니다. 0이면 이 거리 조건과 저속 조기 복귀를 끄며 다른 자동 복귀 조건은 유지됩니다.
 
-- **값을 높이면:** 적용 거리 또는 간격이 커집니다.
-- **값을 낮추면:** 거리 또는 간격이 줄어듭니다.
+오토크루즈 1에서 조향 보조가 작동하고 두 페달을 놓은 채 감속 중인 앞차를 따라 서행하면 설정 거리 밖에서도 자동 복귀할 수 있습니다. 차량이 직접 크루즈 활성화를 담당하면 이 조기 복귀는 작동하지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

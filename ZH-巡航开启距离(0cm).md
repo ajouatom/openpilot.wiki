@@ -28,7 +28,15 @@
 <!-- CARROT:AUTO:END CruiseOnDist -->
 
 <!-- CARROT:MANUAL:BEGIN CruiseOnDist -->
-<!-- CARROT:REVIEW reviewed-for="" -->
+<!-- CARROT:REVIEW reviewed-for="d6377d0568395e386b2687b8e95221b9c58002cf3060ea29d839fe64703a30b8" reviewed-at="2026-12-22T00:49:08.326935+00:00" -->
+
+<!-- CARROT:SECTION:BEGIN BEHAVIOR -->
+### 动作
+
+数值越大，松开踏板后可开启巡航的距离越远。设为0会关闭此距离条件和低速提前恢复功能，其他自动开启条件仍然有效。
+
+自动巡航为1、横向辅助已开启且两个踏板均已松开时，低速接近减速的前车可在设定距离以外提前恢复巡航。此功能要求由openpilot负责开启巡航。
+<!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 参考

@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END LeadAccelResponseTF2 -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF2 -->
-<!-- CARROT:REVIEW reviewed-for="6c52a6ff5396848fdd6754ca0d55c19af3cdecb66b6e99ff303fddc761f3010d" reviewed-at="2026-10-05T01:00:23.808350+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="fcca22ea0acd4aefafb756511219dbe134c6edc82030ffb1e2ae59479137037b" reviewed-at="2026-12-22T00:49:08.207466+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 巡航车距2级使用通用响应或单独设置。级别越高跟随越快，越低恢复车距越从容。
 
-确定通用值或车距专用响应后，节能最高2，安全最高3。普通和高速保留所选值，不提高较低值和0，也不改写保存值。
+确定通用值或车距专用响应后，节能最高2。安全、普通和高速保留所选值，不提高较低值和0，也不改写保存值。
 
 0～4级的额外余量保持受距离范围限制。基准D为车速×基本TF＋设定停车距离，不包括额外余量。
 

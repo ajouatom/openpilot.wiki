@@ -28,13 +28,13 @@
 <!-- CARROT:AUTO:END LeadAccelResponseTF3 -->
 
 <!-- CARROT:MANUAL:BEGIN LeadAccelResponseTF3 -->
-<!-- CARROT:REVIEW reviewed-for="687ab3a0919feb729b8ff37017deb95ce1af5bd88d2d1ff6c5f47ed4b9537618" reviewed-at="2026-10-05T01:00:23.769237+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="15ea397bfe27ba4f1d21087ea62cff99a3841bbc45f9991daa5ea1a8e14111b2" reviewed-at="2026-12-22T00:49:08.122233+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
 Cruise gap 3 uses either the common response or its selected override. Higher levels follow faster; lower levels recover the gap more gradually.
 
-After resolving the common or gap-specific response, Eco caps it at 2 and Safe at 3. Normal and High retain the selected value; lower choices and 0 are never raised, and stored values are unchanged.
+After resolving the common or gap-specific response, Eco caps it at 2. Safe, Normal and High retain the selected level. Stored values remain unchanged.
 
 Additional headroom at levels 0–4 has a distance-limited hold. Reference D is speed × base TF + configured stopping distance, excluding extra headroom.
 

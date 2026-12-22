@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" reviewed-at="2026-12-22T00:49:08.173654+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
 연비는 최대 가속도 ×0.9·차간 ×1.1, 안전은 최대 가속도 ×0.8·차간 ×1.2와 부드러운 정지 접근을 사용합니다. 일반은 기본 동작이며 고속은 최대 가속도 ×1.2를 적용하고 신호 정지·출발 감지를 끕니다.
 
-공통값 또는 TF별 반응을 정한 뒤 에코는 최대 2, 안전은 최대 3으로 적용합니다. 일반·고속은 선택값을 유지하며 낮은 값과 0을 올리거나 저장값을 바꾸지 않습니다.
+공통값 또는 TF별 반응을 정한 뒤 에코만 최대 2로 제한합니다. 안전·일반·고속은 선택값을 유지하며 낮은 값과 0을 올리거나 저장값을 바꾸지 않습니다.
 <!-- CARROT:SECTION:END BEHAVIOR -->
 
 <!-- CARROT:SECTION:BEGIN USAGE -->

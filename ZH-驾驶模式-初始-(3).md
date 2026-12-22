@@ -27,13 +27,13 @@
 <!-- CARROT:AUTO:END MyDrivingMode -->
 
 <!-- CARROT:MANUAL:BEGIN MyDrivingMode -->
-<!-- CARROT:REVIEW reviewed-for="6405b6142b9c6696548a67a172fbe0c6fcae9520e0055bb628b5ca3647987b6e" reviewed-at="2026-09-13T10:16:28.802623+00:00" -->
+<!-- CARROT:REVIEW reviewed-for="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" reviewed-at="2026-12-22T00:49:08.244913+00:00" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
 节能使用最大加速度×0.9、时间车距×1.1。安全使用最大加速度×0.8、时间车距×1.2及平缓停车余量。普通使用基本值，高速使用最大加速度×1.2并关闭红绿灯停止和起步检测。
 
-确定通用值或车距专用响应后，节能最高2，安全最高3。普通和高速保留所选值，不提高较低值和0，也不改写保存值。
+确定通用值或车距专用响应后，节能最高2。安全、普通和高速保留所选值，不提高较低值和0，也不改写保存值。
 <!-- CARROT:SECTION:END BEHAVIOR -->
 <!-- CARROT:MANUAL:END MyDrivingMode -->
 
