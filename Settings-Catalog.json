@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "bb2e1232bf0f269e011c7345560e737063df04a2",
-  "contentHash": "d7a9b58f9aebd99cf28345f9146d7c02bba9600e75a21c483d969e25251f9dad",
-  "generatedAt": "2026-12-22T00:52:45Z",
+  "catalogCommit": "d8eac83d060290f81966a89dd04d9fd03a70c607",
+  "contentHash": "c81035ff587b1ef4b0c5cdbaa62f09211c8f546a06717ff698b3d4008304e904",
+  "generatedAt": "2026-12-22T08:38:26Z",
   "locales": [
     "ko",
     "en",
@@ -739,6 +739,10 @@
     "EN-SteerActuatorDelay(30).md": {
       "bytes": 2073,
       "hash": "701800f573d03b1df81b2d98b6a5632e5d293d866b9367fcb44c16abb97536c5"
+    },
+    "EN-Steering-research-(Jetson).md": {
+      "bytes": 1559,
+      "hash": "1abab26a0e61e22ba97deb82e923b73764280bdda7526f6e655e2da6ad639b90"
     },
     "EN-Stock-Navi-Curve-Decel-Lead-Time-(3-s).md": {
       "bytes": 2005,
@@ -1636,6 +1640,10 @@
       "bytes": 2837,
       "hash": "ee33384c1340d416ea22b801768e44f5104196095c2a53ab934daae55e5aac40"
     },
+    "KO-조향-연구-참여-(Jetson).md": {
+      "bytes": 1659,
+      "hash": "8790d6d4ab4a09b709de89a22392333ea48e16ed619d4aa603ef6d1f16fb6816"
+    },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1841,
       "hash": "307fec2ac395512910c07c4cb384dcc649641ab976d53e8103208cc7d128f539"
@@ -1873,8 +1881,8 @@
       "hash": "6a8f67afc6f1bfa29875664d755b97af94e1ee852b55a24296e8c02387ebdaef"
     },
     "Settings-Catalog.md": {
-      "bytes": 116856,
-      "hash": "1df4b449cd0b9c722db2f2eaa046fedc8ff98a580645f47d8a03686e866f2069"
+      "bytes": 117340,
+      "hash": "bcd04ed14157e5ef640c48e0a5be27bf2cd5b4982ae8177e05dfb8120d08a2c7"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2080,
@@ -2163,6 +2171,10 @@
     "ZH-原车导航弯道目标速度倍率-(100-).md": {
       "bytes": 2277,
       "hash": "eab94d228a8b636c8a722ac87decca1044d2f1bc072b9f0722ff891bf5e208d4"
+    },
+    "ZH-参与转向研究(Jetson).md": {
+      "bytes": 1550,
+      "hash": "4d24066da3419f22e5ea3712a004f993e665d5a3e8e9fe4f1d5a7895ae5534c8"
     },
     "ZH-取消后允许软驻车(0).md": {
       "bytes": 1236,
@@ -2811,7 +2823,7 @@
   },
   "review": {
     "current": 12,
-    "needs_review": 221
+    "needs_review": 222
   },
   "schemaVersion": 1,
   "settings": {
@@ -3789,6 +3801,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "967d834c29b96569042ca04a1176d9359e45379b967597d64896c0bb55f63ca4"
+    },
+    "CarrotResearchMode": {
+      "group": "CRUISE_CARROT",
+      "locales": {
+        "en": {
+          "anchor": "CarrotResearchMode",
+          "factsHash": "e11a3484b03b0af95d44fdef0c22b3222bdb35764ab6373ebe9bb80f76567cc6",
+          "page": "EN-Steering-research-(Jetson).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "CarrotResearchMode",
+          "factsHash": "6ab7ef2697ff15c22d6d3ab8e84f5214b1a636344c79674d70d89c2f57a16c17",
+          "page": "KO-조향-연구-참여-(Jetson).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "CarrotResearchMode",
+          "factsHash": "4fa2a91ed1e487ad61db72056222e1a4fb42e8ebfcafe0ceeefc22c29ffbfa79",
+          "page": "ZH-参与转向研究(Jetson).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "d817415a73c9550dd1859a7e92bbb489e0aae8a7e1784a1ae00e440cfd13ca20"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
