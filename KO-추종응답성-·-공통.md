@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-0: 추가 가속 없음 1~5: 높을수록 앞차에 빠르게 반응함. 에코는 최대 2, 안전은 최대 3으로 제한함.
+0: 추가 가속 없음 1~5: 높을수록 앞차에 빠르게 반응함. 에코는 최대 2, 안전·일반·고속은 선택값 유지함.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="94065c947aecae77afc817c945295e603ab2e62ef7a0bd54fddfd13f5b7e5304" semantic="f871996335a6eb53de6afcb9d5904b0df4193d4c347b841da23678cdec6ef883" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="42a015feaca5c1d766ff9388c83f15726b92b77a8aeed8beac0ec742dd6efcf3" semantic="70336c8ba64d5c4e9a26ab98144a6d12657a9fbbfac91488fd2370cc9fc12748" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 0 여유로운 추종 (`0`)

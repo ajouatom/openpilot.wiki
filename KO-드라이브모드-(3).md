@@ -16,7 +16,7 @@
 1: 에코(가속 완화·차간 확대) 2: 안전(차간을 더 넓히고 멀리서부터 천천히 감속) 3: 일반(기본 가속·차간) 4: 고속(가속 강화·신호등 자동 정지 끔)
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="1cb836868d61394d2786b6c232c6842cbf9c8eae3292aa0aea5d9bb0e1b14753" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="1cb836868d61394d2786b6c232c6842cbf9c8eae3292aa0aea5d9bb0e1b14753" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `3`

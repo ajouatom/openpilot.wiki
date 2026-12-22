@@ -13,10 +13,10 @@
 
 `CruiseOnDist`
 
-페달을 놓고 앞차와의 거리가 설정값 이내가 되면 크루즈를 켬.
+0보다 크면 페달을 놓고 앞차가 설정 거리 안에 들어올 때 크루즈를 켬. 오토크루즈 1에서는 서행 중 감속하는 앞차에 접근할 때 더 일찍 켜질 수 있음.
 
 <!-- CARROT:AUTO:BEGIN CruiseOnDist -->
-<!-- CARROT:AUTO:SOURCE facts="f493e0fcc2e1fc0081ca12f98644963ae05d148a47b70119e4ad596ccc4ad669" semantic="e6cf6f4b96d2d519b8dc750382f69f8dddafe8fe2066280dad5254dce107f88a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="81c09391307e2422d55062c4f4b42acabfe4af9b7e204001d23a4e23f20fb367" semantic="d6377d0568395e386b2687b8e95221b9c58002cf3060ea29d839fe64703a30b8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 숫자
 - **기본값:** `0cm`

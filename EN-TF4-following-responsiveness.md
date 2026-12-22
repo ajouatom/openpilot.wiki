@@ -16,7 +16,7 @@
 -1: Use shared response 0–5: Override for gap 4. Higher values respond faster.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF4 -->
-<!-- CARROT:AUTO:SOURCE facts="0b8e4f922dc8519601c10e0bdd4057308527144e5262a75135cc80def3c73525" semantic="34f61560068be631c04efe8ca5da664b673b14e77926ab917ddc738302f4a65a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0b8e4f922dc8519601c10e0bdd4057308527144e5262a75135cc80def3c73525" semantic="34f61560068be631c04efe8ca5da664b673b14e77926ab917ddc738302f4a65a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Use common (`-1`)

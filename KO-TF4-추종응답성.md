@@ -16,7 +16,7 @@
 -1: 공통값 사용 0~5: 갭 4단계에만 적용. 높을수록 앞차에 빠르게 반응함.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF4 -->
-<!-- CARROT:AUTO:SOURCE facts="0c9e5ffa10cbc862f8f41acaf947d5f10bc889e1c9562661bcd0d2b71b10dc6b" semantic="34f61560068be631c04efe8ca5da664b673b14e77926ab917ddc738302f4a65a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="0c9e5ffa10cbc862f8f41acaf947d5f10bc889e1c9562661bcd0d2b71b10dc6b" semantic="34f61560068be631c04efe8ca5da664b673b14e77926ab917ddc738302f4a65a" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** 공통값 사용 (`-1`)

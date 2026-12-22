@@ -16,7 +16,7 @@
 0: 사용 안 함 1: 오토크루즈 + 소프트홀드 2·3: 소프트홀드 오류 차량용
 
 <!-- CARROT:AUTO:BEGIN AutoCruiseControl -->
-<!-- CARROT:AUTO:SOURCE facts="e1f34781ab43f0e158a8e55a241bab4c168a217d4d35d3e3d95e8bcb7d5ec00c" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e1f34781ab43f0e158a8e55a241bab4c168a217d4d35d3e3d95e8bcb7d5ec00c" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`

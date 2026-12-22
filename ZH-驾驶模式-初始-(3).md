@@ -16,7 +16,7 @@
 1: 经济（缓加速、加大车距） 2: 安全（进一步加大车距、提前缓慢减速） 3: 普通（标准加速和车距） 4: 高速（增强加速、关闭信号灯自动停车）
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="26d51d0d4abd7b1d6a5869862bb6dba851885ae978b2f1071b1db2235f4bc17a" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="26d51d0d4abd7b1d6a5869862bb6dba851885ae978b2f1071b1db2235f4bc17a" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 分段选择
 - **默认值:** `3`

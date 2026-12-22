@@ -16,7 +16,7 @@
 -1: 使用通用值 0–5: 仅对第 1 档生效。值越大，跟车响应越快。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponseTF1 -->
-<!-- CARROT:AUTO:SOURCE facts="958bb78bd4f5f3d5d1966714d3f10f4ec5a60f0974088a6ae4dcf2fdf120eaa2" semantic="48504bfde3cbd3b692701ba4c961d428a5251c6c2b42394c01127c19216242b0" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="958bb78bd4f5f3d5d1966714d3f10f4ec5a60f0974088a6ae4dcf2fdf120eaa2" semantic="48504bfde3cbd3b692701ba4c961d428a5251c6c2b42394c01127c19216242b0" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 使用通用值 (`-1`)

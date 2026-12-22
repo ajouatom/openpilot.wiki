@@ -13,10 +13,10 @@
 
 `CruiseOnDist`
 
-Engage cruise after pedal release when the lead vehicle is within range.
+A positive distance enables cruise within that range after pedal release. With Auto Cruise 1, cruise may resume earlier when approaching a slowing lead at low speed.
 
 <!-- CARROT:AUTO:BEGIN CruiseOnDist -->
-<!-- CARROT:AUTO:SOURCE facts="d84580ec02282f4f3012557aeb47828a238554ae97afeb97662c0fca4e3cf001" semantic="e6cf6f4b96d2d519b8dc750382f69f8dddafe8fe2066280dad5254dce107f88a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="729813671837607c5cc0f8c5d23c203c781676a5a51bf2f585c57c32e249949e" semantic="d6377d0568395e386b2687b8e95221b9c58002cf3060ea29d839fe64703a30b8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Number
 - **Default:** `0cm`

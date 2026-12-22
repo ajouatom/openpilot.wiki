@@ -16,7 +16,7 @@
 1: Eco (gentler acceleration, longer gap) 2: Safe (longer gap, earlier gentle braking) 3: Normal (standard acceleration and gap) 4: High speed (stronger acceleration, no automatic stops at lights)
 
 <!-- CARROT:AUTO:BEGIN MyDrivingMode -->
-<!-- CARROT:AUTO:SOURCE facts="fcc94ff4488fd8bb85b5afb8144f03fd6ad8b7e30f780719900762e084572655" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fcc94ff4488fd8bb85b5afb8144f03fd6ad8b7e30f780719900762e084572655" semantic="7749cf849404d2c4f12cd629e362e8be6f7c45d10de85059c96bc8b6143f42cf" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `3`

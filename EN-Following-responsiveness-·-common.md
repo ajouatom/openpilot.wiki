@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-0: No acceleration boost 1–5: Higher values follow more quickly Capped at 2 in Eco and 3 in Safe mode.
+0: No acceleration boost 1–5: Higher values follow more quickly Eco caps response at 2. Safe, Normal and High keep the selected level.
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="3455675b4416e0a6e7484678121763b3e7b9bf441031bf05b7aa16cbadad1634" semantic="f871996335a6eb53de6afcb9d5904b0df4193d4c347b841da23678cdec6ef883" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="9ba1e17128a1cd876c0efdd6743007014cf08e8c6279ce5de2dded52fe9941a0" semantic="70336c8ba64d5c4e9a26ab98144a6d12657a9fbbfac91488fd2370cc9fc12748" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** 0 Relaxed recovery (`0`)

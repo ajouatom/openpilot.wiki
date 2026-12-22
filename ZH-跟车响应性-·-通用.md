@@ -13,10 +13,10 @@
 
 `LeadAccelResponse`
 
-0: 不增强加速 1–5: 值越大，跟车响应越快 经济模式最高 2，安全模式最高 3。
+0: 不增强加速 1–5: 值越大，跟车响应越快 经济模式最高 2，安全、普通和高速模式保留所选等级。
 
 <!-- CARROT:AUTO:BEGIN LeadAccelResponse -->
-<!-- CARROT:AUTO:SOURCE facts="8416fe0173352177d807ce1f40b8f5ce2c756911b5f9a378a76fc22f2f90f520" semantic="f871996335a6eb53de6afcb9d5904b0df4193d4c347b841da23678cdec6ef883" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="2d0be3f9c0accbe1e66f39de8dac676e4d7e8277d759d1c86c2e7f4339d93af1" semantic="70336c8ba64d5c4e9a26ab98144a6d12657a9fbbfac91488fd2370cc9fc12748" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
 - **默认值:** 0 从容跟随 (`0`)

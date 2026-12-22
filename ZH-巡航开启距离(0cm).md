@@ -13,10 +13,10 @@
 
 `CruiseOnDist`
 
-松开踏板后，前车进入设定距离时开启巡航。
+设为正值时，松开踏板且前车进入设定距离后可开启巡航。自动巡航为1时，低速接近减速的前车可提前恢复巡航。
 
 <!-- CARROT:AUTO:BEGIN CruiseOnDist -->
-<!-- CARROT:AUTO:SOURCE facts="894afb5f1dda8a80b52f8b00fc36cf88611ec2a9a07462d2fa4be216185fb4ab" semantic="e6cf6f4b96d2d519b8dc750382f69f8dddafe8fe2066280dad5254dce107f88a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="09faa8828688bd45587c0ede4783da79564f95781df15f52c1c41328443e2cd4" semantic="d6377d0568395e386b2687b8e95221b9c58002cf3060ea29d839fe64703a30b8" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 数值
 - **默认值:** `0cm`

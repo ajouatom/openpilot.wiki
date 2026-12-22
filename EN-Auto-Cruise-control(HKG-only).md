@@ -16,7 +16,7 @@
 0: Off 1: Auto cruise with Soft Hold 2–3: Vehicles with Soft Hold errors
 
 <!-- CARROT:AUTO:BEGIN AutoCruiseControl -->
-<!-- CARROT:AUTO:SOURCE facts="d08461bb2741c2d6a7cfd6e77c6802bf00049dbd025a94898ea6ec6c809da51c" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d08461bb2741c2d6a7cfd6e77c6802bf00049dbd025a94898ea6ec6c809da51c" semantic="9a7c4416d8e7d38c440b471034fd17d6908dbc97616d8a147a8291f2a22a2df2" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Segmented choice
 - **Default:** `0`
