@@ -16,7 +16,7 @@
 默认关闭。需 comma four、Jetson Springbock NOO v8、巡航模式 1–3 和允许日志记录。在同一网络的 Carrot Web 开启后重启两台设备。仅在手动转向 3.6–36 km/h 时通过视觉特征比较预测。不控制车辆，不自动上传。熄火后可在工具 → Settings 下载摘要。关闭后停止收集，保留最近最多八份摘要。
 
 <!-- CARROT:AUTO:BEGIN CarrotResearchMode -->
-<!-- CARROT:AUTO:SOURCE facts="4fa2a91ed1e487ad61db72056222e1a4fb42e8ebfcafe0ceeefc22c29ffbfa79" semantic="d817415a73c9550dd1859a7e92bbb489e0aae8a7e1784a1ae00e440cfd13ca20" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="3744604eaca69da54ba9ace49a95dbd7e70e440a9fafce4304cb589e48bc82ce" semantic="547cdb51232d3a3054e89a7bc0406da96f148f637afdf2a533054757e4374c7f" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

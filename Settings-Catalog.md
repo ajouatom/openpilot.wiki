@@ -70,6 +70,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [크루즈버튼작동모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%81%AC%EB%A3%A8%EC%A6%88%EB%B2%84%ED%8A%BC%EC%9E%91%EB%8F%99%EB%AA%A8%EB%93%9C%280%29) — `CruiseButtonMode`
 - [캔슬버튼작동모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%BA%94%EC%8A%AC%EB%B2%84%ED%8A%BC%EC%9E%91%EB%8F%99%EB%AA%A8%EB%93%9C%280%29) — `CancelButtonMode`
+- [MODE 리미트 동기화(0)](https://github.com/ajouatom/openpilot/wiki/KO-MODE-%EB%A6%AC%EB%AF%B8%ED%8A%B8-%EB%8F%99%EA%B8%B0%ED%99%94%280%29) — `ModeLimiterSync`
 - [LFA버튼작동모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-LFA%EB%B2%84%ED%8A%BC%EC%9E%91%EB%8F%99%EB%AA%A8%EB%93%9C%280%29) — `LfaButtonMode`
 - [패들시프트모드(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8C%A8%EB%93%A4%EC%8B%9C%ED%94%84%ED%8A%B8%EB%AA%A8%EB%93%9C%280%29) — `PaddleMode`
 
@@ -497,6 +498,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [Cruise Button Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-Cruise-Button-Mode%280%29) — `CruiseButtonMode`
 - [Cancel Button Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-Cancel-Button-Mode%280%29) — `CancelButtonMode`
+- [MODE Limiter Sync(0)](https://github.com/ajouatom/openpilot/wiki/EN-MODE-Limiter-Sync%280%29) — `ModeLimiterSync`
 - [LFA Button Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-LFA-Button-Mode%280%29) — `LfaButtonMode`
 - [PaddleShift Mode(0)](https://github.com/ajouatom/openpilot/wiki/EN-PaddleShift-Mode%280%29) — `PaddleMode`
 
@@ -924,6 +926,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [巡航按钮模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%B7%A1%E8%88%AA%E6%8C%89%E9%92%AE%E6%A8%A1%E5%BC%8F%280%29) — `CruiseButtonMode`
 - [取消按钮模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%8F%96%E6%B6%88%E6%8C%89%E9%92%AE%E6%A8%A1%E5%BC%8F%280%29) — `CancelButtonMode`
+- [MODE 限速器同步(0)](https://github.com/ajouatom/openpilot/wiki/ZH-MODE-%E9%99%90%E9%80%9F%E5%99%A8%E5%90%8C%E6%AD%A5%280%29) — `ModeLimiterSync`
 - [LFA 按钮模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-LFA-%E6%8C%89%E9%92%AE%E6%A8%A1%E5%BC%8F%280%29) — `LfaButtonMode`
 - [换挡拨片模式(0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%8D%A2%E6%8C%A1%E6%8B%A8%E7%89%87%E6%A8%A1%E5%BC%8F%280%29) — `PaddleMode`
 

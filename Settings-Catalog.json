@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "d8eac83d060290f81966a89dd04d9fd03a70c607",
-  "contentHash": "c81035ff587b1ef4b0c5cdbaa62f09211c8f546a06717ff698b3d4008304e904",
-  "generatedAt": "2026-12-22T08:38:26Z",
+  "catalogCommit": "0eab2b9146d93e9627a3ee439b4ec1c5c9b315c5",
+  "contentHash": "de2f1c993e7782f99a6d922c7ce4388aa3edc23304e8d47e929f5795a3d59ef6",
+  "generatedAt": "2026-12-26T05:26:38Z",
   "locales": [
     "ko",
     "en",
@@ -516,6 +516,10 @@
       "bytes": 2284,
       "hash": "eda2119013a2b3d179269b6530e0ea85e16e60f25a6966f282d7ab8c3ea3658e"
     },
+    "EN-MODE-Limiter-Sync(0).md": {
+      "bytes": 2456,
+      "hash": "731b3fae6ccc095abb9e84f72aa6ec1ec37e873ac66052554ac44509979d6bb2"
+    },
     "EN-Manual-lane-change-indicator-(trial).md": {
       "bytes": 3157,
       "hash": "d05d9b652f6aa37e984046f4507ad466c1556f66de7b70a706ea169c8002ae94"
@@ -742,7 +746,7 @@
     },
     "EN-Steering-research-(Jetson).md": {
       "bytes": 1559,
-      "hash": "1abab26a0e61e22ba97deb82e923b73764280bdda7526f6e655e2da6ad639b90"
+      "hash": "4a573e567882a333532cddf0823d0235358d1a54afd3c5d654ab771338a8e852"
     },
     "EN-Stock-Navi-Curve-Decel-Lead-Time-(3-s).md": {
       "bytes": 2005,
@@ -1087,6 +1091,10 @@
     "KO-LongActuatorDelay(20)x0.01.md": {
       "bytes": 2393,
       "hash": "f3cb7865791d336851f37df21581cf3ceafe0ad922daa19e75a98ebfc7080ff3"
+    },
+    "KO-MODE-리미트-동기화(0).md": {
+      "bytes": 2591,
+      "hash": "57ea629c898ac34104da5011a9a563d2160439a774665719aa38e196f60a3c6f"
     },
     "KO-MaxAngleFrames(89).md": {
       "bytes": 2183,
@@ -1641,8 +1649,8 @@
       "hash": "ee33384c1340d416ea22b801768e44f5104196095c2a53ab934daae55e5aac40"
     },
     "KO-조향-연구-참여-(Jetson).md": {
-      "bytes": 1659,
-      "hash": "8790d6d4ab4a09b709de89a22392333ea48e16ed619d4aa603ef6d1f16fb6816"
+      "bytes": 1593,
+      "hash": "e204d3f41dbeaec3c04b19b718bc02d02fcb15d7aaaf6b1cb8d6485a1e133251"
     },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1841,
@@ -1881,8 +1889,8 @@
       "hash": "6a8f67afc6f1bfa29875664d755b97af94e1ee852b55a24296e8c02387ebdaef"
     },
     "Settings-Catalog.md": {
-      "bytes": 117340,
-      "hash": "bcd04ed14157e5ef640c48e0a5be27bf2cd5b4982ae8177e05dfb8120d08a2c7"
+      "bytes": 117783,
+      "hash": "6e59654b6d7ae3117dab51a28709078fdfb730ea08390c92cd56558dd9e28852"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2080,
@@ -1959,6 +1967,10 @@
     "ZH-LFA-按钮模式(0).md": {
       "bytes": 2194,
       "hash": "ee2f13c1a7b70c4899be5c4d7d6398e171bd722f0d5eee749f3f9012d66ce85f"
+    },
+    "ZH-MODE-限速器同步(0).md": {
+      "bytes": 2387,
+      "hash": "8436421563350de8ca4f5be1f6f81555d66c37c3598b38cd95a1ae22ca1cefb1"
     },
     "ZH-Mapbox-样式.md": {
       "bytes": 1100,
@@ -2174,7 +2186,7 @@
     },
     "ZH-参与转向研究(Jetson).md": {
       "bytes": 1550,
-      "hash": "4d24066da3419f22e5ea3712a004f993e665d5a3e8e9fe4f1d5a7895ae5534c8"
+      "hash": "7dfd43c9894f963fccdaa8071f1ab7789f9399cb73a21e48a34a8420505ffbe2"
     },
     "ZH-取消后允许软驻车(0).md": {
       "bytes": 1236,
@@ -2822,7 +2834,7 @@
     }
   },
   "review": {
-    "current": 12,
+    "current": 13,
     "needs_review": 222
   },
   "schemaVersion": 1,
@@ -3807,25 +3819,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotResearchMode",
-          "factsHash": "e11a3484b03b0af95d44fdef0c22b3222bdb35764ab6373ebe9bb80f76567cc6",
+          "factsHash": "2e953d5d77c27d9d674d482e049e6d3a58b321c723f055c0313b1f353f7a2762",
           "page": "EN-Steering-research-(Jetson).md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "CarrotResearchMode",
-          "factsHash": "6ab7ef2697ff15c22d6d3ab8e84f5214b1a636344c79674d70d89c2f57a16c17",
+          "factsHash": "428802fd09035cc1281178a078760b5580806f0dd35a83e728f3b51b360da68f",
           "page": "KO-조향-연구-참여-(Jetson).md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "CarrotResearchMode",
-          "factsHash": "4fa2a91ed1e487ad61db72056222e1a4fb42e8ebfcafe0ceeefc22c29ffbfa79",
+          "factsHash": "3744604eaca69da54ba9ace49a95dbd7e70e440a9fafce4304cb589e48bc82ce",
           "page": "ZH-参与转向研究(Jetson).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "d817415a73c9550dd1859a7e92bbb489e0aae8a7e1784a1ae00e440cfd13ca20"
+      "semanticHash": "547cdb51232d3a3054e89a7bc0406da96f148f637afdf2a533054757e4374c7f"
     },
     "CarrotTireTrajectory": {
       "group": "DISP_PATH",
@@ -6351,6 +6363,31 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "75f724844282161bedafd5f0f77cc63634db6fe21f10e62900d23b1d4a62dd86"
+    },
+    "ModeLimiterSync": {
+      "group": "BUTTON_MODE",
+      "locales": {
+        "en": {
+          "anchor": "ModeLimiterSync",
+          "factsHash": "2f8d92d2b0b46ce3a105740304e7d4835b7b12a1e90f8189b10d07addcaaf88d",
+          "page": "EN-MODE-Limiter-Sync(0).md",
+          "reviewStatus": "current"
+        },
+        "ko": {
+          "anchor": "ModeLimiterSync",
+          "factsHash": "37c3370813a1b902be4f23bb6657fbbf718726053a78d6db24a0670308ab9f3a",
+          "page": "KO-MODE-리미트-동기화(0).md",
+          "reviewStatus": "current"
+        },
+        "zh": {
+          "anchor": "ModeLimiterSync",
+          "factsHash": "b7f5dbdc288978597c6a8d7892822e7b7d993b3720bcd11b0b280a4f4e6ca762",
+          "page": "ZH-MODE-限速器同步(0).md",
+          "reviewStatus": "current"
+        }
+      },
+      "reviewStatus": "current",
+      "semanticHash": "e7c4830e65bb44f3544bc164e1d78f68b7e4250ad7399067404d7f7c981fa305"
     },
     "ModelDesireIndicator": {
       "group": "INDICATOR_AUTO",
