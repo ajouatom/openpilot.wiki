@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotUiRenderer -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotUiRenderer -->
-<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:48:34Z" -->
+<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:55:10Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-주차 상태에서 설정을 저장하고 기기를 재부팅하세요. 화면과 경고 표시, 터치 반응을 확인하세요. 이전 화면으로 돌아가려면 `0`을 저장하고 재부팅하세요. 업데이트 후에도 저장한 선택이 유지됩니다.
+주차 상태에서 설정을 저장하고 기기를 재부팅하세요. 화면과 경고 표시, 터치 반응을 확인하세요. 이전 화면으로 돌아가려면 `0`을 저장하고 재부팅하세요. 이 변경이 포함된 버전으로 처음 부팅하면 당근웹과 주행화면이 모두 모던으로 한 번 전환됩니다. 이후 업데이트에서는 각각 저장한 값을 유지합니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "ef307c4d1ef0e38b576ba614bf00c20de9b5f4b5",
-  "contentHash": "d0cd76c560e495a708853687e1d2e75448d82358ff74e27ac28364a67db23674",
-  "generatedAt": "2026-12-26T07:50:06Z",
+  "catalogCommit": "367394c7673e9e21e79a40c7c24a28c6c18635b2",
+  "contentHash": "da10dbe732f0789c2dad10babb8d876d2d7d22b15c563c2c0ab167c1e720a538",
+  "generatedAt": "2026-12-26T07:57:04Z",
   "locales": [
     "ko",
     "en",
@@ -173,8 +173,8 @@
       "hash": "e97d57e217d15afb39492fdd6a2a9e954c110f4f33508757401b5c2c76fc8410"
     },
     "EN-Carrot-Web-Version(1).md": {
-      "bytes": 2125,
-      "hash": "bf868993082a85a85416a78fc8307dec4643262ac8194f8166eecce4be383d78"
+      "bytes": 2222,
+      "hash": "2ccca5a1bd8c1e75247f23139d6a00db6cc5bff9b0baf166a315bcc72e7d0446"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -609,8 +609,8 @@
       "hash": "ca9f504939e094dab89d81825a1caf47a4ec89f7430dbfaa0be934546f4d3e8b"
     },
     "EN-Onroad-Graphics(1).md": {
-      "bytes": 2085,
-      "hash": "15f529df76ba2517a5f92c381dc5804d1c4c7032033959c72a1ebbb5dc0d4c82"
+      "bytes": 2182,
+      "hash": "aa8ba6cb25e1eb4e59de7828ac87cbcb406ce9604c390d2320a805d961a46ab5"
     },
     "EN-Onroad-Screen-Brightness(100-).md": {
       "bytes": 1763,
@@ -1381,8 +1381,8 @@
       "hash": "d607cd154922895217eb6823dc990e71d38ae5ed5911c5c1e452a5e1a1137524"
     },
     "KO-당근웹-선택(1).md": {
-      "bytes": 2361,
-      "hash": "9692cde4c2c18dff8d59f9566d9a1b2a830a2303c111b6f56903b1f1f7e11060"
+      "bytes": 2502,
+      "hash": "b3c924b902df15be3bdb7e16a3bbd929149f15061b5c1f82e4f17b2569059ce1"
     },
     "KO-당근크루즈감속도ATCx0.01(-1).md": {
       "bytes": 2394,
@@ -1553,8 +1553,8 @@
       "hash": "daf468d1b043d31a8f71761ade92795511d5f1dfa6fe8392d90b9dbd8deb30a6"
     },
     "KO-온로드-그래픽(1).md": {
-      "bytes": 2313,
-      "hash": "a96b671d7c5136f9def419a45b2d7ae7946a17a34a583c7ba4b38e8e5a82d23d"
+      "bytes": 2454,
+      "hash": "b9019ddd1b9c1e742ad7fd74e3e1f3794ad8f9c4897efe2f6029a45549fbc314"
     },
     "KO-외부-HUD-디버깅(0).md": {
       "bytes": 1790,
@@ -2613,8 +2613,8 @@
       "hash": "995baeca7c9ff25ab210fde422202e967db2d5e65874cf71457d9b7c9ed19581"
     },
     "ZH-网页版本(1).md": {
-      "bytes": 2082,
-      "hash": "f8ba4c32c75a005b43d8e25c71a380bb317f9289ff197ddaa0e0ed63e39c2bcb"
+      "bytes": 2187,
+      "hash": "772475e4064419082ddd2b2275cb81e33d98132953b7a35a12c1e92f222e41f8"
     },
     "ZH-胡萝卜巡航-ATC-减速度(-1).md": {
       "bytes": 1278,
@@ -2685,8 +2685,8 @@
       "hash": "64a5621084a73da2940d841bbfce34dca1b1865a2acf65f8bfbb770513b34029"
     },
     "ZH-行车图形(1).md": {
-      "bytes": 2027,
-      "hash": "2e1bef64cf2d7f921fc1672b9b11ca401a83b8431f406f397a16b59a5300b0a4"
+      "bytes": 2132,
+      "hash": "5557ddc24a878570aedf7c40f853f7027b8a18af72f5c2b067d7f9464669f58c"
     },
     "ZH-行车画面布局(C4).md": {
       "bytes": 2453,

@@ -28,7 +28,7 @@ Choose the driving view. 0: Legacy (recovery) 1: Modern (default) Reboot to appl
 <!-- CARROT:AUTO:END CarrotUiRenderer -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotUiRenderer -->
-<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:48:34Z" -->
+<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:55:10Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,7 +38,7 @@ Choose the driving view. 0: Legacy (recovery) 1: Modern (default) Reboot to appl
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Save while parked and reboot. Check the display, alerts and touch response. To return to Legacy, save `0` and reboot. Updates preserve your saved selection.
+Save while parked and reboot. Check the display, alerts and touch response. To return to Legacy, save `0` and reboot. The first boot with this update switches both the web interface and driving view to Modern once. Later updates preserve each selection.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

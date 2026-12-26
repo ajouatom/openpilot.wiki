@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotWebMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotWebMode -->
-<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:48:34Z" -->
+<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:55:10Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-주차 상태에서 설정을 저장하고 기기를 재부팅하세요. 같은 사설 네트워크에서 기기의 현재 IP와 포트 7000으로 접속합니다. 기존 화면으로 돌아가려면 `0`을 저장하고 재부팅하세요. 업데이트 후에도 저장한 선택이 유지됩니다.
+주차 상태에서 설정을 저장하고 기기를 재부팅하세요. 같은 사설 네트워크에서 기기의 현재 IP와 포트 7000으로 접속합니다. 기존 화면으로 돌아가려면 `0`을 저장하고 재부팅하세요. 이 변경이 포함된 버전으로 처음 부팅하면 당근웹과 주행화면이 모두 모던으로 한 번 전환됩니다. 이후 업데이트에서는 각각 저장한 값을 유지합니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

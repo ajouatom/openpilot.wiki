@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotWebMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotWebMode -->
-<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:48:34Z" -->
+<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:55:10Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-停车后保存设置并重启。在同一私有网络中使用设备当前 IP 和端口 7000 访问。要恢复经典版，请保存 `0` 并重启。 更新后会保留已保存的选择。
+停车后保存设置并重启。在同一私有网络中使用设备当前 IP 和端口 7000 访问。要恢复经典版，请保存 `0` 并重启。 首次启动包含此变更的版本时，网页和行车画面会一次性切换至现代版。后续更新会分别保留已保存的选择。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

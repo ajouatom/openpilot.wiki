@@ -28,7 +28,7 @@ Choose the web interface. 0: Legacy (recovery) 1: Modern (default) Reboot and re
 <!-- CARROT:AUTO:END CarrotWebMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotWebMode -->
-<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:48:34Z" -->
+<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:55:10Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,7 +38,7 @@ Choose the web interface. 0: Legacy (recovery) 1: Modern (default) Reboot and re
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Save while parked and reboot. On the same private network, connect to the current device IP on port 7000. To return to Legacy, save `0` and reboot. Updates preserve your saved selection.
+Save while parked and reboot. On the same private network, connect to the current device IP on port 7000. To return to Legacy, save `0` and reboot. The first boot with this update switches both the web interface and driving view to Modern once. Later updates preserve each selection.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

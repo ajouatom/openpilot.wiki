@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotUiRenderer -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotUiRenderer -->
-<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:48:34Z" -->
+<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:55:10Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-停车后保存并重启。检查画面、警告和触控响应。要恢复经典版，请保存 `0` 并重启。 更新后会保留已保存的选择。
+停车后保存并重启。检查画面、警告和触控响应。要恢复经典版，请保存 `0` 并重启。 首次启动包含此变更的版本时，网页和行车画面会一次性切换至现代版。后续更新会分别保留已保存的选择。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
