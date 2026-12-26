@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="ko" group="DISP_BRIGHT" param="CarrotWebMode" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 당근웹 선택(0)
+# 당근웹 선택(1)
 
 **메뉴:** 화면 표시 \> 밝기·주행화면
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN CarrotWebMode -->
 <a id="CarrotWebMode"></a>
 
-## 당근웹 선택(0)
+## 당근웹 선택(1)
 
 `CarrotWebMode`
 
-0: 기존 당근웹(기본) 1: 새 당근웹(실험) 재부팅 후 같은 주소에서 사용. 새 웹에서는 AR 표시와 외부 터미널 원격 지원 미제공
+당근웹 버전 선택 0: 기존 당근웹(복구용) 1: 새 당근웹(기본) 재부팅 후 같은 주소에서 사용. AR 표시와 외부 터미널 원격 지원은 기존 웹에서만 제공
 
 <!-- CARROT:AUTO:BEGIN CarrotWebMode -->
-<!-- CARROT:AUTO:SOURCE facts="1565b66bda5e20877fd78b25a4c863fc5156e389ac04c195b7dcf18834c34a1a" semantic="1e6d798e4d495a1dc86f98e8673090af8c6fb63a686191d8196347b2e7a47b58" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ab62312b9d03cb22eaa7d6b785d4b294c2bf39735346559017961d4acdcf8820" semantic="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
-- **기본값:** 0 레거시 (`0`)
+- **기본값:** 1 모던 (`1`)
 - **범위:** 0 레거시 (`0`) ~ 1 모던 (`1`)
 - **변경 단위:** `1`
 - **선택지:** `0` 0 레거시, `1` 1 모던
@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotWebMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotWebMode -->
-<!-- CARROT:REVIEW reviewed-for="1e6d798e4d495a1dc86f98e8673090af8c6fb63a686191d8196347b2e7a47b58" reviewed-at="2026-12-26T05:51:12Z" -->
+<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:48:34Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 동작
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 사용
 
-주차 상태에서 설정을 저장하고 기기를 재부팅하세요. 같은 사설 네트워크에서 기기의 현재 IP와 포트 7000으로 접속합니다. 기존 화면으로 돌아가려면 `0`을 저장하고 재부팅하세요.
+주차 상태에서 설정을 저장하고 기기를 재부팅하세요. 같은 사설 네트워크에서 기기의 현재 IP와 포트 7000으로 접속합니다. 기존 화면으로 돌아가려면 `0`을 저장하고 재부팅하세요. 업데이트 후에도 저장한 선택이 유지됩니다.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->

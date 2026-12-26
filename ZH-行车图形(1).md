@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="zh" group="DISP_BRIGHT" param="CarrotUiRenderer" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# 行车图形(0)
+# 行车图形(1)
 
 **菜单:** 显示 \> 亮度与视图
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN CarrotUiRenderer -->
 <a id="CarrotUiRenderer"></a>
 
-## 行车图形(0)
+## 行车图形(1)
 
 `CarrotUiRenderer`
 
-0: 经典（默认） 1: 现代（实验） 重启后生效。现代版无法启动时回到经典版。
+选择行车画面。 0: 经典（恢复用） 1: 现代（默认） 重启后生效。现代版无法启动时回到经典版。
 
 <!-- CARROT:AUTO:BEGIN CarrotUiRenderer -->
-<!-- CARROT:AUTO:SOURCE facts="ef1cea60646f5f0fc574b427f599599095090c18e0b78177390b011ad22fe7cb" semantic="ac1a6324f1da8bf95fe5a2640caf61d06fa94a4e2e5a65a3721b3ed2bfa4f743" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="62f38545a5d84b111fdcf2b5a877748519fe1c786b70dca582ce2044665cec2c" semantic="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 选择
-- **默认值:** 0 经典 (`0`)
+- **默认值:** 1 现代 (`1`)
 - **范围:** 0 经典 (`0`) ~ 1 现代 (`1`)
 - **步长:** `1`
 - **选项:** `0` 0 经典, `1` 1 现代
@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotUiRenderer -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotUiRenderer -->
-<!-- CARROT:REVIEW reviewed-for="ac1a6324f1da8bf95fe5a2640caf61d06fa94a4e2e5a65a3721b3ed2bfa4f743" reviewed-at="2026-12-26T05:51:12Z" -->
+<!-- CARROT:REVIEW reviewed-for="8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056" reviewed-at="2026-12-26T07:48:34Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### 行为
 
@@ -38,13 +38,13 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### 使用
 
-停车后保存并重启。检查画面、警告和触控响应。要恢复经典版，请保存 `0` 并重启。
+停车后保存并重启。检查画面、警告和触控响应。要恢复经典版，请保存 `0` 并重启。 更新后会保留已保存的选择。
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
 ### 参考
 
-现代版是实验功能。无法启动时会恢复经典画面。网页界面单独选择。
+无法启动时会恢复经典画面。网页界面单独选择。
 <!-- CARROT:SECTION:END REFERENCE -->
 <!-- CARROT:MANUAL:END CarrotUiRenderer -->
 

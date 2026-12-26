@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "e645955183978069eb20b53d2ace3275b26707de",
-  "contentHash": "694ad8239f934f7d0b9bdc34e9b0f853c749a2d28460bbfab68c35c1103452ad",
-  "generatedAt": "2026-12-26T05:53:12Z",
+  "catalogCommit": "ef307c4d1ef0e38b576ba614bf00c20de9b5f4b5",
+  "contentHash": "d0cd76c560e495a708853687e1d2e75448d82358ff74e27ac28364a67db23674",
+  "generatedAt": "2026-12-26T07:50:06Z",
   "locales": [
     "ko",
     "en",
@@ -172,9 +172,9 @@
       "bytes": 3217,
       "hash": "e97d57e217d15afb39492fdd6a2a9e954c110f4f33508757401b5c2c76fc8410"
     },
-    "EN-Carrot-Web-Version(0).md": {
-      "bytes": 2064,
-      "hash": "072cddc5362ddcb543f8a075bb0b520e6a409958c806d128b37dc126b66ed27c"
+    "EN-Carrot-Web-Version(1).md": {
+      "bytes": 2125,
+      "hash": "bf868993082a85a85416a78fc8307dec4643262ac8194f8166eecce4be383d78"
     },
     "EN-CarrotCruiseDecel(-1).md": {
       "bytes": 2242,
@@ -608,9 +608,9 @@
       "bytes": 1966,
       "hash": "ca9f504939e094dab89d81825a1caf47a4ec89f7430dbfaa0be934546f4d3e8b"
     },
-    "EN-Onroad-Graphics(0).md": {
-      "bytes": 2049,
-      "hash": "bc39c80fadbd99b922e23ee65fe80acafa84b9ebbad16e1a9e961a2643ed198a"
+    "EN-Onroad-Graphics(1).md": {
+      "bytes": 2085,
+      "hash": "15f529df76ba2517a5f92c381dc5804d1c4c7032033959c72a1ebbb5dc0d4c82"
     },
     "EN-Onroad-Screen-Brightness(100-).md": {
       "bytes": 1763,
@@ -1380,9 +1380,9 @@
       "bytes": 2312,
       "hash": "d607cd154922895217eb6823dc990e71d38ae5ed5911c5c1e452a5e1a1137524"
     },
-    "KO-당근웹-선택(0).md": {
-      "bytes": 2274,
-      "hash": "4d25a1c6f53ad9a122d4130520077d002f345eb181c5f6df357dabbcbe42c4dc"
+    "KO-당근웹-선택(1).md": {
+      "bytes": 2361,
+      "hash": "9692cde4c2c18dff8d59f9566d9a1b2a830a2303c111b6f56903b1f1f7e11060"
     },
     "KO-당근크루즈감속도ATCx0.01(-1).md": {
       "bytes": 2394,
@@ -1552,9 +1552,9 @@
       "bytes": 3448,
       "hash": "daf468d1b043d31a8f71761ade92795511d5f1dfa6fe8392d90b9dbd8deb30a6"
     },
-    "KO-온로드-그래픽(0).md": {
-      "bytes": 2266,
-      "hash": "83756ea873f46dd9aa263c3be1f2207b815650fda104af5566df4b3a020ac017"
+    "KO-온로드-그래픽(1).md": {
+      "bytes": 2313,
+      "hash": "a96b671d7c5136f9def419a45b2d7ae7946a17a34a583c7ba4b38e8e5a82d23d"
     },
     "KO-외부-HUD-디버깅(0).md": {
       "bytes": 1790,
@@ -1906,7 +1906,7 @@
     },
     "Settings-Catalog.md": {
       "bytes": 118588,
-      "hash": "2c07e0799a1acfc1f245c1ec119adfffd0e784836b0a6fe74a62df37069747f5"
+      "hash": "cf9df520ce3c48c21e11f967fd57db26751c64230e7ea237408ceb20667d5a1c"
     },
     "ZH-ATC-减速距离时间.md": {
       "bytes": 2080,
@@ -2612,9 +2612,9 @@
       "bytes": 1226,
       "hash": "995baeca7c9ff25ab210fde422202e967db2d5e65874cf71457d9b7c9ed19581"
     },
-    "ZH-网页版本(0).md": {
-      "bytes": 2017,
-      "hash": "ca06bbecd0d8336c97a7ae799a47ed785235909f6573fddbdde8ec22699d4d9f"
+    "ZH-网页版本(1).md": {
+      "bytes": 2082,
+      "hash": "f8ba4c32c75a005b43d8e25c71a380bb317f9289ff197ddaa0e0ed63e39c2bcb"
     },
     "ZH-胡萝卜巡航-ATC-减速度(-1).md": {
       "bytes": 1278,
@@ -2684,9 +2684,9 @@
       "bytes": 1259,
       "hash": "64a5621084a73da2940d841bbfce34dca1b1865a2acf65f8bfbb770513b34029"
     },
-    "ZH-行车图形(0).md": {
-      "bytes": 1989,
-      "hash": "ef031c391c8d0533c628cb914491ca1e859832b94b84662d1232699e9dd24e2f"
+    "ZH-行车图形(1).md": {
+      "bytes": 2027,
+      "hash": "2e1bef64cf2d7f921fc1672b9b11ca401a83b8431f406f397a16b59a5300b0a4"
     },
     "ZH-行车画面布局(C4).md": {
       "bytes": 2453,
@@ -3893,25 +3893,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotUiRenderer",
-          "factsHash": "ab615ec4e3381eae4d5c95c0fcbf280036ec9109fd6d34feecdd78b3a324dcb8",
-          "page": "EN-Onroad-Graphics(0).md",
+          "factsHash": "f422b0f751cc7a5a417032bb857b1395759b5be088e9514f4ca3bd23499b0afd",
+          "page": "EN-Onroad-Graphics(1).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CarrotUiRenderer",
-          "factsHash": "750a8b98c029748654f1e80895d7c182245672b2ad399da4cacc89f163e180c7",
-          "page": "KO-온로드-그래픽(0).md",
+          "factsHash": "cb26a5155804305132182ad79454059c5663da8b02f711ae55ab149e5a6016f2",
+          "page": "KO-온로드-그래픽(1).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CarrotUiRenderer",
-          "factsHash": "ef1cea60646f5f0fc574b427f599599095090c18e0b78177390b011ad22fe7cb",
-          "page": "ZH-行车图形(0).md",
+          "factsHash": "62f38545a5d84b111fdcf2b5a877748519fe1c786b70dca582ce2044665cec2c",
+          "page": "ZH-行车图形(1).md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "ac1a6324f1da8bf95fe5a2640caf61d06fa94a4e2e5a65a3721b3ed2bfa4f743"
+      "semanticHash": "8558d7cb9faf9d8c8d6e9d7ca9111a077df87149d2d886ed0fbedb705db61056"
     },
     "CarrotVisionEnabled": {
       "group": "VEH_DM",
@@ -3943,25 +3943,25 @@
       "locales": {
         "en": {
           "anchor": "CarrotWebMode",
-          "factsHash": "5e88e689e034c4ff3bc2d595579920b713f9754d25ccce148e8a57d0b12c31b9",
-          "page": "EN-Carrot-Web-Version(0).md",
+          "factsHash": "e275b89d21fe32d6b5274e8c008406832642bf97b3d76701046b0e487e9185d2",
+          "page": "EN-Carrot-Web-Version(1).md",
           "reviewStatus": "current"
         },
         "ko": {
           "anchor": "CarrotWebMode",
-          "factsHash": "1565b66bda5e20877fd78b25a4c863fc5156e389ac04c195b7dcf18834c34a1a",
-          "page": "KO-당근웹-선택(0).md",
+          "factsHash": "ab62312b9d03cb22eaa7d6b785d4b294c2bf39735346559017961d4acdcf8820",
+          "page": "KO-당근웹-선택(1).md",
           "reviewStatus": "current"
         },
         "zh": {
           "anchor": "CarrotWebMode",
-          "factsHash": "c0f09f874e5fa5a009c1993881e98bbc7fc8ae3439e39becb1576c877947d08b",
-          "page": "ZH-网页版本(0).md",
+          "factsHash": "e70b04f6855090d63a6c78a823d6c50b3bfa77d5bb0e7dcc7b6d629c9dca3e8d",
+          "page": "ZH-网页版本(1).md",
           "reviewStatus": "current"
         }
       },
       "reviewStatus": "current",
-      "semanticHash": "1e6d798e4d495a1dc86f98e8673090af8c6fb63a686191d8196347b2e7a47b58"
+      "semanticHash": "80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278"
     },
     "CcncClusterDisplay": {
       "group": "VEH_CANFD",

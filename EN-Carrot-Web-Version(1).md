@@ -1,6 +1,6 @@
 <!-- CARROT:GENERATED schema="1" locale="en" group="DISP_BRIGHT" param="CarrotWebMode" -->
 <!-- CARROT:AUTHORING guide="https://github.com/ajouatom/openpilot/blob/carrot-wip/tools/docs/wiki_settings/AUTHORING_GUIDE.md" editable="CARROT:MANUAL only" -->
-# Carrot Web Version(0)
+# Carrot Web Version(1)
 
 **Menu:** Display \> Brightness & View
 
@@ -9,17 +9,17 @@
 <!-- CARROT:SETTING:BEGIN CarrotWebMode -->
 <a id="CarrotWebMode"></a>
 
-## Carrot Web Version(0)
+## Carrot Web Version(1)
 
 `CarrotWebMode`
 
-0: Legacy (default) 1: Modern (experimental) Reboot and reopen the same address. AR overlays and external terminal support require Legacy.
+Choose the web interface. 0: Legacy (recovery) 1: Modern (default) Reboot and reopen the same address. AR overlays and external terminal support require Legacy.
 
 <!-- CARROT:AUTO:BEGIN CarrotWebMode -->
-<!-- CARROT:AUTO:SOURCE facts="5e88e689e034c4ff3bc2d595579920b713f9754d25ccce148e8a57d0b12c31b9" semantic="1e6d798e4d495a1dc86f98e8673090af8c6fb63a686191d8196347b2e7a47b58" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="e275b89d21fe32d6b5274e8c008406832642bf97b3d76701046b0e487e9185d2" semantic="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" review="current" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
-- **Default:** 0 Legacy (`0`)
+- **Default:** 1 Modern (`1`)
 - **Range:** 0 Legacy (`0`) ~ 1 Modern (`1`)
 - **Step:** `1`
 - **Options:** `0` 0 Legacy, `1` 1 Modern
@@ -28,7 +28,7 @@
 <!-- CARROT:AUTO:END CarrotWebMode -->
 
 <!-- CARROT:MANUAL:BEGIN CarrotWebMode -->
-<!-- CARROT:REVIEW reviewed-for="1e6d798e4d495a1dc86f98e8673090af8c6fb63a686191d8196347b2e7a47b58" reviewed-at="2026-12-26T05:51:12Z" -->
+<!-- CARROT:REVIEW reviewed-for="80f621314df77d178fcfd8901a9944f3adb8027cf5b8a68e09e5a6786e40a278" reviewed-at="2026-12-26T07:48:34Z" -->
 <!-- CARROT:SECTION:BEGIN BEHAVIOR -->
 ### Behavior
 
@@ -38,7 +38,7 @@
 <!-- CARROT:SECTION:BEGIN USAGE -->
 ### Usage
 
-Save while parked and reboot. On the same private network, connect to the current device IP on port 7000. To return to Legacy, save `0` and reboot.
+Save while parked and reboot. On the same private network, connect to the current device IP on port 7000. To return to Legacy, save `0` and reboot. Updates preserve your saved selection.
 <!-- CARROT:SECTION:END USAGE -->
 
 <!-- CARROT:SECTION:BEGIN REFERENCE -->
